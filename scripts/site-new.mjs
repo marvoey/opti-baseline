@@ -32,8 +32,8 @@
  *   --name "<Name>"        site display name (required): start page, application and asset folder
  *   --host <host>          public hostname (default: <branch>.<domain of this checkout's DEPLOYED_URL>)
  *   --port <n>             local dev port (default: lowest free port >= 3035)
- *   --opp <Folder>         opportunity folder under the Opps root. The site is created at
- *                          <Opps>/<Folder>/opti-baseline-<branch> (folder created when missing).
+ *   --opp <Folder>         opportunity folder under the demo-sites root. The site is created at
+ *                          <demo-sites>/<Folder>/opti-baseline-<branch> (folder created when missing).
  *                          Default: a folder named like the branch.
  *   --dir <path>           exact worktree folder, absolute path (use instead of --opp)
  *   --from <ref>           branch to cut from (default: main)
@@ -49,11 +49,11 @@
  * HOME_PAGE_CONTENT_ID / ASSET_BASE_FOLDER_ID at the SaaS root containers. The `main` application is
  * the CMS default; new site applications never are.
  *
- * Folder layout: the main checkout is the permanent hub (<Opps>/<hub folder>/<checkout>); every site
- * is a git worktree of it, placed next to your other opportunities: <Opps>/<opportunity>/opti-baseline-<site>.
- * The Opps root is the folder two levels above this checkout, whatever it is named (override with the
- * OPPS_ROOT environment variable; falls back to ~/Opps when that location is unusable).
- * Port choice also reads the .env of every <Opps>/<opportunity>/<folder> checkout, so a new site never
+ * Folder layout: the main checkout is the permanent hub (<demo-sites>/<hub folder>/<checkout>); every site
+ * is a git worktree of it, placed next to your other opportunities: <demo-sites>/<opportunity>/opti-baseline-<site>.
+ * The demo-sites root is the folder two levels above this checkout, whatever it is named (the setup guide suggests
+ * demo-sites; override with the OPPS_ROOT environment variable; falls back to ~/Opps when that location is unusable).
+ * Port choice also reads the .env of every <demo-sites>/<opportunity>/<folder> checkout, so a new site never
  * reuses a port that one of your older clones already claims.
  */
 
