@@ -33,9 +33,9 @@ export const siteConfig = {
    * `node scripts/make-og-image.mjs` (see its header for --logo / --bg / --bar / --photo options).
    * On rebrand, re-run the script and update `alt`.
    */
-  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Optimizely' },
-  /** Twitter/X handle of the organisation (e.g. '@optimizely'), for twitter:site. Empty = omitted. */
-  twitterSite: '@optimizely',
+  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Urban Land Institute' },
+  /** Twitter/X handle of the organisation (ULI: '@urbanlandinst'), for twitter:site. Empty = omitted. */
+  twitterSite: '@urbanlandinst',
 
   /** Header logo (place the asset in /public). Square mark + tagline, for the white menu bar. */
   logoSrc: '/uli/uli-square-tagline.png',
