@@ -2,7 +2,7 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { expandReferences, previewContextOf, type ExpandContext } from './expandRefs';
 import type { OptiLink } from './shared';
-import { linkAttrs, urlOf, type UrlValue } from './uliHelpers';
+import { linkAttrs, imageOf, type UrlValue } from './uliHelpers';
 import UliEventsExplorer from '../app/_components/UliEventsExplorer';
 import { clock, ymd, zoneName, type UliEventData } from '../app/_components/uliEvents';
 
@@ -180,7 +180,7 @@ function toEventData(o: Raw, fallbackId: string): UliEventData | null {
     region: str(o, 'Region') ?? '',
     exclusiveTag: str(o, 'ExclusiveTag'),
     featured: o.IsFeatured === true,
-    image: urlOf(o.Image as UrlValue) || null,
+    image: imageOf(o.Image as UrlValue) || null,
     href: attrs.href,
     target: attrs.target,
     rel: attrs.rel,

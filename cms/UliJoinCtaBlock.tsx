@@ -1,6 +1,6 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { linkAttrs, linkText, urlOf } from './uliHelpers';
+import { linkAttrs, linkText, imageOf } from './uliHelpers';
 import { ArrowRightIcon } from '../app/_components/UliIcons';
 
 /**
@@ -66,7 +66,7 @@ export default function UliJoinCta({ content }: Props) {
   const label = linkText(content.Cta, 'Join ULI');
 
   if (content.Variant === 'banner') {
-    const bg = urlOf(content.BackgroundImage);
+    const bg = imageOf(content.BackgroundImage);
     return (
       <section {...pa(block)} className="relative isolate overflow-hidden bg-blue-950 text-white">
         {bg ? (

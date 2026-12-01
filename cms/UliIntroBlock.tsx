@@ -2,7 +2,7 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { RichText as RichTextRenderer } from '@optimizely/cms-sdk/react/richText';
 import { UliLinkItemContentType } from './UliLinkItem';
-import { linkAttrs, linkText, urlOf } from './uliHelpers';
+import { linkAttrs, linkText, imageOf } from './uliHelpers';
 import { ArrowRightIcon } from '../app/_components/UliIcons';
 
 /**
@@ -73,8 +73,8 @@ export default function UliIntro({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const block = (content as { __composition?: { key: string } }).__composition;
   const links = content.Links ?? [];
-  const primary = urlOf(content.PrimaryImage);
-  const secondary = urlOf(content.SecondaryImage);
+  const primary = imageOf(content.PrimaryImage);
+  const secondary = imageOf(content.SecondaryImage);
 
   return (
     <section {...pa(block)} className="px-6 py-12 lg:py-20">

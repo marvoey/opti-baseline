@@ -1,7 +1,7 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { UliLinkItemContentType } from './UliLinkItem';
-import { linkAttrs, linkText, urlOf } from './uliHelpers';
+import { linkAttrs, linkText, imageOf } from './uliHelpers';
 import UliHeroSlideshow from '../app/_components/UliHeroSlideshow';
 import { ArrowRightIcon } from '../app/_components/UliIcons';
 
@@ -103,10 +103,10 @@ export default function UliHero({ content }: Props) {
   const block = (content as { __composition?: { key: string } }).__composition;
   const slides = content.Slides ?? [];
   const desktop = slides
-    .map((s) => ({ src: urlOf(s.DesktopImage), alt: s.ImageAlt ?? '' }))
+    .map((s) => ({ src: imageOf(s.DesktopImage), alt: s.ImageAlt ?? '' }))
     .filter((s) => s.src);
   const mobile = slides
-    .map((s) => ({ src: urlOf(s.MobileImage) || urlOf(s.DesktopImage), alt: s.ImageAlt ?? '' }))
+    .map((s) => ({ src: imageOf(s.MobileImage) || imageOf(s.DesktopImage), alt: s.ImageAlt ?? '' }))
     .filter((s) => s.src);
   const interval = content.IntervalMs ?? 4000;
   const transition = content.TransitionMs ?? 800;

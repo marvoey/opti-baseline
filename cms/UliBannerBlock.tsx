@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { lines, linkAttrs, linkText, urlOf } from './uliHelpers';
+import { lines, linkAttrs, linkText, imageOf } from './uliHelpers';
 import { ChevronIcon } from '../app/_components/UliIcons';
 
 /**
@@ -82,7 +82,7 @@ export default function UliBanner({ content }: Props) {
   ));
 
   if (content.Variant === 'callout') {
-    const image = urlOf(content.Image);
+    const image = imageOf(content.Image);
     const inner = (
       <>
         <div className="flex flex-col justify-center gap-5 p-8 lg:p-14">

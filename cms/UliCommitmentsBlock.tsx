@@ -1,6 +1,6 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { urlOf } from './uliHelpers';
+import { imageOf } from './uliHelpers';
 
 /** [ULI] Commitment: one mission commitment row (bold lead word, copy, photo). */
 export const UliCommitmentContentType = contentType({
@@ -76,7 +76,7 @@ type Props = { content: ContentProps<typeof UliCommitmentsBlockContentType> };
 export default function UliCommitments({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const block = (content as { __composition?: { key: string } }).__composition;
-  const banner = urlOf(content.BannerImage);
+  const banner = imageOf(content.BannerImage);
 
   return (
     <section {...pa(block)}>
@@ -93,7 +93,7 @@ export default function UliCommitments({ content }: Props) {
 
       <ul {...pa('Rows')} className="mx-auto max-w-6xl px-6 py-6 lg:py-12">
         {(content.Rows ?? []).map((row, i) => {
-          const image = urlOf(row.Image);
+          const image = imageOf(row.Image);
           const imageLeft = i % 2 === 0;
           return (
             <li
