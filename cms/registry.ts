@@ -12,6 +12,17 @@ import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
+import UliLinkItem, { UliLinkItemContentType } from './UliLinkItem';
+import UliHero, { UliHeroBlockContentType, UliHeroSlideContentType } from './UliHeroBlock';
+import UliBanner, { UliBannerBlockContentType } from './UliBannerBlock';
+import UliMission, { UliMissionBlockContentType } from './UliMissionBlock';
+import UliStats, { UliStatsBlockContentType, UliStatItemContentType } from './UliStatsBlock';
+import UliJoinCta, { UliJoinCtaBlockContentType } from './UliJoinCtaBlock';
+import UliStoryCarouselBlock, { UliStoryCarouselBlockContentType, UliStorySlideContentType } from './UliStoryCarouselBlock';
+import UliIntro, { UliIntroBlockContentType } from './UliIntroBlock';
+import UliCommitments, { UliCommitmentsBlockContentType, UliCommitmentContentType } from './UliCommitmentsBlock';
+import UliLinkList, { UliLinkListBlockContentType } from './UliLinkListBlock';
+import UliEventsExplorerBlock, { UliEventsExplorerBlockContentType, UliEventContentType, UliEventPreview } from './UliEventsExplorerBlock';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -49,6 +60,23 @@ export const registeredContentTypes = [
   PageContentType,
   // Blocks
   RichTextContentType,
+  // Urban Land Institute: embedded item types, then blocks
+  UliLinkItemContentType,
+  UliHeroSlideContentType,
+  UliStatItemContentType,
+  UliStorySlideContentType,
+  UliCommitmentContentType,
+  UliEventContentType,
+  UliHeroBlockContentType,
+  UliBannerBlockContentType,
+  UliMissionBlockContentType,
+  UliStatsBlockContentType,
+  UliJoinCtaBlockContentType,
+  UliStoryCarouselBlockContentType,
+  UliIntroBlockContentType,
+  UliCommitmentsBlockContentType,
+  UliLinkListBlockContentType,
+  UliEventsExplorerBlockContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -62,5 +90,18 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    // Urban Land Institute (embedded item types render inside their parent block)
+    UliLinkItem,
+    UliHeroBlock: UliHero,
+    UliBannerBlock: UliBanner,
+    UliMissionBlock: UliMission,
+    UliStatsBlock: UliStats,
+    UliJoinCtaBlock: UliJoinCta,
+    UliStoryCarouselBlock,
+    UliIntroBlock: UliIntro,
+    UliCommitmentsBlock: UliCommitments,
+    UliLinkListBlock: UliLinkList,
+    UliEventsExplorerBlock,
+    UliEvent: UliEventPreview,
   },
 });

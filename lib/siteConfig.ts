@@ -120,7 +120,7 @@ export const siteConfig = {
 
   footerMissionLabel: 'The mission of the Urban Land Institute:',
   footerTagline:
-    'Shape the future of the built environment for transformative impact in communities worldwide',
+    'Create a better future for all by shaping a better built environment',
   footerColumns: [
     {
       heading: 'About ULI',
