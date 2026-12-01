@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter } from "next/font/google";
+import { Roboto } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
@@ -9,18 +9,13 @@ import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
-// VC Nudge (Optimizely's display face) is a licensed face; Space Grotesk is the
-// closest free substitute — chunky, geometric grotesque with strong personality.
-const displayFont = Space_Grotesk({
-  variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
-// Die Grotesk B (the brand body face) → Inter as the closest neutral grotesque.
-const bodyFont = Inter({
+// Urban Land Institute sets everything in Roboto, using very light weights
+// (200/300) for display type. Roboto is a variable font on Google Fonts, so one
+// instance covers 100-900; the display variable is an alias of the body face.
+const roboto = Roboto({
   variable: "--font-body",
   subsets: ["latin"],
+  weight: "variable",
 });
 
 /**
@@ -65,7 +60,8 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
+      className={`${roboto.variable} h-full antialiased`}
+      style={{ ['--font-display' as string]: 'var(--font-body)' }}
     >
       <body className="min-h-full flex flex-col">
         {children}

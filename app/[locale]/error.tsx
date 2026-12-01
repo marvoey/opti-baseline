@@ -20,15 +20,12 @@ export default function Error({
   }, [error]);
 
   return (
-    <main className="mx-auto flex min-h-[50vh] max-w-2xl flex-col items-center justify-center px-6 py-24 text-center">
-      <h1 className="text-2xl font-bold text-slate-900">Something went wrong</h1>
-      <p className="mt-3 text-slate-600">
+    <main className="mx-auto flex min-h-[50vh] max-w-3xl flex-col items-center justify-center px-6 py-24 text-center">
+      <h1 className="uli-type-md text-uli-charcoal">Something went wrong</h1>
+      <p className="mt-4 text-lg text-uli-slate">
         We hit an unexpected error loading this page. Please try again.
       </p>
-      <button
-        onClick={reset}
-        className="mt-8 rounded-full bg-blue-800 px-6 py-3 font-bold text-white transition-colors hover:bg-blue-900"
-      >
+      <button onClick={reset} className="uli-btn mt-10 bg-blue-800 text-white hover:bg-blue-700">
         Try again
       </button>
     </main>

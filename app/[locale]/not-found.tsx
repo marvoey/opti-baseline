@@ -8,18 +8,25 @@ import Link from 'next/link';
  */
 export default function NotFound() {
   return (
-    <main className="mx-auto flex min-h-[50vh] max-w-2xl flex-col items-center justify-center px-6 py-24 text-center">
-      <p className="text-6xl font-bold text-blue-800">404</p>
-      <h1 className="mt-4 text-2xl font-bold text-slate-900">Page not found</h1>
-      <p className="mt-3 text-slate-600">
+    <main className="mx-auto flex min-h-[50vh] max-w-3xl flex-col items-center justify-center px-6 py-24 text-center">
+      <p className="uli-type-xl text-blue-800">404</p>
+      <h1 className="uli-type-md mt-4 text-uli-charcoal">Page not found</h1>
+      <p className="mt-4 text-lg text-uli-slate">
         The page you’re looking for doesn’t exist or may have moved.
       </p>
-      <Link
-        href="/"
-        className="mt-8 rounded-full bg-blue-800 px-6 py-3 font-bold text-white transition-colors hover:bg-blue-900"
-      >
-        Back to home
-      </Link>
+      <div className="mt-10 flex flex-wrap justify-center gap-3">
+        <Link href="/" className="uli-btn bg-blue-800 text-white hover:bg-blue-700">
+          Back to home
+        </Link>
+        <a
+          href="https://knowledge.uli.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="uli-btn border border-blue-800 text-blue-800 hover:bg-blue-50"
+        >
+          Explore Knowledge Finder
+        </a>
+      </div>
     </main>
   );
 }
