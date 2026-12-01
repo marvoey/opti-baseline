@@ -1,6 +1,6 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { linkAttrs, linkText, imageOf } from './uliHelpers';
+import { linkAttrs, linkText, resolveImage } from './uliHelpers';
 import UliStoryCarousel, { type StorySlideData } from '../app/_components/UliStoryCarousel';
 
 /** [ULI] Story Slide: one top story (image, title, button). Embedded in the carousel. */
@@ -17,11 +17,18 @@ export const UliStorySlideContentType = contentType({
       isLocalized: true,
       sortOrder: 10,
     },
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Image',
+      description: 'Story image, picked from the media library.',
+      sortOrder: 20,
+    },
     Image: {
       type: 'url',
-      displayName: 'Image',
-      description: 'Story image.',
-      sortOrder: 20,
+      displayName: 'Image URL (deprecated)',
+      description: 'Deprecated: use the Image media field. Still shown when the media field is empty.',
+      sortOrder: 920,
     },
     ImageAlt: {
       type: 'string',
@@ -69,7 +76,7 @@ export default function UliStoryCarouselBlock({ content }: Props) {
     const attrs = linkAttrs(s.Button);
     return {
       title: s.Title ?? '',
-      image: imageOf(s.Image),
+      image: resolveImage(s.ImageMedia, s.Image)?.src ?? '',
       alt: s.ImageAlt ?? s.Title ?? '',
       label: linkText(s.Button, 'Learn more'),
       href: attrs.href,

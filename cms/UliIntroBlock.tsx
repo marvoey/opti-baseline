@@ -2,8 +2,9 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { RichText as RichTextRenderer } from '@optimizely/cms-sdk/react/richText';
 import { UliLinkItemContentType } from './UliLinkItem';
-import { linkAttrs, linkText, imageOf } from './uliHelpers';
+import { linkAttrs, linkText, resolveImage } from './uliHelpers';
 import { ArrowRightIcon } from '../app/_components/UliIcons';
+import UliImage from '../app/_components/UliImage';
 
 /**
  * [ULI] Page Intro with Images: small uppercase page title (the H1), intro
@@ -38,11 +39,18 @@ export const UliIntroBlockContentType = contentType({
       items: { type: 'component', contentType: UliLinkItemContentType },
       sortOrder: 30,
     },
+    PrimaryImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Left photo',
+      description: 'Left photo, square crop, picked from the media library.',
+      sortOrder: 40,
+    },
     PrimaryImage: {
       type: 'url',
-      displayName: 'Left photo',
-      description: 'Left photo, square crop.',
-      sortOrder: 40,
+      displayName: 'Left photo URL (deprecated)',
+      description: 'Deprecated: use the Left photo media field. Still shown when the media field is empty.',
+      sortOrder: 940,
     },
     PrimaryImageAlt: {
       type: 'string',
@@ -51,11 +59,18 @@ export const UliIntroBlockContentType = contentType({
       isLocalized: true,
       sortOrder: 50,
     },
+    SecondaryImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Right photo',
+      description: 'Right photo, horizontal crop, picked from the media library. It overlaps the left photo, with a sage-green offset block behind it.',
+      sortOrder: 60,
+    },
     SecondaryImage: {
       type: 'url',
-      displayName: 'Right photo',
-      description: 'Right photo, horizontal crop. It overlaps the left photo, with a sage-green offset block behind it.',
-      sortOrder: 60,
+      displayName: 'Right photo URL (deprecated)',
+      description: 'Deprecated: use the Right photo media field. Still shown when the media field is empty.',
+      sortOrder: 960,
     },
     SecondaryImageAlt: {
       type: 'string',
@@ -73,8 +88,8 @@ export default function UliIntro({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const block = (content as { __composition?: { key: string } }).__composition;
   const links = content.Links ?? [];
-  const primary = imageOf(content.PrimaryImage);
-  const secondary = imageOf(content.SecondaryImage);
+  const primary = resolveImage(content.PrimaryImageMedia, content.PrimaryImage);
+  const secondary = resolveImage(content.SecondaryImageMedia, content.SecondaryImage);
 
   return (
     <section {...pa(block)} className="px-6 py-12 lg:py-20">
@@ -112,13 +127,14 @@ export default function UliIntro({ content }: Props) {
         {/* Two layered photos, the second over a sage-green offset block */}
         <div className="relative isolate mx-auto aspect-[10/9] w-full max-w-xl lg:max-w-none">
           {primary ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={primary}
-              alt={content.PrimaryImageAlt ?? ''}
-              loading="lazy"
-              className="absolute left-0 top-0 aspect-square w-[62%] object-cover"
-            />
+            <div className="absolute left-0 top-0 aspect-square w-[62%]">
+              <UliImage
+                image={primary}
+                alt={content.PrimaryImageAlt ?? ''}
+                sizes="(min-width: 1024px) 380px, 60vw"
+                className="object-cover"
+              />
+            </div>
           ) : null}
           {secondary ? (
             <>
@@ -126,13 +142,14 @@ export default function UliIntro({ content }: Props) {
                 aria-hidden="true"
                 className="absolute -bottom-3.5 -right-3.5 -z-10 aspect-[1024/708] w-[64%] bg-blue-200"
               />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={secondary}
-                alt={content.SecondaryImageAlt ?? ''}
-                loading="lazy"
-                className="absolute bottom-0 right-0 aspect-[1024/708] w-[64%] object-cover"
-              />
+              <div className="absolute bottom-0 right-0 aspect-[1024/708] w-[64%]">
+                <UliImage
+                  image={secondary}
+                  alt={content.SecondaryImageAlt ?? ''}
+                  sizes="(min-width: 1024px) 400px, 64vw"
+                  className="object-cover"
+                />
+              </div>
             </>
           ) : null}
         </div>

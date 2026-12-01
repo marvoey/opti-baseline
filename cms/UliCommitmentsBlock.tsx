@@ -1,6 +1,7 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { imageOf } from './uliHelpers';
+import { resolveImage } from './uliHelpers';
+import UliImage from '../app/_components/UliImage';
 
 /** [ULI] Commitment: one mission commitment row (bold lead word, copy, photo). */
 export const UliCommitmentContentType = contentType({
@@ -23,11 +24,18 @@ export const UliCommitmentContentType = contentType({
       isLocalized: true,
       sortOrder: 20,
     },
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Photo',
+      description: 'Photo shown beside the text with a light-green offset frame, picked from the media library.',
+      sortOrder: 30,
+    },
     Image: {
       type: 'url',
-      displayName: 'Photo',
-      description: 'Photo shown beside the text with a light-green offset frame.',
-      sortOrder: 30,
+      displayName: 'Photo URL (deprecated)',
+      description: 'Deprecated: use the Photo media field. Still shown when the media field is empty.',
+      sortOrder: 930,
     },
     ImageAlt: {
       type: 'string',
@@ -55,11 +63,18 @@ export const UliCommitmentsBlockContentType = contentType({
       isLocalized: true,
       sortOrder: 10,
     },
+    BannerImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Banner photo',
+      description: 'Full-width dark banner photo behind the heading, picked from the media library.',
+      sortOrder: 20,
+    },
     BannerImage: {
       type: 'url',
-      displayName: 'Banner photo',
-      description: 'Full-width dark banner photo behind the heading.',
-      sortOrder: 20,
+      displayName: 'Banner photo URL (deprecated)',
+      description: 'Deprecated: use the Banner photo media field above. Still shown when the media field is empty.',
+      sortOrder: 920,
     },
     Rows: {
       type: 'array',
@@ -76,15 +91,12 @@ type Props = { content: ContentProps<typeof UliCommitmentsBlockContentType> };
 export default function UliCommitments({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const block = (content as { __composition?: { key: string } }).__composition;
-  const banner = imageOf(content.BannerImage);
+  const banner = resolveImage(content.BannerImageMedia, content.BannerImage);
 
   return (
     <section {...pa(block)}>
       <div className="relative isolate flex h-44 items-center justify-center overflow-hidden bg-blue-950 px-6 lg:h-60">
-        {banner ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={banner} alt="" loading="lazy" className="absolute inset-0 -z-20 size-full object-cover" />
-        ) : null}
+        {banner ? <UliImage image={banner} sizes="100vw" className="-z-20 object-cover" /> : null}
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-blue-950/60" />
         <h2 {...pa('Heading')} className="uli-type-md text-center text-white">
           {content.Heading}
@@ -93,7 +105,7 @@ export default function UliCommitments({ content }: Props) {
 
       <ul {...pa('Rows')} className="mx-auto max-w-6xl px-6 py-6 lg:py-12">
         {(content.Rows ?? []).map((row, i) => {
-          const image = imageOf(row.Image);
+          const image = resolveImage(row.ImageMedia, row.Image);
           const imageLeft = i % 2 === 0;
           return (
             <li
@@ -105,13 +117,14 @@ export default function UliCommitments({ content }: Props) {
               <div className="relative isolate w-full md:w-1/2">
                 <div aria-hidden="true" className="absolute -bottom-3 -left-3 -z-10 size-full bg-blue-100" />
                 {image ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={image}
-                    alt={row.ImageAlt ?? ''}
-                    loading="lazy"
-                    className="aspect-[3/2] w-full object-cover"
-                  />
+                  <div className="relative aspect-[3/2] w-full">
+                    <UliImage
+                      image={image}
+                      alt={row.ImageAlt ?? ''}
+                      sizes="(min-width: 768px) 560px, 100vw"
+                      className="object-cover"
+                    />
+                  </div>
                 ) : (
                   <div className="aspect-[3/2] w-full bg-blue-50" />
                 )}

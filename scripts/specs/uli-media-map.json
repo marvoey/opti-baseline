@@ -1,0 +1,269 @@
+{
+  "folder": {
+    "name": "ULI Images",
+    "key": "7fc3834bb620a00f4f72c9685d3ac45e"
+  },
+  "images": {
+    "https://uli.org/wp-content/uploads/2026/04/Desktop_1.jpg": {
+      "key": "4d7438005e7516168a80cdef327bfa80",
+      "name": "desktop-1.webp",
+      "sha256": "d265cb358e0305acad9d695f2a42e2c436025ada6bdd598f6f956f8b80218c7d",
+      "bytes": 242514,
+      "width": 1450,
+      "height": 1126,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Desktop_5.jpg": {
+      "key": "8831f3591a03a2a008ac0f725f4aae9e",
+      "name": "desktop-5.webp",
+      "sha256": "9d863a71d44e120810e363ed00f90b07cf0a7b469796616ceadc996656d6a7e8",
+      "bytes": 134758,
+      "width": 1450,
+      "height": 1126,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Desktop_3.jpg": {
+      "key": "512e772995fb6c9a7e83fef3223eb57a",
+      "name": "desktop-3.webp",
+      "sha256": "b75b311830cbae6ea2e27a03800f41efe234946402ea9f8a6ad1c367e6242d28",
+      "bytes": 207970,
+      "width": 1450,
+      "height": 1126,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Desktop_4.jpg": {
+      "key": "0346281765eb22ec7005db94315591eb",
+      "name": "desktop-4.webp",
+      "sha256": "c1cc57474a83f0928878a76a26b40ad68cc9c38c99f0696fc4c5722e28af2e6a",
+      "bytes": 412668,
+      "width": 1450,
+      "height": 1126,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Mobile_1.jpg": {
+      "key": "6808f81eba8ff2fcb6b4bd0697211247",
+      "name": "mobile-1.webp",
+      "sha256": "0491c1cd0c4446d264ec74f7cbe29b53ef3e58561b9dfe17c7173e818fe8720d",
+      "bytes": 169012,
+      "width": 1125,
+      "height": 603,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Mobile_2.jpg": {
+      "key": "bbcc8c063087ebee37eb9fb5c4591536",
+      "name": "mobile-2.webp",
+      "sha256": "d82e949f35af346b9ead827cc8bec8565a9a63ad772d828008764d65307d2243",
+      "bytes": 110768,
+      "width": 1125,
+      "height": 603,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Mobile_3.jpg": {
+      "key": "c86003c5ecaae60b9fe662107a77b27a",
+      "name": "mobile-3.webp",
+      "sha256": "68430703319e7d15d94867e6451271143d7e9a0ba9fcb79054bb0a84b140b56b",
+      "bytes": 113444,
+      "width": 1125,
+      "height": 603,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/Mobile_5.jpg": {
+      "key": "e860f1e617bb4571209494fbf10296c4",
+      "name": "mobile-5.webp",
+      "sha256": "ac8c24e3d579511cd2d70b341aa8e8d5ef37f8e44b10728f582922c657f747d6",
+      "bytes": 67500,
+      "width": 1125,
+      "height": 603,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/04/cta.jpg": {
+      "key": "371776bd52e632d9f9fc600f18a34cf2",
+      "name": "cta.webp",
+      "sha256": "73c3c3351d825bd25d4f6ae49d5e6aad3de5313fcc27815dce5b9a7b192fe405",
+      "bytes": 90290,
+      "width": 1400,
+      "height": 933,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/10/FY27-Global-Top-Stories-ETRE-Launch.jpg": {
+      "key": "aa45d4890777ef82d8d4d6ff3f3351cc",
+      "name": "fy27-global-top-stories-etre-launch.webp",
+      "sha256": "82cdea762933ffa46db69ae4ac5d1e8547021c32a936613d65beb2f1598b7619",
+      "bytes": 166232,
+      "width": 1300,
+      "height": 837,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/11/FY27-Global-Top-Stories-Podcast.jpg": {
+      "key": "4e573ae6a02543ee2d8623e844b3347f",
+      "name": "fy27-global-top-stories-podcast.webp",
+      "sha256": "586d4fa8e48364c0f920c296eca1a3b988cd8d9f7a4e019e82209f14953cbf0f",
+      "bytes": 41334,
+      "width": 1300,
+      "height": 837,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/11/FY27-Global-Top-Stories-Europe-ETRE.jpg": {
+      "key": "6c43d3a5295079768e81c61d7e88740b",
+      "name": "fy27-global-top-stories-europe-etre.webp",
+      "sha256": "9a4bdc084948cdc3b96b0eaccd045b3f5adbf402ec40ca1a9aa2bc9868f9ab0b",
+      "bytes": 142742,
+      "width": 1300,
+      "height": 837,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2026/11/FY27-Global-Top-Stories-Foundation-CLH-Donation.jpg": {
+      "key": "0e98964590379085961f485c9adf92ba",
+      "name": "fy27-global-top-stories-foundation-clh-donation.webp",
+      "sha256": "cc606a574b0fe86ac78be69a1eefc5497b666bc5cf18bb1d7552d35da204e427",
+      "bytes": 203938,
+      "width": 1300,
+      "height": 837,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/About-Left-1024x1024-1.jpg": {
+      "key": "9c6218fa6ad970144b69b6f30fd1b97c",
+      "name": "about-left-1024x1024-1.webp",
+      "sha256": "e5784ad07b72c6becf63e482da320ec3cfda2a089d9757515d18593e38e14fed",
+      "bytes": 160130,
+      "width": 1024,
+      "height": 1024,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/About-Right-1024x708-1.jpg": {
+      "key": "d929bd598df57f661532058f088c0d4d",
+      "name": "about-right-1024x708-1.webp",
+      "sha256": "68495fcf2da85cdb17f6a1877464465d50b36d1109d319543d70ce5dab93ff1c",
+      "bytes": 39702,
+      "width": 1024,
+      "height": 708,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/404-bg-1024x673-1.jpg": {
+      "key": "40b4138206ebed7b4ff4172fc752eb3f",
+      "name": "404-bg-1024x673-1.webp",
+      "sha256": "e2864903a7b698bb51b5ed37af9ae667dff7ac3bcb1aa2b7100353aaef62bb01",
+      "bytes": 37200,
+      "width": 1024,
+      "height": 673,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/CONNECT.jpg": {
+      "key": "7fd165f7043cd49f2c90295a07405334",
+      "name": "connect.webp",
+      "sha256": "9e1782ff6e75da88a998ae849cf5c1f291ed8eb0877b44a848b5667b41561b7c",
+      "bytes": 43332,
+      "width": 900,
+      "height": 600,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/INSPIRE1.jpg": {
+      "key": "c264504a87463aa2987d5abbc9934688",
+      "name": "inspire1.webp",
+      "sha256": "a3d0831dcaffd9c1ae4c0c113b0dc9703f31a2088aad53eea6aa80c0eb0b00c0",
+      "bytes": 48974,
+      "width": 900,
+      "height": 600,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/LEAD_900x600.jpg": {
+      "key": "31cd1032dca00c102b2f008030889cc4",
+      "name": "lead-900x600.webp",
+      "sha256": "5068ac3d4ccf7ae80a9030728f208c1f0210dbc34c96aaf468388ae80cf61685",
+      "bytes": 43620,
+      "width": 900,
+      "height": 600,
+      "where": "page"
+    },
+    "https://uli.org/wp-content/uploads/2022/05/LargeBWHero-charles-forerunner-1024x683-1.jpg": {
+      "key": "06f6a7254ce8bd01595ac2b925e94e3e",
+      "name": "largebwhero-charles-forerunner-1024x683-1.webp",
+      "sha256": "1c7bdae5ef39dd607b318cb7c17300994497fdead7cfd8635aedc978f6ccb668",
+      "bytes": 32250,
+      "width": 1024,
+      "height": 683,
+      "where": "page"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/ede57a58-4ead-4870-83a1-701f3942dddf/AU  Calendar Image %287%29.png": {
+      "key": "ffcb3fad38b1bfd99f2b8920440ab4ff",
+      "name": "event-uli-brisbane-michael-matusik-where-seq-wins-and-where-it-doesnt.webp",
+      "sha256": "5193c1d03eca32bf16ce30ee690b4701de88b7668cb6df5e34c821bdf57a442b",
+      "bytes": 14508,
+      "width": 300,
+      "height": 230,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/a3031f51-7ed5-48a9-89db-856af9382c5d/AU  Calendar Image %289%29.png": {
+      "key": "cb7e5cef5b0140764df5f9556373678b",
+      "name": "event-uli-and-pwc-inaugural-new-zealand-event-beyond-borders-connecting-glob.webp",
+      "sha256": "f7b45d87dd7984c65df7bb86d7f2d61f9a4b8ac891acbb81b01115c5d3c04d46",
+      "bytes": 16744,
+      "width": 300,
+      "height": 230,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/7f4b6572-d62d-41d3-abb4-3fb5800f5869/ULI Young Leaders Group Community Run NF June.jpg": {
+      "key": "d9ae10d2fde21a1578a9f86cc91d41c9",
+      "name": "event-uli-singapore-ylg-community-runwalk-december.webp",
+      "sha256": "6c21d53188e2da3da28453b0aa5f98b51590191539f21f6de25508536ba1ceb3",
+      "bytes": 74000,
+      "width": 1400,
+      "height": 400,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/98fb88ac-8d2c-4394-b56c-16c67d345313/NF  Philippines - Meeting Image %283%29.png": {
+      "key": "97567ca9e8df9a9a2135018e64af2eb1",
+      "name": "event-uli-philippines-blueprint-in-action-elevating-a-brutalist-icon-the-new.webp",
+      "sha256": "20809a35f85407c67716cca00ac08e1147c45f802d5f6c4e92da35632a5b6072",
+      "bytes": 51870,
+      "width": 1400,
+      "height": 400,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/0a4790a7-a81e-41a4-a599-b198dc9229eb/apae housing webinar square.jpg": {
+      "key": "935f4b4bbce69629b5be9c731283b131",
+      "name": "event-uli-asia-pacific-webinar-setting-the-benchmarkaward-winning-housing-so.webp",
+      "sha256": "ff0ba13c65cf46c6482239f8b968bd40e55e668d0b8b5d5422c865d0cc8b224a",
+      "bytes": 9516,
+      "width": 300,
+      "height": 300,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/3c2d2143-630a-4a1c-812f-c717439b980a/New Member Orientation Event Image_1400x934.jpg": {
+      "key": "116191d2a5c8b9b4b207bb7e3a1cff57",
+      "name": "event-uli-asia-pacific-new-member-orientation.webp",
+      "sha256": "0d62089f8935106183ebb9aa1188534396856e8647d5003b801888a21909572e",
+      "bytes": 72300,
+      "width": 1400,
+      "height": 934,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/13cd6810-7780-431e-bc08-a5e67d0cf905/AU  Calendar Image %284%29.png": {
+      "key": "ce99722f76283a1bcaa45bc6b23b76df",
+      "name": "event-uli-brisbane-ylg-global-minds-networking.webp",
+      "sha256": "81cc1d9e46ec6216d98311cb1f0321f25c2f7666aad55efcdd2c86bd4f59471a",
+      "bytes": 11090,
+      "width": 300,
+      "height": 230,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/9bc3ca49-bd25-4678-a827-7686d68d8fbe/WLI NM HSITP Tour %281400x400%29.png": {
+      "key": "a54081c6ccc56c67990833ab768150f6",
+      "name": "event-uli-hong-kong-wli-x-australian-chamber-of-commerce-in-hong-kong-northe.webp",
+      "sha256": "40692236d75ae5524e696d5d382f4264cedbd55594f025f2fff43bb49f365408",
+      "bytes": 160066,
+      "width": 1400,
+      "height": 400,
+      "where": "event"
+    },
+    "https://membertoolstorage.blob.core.windows.net/events/44ea310c-448a-4250-a370-f4ac96d2b47d/8.png": {
+      "key": "8135dd90702fe882fb940f532a62aa03",
+      "name": "event-uli-melbourne-ylg-masterclass-with-ingrid-filmer.webp",
+      "sha256": "5b471692861d28d082e451ec9f83e9b63a0deebe44c39eda80ca3bc1991bd46d",
+      "bytes": 7284,
+      "width": 300,
+      "height": 230,
+      "where": "event"
+    }
+  }
+}

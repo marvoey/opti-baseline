@@ -1,7 +1,7 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { UliLinkItemContentType } from './UliLinkItem';
-import { linkAttrs, linkText, imageOf } from './uliHelpers';
+import { linkAttrs, linkText, resolveImage } from './uliHelpers';
 import UliHeroSlideshow from '../app/_components/UliHeroSlideshow';
 import { ArrowRightIcon } from '../app/_components/UliIcons';
 
@@ -12,17 +12,31 @@ export const UliHeroSlideContentType = contentType({
   displayName: '[ULI] Hero Slide',
   description: 'One slideshow photo for the hero: a desktop image and a mobile image.',
   properties: {
+    DesktopImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Desktop image',
+      description: 'Photo shown in the right half of the hero on large screens, picked from the media library.',
+      sortOrder: 10,
+    },
+    MobileImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Mobile image',
+      description: 'Photo shown above the text on small screens, picked from the media library.',
+      sortOrder: 20,
+    },
     DesktopImage: {
       type: 'url',
-      displayName: 'Desktop image',
-      description: 'Photo shown in the right half of the hero on large screens.',
-      sortOrder: 10,
+      displayName: 'Desktop image URL (deprecated)',
+      description: 'Deprecated: use the Desktop image media field. Still shown when the media field is empty.',
+      sortOrder: 910,
     },
     MobileImage: {
       type: 'url',
-      displayName: 'Mobile image',
-      description: 'Photo shown above the text on small screens.',
-      sortOrder: 20,
+      displayName: 'Mobile image URL (deprecated)',
+      description: 'Deprecated: use the Mobile image media field. Still shown when the media field is empty.',
+      sortOrder: 920,
     },
     ImageAlt: {
       type: 'string',
@@ -103,10 +117,13 @@ export default function UliHero({ content }: Props) {
   const block = (content as { __composition?: { key: string } }).__composition;
   const slides = content.Slides ?? [];
   const desktop = slides
-    .map((s) => ({ src: imageOf(s.DesktopImage), alt: s.ImageAlt ?? '' }))
+    .map((s) => ({ src: resolveImage(s.DesktopImageMedia, s.DesktopImage)?.src ?? '', alt: s.ImageAlt ?? '' }))
     .filter((s) => s.src);
   const mobile = slides
-    .map((s) => ({ src: imageOf(s.MobileImage) || imageOf(s.DesktopImage), alt: s.ImageAlt ?? '' }))
+    .map((s) => ({
+      src: (resolveImage(s.MobileImageMedia, s.MobileImage) ?? resolveImage(s.DesktopImageMedia, s.DesktopImage))?.src ?? '',
+      alt: s.ImageAlt ?? '',
+    }))
     .filter((s) => s.src);
   const interval = content.IntervalMs ?? 4000;
   const transition = content.TransitionMs ?? 800;
@@ -121,6 +138,7 @@ export default function UliHero({ content }: Props) {
       <div className="relative aspect-[375/201] max-h-[400px] w-full shrink-0 grow-0 overflow-hidden xl:hidden">
         <UliHeroSlideshow
           slides={mobile}
+          sizes="100vw"
           intervalMs={interval}
           transitionMs={transition}
           toggleClassName="right-4 top-4"
@@ -131,6 +149,7 @@ export default function UliHero({ content }: Props) {
       <div className="absolute right-0 top-0 hidden h-full w-1/2 xl:block">
         <UliHeroSlideshow
           slides={desktop}
+          sizes="50vw"
           intervalMs={interval}
           transitionMs={transition}
           toggleClassName="bottom-4 right-4"

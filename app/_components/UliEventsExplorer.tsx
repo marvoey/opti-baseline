@@ -2,6 +2,7 @@
 
 import { useMemo, useRef, useState, type ReactNode } from 'react';
 import { ChevronIcon, ClockIcon, PinIcon } from './UliIcons';
+import UliImage from './UliImage';
 import {
   DEFAULT_FILTERS,
   MONTH_NAMES,
@@ -91,8 +92,14 @@ function EventCard({ event, tz }: { event: UliEventData; tz: string }) {
         className="group flex h-full flex-col border border-uli-grey bg-white transition-colors hover:border-blue-800"
       >
         {event.image ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={event.image} alt={event.title} loading="lazy" className="aspect-[830/640] w-full object-cover" />
+          <div className="relative aspect-[830/640] w-full">
+            <UliImage
+              image={{ src: event.image }}
+              alt={event.title}
+              sizes="(min-width: 768px) 40vw, 100vw"
+              className="object-cover"
+            />
+          </div>
         ) : null}
         <div className="flex flex-1 flex-col gap-3 p-5">
           <div className="flex flex-wrap items-center gap-2">

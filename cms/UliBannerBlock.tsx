@@ -1,8 +1,9 @@
 import { Fragment } from 'react';
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { lines, linkAttrs, linkText, imageOf } from './uliHelpers';
+import { lines, linkAttrs, linkText, resolveImage } from './uliHelpers';
 import { ChevronIcon } from '../app/_components/UliIcons';
+import UliImage from '../app/_components/UliImage';
 
 /**
  * [ULI] Banner: charcoal banner with a heading and a button. Two variants:
@@ -50,11 +51,18 @@ export const UliBannerBlockContentType = contentType({
       isLocalized: true,
       sortOrder: 40,
     },
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Photo',
+      description: 'Photo on the right with an angled crop (call-out only), picked from the media library.',
+      sortOrder: 50,
+    },
     Image: {
       type: 'url',
-      displayName: 'Photo',
-      description: 'Photo on the right with an angled crop (call-out only).',
-      sortOrder: 50,
+      displayName: 'Photo URL (deprecated)',
+      description: 'Deprecated: use the Photo media field. Still shown when the media field is empty.',
+      sortOrder: 950,
     },
     ImageAlt: {
       type: 'string',
@@ -82,7 +90,7 @@ export default function UliBanner({ content }: Props) {
   ));
 
   if (content.Variant === 'callout') {
-    const image = imageOf(content.Image);
+    const image = resolveImage(content.ImageMedia, content.Image);
     const inner = (
       <>
         <div className="flex flex-col justify-center gap-5 p-8 lg:p-14">
@@ -102,12 +110,11 @@ export default function UliBanner({ content }: Props) {
         </div>
         <div className="relative min-h-[240px] md:min-h-full">
           {image ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={image}
+            <UliImage
+              image={image}
               alt={content.ImageAlt ?? ''}
-              loading="lazy"
-              className="absolute inset-0 size-full object-cover md:[clip-path:polygon(14%_0,100%_0,100%_100%,0_100%)]"
+              sizes="(min-width: 768px) 604px, 100vw"
+              className="object-cover md:[clip-path:polygon(14%_0,100%_0,100%_100%,0_100%)]"
             />
           ) : null}
         </div>

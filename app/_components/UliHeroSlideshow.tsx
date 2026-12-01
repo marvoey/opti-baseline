@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { PauseCircleIcon, PlayCircleIcon } from './UliIcons';
+import UliImage from './UliImage';
 
 export type HeroSlideData = { src: string; alt: string };
 
@@ -25,11 +26,14 @@ function subscribeReducedMotion(onChange: () => void) {
  */
 export default function UliHeroSlideshow({
   slides,
+  sizes,
   intervalMs = 4000,
   transitionMs = 800,
   toggleClassName = 'bottom-4 right-4',
 }: {
   slides: HeroSlideData[];
+  /** How wide the slideshow renders per breakpoint (for next/image). */
+  sizes: string;
   intervalMs?: number;
   transitionMs?: number;
   /** Position of the pause/play button inside the slideshow. */
@@ -54,14 +58,14 @@ export default function UliHeroSlideshow({
   return (
     <div className="relative size-full overflow-hidden" role="group" aria-roledescription="slideshow">
       {slides.map((slide, i) => (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
+        <UliImage
           key={`${slide.src}-${i}`}
-          src={slide.src}
+          image={slide}
           alt={slide.alt}
-          loading={i === 0 ? 'eager' : 'lazy'}
-          aria-hidden={i !== index}
-          className={`absolute inset-0 size-full object-cover object-top transition-opacity ease-in-out ${
+          sizes={sizes}
+          eager={i === 0}
+          ariaHidden={i !== index}
+          className={`object-cover object-top transition-opacity ease-in-out ${
             i === index ? 'opacity-100' : 'opacity-0'
           }`}
           style={{ transitionDuration: `${transitionMs}ms` }}

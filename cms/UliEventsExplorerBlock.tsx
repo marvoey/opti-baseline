@@ -2,7 +2,7 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { expandReferences, previewContextOf, type ExpandContext } from './expandRefs';
 import type { OptiLink } from './shared';
-import { linkAttrs, imageOf, type UrlValue } from './uliHelpers';
+import { linkAttrs, resolveImage, type MediaRef, type UrlValue } from './uliHelpers';
 import UliEventsExplorer from '../app/_components/UliEventsExplorer';
 import { clock, ymd, zoneName, type UliEventData } from '../app/_components/uliEvents';
 
@@ -82,11 +82,18 @@ export const UliEventContentType = contentType({
       description: 'Featured events can be hidden with the Hide Featured Events checkbox.',
       sortOrder: 90,
     },
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Image',
+      description: 'Optional image at the top of the event card, picked from the media library.',
+      sortOrder: 100,
+    },
     Image: {
       type: 'url',
-      displayName: 'Image',
-      description: 'Optional image at the top of the event card.',
-      sortOrder: 100,
+      displayName: 'Image URL (deprecated)',
+      description: 'Deprecated: use the Image media field. Still shown when the media field is empty.',
+      sortOrder: 1000,
     },
     Link: {
       type: 'link',
@@ -180,7 +187,7 @@ function toEventData(o: Raw, fallbackId: string): UliEventData | null {
     region: str(o, 'Region') ?? '',
     exclusiveTag: str(o, 'ExclusiveTag'),
     featured: o.IsFeatured === true,
-    image: imageOf(o.Image as UrlValue) || null,
+    image: resolveImage(o.ImageMedia as MediaRef, o.Image as UrlValue)?.src ?? null,
     href: attrs.href,
     target: attrs.target,
     rel: attrs.rel,

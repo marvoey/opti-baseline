@@ -1,7 +1,8 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { linkAttrs, linkText, imageOf } from './uliHelpers';
+import { linkAttrs, linkText, resolveImage } from './uliHelpers';
 import { ArrowRightIcon } from '../app/_components/UliIcons';
+import UliImage from '../app/_components/UliImage';
 
 /**
  * [ULI] Join CTA: the membership call to action. Two variants:
@@ -48,11 +49,18 @@ export const UliJoinCtaBlockContentType = contentType({
       isLocalized: true,
       sortOrder: 40,
     },
+    BackgroundImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
+      displayName: 'Background photo',
+      description: 'Full-width dark background photo (banner variant only), picked from the media library.',
+      sortOrder: 50,
+    },
     BackgroundImage: {
       type: 'url',
-      displayName: 'Background photo',
-      description: 'Full-width dark background photo (banner variant only).',
-      sortOrder: 50,
+      displayName: 'Background photo URL (deprecated)',
+      description: 'Deprecated: use the Background photo media field. Still shown when the media field is empty.',
+      sortOrder: 950,
     },
   },
 });
@@ -66,13 +74,10 @@ export default function UliJoinCta({ content }: Props) {
   const label = linkText(content.Cta, 'Join ULI');
 
   if (content.Variant === 'banner') {
-    const bg = imageOf(content.BackgroundImage);
+    const bg = resolveImage(content.BackgroundImageMedia, content.BackgroundImage);
     return (
       <section {...pa(block)} className="relative isolate overflow-hidden bg-blue-950 text-white">
-        {bg ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={bg} alt="" loading="lazy" className="absolute inset-0 -z-20 size-full object-cover grayscale" />
-        ) : null}
+        {bg ? <UliImage image={bg} sizes="100vw" className="-z-20 object-cover grayscale" /> : null}
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-blue-950/75" />
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 py-20 text-center lg:py-28">
           <h2 {...pa('Heading')} className="uli-type-md text-white">

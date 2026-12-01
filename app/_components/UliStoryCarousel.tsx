@@ -2,6 +2,7 @@
 
 import { useState, type KeyboardEvent } from 'react';
 import { ChevronIcon } from './UliIcons';
+import UliImage from './UliImage';
 
 export type StorySlideData = {
   title: string;
@@ -68,13 +69,15 @@ export default function UliStoryCarousel({ slides }: { slides: StorySlideData[] 
                 </a>
               </div>
               <div className="relative aspect-[748/470] md:aspect-auto md:min-h-[360px] md:w-[54%] lg:min-h-[420px]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={slide.image}
-                  alt={slide.alt}
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                  className="absolute inset-0 size-full object-cover md:[clip-path:polygon(12%_0,100%_0,100%_100%,0_100%)]"
-                />
+                {slide.image ? (
+                  <UliImage
+                    image={{ src: slide.image }}
+                    alt={slide.alt}
+                    sizes="(min-width: 768px) 640px, 100vw"
+                    eager={i === 0}
+                    className="object-cover md:[clip-path:polygon(12%_0,100%_0,100%_100%,0_100%)]"
+                  />
+                ) : null}
               </div>
             </article>
           );
