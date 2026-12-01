@@ -208,6 +208,6 @@ export function resolveSite(site: SiteInput, mainFolder: string): SiteResult {
 
 /** The command to copy (site:new:local: the site's only address is http://localhost:<port>). `dry` adds --dry: check everything and print the plan, change nothing. */
 export function siteCommand(r: Extract<SiteResult, { ok: true }>, dry: boolean): string {
-  const base = `yarn site:new:local ${r.shortName} --prefix ${r.prefix} --name "${r.name}" --opp ${r.opportunity}`;
+  const base = `yarn site:new:local ${r.shortName} --prefix ${typeKeyPrefix(r.prefix)} --name "${r.name}" --opp ${r.opportunity}`;
   return dry ? `${base} --dry` : base;
 }
