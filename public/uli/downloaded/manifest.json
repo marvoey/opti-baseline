@@ -1,0 +1,580 @@
+{
+  "images": [
+    {
+      "file": "uli-square-tagline.webp",
+      "url": "https://uli.org/wp-content/uploads/2022/05/uli-square-tagline-318x168.png",
+      "sha256": "9fea31ec0356f1edb660cf137e757b720c9a767d452932b74a5f0c0f052069b1",
+      "width": 318,
+      "height": 168,
+      "type": "webp"
+    },
+    {
+      "file": "about-right-1024x708-1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/About-Right-1024x708-1.jpg",
+      "sha256": "6c1ad7e03101c9e5742f07950cc3b218f33366302d3c89888188311302b9c3ae",
+      "width": 1024,
+      "height": 708,
+      "type": "jpg"
+    },
+    {
+      "file": "about-left-1024x1024-1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/About-Left-1024x1024-1.jpg",
+      "sha256": "cb306e9c9290fbbc3ee92851d20d651a6bccce4992f3041644666134e3fd12c8",
+      "width": 1024,
+      "height": 1024,
+      "type": "jpg"
+    },
+    {
+      "file": "404-bg-1024x673-1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/404-bg-1024x673-1.jpg",
+      "sha256": "40c744b0ccb3187833f5e75b06f6bbb4b7c7365d13ca659eb97e654b01ee7bd6",
+      "width": 1024,
+      "height": 673,
+      "type": "jpg"
+    },
+    {
+      "file": "inspire1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/INSPIRE1.jpg",
+      "sha256": "7ac275993e465b86a91c1bb6c458e46f135cf15c5260fa41b60f391da0e65606",
+      "width": 900,
+      "height": 600,
+      "type": "jpg"
+    },
+    {
+      "file": "connect.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/CONNECT.jpg",
+      "sha256": "bc61860bd397f110ee22d44c09fdc0d1447d6c5411659d98ea7320ee192d181e",
+      "width": 900,
+      "height": 600,
+      "type": "jpg"
+    },
+    {
+      "file": "largebwhero-charles-forerunner-1024x683-1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/LargeBWHero-charles-forerunner-1024x683-1.jpg",
+      "sha256": "2225ec38842de11cfde9da55a2626f316783e938bb2221e0a2b3b5d66455ae33",
+      "width": 1024,
+      "height": 683,
+      "type": "jpg"
+    },
+    {
+      "file": "lead-900x600.jpg",
+      "url": "https://uli.org/wp-content/uploads/2022/05/LEAD_900x600.jpg",
+      "sha256": "8ee07304cf7b1648b431ccd4cdc5981bc70d8a1f5fc82f7ffbcddfe479675a74",
+      "width": 900,
+      "height": 600,
+      "type": "jpg"
+    },
+    {
+      "file": "echealthcare1400x400.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/c25e73af-a259-4217-b3d0-f71f9f81fc29/ECHealthcare1400x400.jpg",
+      "sha256": "8709d6f514b9f58ba9e8c34bd5276e64e90d7a75d089563574616a047e0cb42c",
+      "width": 1400,
+      "height": 400,
+      "type": "jpg"
+    },
+    {
+      "file": "2095902.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/customers/2095902.jpg?v=1794885359",
+      "sha256": "da157dcc3f39df4e805423da3d542c7e800990fcaa6a8aa8d8ce4934a63c3b9c",
+      "width": 250,
+      "height": 250,
+      "type": "jpg"
+    },
+    {
+      "file": "2094454.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/customers/2094454.jpg?v=1794260192",
+      "sha256": "605e8ec6c93d8ef9f872d9ada3aab25f9e5f6bd9fa3b1def939b18fc05fbf459",
+      "width": 1024,
+      "height": 1024,
+      "type": "jpg"
+    },
+    {
+      "file": "ylg-run-october-2026.png",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/8fccadb6-97ad-4e8d-bd32-d1f1aa883241/YLG%20Run%20October%202026.png",
+      "sha256": "fbeefc998bb2e75dde86450c438456da7a2afebf6fe3b237b4db02bee2e00ae9",
+      "width": 300,
+      "height": 230,
+      "type": "png"
+    },
+    {
+      "file": "echealthcare300x300.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/c25e73af-a259-4217-b3d0-f71f9f81fc29/ECHealthcare300x300.jpg",
+      "sha256": "2d6b8ad9251930c55599b1140820079b0ce8fab07d653cb36ce0defc1793e70f",
+      "width": 300,
+      "height": 300,
+      "type": "jpg"
+    },
+    {
+      "file": "nf-philippines-meeting-image.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/7834da1d-5f11-4fc7-9e8f-61d3a5e87675/NF%20%20Philippines%20-%20Meeting%20Image.jpg",
+      "sha256": "349ff05e76311037f73203bc579206e3b4e778a454dd6b8e49fd066eb40515dc",
+      "width": 1400,
+      "height": 400,
+      "type": "jpg"
+    },
+    {
+      "file": "2026-uli-south-korea-annual-conference-venue-2.png",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/1b023df0-300e-471c-a881-470a3ece8d50/2026%20ULI%20South%20Korea%20Annual%20Conference%20%20Venue_2.png",
+      "sha256": "607b64cf080e6af4b405a0c69b99bc936c892d4be9ef2b71f3e8e8655acc33a0",
+      "width": 300,
+      "height": 230,
+      "type": "png"
+    },
+    {
+      "file": "leadership-dinner-korea-2026-conf-nf-calendar-3.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/e102bb06-2c95-4d4b-b994-b327568db36d/Leadership%20Dinner%20Korea%202026%20Conf%20NF%20Calendar%20%283%29.jpg",
+      "sha256": "a113127e2849d86af5a291166fbe93ec0dbfc8b3f7eb85f8b9bbd82a546a7448",
+      "width": 300,
+      "height": 230,
+      "type": "jpg"
+    },
+    {
+      "file": "syd-why-boards-matter-three-perspectives-of-effective-board.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/27d91694-fe03-43de-b060-02dc5b97c130/SYD%20Why%20Boards%20Matter%20-%20Three%20Perspectives%20of%20Effective%20Board%20Leadership%20Calendar.jpg",
+      "sha256": "66c5d20ec170a2c7b9483d280d9faee5a1199374864c250c5f52c66565a55e79",
+      "width": 300,
+      "height": 230,
+      "type": "jpg"
+    },
+    {
+      "file": "ylg-passport-to-perspective-webinar-calendar-banner.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/bcbab561-91d4-4be3-b069-dc64973e72c6/YLG%20Passport%20to%20Perspective%20Webinar%20Calendar%20Banner.jpg",
+      "sha256": "1b592fdf2f8f13f739b3c57affa81f59b2d0940dd26025ddcab49c7a3ae8cbb0",
+      "width": 300,
+      "height": 230,
+      "type": "jpg"
+    },
+    {
+      "file": "new-member-orientation-2026-1400x933.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/51b52adf-213b-43a2-97e8-2a47b927f538/New_Member_Orientation_2026_1400x933.jpg",
+      "sha256": "cd81eb482395a61eb8bb0b82c2b00035b91f49125ceba2cc9f6e3d5240af2f2a",
+      "width": 1400,
+      "height": 933,
+      "type": "jpg"
+    },
+    {
+      "file": "mtpk300x300.jpg",
+      "url": "https://membertoolstorage.blob.core.windows.net/events/0947d5bf-ca63-4e88-8a92-040d7b6bf123/MTPK300x300.jpg",
+      "sha256": "afbfd355cbfac354a0640c73e607a211b8bc55991d1da014a8fb88c9d0c9d491",
+      "width": 300,
+      "height": 300,
+      "type": "jpg"
+    },
+    {
+      "file": "mobile-1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Mobile_1.jpg",
+      "sha256": "18b2de2ca6fbcb7f64f4b861c782b0c9f83745a056da6dd75a9f42c0343a8034",
+      "width": 1125,
+      "height": 603,
+      "type": "jpg"
+    },
+    {
+      "file": "mobile-2.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Mobile_2.jpg",
+      "sha256": "0728b1d77cba065323897cae50044defc49c7c46f12594831ff82b01374ee944",
+      "width": 1125,
+      "height": 603,
+      "type": "jpg"
+    },
+    {
+      "file": "mobile-3.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Mobile_3.jpg",
+      "sha256": "5e519c3bc3ed9a2d279867bbb1472eb4b7411c6a256f38cee726952bd5ca8409",
+      "width": 1125,
+      "height": 603,
+      "type": "jpg"
+    },
+    {
+      "file": "mobile-5.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Mobile_5.jpg",
+      "sha256": "29055338cd64a9e44c6a65de245635d966f4397eac2d764198279ac449805399",
+      "width": 1125,
+      "height": 603,
+      "type": "jpg"
+    },
+    {
+      "file": "desktop-1.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Desktop_1.jpg",
+      "sha256": "2abd4a24470eb10e19e7d0cdb3b12b4da53df618afe11ff3a7cf295ddaa86274",
+      "width": 1450,
+      "height": 1126,
+      "type": "jpg"
+    },
+    {
+      "file": "desktop-5.webp",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Desktop_5.jpg",
+      "sha256": "45d4c78bf2e8c1efed2858336f16bf83360e5b821971dee55a14d3f6caebff66",
+      "width": 1450,
+      "height": 1126,
+      "type": "webp"
+    },
+    {
+      "file": "desktop-3.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Desktop_3.jpg",
+      "sha256": "2af996caf3deacd2a38f8539cb3d7cf3203a551a983485309d112ec15a20d2d7",
+      "width": 1450,
+      "height": 1126,
+      "type": "jpg"
+    },
+    {
+      "file": "desktop-4.webp",
+      "url": "https://uli.org/wp-content/uploads/2026/04/Desktop_4.jpg",
+      "sha256": "4d78cb89b9e2e33137fa30383761eaa422340b96ad5b0a724a0771457060c192",
+      "width": 1450,
+      "height": 1126,
+      "type": "webp"
+    },
+    {
+      "file": "cta.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/04/cta.jpg",
+      "sha256": "bcc15203f2bb7529a276b84c1572b60d2b0b843d33909a6779528c50a37e531e",
+      "width": 1748,
+      "height": 1165,
+      "type": "jpg"
+    },
+    {
+      "file": "fy27-global-top-stories-europe-etre.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/11/FY27-Global-Top-Stories-Europe-ETRE.jpg",
+      "sha256": "286b9d1168f363c1bc9f5634e01ad6854f349a5e9cb63daa14da94a64b5161e6",
+      "width": 1460,
+      "height": 940,
+      "type": "jpg"
+    },
+    {
+      "file": "fy27-global-top-stories-foundation-clh-donation.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/11/FY27-Global-Top-Stories-Foundation-CLH-Donation.jpg",
+      "sha256": "0fb0b42cfa7cb35a83d3122500d608c731f500d1f3b34e27acddf43d02438eaa",
+      "width": 1460,
+      "height": 940,
+      "type": "jpg"
+    },
+    {
+      "file": "fy27-global-top-stories-etre-launch.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/10/FY27-Global-Top-Stories-ETRE-Launch.jpg",
+      "sha256": "b078a3fe45f43ae6b4469e0c987b35ea1a88ed676fc0c2b3cb5551bcd9bf70ec",
+      "width": 1460,
+      "height": 940,
+      "type": "jpg"
+    },
+    {
+      "file": "fy27-global-top-stories-podcast.jpg",
+      "url": "https://uli.org/wp-content/uploads/2026/11/FY27-Global-Top-Stories-Podcast.jpg",
+      "sha256": "95995d7fea700f751688fda847267916decdf353905e36f559020d01cc913738",
+      "width": 1460,
+      "height": 940,
+      "type": "jpg"
+    },
+    {
+      "file": "picture1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/0a75de2/2147483647/strip/true/crop/936x526+0+88/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fad%2F0f%2F522038784edeb02547636c5812c0%2Fpicture1.jpg",
+      "sha256": "23714fc2fa6f24f6f540cde3618c0d81d9ba2b55ec4a299e5c7007880863f631",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "reality-check.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/ade2a1e/2147483647/strip/true/crop/1820x1024+0+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc4%2F36%2F8274b3954ea88fb706ccbcd9608e%2Freality-check.jpg",
+      "sha256": "8539fcbb8f445ea97e74cd77542f977d3fc08dc965227996aab4ee656ce656df",
+      "width": 1440,
+      "height": 810,
+      "type": "webp"
+    },
+    {
+      "file": "screenshot-2026-11-27-at-9-38-59-am.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/4c4c566/2147483647/strip/true/crop/876x492+0+105/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F33%2F53231cd3454cbd138e234874d13b%2Fscreenshot-2026-11-27-at-9-38-59-am.png",
+      "sha256": "87e471bb4b25f6d4ab1dc467f478bcd64ce174127d63a6a0d5572534b861a490",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "shutterstock-106996613.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/a721fef/2147483647/strip/true/crop/665x665+168+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F02%2Fb9%2F096460a7471abc84f321341faf0a%2Fshutterstock-106996613.jpg",
+      "sha256": "1396085a065061dd78e95f80f52ec5b3d870eb8be5e9129ba6b4e21d8be6feef",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "shutterstock-2754324165.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/6de9859/2147483647/strip/true/crop/750x750+125+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F24%2Fe4e8723f4c20ad6ac412d3c2686e%2Fshutterstock-2754324165.jpg",
+      "sha256": "b1a4a56d3a4d5a1fefcca54d048fbce638bb1d4bd4fc2afc6a693c5dc05e4134",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "040926-banks-urban-design-plan-media-images.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/95ad7ac/2147483647/strip/true/crop/4800x2698+0+1/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fc8%2Fd29d3d6045e38351956a8400a722%2F040926-banks-urban-design-plan-media-images.jpg",
+      "sha256": "0c1f87c34f88774191045acd00a70afdd7853e22ea9466e548a33951fcaa6c88",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "2-5950-s-saint-andrews-pl-los-angeles-ca-1000.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/7c297ec/2147483647/strip/true/crop/666x666+167+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0e%2F6a%2F3f93ca194e8cb25f5f7caa482c01%2F2-5950-s-saint-andrews-pl-los-angeles-ca-1000.jpg",
+      "sha256": "f542c116ea64e5225938fab200e32e91012f15eb8545c4a126e90e046fb51625",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "dtla-panel-action.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/190fd78/2147483647/strip/true/crop/1086x1086+181+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2Ffb%2Fb6dad0d84a9d9c75798523ded59a%2Fdtla-panel-action.png",
+      "sha256": "59da0e65035ae60084411aa9643057b26c4e4b83317dcfcf1958df33822633b2",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "img-4920-cropped-speakers.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/e617d12/2147483647/strip/true/crop/1768x994+0+41/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F37%2F82%2F9175e0584fbfad5ffd1a9217b6b1%2Fimg-4920-cropped-speakers.jpg",
+      "sha256": "156afbcadcc7dc3615ec98277c7f6c1f3d1b803b0a15fa8adc6559529435c7c5",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "shutterstock-2502153963.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/080c56c/2147483647/strip/true/crop/1000x562+0+5/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fb4%2F188b17c24e63bc7dbeedd05dfb3e%2Fshutterstock-2502153963.jpg",
+      "sha256": "ec7d9efe1de7eb6b05505f288083317626ac22544e3c666ea5309ac1030ba3c8",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "10-28-flexible-capital-across-the-stack-concurrent-001-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/f17b745/2147483647/strip/true/crop/6263x3520+0+328/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2F11%2Ffb48704a4daeaad6c2638d2d8125%2F10-28-flexible-capital-across-the-stack-concurrent-001-1.jpg",
+      "sha256": "a38f76ad7be342e5133623529ea5975e4e6b3793f511742c0a6244a06a8ac61c",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "img-4275.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/054cba9/2147483647/strip/true/crop/4032x2266+0+379/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2Fa0%2F9056cc754833bbccf9ad1bf0f1b2%2Fimg-4275.JPG",
+      "sha256": "c4ac330e46d01787505e78e9ae8fa05fdd8b74c99431c4dcd245af7393c1ea52",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "01-helixnj-aerial.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/0db5c4f/2147483647/strip/true/crop/2215x1245+0+1003/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2F01%2F38cc47024eae88e8789a3820abb9%2F01-helixnj-aerial.jpg",
+      "sha256": "d02bbb09e7d6fab9cb2fc2ee1810ba161639a78a449fe90f9cd642ddb624f954",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "wli-prologis-4-3-3.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/f260c02/2147483647/strip/true/crop/1068x600+26+0/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2F40%2F00a0a3304326b2bf100a2fca6d97%2Fwli-prologis-4-3-3.jpg",
+      "sha256": "7cd76d26798f3f2d6d059c92cbbcb6049e1a5c12c8857b3b9152d9ef5c79efcc",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "img-4739-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/72942f4/2147483647/strip/true/crop/5712x3210+0+537/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F99%2F97058acf4db69b8de4d350311365%2Fimg-4739-1.JPG",
+      "sha256": "5a84601bc65d45b7e93cb5d3dfad8c9af1a0ac769f79c804ded505ce66c352ad",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "img-6865-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/f382c71/2147483647/strip/true/crop/574x323+0+17/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2Ffe%2F80ff8c544de5afdff472f98a3c7b%2Fimg-6865-1.jpg",
+      "sha256": "bdb68fb3940980527d7b0a4264ed160d255acdf50c8630efe13bcbee5325a0bf",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "ylglagroup.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/fbdd423/2147483647/strip/true/crop/300x169+0+16/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fwp-content%2Fuploads%2Fsites%2F5%2F2017%2F07%2FYLGLAgroup-300x200.jpg",
+      "sha256": "1c5e89cd97fd065e32e8caaf36b3c6519859d6c67451fead7c48bd709a687fd6",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "crfi-180112-kw-1487.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/1694435/2147483647/strip/true/crop/2400x1349+0+126/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F49%2F65%2Fbed5e83543a4b2c1baec15a6edd7%2Fcrfi-180112-kw-1487.jpg",
+      "sha256": "6ef3a765b48f24ac241d187379091f151efe5e237391aacd00e6f314340a5a9b",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "ext01-opening-aerial-b4-2-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/10abb25/2147483647/strip/true/crop/5000x2810+0+2/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb2%2F9c%2F66eeadd348e0a25623f0e2df5e66%2Fext01-opening-aerial-b4-2-1.jpg",
+      "sha256": "142beda929344fe5487f3e3c1fb3c67139d80b7ca0066076e27ac963aaa65ccb",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "kai-tak-kts09-kaitakstadiumandwestbridge.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/45096f3/2147483647/strip/true/crop/4000x2248+0+376/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F5e%2F5a4adfc1491f93e9334342356db9%2Fkai-tak-kts09-kaitakstadiumandwestbridge.jpg",
+      "sha256": "61dfb060b3a85e8a21c004940b68c51d89933abfaeff46a8eade09496ac032c7",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "uob-plaza-hcmc-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/930cbaf/2147483647/strip/true/crop/2666x1498+0+1/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2Fe7%2Febaad19e400bae2e5adc7819428d%2Fuob-plaza-hcmc-1.jpg",
+      "sha256": "2b3612f478953b64bc1fac7a082861dcd6d3b040c96dc7a69657a5bbe909cbb5",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "tim-hursley-th060126-edr-gwrp-0293-1024.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/b057c49/2147483647/strip/true/crop/1024x575+0+96/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2Fb4%2F21bc489344739376b882c2cbbb8d%2Ftim-hursley-th060126-edr-gwrp-0293-1024.jpg",
+      "sha256": "9c692d910e7da4d5b4003f577795d121dea2a7d0ae6109bd6cd188dfb1c99414",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "2-page-2-spread-1000.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/2ddec36/2147483647/strip/true/crop/1000x562+0+1/resize/500x281!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F5a%2F8e96374d4faebba25bd5dc83e4a1%2F2-page-2-spread-1000.jpg",
+      "sha256": "15c6e052fc1c7d4811665a829057b5ee3d44c6372ca900ab2e2a5cfc293ce7b5",
+      "width": 500,
+      "height": 281,
+      "type": "webp"
+    },
+    {
+      "file": "ron-nyren-author-photo-by-david-wakely.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/c944553/2147483647/strip/true/crop/2704x2704+0+680/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F01%2Fcc9dd47d48f69599051695a71652%2Fron-nyren-author-photo-by-david-wakely.jpg",
+      "sha256": "ab171d9912cb13963f130a639166c0b5aa1d33401ed9e611d1ceddf121ca517b",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "mattson-teig-headshot-high-res.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/5fe1591/2147483647/strip/true/crop/2400x2400+0+300/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F94%2F40%2Fd52c19ef4b72b7fe4781cfec86e3%2Fmattson-teig-headshot-high-res.JPG",
+      "sha256": "9b84672bf294863ef8ed87fe198d3caf858af467ea69fe68646939fad6086c4a",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "ben-johnson.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/9b85e11/2147483647/strip/true/crop/1626x1626+0+180/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F68%2F3538127846388b54992fdac4c771%2Fben-johnson.jpg",
+      "sha256": "c35bfbe706125d6ca0660fb7f0bf810c0fc3f219997d5a835265d40bfdd120ed",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "karen-jordan-800.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/187b747/2147483647/strip/true/crop/800x800+0+100/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F25%2F1b4e763c494aa1a60079ce7244dd%2Fkaren-jordan-800.jpg",
+      "sha256": "faa7c3c52b34ac0e1e632f098a699ea084c54101e944f41690bbb3cfb713e89a",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "juanita-at-peter-wayne-lewis-beijing-studio-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/b4f4000/2147483647/strip/true/crop/540x540+90+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2F53%2F65499c4d4dfc9cc78a8717f0ea69%2Fjuanita-at-peter-wayne-lewis-beijing-studio-1.jpg",
+      "sha256": "e737800290a906bf5353318edd0060aadc7c1942c2e2afae1abf3be8f302e16f",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "michele-lerner-photo.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/7af7f8b/2147483647/strip/true/crop/2128x2128+336+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2Fef%2F817bb30d41338a6597186f2d2d25%2Fmichele-lerner-photo.jpg",
+      "sha256": "d7d2297a0ea252e9eb7a9d4b44c1a0a9cc204638dc80b54eaf785d0c7e6ffbfe",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "hannah-final-light.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/9ef1f39/2147483647/strip/true/crop/1848x1848+0+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2F9f%2Fb2910c804970aaa753e1806b2a83%2Fhannah-final-light.jpg",
+      "sha256": "c5726fbb69144c75dabae61e927928a457fea32670ddb686d0df54fd8d7048e2",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "andre-brumfield-square-1-preferred512.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/2c5ef1f/2147483647/strip/true/crop/512x512+0+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4e%2Fbe99d3b844c6933f71878b33411e%2Fandre-brumfield-square-1-preferred512.jpg",
+      "sha256": "ad77b674d7844dce170003245b8fe63c36fc240aa6ca80ae1787b1846cf3b28c",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "g2.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/f58f7f0/2147483647/strip/true/crop/4128x4128+1032+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F49%2Fc7%2F3b491a714df1bac8cb8976243602%2Fg2.jpeg",
+      "sha256": "25faffa60156a2c4cbe6eb7f437153727f78a0ec1c455008ce2d965c67c65c4c",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "img-1897.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/d7ad3f7/2147483647/strip/true/crop/689x689+148+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2Fff%2Fb0361d92402393f11175356fb87b%2Fimg-1897.JPG",
+      "sha256": "76b60bbcbbf551e00bc0521a5b7579a3f5ca18ba8680ecce226349a10782c8db",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "sibley-fleming-160623-0079t.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/36e56c1/2147483647/strip/true/crop/3840x3840+0+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe9%2Fbd%2F00ebf72244f58bc49feda3f36887%2Fsibley-fleming-160623-0079t.jpg",
+      "sha256": "37b2f922dfff5f5f628b944337e704535d39638b8b0fb6ed2454efa130a41ca5",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "cavaluzzi-peter-direct-color.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/04cfca7/2147483647/strip/true/crop/2777x2777+0+463/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2Fe1%2Fe698b3ee4a57b2b1b8140c461c5a%2Fcavaluzzi-peter-direct-color.jpg",
+      "sha256": "c949abf5e0d53a06ef65d2b27c27fe1c02e2977f297ecb1f7071e93042becbc1",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "holly-dutton-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/193222d/2147483647/strip/true/crop/360x360+0+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F27%2F33108d3d4af4b924cc3f826a15d7%2Fholly-dutton-1.jpeg",
+      "sha256": "2d75f9abc7c78f449e97e843fcdefb165214998c173797b2bfcecc8d6ae79a73",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "img-2913-1024.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/2a7b958/2147483647/strip/true/crop/768x768+0+0/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc3%2F7b%2F6da4537b41f98d2145d53398a6a0%2Fimg-2913-1024.gif",
+      "sha256": "483269940ec7daab68d9772e2b36180fc8bd91d739cd9f99a7bf03d32ffc3fab",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "pjk-portrait-bookshelves-cropped.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/e4a08d5/2147483647/strip/true/crop/535x535+0+47/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F84%2F03614c70418abb6c9cb12c0a2af2%2Fpjk-portrait-bookshelves-cropped.jpg",
+      "sha256": "f521440e29e670789d3ab0728bdb496808ca9be0912f547ffad6e3c882737e29",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    },
+    {
+      "file": "img-2714-1.webp",
+      "url": "https://cdn-ul.uli.org/dims4/default/2205f13/2147483647/strip/true/crop/3744x3744+0+936/resize/500x500!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-uli.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2F26%2F2dcf2f8a43adab8dc3d3848ec3f6%2Fimg-2714-1.JPG",
+      "sha256": "cc998bcd72b13e4f3051ee9a69e1f9bcfbba11ad21da376b8ab9c1a76b60155c",
+      "width": 500,
+      "height": 500,
+      "type": "webp"
+    }
+  ]
+}
