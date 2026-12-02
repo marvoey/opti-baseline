@@ -3,7 +3,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #242424;
 }
 
 @theme inline {
@@ -15,46 +15,38 @@
     "Liberation Mono", "Courier New", monospace;
 
   /*
-   * ┌──────────────────────────────────────────────────────────────────────┐
-   * │  REBRAND HERE.  This is the whole colour theme for the site.          │
-   * │  The Tailwind `blue-*` scale is remapped, so chrome and blocks that   │
-   * │  use `bg-blue-950`, `text-blue-800`, etc. all reskin when you edit    │
-   * │  these ~11 hex values. Set blue-950 = your darkest brand colour and   │
-   * │  blue-800 = your primary; the rest are tints/shades between.          │
-   * └──────────────────────────────────────────────────────────────────────┘
+   * ---------------------------------------------------------------------
+   *  REBRAND HERE.  This is the whole colour theme for the site.
+   *  The Tailwind `blue-*` scale is remapped, so chrome and blocks that
+   *  use `bg-blue-950`, `text-blue-800`, etc. all reskin when you edit
+   *  these ~11 hex values. blue-950 = darkest brand colour, blue-800 =
+   *  primary; the rest are tints/shades between.
+   * ---------------------------------------------------------------------
    *
-   * Optimizely brand green ramp.
-   * Anchors: Dark Fir #08251a (darkest), LFGreen #abff44 (signature accent).
+   * Seneca Gaming & Entertainment (senecagames.com).
+   * Anchors: Seneca blue #3F7AB5 (buttons, primary), Navy #18215C (button
+   * hover border, darkest), Charcoal #242424 (body text and footer).
    */
-  --color-blue-950: #08251a; /* Dark Fir — footer / hero background */
-  --color-blue-900: #0d3a29; /* Mid Fir — header bg */
-  --color-blue-800: #197050; /* Light Fir — primary green, links */
-  --color-blue-700: #3ab533; /* Good-to-go */
-  --color-blue-600: #4dc844;
-  --color-blue-500: #62d84f;
-  --color-blue-400: #7ddd3d; /* Grass */
-  --color-blue-300: #91dbda; /* Light Blue — teal accent */
-  --color-blue-200: #abff44; /* LFGreen — signature bright green */
-  --color-blue-100: #d8e4cb; /* Neutral 4 */
-  --color-blue-50:  #e4f0da; /* Neutral 3 — light wash */
+  --color-blue-950: #18215c; /* Navy: hover border, darkest */
+  --color-blue-900: #2c4e89; /* between navy and primary */
+  --color-blue-800: #3f7ab5; /* Seneca blue: primary, buttons, links */
+  --color-blue-700: #5c8fc3;
+  --color-blue-600: #78a3cf;
+  --color-blue-500: #93b6da;
+  --color-blue-400: #adc9e4;
+  --color-blue-300: #c4d9ec;
+  --color-blue-200: #d8e6f3;
+  --color-blue-100: #e8f0f8;
+  --color-blue-50:  #f3f7fb;
 
-  /* Named Optimizely brand tokens for direct use in custom components. */
-  --color-lfgreen:    #abff44;
-  --color-grass:      #7ddd3d;
-  --color-good-to-go: #3ab533;
-  --color-dark-fir:   #08251a;
-  --color-mid-fir:    #0d3a29;
-  --color-light-fir:  #197050;
-  --color-light-blue: #91dbda;
-  --color-neutral-2:  #eff6e9;
-  --color-neutral-3:  #e4f0da;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Named Seneca brand tokens for direct use in custom components. */
+  --color-charcoal:   #242424; /* body text, footer background */
+  --color-ink:        #111111; /* header navigation text */
+  --color-navy:       #18215c;
+  --color-seneca-blue: #3f7ab5;
+  --color-gold:       #fbcb1e; /* in the brand palette; usage on the live site unconfirmed */
+  --color-brand-red:  #bc1c05; /* in the brand palette; usage on the live site unconfirmed */
+  --color-mist:       #f3f3f3;
 }
 
 body {
@@ -63,8 +55,20 @@ body {
   font-family: var(--font-sans);
 }
 
-h1,
-h2,
-h3 {
+/*
+ * Seneca headings: Staatliches (tall, condensed, all-caps) for h1-h3, with
+ * the h2 in italics, as on senecagames.com. Scoped to the site chrome wrapper
+ * (SiteChrome) so /admin and /setup-guide keep their native look.
+ * Staatliches has a single weight, so keep it at 400 to avoid fake bold.
+ */
+.seneca-theme h1,
+.seneca-theme h2,
+.seneca-theme h3 {
   font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.seneca-theme h2 {
+  font-style: italic;
 }

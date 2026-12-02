@@ -4,15 +4,20 @@ import { siteConfig } from '@/lib/siteConfig';
 import { getNavTree, type NavNode } from '@/lib/navTree';
 
 /**
- * Sticky header: logo, primary nav, account button and call to action.
+ * Sticky header in the Seneca style: white bar with a soft shadow, the dark
+ * logo, near-black menu text, white dropdowns and one blue pill button on the
+ * right (Elite Players Club).
  *
  * The primary nav comes from the CMS content tree (lib/navTree.ts): the start
  * page, its child pages, and a dropdown (CSS hover / keyboard focus) for any
  * page that has children. Links that are not CMS pages go in
  * siteConfig.mainNavExtraLinks. The mobile menu is a native <details>
  * disclosure, so this stays a Server Component with no client JS.
+ *
+ * Seneca's menu has eight top-level items, so the full menu only shows from
+ * the `xl` breakpoint; below that the hamburger takes over.
  */
-const linkClass = 'inline-flex items-center gap-1 hover:text-white transition-colors';
+const linkClass = 'inline-flex items-center gap-1 text-ink hover:text-blue-800 transition-colors';
 
 function DesktopItem({ node }: { node: NavNode }) {
   if (node.children.length === 0) {
@@ -32,12 +37,12 @@ function DesktopItem({ node }: { node: NavNode }) {
         />
       </Link>
       <div className="invisible absolute left-0 top-full z-50 pt-3 opacity-0 transition-opacity group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-        <ul className="min-w-56 rounded-xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
+        <ul className="min-w-56 rounded-xl bg-white p-2 shadow-xl ring-1 ring-black/10">
           {node.children.map((child) => (
             <li key={child.href}>
               <Link
                 href={child.href}
-                className="block rounded-lg px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white"
+                className="block rounded-lg px-4 py-2 text-sm text-charcoal hover:bg-blue-800 hover:text-white"
               >
                 {child.label}
               </Link>
@@ -55,8 +60,8 @@ function MobileItem({ node, depth = 0 }: { node: NavNode; depth?: number }) {
       <Link
         href={node.href}
         style={depth ? { paddingLeft: `${1 + depth}rem` } : undefined}
-        className={`block rounded-lg px-4 py-3 text-sm hover:bg-white/10 hover:text-white ${
-          depth ? 'text-white/60' : 'font-medium text-white/85'
+        className={`block rounded-lg px-4 py-3 text-sm hover:bg-blue-50 hover:text-blue-800 ${
+          depth ? 'text-charcoal/60' : 'font-medium text-ink'
         }`}
       >
         {node.label}
@@ -77,16 +82,16 @@ const MainNav = async ({ locale }: { locale?: string }) => {
   const extras = siteConfig.mainNavExtraLinks;
 
   return (
-    <header className="sticky top-0 z-50 bg-blue-900 shadow-sm">
-      <div className="container mx-auto px-4 flex justify-between items-center h-16">
+    <header className="sticky top-0 z-50 bg-white shadow-[0_2px_11px_rgba(0,0,0,0.25)]">
+      <div className="container mx-auto px-4 py-4 flex justify-between items-center gap-6">
         <div className="navbar-brand flex items-center" data-cms-field="brand_logo">
           <Link href="/" title="Go to home page" className="flex items-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-14 w-auto" />
+            <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-16 w-auto" />
           </Link>
         </div>
 
-        <nav className="hidden lg:flex items-center gap-8 font-medium text-white/80 text-sm">
+        <nav className="hidden xl:flex items-center gap-6 font-medium text-sm">
           {topLevel.map((node) => (
             <DesktopItem key={node.href} node={node} />
           ))}
@@ -99,22 +104,19 @@ const MainNav = async ({ locale }: { locale?: string }) => {
         </nav>
 
         <div className="flex items-center gap-3">
-          <button className="hidden sm:flex items-center gap-2 px-3 py-1.5 text-white/70 font-medium text-sm hover:text-white transition-colors">
-            <User size={16} />
-            <span>{siteConfig.accountLabel}</span>
-          </button>
           <Link
-            href={siteConfig.primaryCta.href}
-            className="hidden sm:inline-flex items-center px-4 py-2 bg-blue-200 text-blue-950 font-bold text-sm rounded-full hover:bg-blue-400 transition-colors"
+            href={siteConfig.accountHref}
+            className="hidden sm:inline-flex items-center gap-2 rounded-full border-2 border-transparent bg-blue-800 px-5 py-2 text-sm font-medium text-white transition-colors hover:border-blue-950"
           >
-            {siteConfig.primaryCta.label}
+            <User size={16} aria-hidden="true" />
+            <span>{siteConfig.accountLabel}</span>
           </Link>
-          <details className="relative lg:hidden">
-            <summary className="list-none cursor-pointer p-2 text-white [&::-webkit-details-marker]:hidden">
-              <Menu size={22} />
+          <details className="relative xl:hidden">
+            <summary className="list-none cursor-pointer p-2 text-ink [&::-webkit-details-marker]:hidden">
+              <Menu size={24} />
               <span className="sr-only">Open menu</span>
             </summary>
-            <div className="absolute right-0 mt-3 w-64 rounded-xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
+            <div className="absolute right-0 mt-3 max-h-[80vh] w-64 overflow-y-auto rounded-xl bg-white p-2 shadow-xl ring-1 ring-black/10">
               {topLevel.map((node) => (
                 <MobileItem key={node.href} node={node} />
               ))}
@@ -122,12 +124,19 @@ const MainNav = async ({ locale }: { locale?: string }) => {
                 <Link
                   key={link.label}
                   href={link.href}
-                  className="flex items-center gap-1 rounded-lg px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/10 hover:text-white"
+                  className="flex items-center gap-1 rounded-lg px-4 py-3 text-sm font-medium text-ink hover:bg-blue-50 hover:text-blue-800"
                 >
                   {link.label}
                   {link.external ? <ArrowUpRight size={14} className="opacity-70" /> : null}
                 </Link>
               ))}
+              <Link
+                href={siteConfig.accountHref}
+                className="mt-1 flex items-center gap-2 rounded-lg bg-blue-800 px-4 py-3 text-sm font-medium text-white sm:hidden"
+              >
+                <User size={16} aria-hidden="true" />
+                {siteConfig.accountLabel}
+              </Link>
             </div>
           </details>
         </div>

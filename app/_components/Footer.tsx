@@ -1,37 +1,135 @@
-import { siteConfig } from '@/lib/siteConfig';
+import Link from 'next/link';
+import { siteConfig, telHref } from '@/lib/siteConfig';
+
+/**
+ * Seneca footer: charcoal background, white logo and tagline on top, then one
+ * column per casino (badge, page links, phone, address, Facebook and Instagram)
+ * and a copyright line. The locations come from siteConfig.locations.
+ *
+ * Facebook and Instagram are drawn inline (outline style): lucide-react 1.x no
+ * longer ships brand icons.
+ */
+const socialClass =
+  'grid h-9 w-9 place-items-center rounded-full border border-white/40 text-white transition-colors hover:border-blue-800 hover:bg-blue-800';
+
+function FacebookIcon() {
+  return (
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+    </svg>
+  );
+}
+
+function InstagramIcon() {
+  return (
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+    </svg>
+  );
+}
 
 const Footer = () => (
-  <footer className="bg-blue-950 text-white pt-16 pb-8" data-cms-group="Footer">
-    <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
-      <div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-10 w-auto mb-6" />
-        <p className="text-white/50 text-sm leading-relaxed">{siteConfig.footerTagline}</p>
+  <footer className="bg-charcoal text-white" data-cms-group="Footer">
+    <div className="container mx-auto px-4 pt-14 pb-12">
+      <div className="mb-12 flex flex-col items-center gap-4 text-center">
+        <Link href="/" title="Go to home page">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={siteConfig.logoLightSrc} alt={siteConfig.logoAlt} className="h-24 w-auto" />
+        </Link>
+        <p className="font-display text-xl tracking-wide text-white/80">{siteConfig.footerTagline}</p>
       </div>
-      {siteConfig.footerColumns.map((col) => (
-        <div key={col.heading}>
-          <h4 className="text-blue-200 uppercase tracking-widest text-xs font-bold mb-5">
-            {col.heading}
-          </h4>
-          <ul className="space-y-3 text-sm">
-            {col.links.map((link) => (
-              <li key={link.label}>
-                <a href={link.href} className="text-white/60 hover:text-white transition-colors">
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+
+      <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
+        {siteConfig.locations.map((loc) => (
+          <div
+            key={loc.name}
+            className="flex flex-col items-center text-center md:items-start md:text-left"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={loc.badge}
+              alt={`${loc.name} location`}
+              width={160}
+              height={84}
+              className="mb-4 h-auto w-40 rounded-lg"
+            />
+            <h4 className="font-display text-2xl tracking-wide text-white">{loc.name} Location</h4>
+            <ul className="mt-4 space-y-2 text-sm">
+              {loc.links.map((link) => (
+                <li key={link.label}>
+                  <Link href={link.href} className="text-white/80 transition-colors hover:text-white">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <a
+              href={telHref(loc.phone)}
+              className="mt-5 text-lg font-medium text-white transition-colors hover:text-blue-300"
+            >
+              {loc.phone}
+            </a>
+            <address className="mt-2 text-sm not-italic text-white/70">
+              {loc.addressLines.map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
+            </address>
+            <div className="mt-4 flex gap-3">
+              <a
+                href={loc.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${loc.name} on Facebook`}
+                className={socialClass}
+              >
+                <FacebookIcon />
+              </a>
+              <a
+                href={loc.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Seneca Gaming on Instagram"
+                className={socialClass}
+              >
+                <InstagramIcon />
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
     </div>
-    <div className="container mx-auto px-4 pt-8 border-t border-white/10 text-white/40 text-xs flex flex-wrap justify-between gap-4">
-      <p>{siteConfig.footerLegal}</p>
-      <div className="flex gap-6">
+
+    <div className="border-t border-white/15">
+      <div className="container mx-auto flex flex-wrap items-center justify-center gap-x-6 gap-y-2 px-4 py-5 text-center text-xs text-white/60">
+        <p>{siteConfig.footerLegal}</p>
         {siteConfig.footerLegalLinks.map((link) => (
-          <a key={link.label} href={link.href} className="hover:text-white transition-colors">
+          <Link key={link.label} href={link.href} className="transition-colors hover:text-white">
             {link.label}
-          </a>
+          </Link>
         ))}
       </div>
     </div>

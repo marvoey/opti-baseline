@@ -22,7 +22,8 @@ export default function GlobalError({
     <html lang="en">
       <body
         style={{
-          fontFamily: 'Arial, Helvetica, sans-serif',
+          fontFamily: '"DM Sans", Arial, Helvetica, sans-serif',
+          color: '#242424',
           display: 'flex',
           minHeight: '100vh',
           alignItems: 'center',
@@ -32,8 +33,8 @@ export default function GlobalError({
         }}
       >
         <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 700 }}>Something went wrong</h1>
-          <p style={{ marginTop: '0.75rem', color: '#475569' }}>
+          <h1 style={{ fontSize: '1.5rem', fontWeight: 700 }}>We hit a snag</h1>
+          <p style={{ marginTop: '0.75rem', color: '#555555' }}>
             A critical error occurred. Please try again.
           </p>
           <button
@@ -41,9 +42,9 @@ export default function GlobalError({
             style={{
               marginTop: '2rem',
               borderRadius: '9999px',
-              background: '#1d5b9c',
+              background: '#3f7ab5',
               color: '#fff',
-              fontWeight: 700,
+              fontWeight: 500,
               padding: '0.75rem 1.5rem',
               border: 'none',
               cursor: 'pointer',

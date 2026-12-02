@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter } from "next/font/google";
+import { Staatliches, DM_Sans } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
@@ -9,16 +9,16 @@ import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
-// VC Nudge (Optimizely's display face) is a licensed face; Space Grotesk is the
-// closest free substitute — chunky, geometric grotesque with strong personality.
-const displayFont = Space_Grotesk({
+// Seneca headings: Staatliches, the tall all-caps condensed face used on senecagames.com.
+// It ships in a single weight (400).
+const displayFont = Staatliches({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "400",
 });
 
-// Die Grotesk B (the brand body face) → Inter as the closest neutral grotesque.
-const bodyFont = Inter({
+// Seneca body copy: DM Sans.
+const bodyFont = DM_Sans({
   variable: "--font-body",
   subsets: ["latin"],
 });
