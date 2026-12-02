@@ -28,6 +28,7 @@
             "Heading": "Irving",
             "Subheading": "Seneca Gaming & Entertainment Irving",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "Size": "compact"
           }
         },
@@ -64,6 +65,7 @@
                 "properties": {
                   "Title": "Irving Slots",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
+                  "ImageMedia": "cms://content/54e4d5c57ea571511efb82a81b8a548c",
                   "ImageAlt": "Slot machines",
                   "Text": {
                     "html": "<p>Over 650 machines, from penny slots to $10 credits.</p>"
@@ -80,6 +82,7 @@
                 "properties": {
                   "Title": "Irving Bingo Hall",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg",
+                  "ImageMedia": "cms://content/22034de1ab5480f0f184a62b3b9cb224",
                   "ImageAlt": "Bingo hall",
                   "Text": {
                     "html": "<p>High stakes bingo with thousands paid out every session.</p>"
@@ -96,6 +99,7 @@
                 "properties": {
                   "Title": "Irving Bus Groups",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+                  "ImageMedia": "cms://content/cf0e80ca6cd7e086feaa343bf99c299c",
                   "ImageAlt": "Bus group",
                   "Text": {
                     "html": "<p>Day trips with incentives for riders and group leaders.</p>"
@@ -112,6 +116,7 @@
                 "properties": {
                   "Title": "Concessions",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg",
+                  "ImageMedia": "cms://content/df70a985dc6dcbd86ddb13d0c708d59c",
                   "ImageAlt": "Sub sandwich",
                   "Text": {
                     "html": "<p>Grab a bite and enjoy free soft drinks and coffee while you play.</p>"
@@ -150,6 +155,7 @@
           "properties": {
             "Heading": "Irving Slots",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
+            "ImageMedia": "cms://content/54e4d5c57ea571511efb82a81b8a548c",
             "Size": "compact"
           }
         },
@@ -167,6 +173,7 @@
                 "properties": {
                   "Title": "December Calendar",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-IRVING-1920w.jpg",
+                  "ImageMedia": "cms://content/c86834d276526b8aa64cf82f103ac331",
                   "ImageAlt": "December Calendar"
                 }
               },
@@ -174,6 +181,7 @@
                 "properties": {
                   "Title": "Holiday Cash Hot Seats",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/holiday_cash_hot_seats_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/7456486e4de6e31e124e65e340f2368a",
                   "ImageAlt": "Holiday Cash Hot Seats"
                 }
               },
@@ -181,6 +189,7 @@
                 "properties": {
                   "Title": "Holiday Earn and Get",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Earn_and_Get_DEC_IRV_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/24525a11b20be241d4b834fe996155c9",
                   "ImageAlt": "Holiday Earn and Get"
                 }
               },
@@ -188,6 +197,7 @@
                 "properties": {
                   "Title": "Win N Play 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Win_n_Play_2026_8-5x11--1--1920w.webp",
+                  "ImageMedia": "cms://content/eafed6f60727c2fee6ae09d872e4c6c3",
                   "ImageAlt": "Win N Play 2026"
                 }
               },
@@ -195,6 +205,7 @@
                 "properties": {
                   "Title": "Tribal Free Play 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-1a721985-2486efcb-1920w.webp",
+                  "ImageMedia": "cms://content/e776446989005a4fedabdb1d13c27df2",
                   "ImageAlt": "Tribal Free Play 2026"
                 }
               },
@@ -202,6 +213,7 @@
                 "properties": {
                   "Title": "Super Senior 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-05e3dfe3-b153c320-1920w.webp",
+                  "ImageMedia": "cms://content/6a7a1db9722122b52b737a167ae77778",
                   "ImageAlt": "Super Senior 2026"
                 }
               },
@@ -209,6 +221,7 @@
                 "properties": {
                   "Title": "Play More Get More",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/play_more_get_more-8af89c76-1920w.webp",
+                  "ImageMedia": "cms://content/83cc91f06ade826f839ae48aa72ad533",
                   "ImageAlt": "Play More Get More"
                 }
               },
@@ -216,6 +229,7 @@
                 "properties": {
                   "Title": "New Member 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_IRV_8-5x11_revised_OCT-cfc33c23-1920w.webp",
+                  "ImageMedia": "cms://content/fda0398e89463aff9a05052036071fd9",
                   "ImageAlt": "New Member 2026"
                 }
               },
@@ -223,6 +237,7 @@
                 "properties": {
                   "Title": "Drive For Five 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp",
+                  "ImageMedia": "cms://content/0b0b745539351f71a78011b41490b5ee",
                   "ImageAlt": "Drive For Five 2026"
                 }
               },
@@ -230,6 +245,7 @@
                 "properties": {
                   "Title": "Drive into the Holidays Event",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive+Into+the+Holidays+Jackpot+Poster_8.5x11-1920w.png",
+                  "ImageMedia": "cms://content/8cd66f27c07cb7e728abf77385b4444f",
                   "ImageAlt": "Drive into the Holidays Event"
                 }
               }
@@ -246,6 +262,7 @@
               "html": "<p>Seneca Gaming & Entertainment in Irving currently features over 650 video gaming machines in Smoking & Non-Smoking areas! You can bet 1&cent;, 5&cent;, 10&cent;, 25&cent;, $1, $5 and $10 credits. $1,000s in cash won daily!</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "ImageAlt": "Start Playing!",
             "MediaPosition": "right",
             "Background": "white"
@@ -283,6 +300,7 @@
               "html": "<p>If using a card</p><ol><li>Insert card into the Video Gaming Machine</li><li>Machine will read \"Please Wait\" while your card is verified on the game</li></ol><p>If using Cash</p><ol><li>Insert cash into the bill acceptor</li><li>Play Machine</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg",
+            "ImageMedia": "cms://content/76fb7ff9a460bdfd1e149831b728c46a",
             "ImageAlt": "How to Play",
             "MediaPosition": "left",
             "Background": "mist"
@@ -298,6 +316,7 @@
               "html": "<ol><li>Please print your ticket before leaving the machine.</li><li>You have 180 days to cash out your ticket.</li><li>Tickets can be redeemed at any kiosk or at the cashier's cage.</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageMedia": "cms://content/c6cb07f145c10e2d4fb94529205cdfdc",
             "ImageAlt": "How to Cash Out",
             "MediaPosition": "right",
             "Background": "white"
@@ -319,8 +338,10 @@
                     "html": "<p>$91,473.36 <br>Shadow of Dream Catcher</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg",
+                  "ImageMedia": "cms://content/6c49aeeecca8d052cbd4d15df1d53c54",
                   "ImageAlt": "Jose",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               }
             ]
@@ -349,6 +370,7 @@
           "properties": {
             "Heading": "Irving Bingo",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "ImageMedia": "cms://content/6609f4d90367b12f8426d3fc7d9fd6cd",
             "Size": "compact"
           }
         },
@@ -366,6 +388,7 @@
                 "properties": {
                   "Title": "December Schedule",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_Bingo_2026-IRVING-1920w.jpg",
+                  "ImageMedia": "cms://content/3a390f19501c8e728a05af278d70d910",
                   "ImageAlt": "December Schedule"
                 }
               },
@@ -373,6 +396,7 @@
                 "properties": {
                   "Title": "12 Holiday Gifts",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/12_holiday_gifts_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/d36208ee2fdc2d260ec304a974370d8c",
                   "ImageAlt": "12 Holiday Gifts"
                 }
               },
@@ -380,6 +404,7 @@
                 "properties": {
                   "Title": "New Year's Eve Bingo",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Years_Eve_Bingo_2026_8.5x11-139c1532-1920w.jpg",
+                  "ImageMedia": "cms://content/d37e301acd9ad049026e9b9c0d0d9ade",
                   "ImageAlt": "New Year's Eve Bingo"
                 }
               }
@@ -396,6 +421,7 @@
               "html": "<p>Seneca Gaming & Entertainment in Irving, NY, is the best place for high stakes bingo in Western New York! We offer the highest bingo payouts in the region with thousands paid out every session!</p><ul><li>Seneca Star: 19#'s – $9,171</li><li>Players Choice: $1,100</li><li>Aqua Game: Layer Cake</li><li>Mystery # (AM Session): $1,199</li><li>Mystery # (PM Session): $36</li><li>Jumping Jackpot: 52#'s – $2,377</li><li>Regular G-Ball: $1,928</li><li>10K Progressive: 48#'s<br/></li></ul>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "ImageMedia": "cms://content/6609f4d90367b12f8426d3fc7d9fd6cd",
             "ImageAlt": "Get Playing",
             "MediaPosition": "right",
             "Background": "white"
@@ -417,6 +443,18 @@
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sat_1pm_August_2026_Page_2-1920w.jpg",
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sun_7pm_August_2026__Page_1-1920w.jpg",
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sun_7pm_August_2026__Page_2-1920w.jpg"
+            ],
+            "SlidesMedia": [
+              "cms://content/d265cc63c65123c7ba6442b97cca0fe0",
+              "cms://content/3f1b6ba4caccbcf423a902d7da90dacb",
+              "cms://content/a7a6b0b6d286f17633a261391d0676cc",
+              "cms://content/cb55c31350606d0f97cba824433ed42c",
+              "cms://content/fc81c93df7bb5033f95fef509f9a9e05",
+              "cms://content/b8bcf7f28459956ea118bf2a6fe321b9",
+              "cms://content/2938ffa7e454deb7723b6649bc9ef242",
+              "cms://content/cee5d625c7dad926cb9b359bacd46ef3",
+              "cms://content/6498024717ba2ae3e55f245cf13b05c4",
+              "cms://content/f4ef50126562c66d51f00b958dd03570"
             ],
             "ImageAlt": "Current Bingo Sheets",
             "MediaPosition": "left",
@@ -480,8 +518,10 @@
                     "html": "<p>harley davidson</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg",
+                  "ImageMedia": "cms://content/b83f64f8398be161c59c11c916791da8",
                   "ImageAlt": "Big winner!",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -491,8 +531,10 @@
                     "html": "<p>$8,126.00 <br>G-Ball(Bingo)</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg",
+                  "ImageMedia": "cms://content/709106a8e7418814158192fdc475f432",
                   "ImageAlt": "Gary",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -502,8 +544,10 @@
                     "html": "<p>$34,173.00 <br>Seneca Star (Bingo)</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg",
+                  "ImageMedia": "cms://content/11051f8ed497d67ce423eae764af6faf",
                   "ImageAlt": "Linda",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               }
             ]
@@ -532,6 +576,7 @@
           "properties": {
             "Heading": "Irving Bus Groups",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "ImageMedia": "cms://content/cf0e80ca6cd7e086feaa343bf99c299c",
             "Size": "compact"
           }
         },
@@ -545,6 +590,7 @@
               "html": "<p>Seneca Gaming and Entertainment Irving welcomes bus groups any day of the week and offers competitive incentives for both the riders and bus group leader. Check out our current bus policy to book your bus group today! With over 35 years of experience in dealing with bus groups, we are your right choice for an exciting day trip playing high stakes bingo, and over 340 gaming machines!</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "ImageMedia": "cms://content/cf0e80ca6cd7e086feaa343bf99c299c",
             "ImageAlt": "Book Now",
             "MediaPosition": "right",
             "Background": "white"
@@ -604,6 +650,7 @@
           "properties": {
             "Heading": "Concessions",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg",
+            "ImageMedia": "cms://content/df70a985dc6dcbd86ddb13d0c708d59c",
             "Size": "compact"
           }
         },
@@ -623,6 +670,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg",
+            "ImageMedia": "cms://content/df70a985dc6dcbd86ddb13d0c708d59c",
             "ImageAlt": "Eat",
             "MediaPosition": "right",
             "Background": "white"
@@ -651,8 +699,10 @@
                 "properties": {
                   "Title": "Events at Irving",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg",
+                  "ImageMedia": "cms://content/dfa5ad59f42036ee6bb1db86c02a94af",
                   "ImageAlt": "Events at Irving",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>Find your way to one of the most spectacular casino nights in WNY with our top-class events.</p>"
                   },
@@ -668,8 +718,10 @@
                 "properties": {
                   "Title": "Rules, Info, and More",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg",
+                  "ImageMedia": "cms://content/d3f95ff6c15a47f9b1113f531b9ecc51",
                   "ImageAlt": "Rules, Info, and More",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>Our comprehensive guide provides all the information you need to play responsibly.</p>"
                   },
@@ -708,6 +760,7 @@
             "Heading": "Salamanca",
             "Subheading": "Seneca Gaming & Entertainment Salamanca",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
+            "ImageMedia": "cms://content/bf63a87d36f29b4e1611f5649e368925",
             "Size": "compact"
           }
         },
@@ -744,6 +797,7 @@
                 "properties": {
                   "Title": "Salamanca Slots",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+                  "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
                   "ImageAlt": "Slot machines",
                   "Text": {
                     "html": "<p>Over 340 machines in smoking and non-smoking areas.</p>"
@@ -760,6 +814,7 @@
                 "properties": {
                   "Title": "Salamanca Bingo Hall",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+                  "ImageMedia": "cms://content/6609f4d90367b12f8426d3fc7d9fd6cd",
                   "ImageAlt": "Bingo cards",
                   "Text": {
                     "html": "<p>The highest bingo payouts in the region, every session.</p>"
@@ -776,6 +831,7 @@
                 "properties": {
                   "Title": "Salamanca Poker",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Seneca+Tournament+of+Champions+-+Web-1920w.jpg",
+                  "ImageMedia": "cms://content/f06c60ed1ab0885938f959c7dba043aa",
                   "ImageAlt": "Seneca Tournament of Champions",
                   "Text": {
                     "html": "<p>Four dealerless electronic tables, cash games and tournaments.</p>"
@@ -792,6 +848,7 @@
                 "properties": {
                   "Title": "Bus Groups",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+                  "ImageMedia": "cms://content/cf0e80ca6cd7e086feaa343bf99c299c",
                   "ImageAlt": "Bus group",
                   "Text": {
                     "html": "<p>Day trips with incentives for riders and group leaders.</p>"
@@ -808,6 +865,7 @@
                 "properties": {
                   "Title": "Jazzy's Place",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg",
+                  "ImageMedia": "cms://content/03f38b870bac371117eb1342f2fd0829",
                   "ImageAlt": "Jazzy's Place",
                   "Text": {
                     "html": "<p>Daily lunch and dinner specials and the Friday Fish Fry.</p>"
@@ -846,6 +904,7 @@
           "properties": {
             "Heading": "Salamanca Slots",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "Size": "compact"
           }
         },
@@ -863,6 +922,7 @@
                 "properties": {
                   "Title": "December Calendar",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-SAL-1920w.jpg",
+                  "ImageMedia": "cms://content/972bf99e92a7be72055d933bbeb54a33",
                   "ImageAlt": "December Calendar"
                 }
               },
@@ -870,6 +930,7 @@
                 "properties": {
                   "Title": "Snowy Slot Tournament",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Snowy_Slot_Tournament_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/79c4ac3f0b6518e72c40f56bc947bc9d",
                   "ImageAlt": "Snowy Slot Tournament"
                 }
               },
@@ -877,6 +938,7 @@
                 "properties": {
                   "Title": "Tribal Free Play 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-b829d9fc-1920w.webp",
+                  "ImageMedia": "cms://content/5e906fb8ece925cf8b5198954f8f3996",
                   "ImageAlt": "Tribal Free Play 2026"
                 }
               },
@@ -884,6 +946,7 @@
                 "properties": {
                   "Title": "Super Senior 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-05e3dfe3-b153c320-1920w.webp",
+                  "ImageMedia": "cms://content/6a7a1db9722122b52b737a167ae77778",
                   "ImageAlt": "Super Senior 2026"
                 }
               },
@@ -891,6 +954,7 @@
                 "properties": {
                   "Title": "Play More Get More",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/play_more_get_more_SAL-5d0be546-1920w.webp",
+                  "ImageMedia": "cms://content/fa31079df914b6bcc651ab13fcc276e9",
                   "ImageAlt": "Play More Get More"
                 }
               },
@@ -898,6 +962,7 @@
                 "properties": {
                   "Title": "New Member 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_IRV_8-5x11_revised_OCT-cfc33c23-1920w.webp",
+                  "ImageMedia": "cms://content/fda0398e89463aff9a05052036071fd9",
                   "ImageAlt": "New Member 2026"
                 }
               },
@@ -905,6 +970,7 @@
                 "properties": {
                   "Title": "Drive for Five 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp",
+                  "ImageMedia": "cms://content/0b0b745539351f71a78011b41490b5ee",
                   "ImageAlt": "Drive for Five 2026"
                 }
               },
@@ -912,6 +978,7 @@
                 "properties": {
                   "Title": "Cool Christmas Cash",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Cool_Christmas_Cash_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/f72e5dca352102e0a4056861d941fe7c",
                   "ImageAlt": "Cool Christmas Cash"
                 }
               }
@@ -928,6 +995,7 @@
               "html": "<p>Seneca Gaming in Salamanca currently features over 340 video gaming machines in Smoking & Non-Smoking areas! You can bet 1&cent;, 5&cent;, 10&cent;, 25&cent;, $1, $5 and $10 credits. $1,000s in cash won daily!</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "ImageAlt": "Get Playing",
             "MediaPosition": "right",
             "Background": "white"
@@ -953,6 +1021,7 @@
               "html": "<ol><li>Insert card into the Video Gaming Machine for promotions and to earn points.</li><li>Machine will read \"Please Wait\" while your card is verified on the game</li><li>Insert cash into the bill acceptor</li><li>Play Machine.</li><li>Press Cash Out or Collect button when done playing and take your ticket with your money on it</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg",
+            "ImageMedia": "cms://content/76fb7ff9a460bdfd1e149831b728c46a",
             "ImageAlt": "How to Play",
             "MediaPosition": "left",
             "Background": "white"
@@ -968,6 +1037,7 @@
               "html": "<ol><li>Please print your ticket before leaving the machine.</li><li>You have 180 days to cash out your ticket.</li><li>Tickets can be redeemed at any kiosk or at the cashier's cage.</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageMedia": "cms://content/c6cb07f145c10e2d4fb94529205cdfdc",
             "ImageAlt": "How to Cash Out",
             "MediaPosition": "right",
             "Background": "mist"
@@ -989,8 +1059,10 @@
                     "html": "<p>$11,112.50 <br>Rich little piggies</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/624bd5fcf336aed7ad2516b6482ec71d",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1000,8 +1072,10 @@
                     "html": "<p>$12,121.80 <br>Lazer Lock</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/c46021286f8f005f7298d7778a83f7d1",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1011,8 +1085,10 @@
                     "html": "<p>$10,796.99 <br>Ultimate Fire Link</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/4f95376500b01c1d97f0558df36973e8",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               }
             ]
@@ -1041,6 +1117,7 @@
           "properties": {
             "Heading": "Salamanca Bingo Hall",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "ImageMedia": "cms://content/6609f4d90367b12f8426d3fc7d9fd6cd",
             "Size": "compact"
           }
         },
@@ -1058,6 +1135,7 @@
                 "properties": {
                   "Title": "Bingo Blitz",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Bingo_Blitz_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/c117dd6f406dd79a41b5559be89c6391",
                   "ImageAlt": "Bingo Blitz"
                 }
               },
@@ -1065,6 +1143,7 @@
                 "properties": {
                   "Title": "Christmas Cash Bingo",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Christmas_Cash_Extravaganza_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/c8eaf9130a77faa0df4f3149151a3f6c",
                   "ImageAlt": "Christmas Cash Bingo"
                 }
               }
@@ -1081,6 +1160,7 @@
               "html": "<p>Seneca Gaming and Entertainment in Salamanca, NY, is the best place for High Stakes Bingo in Western New York! We offer the highest bingo payouts in the region with thousands paid out every session!</p><ul><li>Seneca Star: $4,611</li><li>Pick 7 Jackpot: $1,750</li><li>Triple Dare Red: $15,000</li><li>Triple Dare White: $33,660</li><li>Triple Dare Blue: $86,400</li><li>Must Go Progressive: $13,285</li><li>Mystery # Thursday: $185</li><li>Mystery # Friday: $1,791</li><li>Mystery # Saturday: $805</li><li>Mystery # Sunday: $218</li><li>Mystery # Matinee (Wed - Sun): $965</li><li>G-Ball: $2,750</li><li>Spree: $5,800</li><li>10K: 52#'s<br/></li></ul>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "ImageMedia": "cms://content/6609f4d90367b12f8426d3fc7d9fd6cd",
             "ImageAlt": "Get Playing",
             "MediaPosition": "right",
             "Background": "white"
@@ -1097,6 +1177,13 @@
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New+Schedule+Layout+-500+Saturday-1-1920w.png",
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New+Schedule+Layout+-500-1-1920w.png",
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Weekend+Schedule+New+Patterns-1920w.png"
+            ],
+            "SlidesMedia": [
+              "cms://content/c2457036a67938bac7f5d1baa0c58eb9",
+              "cms://content/34d16bdfd13ec312b574b9f022701bee",
+              "cms://content/cf7b35c46842af8a083eab804cde7347",
+              "cms://content/181102d7b7c90493371c5a749b6c3d40",
+              "cms://content/64f2092c9928fa2b6d19ec3c7ff21f52"
             ],
             "ImageAlt": "Current Bingo Sheets",
             "MediaPosition": "left",
@@ -1148,6 +1235,7 @@
           "properties": {
             "Heading": "Salamanca Poker",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
+            "ImageMedia": "cms://content/bf63a87d36f29b4e1611f5649e368925",
             "Size": "compact"
           }
         },
@@ -1205,6 +1293,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Seneca+Tournament+of+Champions+-+Web-1920w.jpg",
+            "ImageMedia": "cms://content/f06c60ed1ab0885938f959c7dba043aa",
             "ImageAlt": "Tournament of Champions",
             "MediaPosition": "left",
             "Background": "white"
@@ -1226,6 +1315,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Winner+Take+All+Poker+Tournaments-1920w.jpg",
+            "ImageMedia": "cms://content/26a93ed85944e81f5f2ec6ad1fe73266",
             "ImageAlt": "Winner Takes All",
             "MediaPosition": "right",
             "Background": "mist"
@@ -1247,6 +1337,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/download+%2826%29-1920w.png",
+            "ImageMedia": "cms://content/7d0202e2dbba74839e98692b2d136cae",
             "ImageAlt": "Join the official seneca poker and gaming community",
             "MediaPosition": "left",
             "Background": "white"
@@ -1272,6 +1363,7 @@
               "html": "<ol><li>Insert card into the Video Gaming Machine for promotions and to earn points.</li><li>Machine will read \"Please Wait\" while your card is verified on the game</li><li>Insert cash into the bill acceptor</li><li>Play Machine.</li><li>Press Cash Out or Collect button when done playing and take your ticket with your money on it</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg",
+            "ImageMedia": "cms://content/76fb7ff9a460bdfd1e149831b728c46a",
             "ImageAlt": "How to Play",
             "MediaPosition": "left",
             "Background": "white"
@@ -1287,6 +1379,7 @@
               "html": "<ol><li>Touch screen to claim all prizes you may have won</li><li>Press Cash Out or Collect, pull voucher from machine and players club card.</li><li>\"Please Wait\" as game thanks you for playing</li><li>Please cash out at the Cashier's Cage or take your card to another game</li><li>Please make sure you press CASH OUT or COLLECT and retrieve your cashout voucher before leaving the machine.</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageMedia": "cms://content/c6cb07f145c10e2d4fb94529205cdfdc",
             "ImageAlt": "How to Cash Out",
             "MediaPosition": "right",
             "Background": "mist"
@@ -1308,8 +1401,10 @@
                     "html": "<p>$11,112.50<br>Rich little piggies</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/624bd5fcf336aed7ad2516b6482ec71d",
                   "ImageAlt": "Meet the winners",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1319,8 +1414,10 @@
                     "html": "<p>$12,121.80<br>Lazer Lock</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/c46021286f8f005f7298d7778a83f7d1",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               }
             ]
@@ -1349,6 +1446,7 @@
           "properties": {
             "Heading": "Bus Groups",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "ImageMedia": "cms://content/cf0e80ca6cd7e086feaa343bf99c299c",
             "Size": "compact"
           }
         },
@@ -1362,6 +1460,7 @@
               "html": "<p>Seneca Gaming and Entertainment Salamanca welcomes bus groups any day of the week and offers competitive incentives for both the riders and bus group leader. Check out our current bus policy to book your bus group today! With over 35 years of experience in dealing with bus groups, we are your right choice for an exciting day trip playing high stakes bingo, and over 340 gaming machines!</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "ImageMedia": "cms://content/cf0e80ca6cd7e086feaa343bf99c299c",
             "ImageAlt": "Book Now",
             "MediaPosition": "right",
             "Background": "white"
@@ -1421,6 +1520,7 @@
           "properties": {
             "Heading": "Jazzy's Place",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg",
+            "ImageMedia": "cms://content/03f38b870bac371117eb1342f2fd0829",
             "Size": "compact"
           }
         },
@@ -1441,6 +1541,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg",
+            "ImageMedia": "cms://content/03f38b870bac371117eb1342f2fd0829",
             "ImageAlt": "Hungry while Having Fun?",
             "MediaPosition": "right",
             "Background": "white"
@@ -1467,6 +1568,7 @@
               "html": "<p>In October 2016 Seneca Gaming and Entertainment reopened their concessions department as \"Jazzy's Place\". It was dedicated to a very special person. Seneca Gaming and Entertainment became the second home of one very special dedicated employee, family member and long-time friend Janice \"Jazzy\" Crowe. \"Jazzy\" spent over 25+ years in the kitchen and anyone who was lucky enough to know \"Jazzy\" knew her infectious smile, her amusing laughter and that incredible personality. Unfortunately, we lost our friend \"Jazzy\" to a short hard fought battle with cancer in 2015. It is with Great Honor that Seneca Gaming & Entertainment has dedicated her second home in loving memory of our devoted, loved and deeply missed Janice \"Jazzy\" Crowe. \"Jazzy's\" years of service; 1987-2015.</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_story-1920w.jpg",
+            "ImageMedia": "cms://content/691667078600d886c94e739612b17846",
             "ImageAlt": "Behind the dedication",
             "MediaPosition": "left",
             "Background": "white"
@@ -1496,6 +1598,7 @@
             "Heading": "Oil Spring",
             "Subheading": "Seneca Gaming & Entertainment Oil Spring",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "ImageMedia": "cms://content/b31ccd66c8acebb55f7ff76809ccc792",
             "Size": "compact"
           }
         },
@@ -1534,6 +1637,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "ImageAlt": "Slot machines",
             "MediaPosition": "right",
             "Background": "white"
@@ -1562,6 +1666,7 @@
           "properties": {
             "Heading": "Oil Spring Slots",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "Size": "compact"
           }
         },
@@ -1579,6 +1684,7 @@
                 "properties": {
                   "Title": "December Calendar",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-OS-1920w.jpg",
+                  "ImageMedia": "cms://content/8e1b8e3964ed9a95a1b2f22d7976b071",
                   "ImageAlt": "December Calendar"
                 }
               },
@@ -1586,6 +1692,7 @@
                 "properties": {
                   "Title": "Holiday Cash Giveaway",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/holiday_cash_giveaway_2026_8.5x11-1920w.jpg",
+                  "ImageMedia": "cms://content/84c44dc1fd9edbaade834c8a84305adf",
                   "ImageAlt": "Holiday Cash Giveaway"
                 }
               },
@@ -1593,6 +1700,7 @@
                 "properties": {
                   "Title": "Tribal Free Play 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-b829d9fc-1920w.webp",
+                  "ImageMedia": "cms://content/5e906fb8ece925cf8b5198954f8f3996",
                   "ImageAlt": "Tribal Free Play 2026"
                 }
               },
@@ -1600,6 +1708,7 @@
                 "properties": {
                   "Title": "Super Senior 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-7ae66d38-1920w.webp",
+                  "ImageMedia": "cms://content/366ecad9d41634acfa8aca215dfeb072",
                   "ImageAlt": "Super Senior 2026"
                 }
               },
@@ -1607,6 +1716,7 @@
                 "properties": {
                   "Title": "New Member 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_OS_8-5x11_revised_OCT-e6c8a14b-1920w.webp",
+                  "ImageMedia": "cms://content/0cdd7606e746e2427ee1075db9395cea",
                   "ImageAlt": "New Member 2026"
                 }
               },
@@ -1614,6 +1724,7 @@
                 "properties": {
                   "Title": "Drive for Five 2026",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp",
+                  "ImageMedia": "cms://content/0b0b745539351f71a78011b41490b5ee",
                   "ImageAlt": "Drive for Five 2026"
                 }
               },
@@ -1621,6 +1732,7 @@
                 "properties": {
                   "Title": "Birthday Freeplay 2025",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Birthday_Freeplay_2025_SAL-02d3b449-be48b2c5-1920w.webp",
+                  "ImageMedia": "cms://content/32fdcc77b0ce1d99fae4cfc98d580fe5",
                   "ImageAlt": "Birthday Freeplay 2025"
                 }
               }
@@ -1637,6 +1749,7 @@
               "html": "<p>5374 West Shore Road </p><p>Cuba, NY 14727 United States</p><p><br/></p><p>844-715-3789</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageMedia": "cms://content/176a130645dc66aae168ba24b976aa59",
             "ImageAlt": "Oil Spring Game Room",
             "MediaPosition": "right",
             "Background": "white"
@@ -1652,6 +1765,7 @@
               "html": "<ol><li>Please print your ticket before leaving the machine.</li><li>You have 180 days to cash out your ticket.</li><li>Tickets can be redeemed at any kiosk or at the cashier's cage.</li></ol>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageMedia": "cms://content/c6cb07f145c10e2d4fb94529205cdfdc",
             "ImageAlt": "How to Cash Out",
             "MediaPosition": "left",
             "Background": "mist"
@@ -1680,6 +1794,7 @@
           "properties": {
             "Heading": "Winter Heat",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_1+%283%29-1920w.jpg",
+            "ImageMedia": "cms://content/3766dab1a7451e0de2ef235ac209d622",
             "Size": "compact"
           }
         },
@@ -1690,6 +1805,7 @@
             "Heading": "Big Bingo Schedule",
             "Subheading": "Page 1",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_1+%283%29-1920w.jpg",
+            "ImageMedia": "cms://content/3766dab1a7451e0de2ef235ac209d622",
             "ImageAlt": "Winter Heat Big Bingo schedule, page 1",
             "MediaPosition": "left",
             "Background": "white"
@@ -1702,6 +1818,7 @@
             "Heading": "Big Bingo Schedule",
             "Subheading": "Page 2",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_2-1-1920w.jpg",
+            "ImageMedia": "cms://content/cb225a1741ef0697f6b97ec3dfbb9a8b",
             "ImageAlt": "Winter Heat Big Bingo schedule, page 2",
             "MediaPosition": "right",
             "Background": "mist"
@@ -1730,6 +1847,7 @@
           "properties": {
             "Heading": "Winners",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2541068097-1920w.jpg",
+            "ImageMedia": "cms://content/e7ca35000fd57ad589b7e4e0aee085af",
             "Size": "compact"
           }
         },
@@ -1749,6 +1867,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/dl2-1920w.jpg",
+            "ImageMedia": "cms://content/7b358cc9c2d93ae6ebefa2170196ee5e",
             "ImageAlt": "Ready to hit a jackpot?",
             "MediaPosition": "right",
             "Background": "white"
@@ -1770,8 +1889,10 @@
                     "html": "<p>$91,473.36 <br>Shadow of Dream Catcher</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg",
+                  "ImageMedia": "cms://content/6c49aeeecca8d052cbd4d15df1d53c54",
                   "ImageAlt": "Jose",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1781,8 +1902,10 @@
                     "html": "<p>harley davidson</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg",
+                  "ImageMedia": "cms://content/b83f64f8398be161c59c11c916791da8",
                   "ImageAlt": "Big winner!",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1792,8 +1915,10 @@
                     "html": "<p>$8,126.00 <br>G-Ball(Bingo)</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg",
+                  "ImageMedia": "cms://content/709106a8e7418814158192fdc475f432",
                   "ImageAlt": "Gary",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1803,8 +1928,10 @@
                     "html": "<p>$34,173.00 <br>Seneca Star (Bingo)</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg",
+                  "ImageMedia": "cms://content/11051f8ed497d67ce423eae764af6faf",
                   "ImageAlt": "Linda",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1814,8 +1941,10 @@
                     "html": "<p>$11,112.50 <br>Rich little piggies</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/624bd5fcf336aed7ad2516b6482ec71d",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1825,8 +1954,10 @@
                     "html": "<p>$12,121.80 <br>Lazer Lock</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/c46021286f8f005f7298d7778a83f7d1",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               },
               {
@@ -1836,8 +1967,10 @@
                     "html": "<p>$10,796.99 <br>Ultimate Fire Link</p>"
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg",
+                  "ImageMedia": "cms://content/4f95376500b01c1d97f0558df36973e8",
                   "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
                 }
               }
             ]
@@ -1866,6 +1999,7 @@
           "properties": {
             "Heading": "Rules, Info & More",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "ImageMedia": "cms://content/49bf8d728aaee72fe9617e24752d59a6",
             "Size": "compact"
           }
         },
@@ -1885,6 +2019,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "ImageMedia": "cms://content/49bf8d728aaee72fe9617e24752d59a6",
             "ImageAlt": "We Ask All Guests To Adhere To Our Casino Rules & Etiquette",
             "MediaPosition": "right",
             "Background": "white"
@@ -1902,8 +2037,10 @@
                 "properties": {
                   "Title": "House Rules",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/642227604_904072205709980_7484242969503376812_n-1920w.jpg",
+                  "ImageMedia": "cms://content/c9cdaf7adc40a14831349bcbf7a14c6e",
                   "ImageAlt": "House Rules",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -1916,8 +2053,10 @@
                 "properties": {
                   "Title": "Elite Player's Club",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg",
+                  "ImageMedia": "cms://content/d3f95ff6c15a47f9b1113f531b9ecc51",
                   "ImageAlt": "Elite Player's Club",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -1930,8 +2069,10 @@
                 "properties": {
                   "Title": "Comment Card",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg",
+                  "ImageMedia": "cms://content/dfa5ad59f42036ee6bb1db86c02a94af",
                   "ImageAlt": "Comment Card",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -1944,8 +2085,10 @@
                 "properties": {
                   "Title": "Employment Opportunities",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/640139193_903928795724321_3659857814044972922_n-1920w.jpg",
+                  "ImageMedia": "cms://content/05a7c8511e8fba8e1833c6743b56ffd5",
                   "ImageAlt": "Employment Opportunities",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -1999,6 +2142,7 @@
           "properties": {
             "Heading": "News",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/photo1-1920w.webp",
+            "ImageMedia": "cms://content/7014af7db49b4bb4678a99f8dc215f60",
             "Size": "compact"
           }
         },
@@ -2015,6 +2159,7 @@
                 "properties": {
                   "Title": "Ed Nice Wants You to Win This New Year's Eve ATV Giveaway",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/photo1-1920w.webp",
+                  "ImageMedia": "cms://content/7014af7db49b4bb4678a99f8dc215f60",
                   "ImageAlt": "Ed Nice Wants You to Win This New Year's Eve ATV Giveaway",
                   "Buttons": [
                     {
@@ -2029,6 +2174,7 @@
                 "properties": {
                   "Title": "Ed nice loves all the ways to win big at seneca Gaming",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/attachment-Seneca-Gaming-December-Feature-1920w.webp",
+                  "ImageMedia": "cms://content/0c7c4eb6d7bfe0ca7e025caffcd3d76d",
                   "ImageAlt": "Ed nice loves all the ways to win big at seneca Gaming",
                   "Buttons": [
                     {
@@ -2043,6 +2189,7 @@
                 "properties": {
                   "Title": "Win the Weekend: Why Ed Nice Raves About the Relaxed Atmosphere at Seneca Gaming & Entertainment in Irving",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/attachment-Seneca-v3-1920w.webp",
+                  "ImageMedia": "cms://content/52e58bfd75612a87420d26e481874f9e",
                   "ImageAlt": "Win the Weekend: Why Ed Nice Raves About the Relaxed Atmosphere at Seneca Gaming & Entertainment in Irving",
                   "Buttons": [
                     {
@@ -2079,6 +2226,7 @@
           "properties": {
             "Heading": "House Rules",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "ImageMedia": "cms://content/49bf8d728aaee72fe9617e24752d59a6",
             "Size": "compact"
           }
         },
@@ -2127,6 +2275,7 @@
           "properties": {
             "Heading": "Elite Player's Club",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_irving_rules_1-1920w.jpg",
+            "ImageMedia": "cms://content/ebe40a09e746b9e7fc08f58a141086f6",
             "Size": "compact"
           }
         },
@@ -2145,6 +2294,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_irving_rules_1-1920w.jpg",
+            "ImageMedia": "cms://content/ebe40a09e746b9e7fc08f58a141086f6",
             "ImageAlt": "Seneca Elite Player's Club",
             "MediaPosition": "right",
             "Background": "white"
@@ -2185,6 +2335,7 @@
           "properties": {
             "Heading": "Comment Card",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "ImageMedia": "cms://content/49bf8d728aaee72fe9617e24752d59a6",
             "Size": "compact"
           }
         },
@@ -2226,6 +2377,7 @@
           "properties": {
             "Heading": "Employment Opportunities",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "ImageMedia": "cms://content/b31ccd66c8acebb55f7ff76809ccc792",
             "Size": "compact"
           }
         },
@@ -2276,6 +2428,7 @@
           "properties": {
             "Heading": "Win/Loss Statement",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "ImageMedia": "cms://content/49bf8d728aaee72fe9617e24752d59a6",
             "Size": "compact"
           }
         },
@@ -2317,6 +2470,7 @@
           "properties": {
             "Heading": "Contact Us",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "ImageMedia": "cms://content/b31ccd66c8acebb55f7ff76809ccc792",
             "Size": "compact"
           }
         },
@@ -2334,6 +2488,7 @@
                 "properties": {
                   "Title": "Irving",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-e81a0e8a-240w.jpg",
+                  "ImageMedia": "cms://content/2d9bba9e74e366996867307e03d84a97",
                   "ImageAlt": "Seneca Gaming & Entertainment Irving",
                   "Text": {
                     "html": "<p><strong>716-549-4389</strong><br>11099 Route 5, Irving, NY 14081</p>"
@@ -2359,6 +2514,7 @@
                 "properties": {
                   "Title": "Salamanca",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/sal-280w+%282%29-240w.jpg",
+                  "ImageMedia": "cms://content/cd076161a6743f5eaa2517f011d89fa1",
                   "ImageAlt": "Seneca Gaming & Entertainment Salamanca",
                   "Text": {
                     "html": "<p><strong>716-945-4080</strong><br>768 Broad St, Salamanca, NY 14779</p>"
@@ -2384,6 +2540,7 @@
                 "properties": {
                   "Title": "Oil Spring",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-280w+%281%29-240w.jpg",
+                  "ImageMedia": "cms://content/bd9cc1e58478c8e456fa2d118cffc95b",
                   "ImageAlt": "Seneca Gaming & Entertainment Oil Spring",
                   "Text": {
                     "html": "<p><strong>716-780-8787</strong><br>5374 W Shore Rd, Cuba, NY 14727</p>"

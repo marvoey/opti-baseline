@@ -1,0 +1,728 @@
+{
+  "folder": {
+    "name": "Seneca Images",
+    "key": "b53a991c36c926f966800e0a2ce326ba"
+  },
+  "images": {
+    "https://irp.cdn-website.com/5bf2bbc4/dms3rep/multi/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29.v2.0000000.jpg": {
+      "key": "5148c5814460f7f6bc0001c20a7abee4",
+      "name": "ftkfwfbaqynicrvu1xw8-v5-ny-buffalo-senecagamingandentertainment-30-1920x1080-104.webp",
+      "sha256": "1aa0671d45e4e9d45bf444eca41200f9819154625434cbae971a6a95be3ff256",
+      "bytes": 75914,
+      "width": 1920,
+      "height": 1080
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg": {
+      "key": "b31ccd66c8acebb55f7ff76809ccc792",
+      "name": "a33ee708-4439-4962-8350-f04c4e2421ef.webp",
+      "sha256": "7946dfd924695d4ab0b0d932582b8ded77e40cf47804e1bf41a4cf268ac0da88",
+      "bytes": 107844,
+      "width": 600,
+      "height": 800
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg": {
+      "key": "22034de1ab5480f0f184a62b3b9cb224",
+      "name": "home1.webp",
+      "sha256": "84928c0627c70593b043201b26af386776a66c4cb8d2d1937ec3e99a05bfbd4b",
+      "bytes": 216190,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg": {
+      "key": "54e4d5c57ea571511efb82a81b8a548c",
+      "name": "home2.webp",
+      "sha256": "120470ab314649a51565165736cea6d8fd6aed6473297795e7c391ce65646519",
+      "bytes": 126016,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/12_holiday_gifts_2026_8.5x11-1920w.jpg": {
+      "key": "d36208ee2fdc2d260ec304a974370d8c",
+      "name": "12-holiday-gifts-2026-85x11-1920w.webp",
+      "sha256": "525191eab3981bc63d5463a1f504288af13f7b33d1c58d5954f76accef768fd2",
+      "bytes": 80690,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/640139193_903928795724321_3659857814044972922_n-1920w.jpg": {
+      "key": "05a7c8511e8fba8e1833c6743b56ffd5",
+      "name": "640139193-903928795724321-3659857814044972922-n-1920w.webp",
+      "sha256": "30e7fc1acb4de6180ed4fcc89edc180b7b52dcfc2ead05a769bf970351a99d90",
+      "bytes": 460178,
+      "width": 1920,
+      "height": 1493
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/642227604_904072205709980_7484242969503376812_n-1920w.jpg": {
+      "key": "c9cdaf7adc40a14831349bcbf7a14c6e",
+      "name": "642227604-904072205709980-7484242969503376812-n-1920w.webp",
+      "sha256": "86bc2b14bbc20cde7beb0f8cb640686ce23d120945603deb08edc0bd7581eb72",
+      "bytes": 455508,
+      "width": 1920,
+      "height": 1446
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/750-1599-1920w.png": {
+      "key": "c2457036a67938bac7f5d1baa0c58eb9",
+      "name": "750-1599-1920w.webp",
+      "sha256": "063ec1667f7ef59d838e872e4fc6ba6319f1d542a6ec43262b56ebc724771857",
+      "bytes": 278776,
+      "width": 1920,
+      "height": 2450
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_1+%283%29-1920w.jpg": {
+      "key": "3766dab1a7451e0de2ef235ac209d622",
+      "name": "big-bingo-schedule-2026-page-13-1920w.webp",
+      "sha256": "20447b0cd823c5b15f2fa1c663d97b74cf5b702a7e33078552b5da98baba0a47",
+      "bytes": 100204,
+      "width": 612,
+      "height": 1008
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_2-1-1920w.jpg": {
+      "key": "cb225a1741ef0697f6b97ec3dfbb9a8b",
+      "name": "big-bingo-schedule-2026-page-2-1-1920w.webp",
+      "sha256": "657437321c2d96b329add479ef8b486abb65afbf8a5aafc2dd0c82d52828c079",
+      "bytes": 69040,
+      "width": 612,
+      "height": 1008
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Bingo_Blitz_2026_8.5x11-1920w.jpg": {
+      "key": "c117dd6f406dd79a41b5559be89c6391",
+      "name": "bingo-blitz-2026-85x11-1920w.webp",
+      "sha256": "c942f632beeb7f57e0fe64122684dad53e895ff2beb92cd938c7d93726fa4173",
+      "bytes": 48430,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Birthday_Freeplay_2025_SAL-02d3b449-be48b2c5-1920w.webp": {
+      "key": "32fdcc77b0ce1d99fae4cfc98d580fe5",
+      "name": "birthday-freeplay-2025-sal-02d3b449-be48b2c5-1920w.webp",
+      "sha256": "8cf16d5934d926143ebae8a4c2c1c7879cdbb14aaa52f92dc9d566141163e8f5",
+      "bytes": 66442,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Christmas_Cash_Extravaganza_2026_8.5x11-1920w.jpg": {
+      "key": "c8eaf9130a77faa0df4f3149151a3f6c",
+      "name": "christmas-cash-extravaganza-2026-85x11-1920w.webp",
+      "sha256": "94fe36ebdf41a165d84ebed26e855ef371923a76195b4ccf59cfadbc16f7d41a",
+      "bytes": 54856,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Cool_Christmas_Cash_2026_8.5x11-1920w.jpg": {
+      "key": "f72e5dca352102e0a4056861d941fe7c",
+      "name": "cool-christmas-cash-2026-85x11-1920w.webp",
+      "sha256": "72f8062fb8f66c9bb6471f82eeb59fe5779257675e822e2950540e1ba7569e0e",
+      "bytes": 66416,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_Bingo_2026-IRVING-1920w.jpg": {
+      "key": "3a390f19501c8e728a05af278d70d910",
+      "name": "dec-calendar-bingo-2026-irving-1920w.webp",
+      "sha256": "5b0dfbebbb9b7fcc796bfff0001c0d3de54c82a5a76e5a970e40a2f894d1244e",
+      "bytes": 90610,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-IRVING-1920w.jpg": {
+      "key": "c86834d276526b8aa64cf82f103ac331",
+      "name": "dec-calendar-slots-2026-irving-1920w.webp",
+      "sha256": "5a654c0f6202231cec02489c8d6fc301f86bb8f4d9a30954a96863e070846b86",
+      "bytes": 82794,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-OS-1920w.jpg": {
+      "key": "8e1b8e3964ed9a95a1b2f22d7976b071",
+      "name": "dec-calendar-slots-2026-os-1920w.webp",
+      "sha256": "0cacba68ab9e7daa8c100c1a9c135fe4014e1233acbcb0517c85917a1708ffdd",
+      "bytes": 71888,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-SAL-1920w.jpg": {
+      "key": "972bf99e92a7be72055d933bbeb54a33",
+      "name": "dec-calendar-slots-2026-sal-1920w.webp",
+      "sha256": "577cd3972fc2e7d431418867e479be4d65b25371db2c693a7bc912f5a08ed799",
+      "bytes": 72854,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive+Into+the+Holidays+Jackpot+Poster_8.5x11-1920w.png": {
+      "key": "8cd66f27c07cb7e728abf77385b4444f",
+      "name": "driveintotheholidaysjackpotposter-85x11-1920w.webp",
+      "sha256": "387407cb881a28798dc094ef65c074074167fb6aefa29e43fe9564a44458d44d",
+      "bytes": 269428,
+      "width": 1102,
+      "height": 1427
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp": {
+      "key": "0b0b745539351f71a78011b41490b5ee",
+      "name": "drive-for-five-fp-2026-irv-8-5x11-revised-oct-c51ebd0c-1920w.webp",
+      "sha256": "d78f3b96145be78c5c5fe6f2c1cfe898b716283cf205481be6514a1a888e2380",
+      "bytes": 50214,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Earn_and_Get_DEC_IRV_2026_8.5x11-1920w.jpg": {
+      "key": "24525a11b20be241d4b834fe996155c9",
+      "name": "earn-and-get-dec-irv-2026-85x11-1920w.webp",
+      "sha256": "4d7fbd406663a38ee11358df7c7686608a72342f76c8f00c0e147abced579927",
+      "bytes": 52384,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Evening+-500-1920w.png": {
+      "key": "34d16bdfd13ec312b574b9f022701bee",
+      "name": "evening-500-1920w.webp",
+      "sha256": "dec35fb60f82726b87b4b56fb9d0e03d0f6492ad9c99c05faac9eb7409610897",
+      "bytes": 289752,
+      "width": 1920,
+      "height": 2660
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Fri_Sat_7pm_August_2026_Page_1-1920w.jpg": {
+      "key": "fc81c93df7bb5033f95fef509f9a9e05",
+      "name": "fri-sat-7pm-august-2026-page-1-1920w.webp",
+      "sha256": "80d1f1b8772f1bdd8e4654de920bfce9317dd8be23cbc971d357d658f3da0619",
+      "bytes": 322548,
+      "width": 1582,
+      "height": 2178
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Fri_Sat_7pm_August_2026_Page_2-1920w.jpg": {
+      "key": "b8bcf7f28459956ea118bf2a6fe321b9",
+      "name": "fri-sat-7pm-august-2026-page-2-1920w.webp",
+      "sha256": "acf4e7c28e57d57516f965c229e9361aa23f23f1867b61e3abdc511b251c2285",
+      "bytes": 421338,
+      "width": 1701,
+      "height": 2200
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg": {
+      "key": "624bd5fcf336aed7ad2516b6482ec71d",
+      "name": "img-1824-scaled-1920w.webp",
+      "sha256": "ef2515438c4ba5438a5d94dc4c28498c38cd237ae8ba286dd40d94b31770a50f",
+      "bytes": 342484,
+      "width": 1920,
+      "height": 2560
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg": {
+      "key": "c46021286f8f005f7298d7778a83f7d1",
+      "name": "img-3542-scaled-1920w.webp",
+      "sha256": "88df16b4df836e9db1b5314f35de6a399171175efb0e81f58c3a6130f2424bc0",
+      "bytes": 228058,
+      "width": 1920,
+      "height": 1440
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg": {
+      "key": "4f95376500b01c1d97f0558df36973e8",
+      "name": "img-3566-scaled-1920w.webp",
+      "sha256": "68fd67b52e07ebae72c0a5acfde704befa4cf89d59eac92a497b9073130490b9",
+      "bytes": 487742,
+      "width": 1920,
+      "height": 2560
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New+Schedule+Layout+-500+Saturday-1-1920w.png": {
+      "key": "cf7b35c46842af8a083eab804cde7347",
+      "name": "newschedulelayout-500saturday-1-1920w.webp",
+      "sha256": "2bef052cede2f1cce077885332f1644dc048ecf48a4d140e52630d5c13c6a002",
+      "bytes": 232790,
+      "width": 1920,
+      "height": 2570
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New+Schedule+Layout+-500-1-1920w.png": {
+      "key": "181102d7b7c90493371c5a749b6c3d40",
+      "name": "newschedulelayout-500-1-1920w.webp",
+      "sha256": "92ab5b47670fed0696459874d3c3f70543d5b3ab99b9fb5ad1f236b6375dafc7",
+      "bytes": 231590,
+      "width": 1920,
+      "height": 2570
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_IRV_8-5x11_revised_OCT-cfc33c23-1920w.webp": {
+      "key": "fda0398e89463aff9a05052036071fd9",
+      "name": "new-member-2026-irv-8-5x11-revised-oct-cfc33c23-1920w.webp",
+      "sha256": "14e8886f7246ded4e125850fe17485bd1c0c20cffe8a04b40d07152d67c8ec38",
+      "bytes": 55152,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_OS_8-5x11_revised_OCT-e6c8a14b-1920w.webp": {
+      "key": "0cdd7606e746e2427ee1075db9395cea",
+      "name": "new-member-2026-os-8-5x11-revised-oct-e6c8a14b-1920w.webp",
+      "sha256": "b9a7be01960e8a0b75a41db961b8504c113c905147f2e7bb0e415a9b4f317305",
+      "bytes": 55748,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Years_Eve_Bingo_2026_8.5x11-139c1532-1920w.jpg": {
+      "key": "d37e301acd9ad049026e9b9c0d0d9ade",
+      "name": "new-years-eve-bingo-2026-85x11-139c1532-1920w.webp",
+      "sha256": "e95761e5f21270f7021e75e06721052aa41433cbe6f43aba45d711079edbdc08",
+      "bytes": 84902,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sat_1pm_August_2026_Page_1-1920w.jpg": {
+      "key": "2938ffa7e454deb7723b6649bc9ef242",
+      "name": "sat-1pm-august-2026-page-1-1920w.webp",
+      "sha256": "b9937ae53dff052bd18d6db5742c8e1624ecf673ac6cfe54f6a2017fc67f5e64",
+      "bytes": 346250,
+      "width": 1837,
+      "height": 2409
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sat_1pm_August_2026_Page_2-1920w.jpg": {
+      "key": "cee5d625c7dad926cb9b359bacd46ef3",
+      "name": "sat-1pm-august-2026-page-2-1920w.webp",
+      "sha256": "eb8960811476234aaa4bb3645919532fd3b1124c6779f43e736489458d70ec2c",
+      "bytes": 416716,
+      "width": 1701,
+      "height": 2200
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Seneca+Tournament+of+Champions+-+Web-1920w.jpg": {
+      "key": "f06c60ed1ab0885938f959c7dba043aa",
+      "name": "senecatournamentofchampions-web-1920w.webp",
+      "sha256": "78dfa92107e9727830da8f66ed06ecab9197fe2899e86bdb0486fd8ecdbcc481",
+      "bytes": 490752,
+      "width": 1275,
+      "height": 1650
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Snowy_Slot_Tournament_2026_8.5x11-1920w.jpg": {
+      "key": "79c4ac3f0b6518e72c40f56bc947bc9d",
+      "name": "snowy-slot-tournament-2026-85x11-1920w.webp",
+      "sha256": "59b9ac44064bb48491988d1206498de2305abe25379ef7eff78890f6f0d69da5",
+      "bytes": 81592,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg": {
+      "key": "df70a985dc6dcbd86ddb13d0c708d59c",
+      "name": "sub-1920w.webp",
+      "sha256": "29e90c1a32c83372c98c2bfd4d5363dffbd8a2a5ea82b22cc8eae5b4a4f31bdc",
+      "bytes": 100232,
+      "width": 1080,
+      "height": 1080
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sun_7pm_August_2026__Page_1-1920w.jpg": {
+      "key": "6498024717ba2ae3e55f245cf13b05c4",
+      "name": "sun-7pm-august-2026-page-1-1920w.webp",
+      "sha256": "8c1db7bccc3a9fcb714085fce980f87d71aadec176e1cf683b9c5dde21a419e9",
+      "bytes": 404198,
+      "width": 1862,
+      "height": 2376
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sun_7pm_August_2026__Page_2-1920w.jpg": {
+      "key": "f4ef50126562c66d51f00b958dd03570",
+      "name": "sun-7pm-august-2026-page-2-1920w.webp",
+      "sha256": "0bef8ae94226e0ebbac625b2652d683d9a689f1102d4288e34834ad971257316",
+      "bytes": 413100,
+      "width": 1701,
+      "height": 2200
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-05e3dfe3-b153c320-1920w.webp": {
+      "key": "6a7a1db9722122b52b737a167ae77778",
+      "name": "super-senior-2026-8-5x11-revised-oct-05e3dfe3-b153c320-1920w.webp",
+      "sha256": "9156a92d303653d768ad1d742bc17336bc402f99ac959e7fdb054827e9b030ec",
+      "bytes": 47966,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-7ae66d38-1920w.webp": {
+      "key": "366ecad9d41634acfa8aca215dfeb072",
+      "name": "super-senior-2026-8-5x11-revised-oct-7ae66d38-1920w.webp",
+      "sha256": "9156a92d303653d768ad1d742bc17336bc402f99ac959e7fdb054827e9b030ec",
+      "bytes": 47966,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v.v2.0000000-1920w.jpg": {
+      "key": "4f0aaceb2004bc2f76029ca944c1bdfe",
+      "name": "t4dw9zrtrfqofexcboll-ftkfwfbaqynicrvu1xw8-v5-ny-buffalo-senecagamingandentertain.webp",
+      "sha256": "add40d301d12e2b059c4ebd17c1385b29d5729905ff5ce09656dce2b00e73f92",
+      "bytes": 73298,
+      "width": 1920,
+      "height": 1080
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-1a721985-2486efcb-1920w.webp": {
+      "key": "e776446989005a4fedabdb1d13c27df2",
+      "name": "tribal-free-play-irv-2026-8-5x11-1a721985-2486efcb-1920w.webp",
+      "sha256": "6a3492a9d452623bb6d569dc517a897d19a945eca687516fbbe0936b9c3e6688",
+      "bytes": 49422,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-b829d9fc-1920w.webp": {
+      "key": "5e906fb8ece925cf8b5198954f8f3996",
+      "name": "tribal-free-play-irv-2026-8-5x11-b829d9fc-1920w.webp",
+      "sha256": "6a3492a9d452623bb6d569dc517a897d19a945eca687516fbbe0936b9c3e6688",
+      "bytes": 49422,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_1pm_August_2026_Page_1-1920w.jpg": {
+      "key": "d265cc63c65123c7ba6442b97cca0fe0",
+      "name": "wed-1pm-august-2026-page-1-1920w.webp",
+      "sha256": "53abff5c4d34065d7afb6bf0b0e9052d1afdb26bd922e3e0dae0d4d44b206668",
+      "bytes": 349976,
+      "width": 1920,
+      "height": 2040
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_1pm_August_2026_Page_2-1920w.jpg": {
+      "key": "3f1b6ba4caccbcf423a902d7da90dacb",
+      "name": "wed-1pm-august-2026-page-2-1920w.webp",
+      "sha256": "5fad79d1d7f3af10d5fdfd6152b670431e1f20d61fee999c50d87d6cb316699c",
+      "bytes": 390908,
+      "width": 1701,
+      "height": 2200
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_7pm_August_2026_Page_1-1920w.jpg": {
+      "key": "a7a6b0b6d286f17633a261391d0676cc",
+      "name": "wed-7pm-august-2026-page-1-1920w.webp",
+      "sha256": "94573289047f02dfdbdea3474b704cacefb7ce78ac970c48163b55a10a248b88",
+      "bytes": 348412,
+      "width": 1920,
+      "height": 2040
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_7pm_August_2026_Page_2-1920w.jpg": {
+      "key": "cb55c31350606d0f97cba824433ed42c",
+      "name": "wed-7pm-august-2026-page-2-1920w.webp",
+      "sha256": "cc9f374c8bcd3764cd1288ebb9e9fa3fead076a98ad9091a4a536a5b97b6183a",
+      "bytes": 391688,
+      "width": 1701,
+      "height": 2200
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Weekend+Schedule+New+Patterns-1920w.png": {
+      "key": "64f2092c9928fa2b6d19ec3c7ff21f52",
+      "name": "weekendschedulenewpatterns-1920w.webp",
+      "sha256": "0b2a8cb700930b558300a3a6e877b05dc4bccad87da8e18f72e8988af0a3e191",
+      "bytes": 291372,
+      "width": 1920,
+      "height": 2511
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Win_n_Play_2026_8-5x11--1--1920w.webp": {
+      "key": "eafed6f60727c2fee6ae09d872e4c6c3",
+      "name": "win-n-play-2026-8-5x11-1-1920w.webp",
+      "sha256": "ad370494f015f720845ddbbb9390d24b55aa3da7dc98ab0d20dcdb672aed7cca",
+      "bytes": 64968,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Winner+Take+All+Poker+Tournaments-1920w.jpg": {
+      "key": "26a93ed85944e81f5f2ec6ad1fe73266",
+      "name": "winnertakeallpokertournaments-1920w.webp",
+      "sha256": "31336ad10e71c362d4d2aa7e4a036befac54465d6b739a9f5d6b4a95e9188544",
+      "bytes": 135470,
+      "width": 1920,
+      "height": 1072
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/attachment-Seneca-Gaming-December-Feature-1920w.webp": {
+      "key": "0c7c4eb6d7bfe0ca7e025caffcd3d76d",
+      "name": "attachment-seneca-gaming-december-feature-1920w.webp",
+      "sha256": "758ad9f5adcad515ffbbfdb50bbc120c746f1e69dbba14ce94d78b5320eaba44",
+      "bytes": 119504,
+      "width": 980,
+      "height": 653
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/attachment-Seneca-v3-1920w.webp": {
+      "key": "52e58bfd75612a87420d26e481874f9e",
+      "name": "attachment-seneca-v3-1920w.webp",
+      "sha256": "6e5552235efb3dc3711f0fc033b6d2ddbfc33efffe463674deba9e8f2d99cc61",
+      "bytes": 118010,
+      "width": 980,
+      "height": 653
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/cyber-1920w.jpg": {
+      "key": "d1e030b493626de643d951661bc0cd14",
+      "name": "cyber-1920w.webp",
+      "sha256": "09af7f55da5987371c51dfa0ea6109019c6b30d7dbece773e4a92a3cefb5ac09",
+      "bytes": 99396,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/dl2-1920w.jpg": {
+      "key": "7b358cc9c2d93ae6ebefa2170196ee5e",
+      "name": "dl2-1920w.webp",
+      "sha256": "e0da9886ff2832df8062447026f46002fc41fd2d2d481f8ba3d0020c20e3365d",
+      "bytes": 154044,
+      "width": 1920,
+      "height": 1253
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/download+%2826%29-1920w.png": {
+      "key": "7d0202e2dbba74839e98692b2d136cae",
+      "name": "download26-1920w.webp",
+      "sha256": "91b40dd062f8bd6b5a52aa40eefecc4cf6ad56e7232e47df114e96aa58b08780",
+      "bytes": 73354,
+      "width": 1920,
+      "height": 956
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg": {
+      "key": "76fb7ff9a460bdfd1e149831b728c46a",
+      "name": "ef036248-19b4-4966-92c1-8190de367604-1920w.webp",
+      "sha256": "551542cfa5a07d587a078fb1fbbabbc731b7373f1edea1056370520300aa1e5b",
+      "bytes": 98980,
+      "width": 600,
+      "height": 800
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/holiday_cash_giveaway_2026_8.5x11-1920w.jpg": {
+      "key": "84c44dc1fd9edbaade834c8a84305adf",
+      "name": "holiday-cash-giveaway-2026-85x11-1920w.webp",
+      "sha256": "2d6fa4c602b71701433eb1e0d74507f3faee86d467e84d8b7eac891919d695cd",
+      "bytes": 60568,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/holiday_cash_hot_seats_2026_8.5x11-1920w.jpg": {
+      "key": "7456486e4de6e31e124e65e340f2368a",
+      "name": "holiday-cash-hot-seats-2026-85x11-1920w.webp",
+      "sha256": "a0cca6bae54954b75fcc41e5a3b6fd905d21f325dd6ea7d6827eecd5f3695049",
+      "bytes": 58092,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg": {
+      "key": "d3f95ff6c15a47f9b1113f531b9ecc51",
+      "name": "home2-1920w.webp",
+      "sha256": "3d6b1cc54ce55266fa5616258326908cfbd41b2c8696072387d8341f9ff00bab",
+      "bytes": 126272,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-280w.jpg": {
+      "key": "9fff63d6dd4074bc273b48ea3a600875",
+      "name": "irv-280w.webp",
+      "sha256": "ce110be8cff06844f8080badb2aaccbd9f83fc224a9805b7d7dfe5d1226bf93d",
+      "bytes": 8644,
+      "width": 280,
+      "height": 129
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-e81a0e8a-240w.jpg": {
+      "key": "2d9bba9e74e366996867307e03d84a97",
+      "name": "irv-e81a0e8a-240w.webp",
+      "sha256": "1a8abf917516e99aeaaf3e18e837dd1b26f23df03fcd9f96a27190e098f1e6f0",
+      "bytes": 5882,
+      "width": 240,
+      "height": 127
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg": {
+      "key": "6c49aeeecca8d052cbd4d15df1d53c54",
+      "name": "jose-1920w.webp",
+      "sha256": "bc9177d9d1c5a4c5eead9614b8e71ac4e8ecc507eea21d89fb1c0f35b9cd6fa3",
+      "bytes": 65726,
+      "width": 540,
+      "height": 540
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/logo-sge-salamanca-1-280w.jpg": {
+      "key": "e2db854d7547332b3ae94d6b452a89fa",
+      "name": "logo-sge-salamanca-1-280w.webp",
+      "sha256": "15bce0fb855700b4176e4d23019cc47caae7d6f4b20446fb9076c7c90bb67538",
+      "bytes": 9630,
+      "width": 280,
+      "height": 127
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-280w+%281%29-240w.jpg": {
+      "key": "bd9cc1e58478c8e456fa2d118cffc95b",
+      "name": "oil-280w1-240w.webp",
+      "sha256": "77613715c644bc4823b43564a6c4d5e80ba886de58558fafd0b4c6c53add93a4",
+      "bytes": 6662,
+      "width": 240,
+      "height": 127
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-spring-logo-1+%281%29-280w.jpg": {
+      "key": "644f03cef704a9daad790005fc8684cc",
+      "name": "oil-spring-logo-11-280w.webp",
+      "sha256": "92e9487b855863a863b032906dd3ba3c69f14c1b22dc4911b21f59d470009e40",
+      "bytes": 9916,
+      "width": 280,
+      "height": 127
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg": {
+      "key": "176a130645dc66aae168ba24b976aa59",
+      "name": "pexels-photo-29790831-1920w.webp",
+      "sha256": "e4da4e9a69a02f8945e568c3804987915a6fba7874ca46a7699d3df62f365069",
+      "bytes": 405366,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/photo1-1920w.webp": {
+      "key": "7014af7db49b4bb4678a99f8dc215f60",
+      "name": "photo1-1920w.webp",
+      "sha256": "07617799fe6594452d4e21c15d19431d5241e9af0059d1fb983326319e1e65e1",
+      "bytes": 110076,
+      "width": 980,
+      "height": 653
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/play_more_get_more-8af89c76-1920w.webp": {
+      "key": "83cc91f06ade826f839ae48aa72ad533",
+      "name": "play-more-get-more-8af89c76-1920w.webp",
+      "sha256": "76759747d02037803814b46e5f6664b38f1ede187c08c590f11c46bc8897c7ad",
+      "bytes": 57834,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/play_more_get_more_SAL-5d0be546-1920w.webp": {
+      "key": "fa31079df914b6bcc651ab13fcc276e9",
+      "name": "play-more-get-more-sal-5d0be546-1920w.webp",
+      "sha256": "904e72012f612267b71f3c6dd49e1b14ee96d6f1d2545d4f1615ce89df4e6fba",
+      "bytes": 55126,
+      "width": 612,
+      "height": 792
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/sal-280w+%282%29-240w.jpg": {
+      "key": "cd076161a6743f5eaa2517f011d89fa1",
+      "name": "sal-280w2-240w.webp",
+      "sha256": "eedf00b4dbd6d14ff85badc6a969699df371c3815bb12c73b3f216595e2548da",
+      "bytes": 6014,
+      "width": 240,
+      "height": 127
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_irving_rules_1-1920w.jpg": {
+      "key": "ebe40a09e746b9e7fc08f58a141086f6",
+      "name": "seneca-irving-rules-1-1920w.webp",
+      "sha256": "c233379bb8da8e035cca4f6a16ae5f1cda21d264f1a8bb959c58e40444f16b04",
+      "bytes": 25244,
+      "width": 730,
+      "height": 449
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg": {
+      "key": "03f38b870bac371117eb1342f2fd0829",
+      "name": "seneca-jazzy-gallery-1-1920w.webp",
+      "sha256": "e44d4b5e979f4c98da9566b75418b78e7a7fb67e76986ad90f999b97c4641551",
+      "bytes": 67206,
+      "width": 778,
+      "height": 508
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_story-1920w.jpg": {
+      "key": "691667078600d886c94e739612b17846",
+      "name": "seneca-jazzy-story-1920w.webp",
+      "sha256": "3d6407ebe1b85979c28db51ff162736c6f4143cb08396bc224f2710421b6f561",
+      "bytes": 40562,
+      "width": 846,
+      "height": 1250
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg": {
+      "key": "cf0e80ca6cd7e086feaa343bf99c299c",
+      "name": "seneca-salamanca-bus2-1920w.webp",
+      "sha256": "1f5b72dc374ec685816078c6f26d4f57c40f580d302e15f0837d1c46d92f8195",
+      "bytes": 36386,
+      "width": 475,
+      "height": 454
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2541068097-1920w.jpg": {
+      "key": "e7ca35000fd57ad589b7e4e0aee085af",
+      "name": "shutterstock-2541068097-1920w.webp",
+      "sha256": "812c55f628e62b0a8e385e3826065ef343249ca82a022e6177003ef4087aafd9",
+      "bytes": 95298,
+      "width": 1920,
+      "height": 1080
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg": {
+      "key": "6609f4d90367b12f8426d3fc7d9fd6cd",
+      "name": "shutterstock-256354603-1920w.webp",
+      "sha256": "b906ad07ee646e8abd0d16247c020c90c5465b21ada19fc9d3c84b8977d43aa3",
+      "bytes": 292072,
+      "width": 1920,
+      "height": 1920
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg": {
+      "key": "dfa5ad59f42036ee6bb1db86c02a94af",
+      "name": "shutterstock-2614036523-1920w.webp",
+      "sha256": "187cae5c5956d5089f147ee48e7884a1e4f4ae11a8ef9045610436cc7fb91b72",
+      "bytes": 187906,
+      "width": 1920,
+      "height": 1080
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg": {
+      "key": "c6cb07f145c10e2d4fb94529205cdfdc",
+      "name": "shutterstock-601057655-1920w.webp",
+      "sha256": "b642c24cb3fe9ef5a654c2a5eb39592f034836b303c61ef68f738ef63dd80531",
+      "bytes": 99112,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_dl-1920w.webp": {
+      "key": "3aff3cfa57d47266f7e399ff665c5abe",
+      "name": "src-02-adslotscampaign-10881660472-web-snc-dl-1920w.webp",
+      "sha256": "73850dc1a397638bbcfed7c013a74b029f9dec0a3610d7ca1f9161a868e115fa",
+      "bytes": 29740,
+      "width": 820,
+      "height": 410
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_sl-1920w.webp": {
+      "key": "ca35e999a401204174b838ef2817dd20",
+      "name": "src-02-adslotscampaign-10881660472-web-snc-sl-1920w.webp",
+      "sha256": "6d58507180c7256b240f3bd21c5d71715baee6c5b4e75b5cb8b40e67f19b856e",
+      "bytes": 20030,
+      "width": 820,
+      "height": 410
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_ttt-1920w.webp": {
+      "key": "fb44d7c1ed2ed4a2956fef29ec3d549b",
+      "name": "src-02-adslotscampaign-10881660472-web-snc-ttt-1920w.webp",
+      "sha256": "31213bfedaf5d2d609f3179c8d200e849f64c92628807b907bc57a54de3a6726",
+      "bytes": 37054,
+      "width": 820,
+      "height": 410
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg": {
+      "key": "49bf8d728aaee72fe9617e24752d59a6",
+      "name": "weflawerlgverkg-1920w.webp",
+      "sha256": "3e25eef1ccbaba2a3cc98cbc2008bab7b6d3a1c438565352ac1429d9d3452a9a",
+      "bytes": 337398,
+      "width": 1920,
+      "height": 1280
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg": {
+      "key": "b83f64f8398be161c59c11c916791da8",
+      "name": "winner1-1920w.webp",
+      "sha256": "e515971ea4b04e152aa31b8abc0c9d412716dd228792189d435036d125e172c1",
+      "bytes": 355538,
+      "width": 1080,
+      "height": 1440
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg": {
+      "key": "709106a8e7418814158192fdc475f432",
+      "name": "winner2-1920w.webp",
+      "sha256": "e663c01e50f88c5bc853c8d7b69c7b8800e0f3db94020383527d9d87af7b2362",
+      "bytes": 411402,
+      "width": 1536,
+      "height": 2048
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg": {
+      "key": "11051f8ed497d67ce423eae764af6faf",
+      "name": "winner3-1920w.webp",
+      "sha256": "df1afb7b4f92e16f9bfa9c72d43c816b9a1e3a07d93481d331a0f048337861fe",
+      "bytes": 372142,
+      "width": 1536,
+      "height": 2048
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg": {
+      "key": "bf63a87d36f29b4e1611f5649e368925",
+      "name": "pexels-photo-30563481.webp",
+      "sha256": "883a4bd10e16f8b97646c159334de77443da7b895ea7af61101b5f8862b4e305",
+      "bytes": 128900,
+      "width": 1519,
+      "height": 2700
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png": {
+      "key": "89c0582421d108b55a57da680791820c",
+      "name": "seneca-logo-11.webp",
+      "sha256": "4363bbd766b4d50203ffd9575ce038b87ac1f28a26f7896be9043bacf2b0581b",
+      "bytes": 13100,
+      "width": 335,
+      "height": 166
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/shutterstock_2541068097.jpg": {
+      "key": "b0b4779b6c509f4729852e55a528a15e",
+      "name": "shutterstock-2541068097.webp",
+      "sha256": "454c066b083a3e45b135f66cedf3ba10be664f9944684d8336224fb6b8d15561",
+      "bytes": 95250,
+      "width": 1920,
+      "height": 1080
+    },
+    "https://irp.cdn-website.com/b47366d8/dms3rep/multi/slot+2026.png": {
+      "key": "11c6e9e77a3f9aa28cc0a6a7c6f5e949",
+      "name": "slot2026.webp",
+      "sha256": "fff420da5cf31d2bc748114d213256e9219b37ef2354ba3ecb827b37279dafc3",
+      "bytes": 140086,
+      "width": 1652,
+      "height": 952
+    }
+  }
+}

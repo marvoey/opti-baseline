@@ -25,6 +25,7 @@
             "Tagline": "Nothing Else Comes Close.",
             "VideoUrl": "https://vid.cdn-website.com/b47366d8/videos/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v-v.mp4",
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v.v2.0000000-1920w.jpg",
+            "ImageMedia": "cms://content/4f0aaceb2004bc2f76029ca944c1bdfe",
             "Size": "tall"
           }
         },
@@ -40,6 +41,7 @@
                 "properties": {
                   "Title": "Irving",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-280w.jpg",
+                  "ImageMedia": "cms://content/9fff63d6dd4074bc273b48ea3a600875",
                   "ImageAlt": "Seneca Gaming & Entertainment Irving",
                   "Buttons": [
                     {
@@ -53,6 +55,7 @@
                 "properties": {
                   "Title": "Salamanca",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/logo-sge-salamanca-1-280w.jpg",
+                  "ImageMedia": "cms://content/e2db854d7547332b3ae94d6b452a89fa",
                   "ImageAlt": "Seneca Gaming & Entertainment Salamanca",
                   "Buttons": [
                     {
@@ -66,6 +69,7 @@
                 "properties": {
                   "Title": "Oil Spring",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-spring-logo-1+%281%29-280w.jpg",
+                  "ImageMedia": "cms://content/644f03cef704a9daad790005fc8684cc",
                   "ImageAlt": "Seneca Gaming & Entertainment Oil Spring",
                   "Buttons": [
                     {
@@ -100,6 +104,11 @@
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_ttt-1920w.webp",
               "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_sl-1920w.webp"
             ],
+            "SlidesMedia": [
+              "cms://content/3aff3cfa57d47266f7e399ff665c5abe",
+              "cms://content/fb44d7c1ed2ed4a2956fef29ec3d549b",
+              "cms://content/ca35e999a401204174b838ef2817dd20"
+            ],
             "ImageAlt": "New slot game",
             "MediaPosition": "left",
             "Background": "white"
@@ -117,6 +126,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "ImageMedia": "cms://content/b31ccd66c8acebb55f7ff76809ccc792",
             "ImageAlt": "Guests enjoying the gaming floor",
             "MediaPosition": "right",
             "Background": "mist"
@@ -146,8 +156,10 @@
                 "properties": {
                   "Title": "Bingo",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg",
+                  "ImageMedia": "cms://content/22034de1ab5480f0f184a62b3b9cb224",
                   "ImageAlt": "Bingo hall",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>Whether you daub or play electronic, with the help of our friendly team of employees, you'll become a bingo pro in no time!</p>"
                   },
@@ -167,8 +179,10 @@
                 "properties": {
                   "Title": "Slots",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
+                  "ImageMedia": "cms://content/54e4d5c57ea571511efb82a81b8a548c",
                   "ImageAlt": "Slot machines",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>You're in luck! Seneca Gaming &amp; Entertainment is Western New York's premier Class II location for the biggest jackpot payouts with your best chances to win big.</p>"
                   },
@@ -192,8 +206,10 @@
                 "properties": {
                   "Title": "Poker",
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
+                  "ImageMedia": "cms://content/bf63a87d36f29b4e1611f5649e368925",
                   "ImageAlt": "Poker chips and cards",
                   "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p><strong>(Salamanca Only)</strong></p><p>4 dealerless electronic poker tables. Texas Hold'em and Omaha. Cash games available during operating hours!</p>"
                   },
@@ -217,6 +233,7 @@
               "html": "<p>Looking for plans for a fun night out? Want to try your luck on over 650 machines? At Seneca Gaming &amp; Entertainment, we provide everything you need for the ultimate gaming experience. Whether you want to play on our penny slots, $10 machines or are interested in joining us for a special bingo night, we have something for everyone. Every day, we pay out thousands of dollars to our winners, so winnings are just around the corner!</p><p>We take pride in being one of the go-to gaming and entertainment centers in Western New York. Stop by soon to join the fun!</p>"
             },
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/slot+2026.png",
+            "ImageMedia": "cms://content/11c6e9e77a3f9aa28cc0a6a7c6f5e949",
             "ImageAlt": "Slot machine",
             "MediaPosition": "left",
             "Background": "white"
@@ -238,6 +255,7 @@
               }
             ],
             "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/shutterstock_2541068097.jpg",
+            "ImageMedia": "cms://content/b0b4779b6c509f4729852e55a528a15e",
             "ImageAlt": "Friends celebrating a night out",
             "MediaPosition": "right",
             "Background": "mist"
@@ -269,6 +287,7 @@
             },
             "VideoUrl": "https://vid.cdn-website.com/5bf2bbc4/videos/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29-v.mp4",
             "ImageUrl": "https://irp.cdn-website.com/5bf2bbc4/dms3rep/multi/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29.v2.0000000.jpg",
+            "ImageMedia": "cms://content/5148c5814460f7f6bc0001c20a7abee4",
             "ImageAlt": "Seneca Gaming & Entertainment team and guests",
             "MediaPosition": "right",
             "Background": "white"

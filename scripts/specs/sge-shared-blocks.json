@@ -1,5 +1,8 @@
 {
-  "folder": { "name": "Seneca Shared Blocks", "parent": "env:ASSET_BASE_FOLDER_ID" },
+  "folder": {
+    "name": "Seneca Shared Blocks",
+    "parent": "env:ASSET_BASE_FOLDER_ID"
+  },
   "contentType": "SgeSignupForm",
   "locale": "en",
   "publish": true,
@@ -14,6 +17,7 @@
         "ButtonLabel": "Send Message",
         "SuccessMessage": "Thank you for signing up! Watch your inbox for exclusive promotions and special offers.",
         "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/cyber-1920w.jpg",
+        "ImageMedia": "cms://content/d1e030b493626de643d951661bc0cd14",
         "Background": "white"
       }
     }
