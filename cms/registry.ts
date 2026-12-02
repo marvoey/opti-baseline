@@ -12,6 +12,12 @@ import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
+import SgeHeroBanner, { SgeHeroBannerContentType } from './SgeHeroBanner';
+import SgeMediaText, { SgeMediaTextContentType } from './SgeMediaText';
+import SgeCardGrid, { SgeCardGridContentType, SgeCardItemContentType } from './SgeCardGrid';
+import SgeCtaBand, { SgeCtaBandContentType } from './SgeCtaBand';
+import SgeJackpotCounter, { SgeJackpotCounterContentType } from './SgeJackpotCounter';
+import SgeSignupForm, { SgeSignupFormContentType } from './SgeSignupForm';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -49,6 +55,14 @@ export const registeredContentTypes = [
   PageContentType,
   // Blocks
   RichTextContentType,
+  // Seneca [SGE] blocks. SgeCardItem is embedded inside SgeCardGrid's Cards list.
+  SgeHeroBannerContentType,
+  SgeMediaTextContentType,
+  SgeCardItemContentType,
+  SgeCardGridContentType,
+  SgeCtaBandContentType,
+  SgeJackpotCounterContentType,
+  SgeSignupFormContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -62,5 +76,11 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    SgeHeroBanner,
+    SgeMediaText,
+    SgeCardGrid,
+    SgeCtaBand,
+    SgeJackpotCounter,
+    SgeSignupForm,
   },
 });
