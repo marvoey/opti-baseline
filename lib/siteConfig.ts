@@ -20,6 +20,16 @@ export const siteConfig = {
   description:
     'Optimizely — the digital experience platform that helps teams create, test, and optimize digital experiences at scale.',
 
+  /**
+   * Default social-share image (1200x630 JPEG) for og:image / twitter:image, used when a page has
+   * no "OG / Social Image URL" of its own. Built from the brand logo and colours by
+   * `node scripts/make-og-image.mjs` (see its header for --logo / --bg / --bar / --photo options).
+   * On rebrand, re-run the script and update `alt`.
+   */
+  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Optimizely' },
+  /** Twitter/X handle of the organisation (e.g. '@optimizely'), for twitter:site. Empty = omitted. */
+  twitterSite: '@optimizely',
+
   /** Header logo (place the asset in /public). */
   logoSrc: '/Optimizely_Primary-Logo_Medium_Green_RGB.png',
   logoAlt: 'Optimizely',

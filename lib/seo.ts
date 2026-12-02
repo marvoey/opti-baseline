@@ -1,0 +1,68 @@
+import type { Metadata } from 'next';
+
+/** A `url` property as Graph delivers it (an object), or a plain string when set by hand. */
+export type UrlValue =
+  | string
+  | { default?: string | null; base?: string | null; internal?: string | null }
+  | null
+  | undefined;
+
+/** Resolve a string from a `url` property ('' when empty). */
+export function urlOf(value: UrlValue): string {
+  if (!value) return '';
+  if (typeof value === 'string') return value.trim();
+  return (value.default ?? value.internal ?? '').trim();
+}
+
+/**
+ * Editor-supplied URL (canonical, OG image) -> a value that is safe to put in a meta tag:
+ * an absolute http(s) URL or a site-relative path. Anything else (javascript:, data:, protocol-
+ * relative "//host", garbage) becomes '' so the caller falls back to its default.
+ */
+export function safeUrl(value: UrlValue): string {
+  const url = urlOf(value);
+  if (!url) return '';
+  if (url.startsWith('/') && !url.startsWith('//')) return url;
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.toString() : '';
+  } catch {
+    return '';
+  }
+}
+
+/** "noindex, nofollow" (the editor's free text) -> Next's robots object. Unknown tokens are ignored. */
+export function parseRobots(value: string | undefined): Metadata['robots'] {
+  const tokens = (value ?? '').toLowerCase().split(',').map((t) => t.trim());
+  const robots: { index?: boolean; follow?: boolean } = {};
+  if (tokens.includes('noindex')) robots.index = false;
+  else if (tokens.includes('index')) robots.index = true;
+  if (tokens.includes('nofollow')) robots.follow = false;
+  else if (tokens.includes('follow')) robots.follow = true;
+  return Object.keys(robots).length ? robots : undefined;
+}
+
+/** `new URL(origin)` that returns undefined instead of throwing on a malformed Host header. */
+export function parseOrigin(origin: string | undefined): URL | undefined {
+  if (!origin) return undefined;
+  try {
+    return new URL(origin);
+  } catch {
+    return undefined;
+  }
+}
+
+/**
+ * BCP-47 tag ("en", "sv-SE") -> Open Graph locale ("en_US", "sv_SE"). Facebook and LinkedIn expect
+ * language_TERRITORY, so a bare language gets its most likely territory (Intl "maximize": fr -> FR).
+ * Returns undefined for a tag Intl cannot parse, so the tag is simply omitted.
+ */
+export function ogLocale(tag: string | undefined): string | undefined {
+  if (!tag) return undefined;
+  try {
+    const { language, region } = new Intl.Locale(tag).maximize();
+    return region ? `${language}_${region}` : undefined;
+  } catch {
+    return undefined;
+  }
+}

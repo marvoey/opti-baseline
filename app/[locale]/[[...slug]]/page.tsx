@@ -3,9 +3,10 @@ import type { Metadata } from 'next';
 import { getClient } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { notFound } from 'next/navigation';
-import { DEFAULT_LOCALE } from '@/lib/locales';
+import { DEFAULT_LOCALE, LOCALES } from '@/lib/locales';
 import { siteOrigin } from '@/lib/siteHost';
 import { siteConfig } from '@/lib/siteConfig';
+import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
 
 type Props = {
@@ -45,14 +46,60 @@ const loadContent = cache(async (locale: string, slug: string[]) => {
   return content?.[0];
 });
 
-/** Per-page <title> from the CMS, falling back to the site name. */
+type PageSeo = {
+  MetaTitle?: string;
+  MetaDescription?: string;
+  Keywords?: string;
+  CanonicalUrl?: UrlValue;
+  RobotsDirectives?: string;
+  OgImageUrl?: UrlValue;
+  _metadata?: { displayName?: string };
+};
+
+/**
+ * Per-page SEO and social-preview tags from the CMS (MetaTitle, MetaDescription, Keywords,
+ * CanonicalUrl, RobotsDirectives, OgImageUrl), falling back to the brand defaults in siteConfig.
+ * The root layout supplies metadataBase, so relative paths below become absolute URLs.
+ */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug = [] } = await params;
-  const content = await loadContent(locale, slug);
-  const item = content as { MetaTitle?: string; _metadata?: { displayName?: string } } | undefined;
+  const item = (await loadContent(locale, slug)) as PageSeo | undefined;
+
   const pageTitle = item?.MetaTitle || item?._metadata?.displayName;
+  const title = pageTitle && pageTitle !== siteConfig.name ? `${pageTitle} | ${siteConfig.name}` : siteConfig.title;
+  const description = item?.MetaDescription?.trim() || siteConfig.description;
+
+  // A page-specific image has unknown dimensions, so only the brand default carries width/height.
+  const customImage = safeUrl(item?.OgImageUrl);
+  const image = customImage ? { url: customImage, alt: pageTitle || siteConfig.name } : siteConfig.ogImage;
+
+  const prefix = locale === DEFAULT_LOCALE ? '' : `/${locale}`;
+  const path = `${prefix}/${slug.join('/')}${slug.length ? '/' : ''}`;
+  const canonical = safeUrl(item?.CanonicalUrl) || path;
+
   return {
-    title: pageTitle ? `${pageTitle} | ${siteConfig.name}` : siteConfig.title,
+    title,
+    description,
+    keywords: item?.Keywords?.trim() || undefined,
+    robots: parseRobots(item?.RobotsDirectives),
+    alternates: { canonical },
+    openGraph: {
+      type: 'website',
+      siteName: siteConfig.name,
+      // The route's `locale` is the URL segment (empty-prefix default = DEFAULT_LOCALE); map it back to its BCP-47 key.
+      locale: ogLocale(LOCALES.find((l) => l.routeSegment === locale || l.key === locale)?.key ?? locale),
+      title,
+      description,
+      url: canonical,
+      images: [image],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: siteConfig.twitterSite || undefined,
+      title,
+      description,
+      images: [image.url],
+    },
   };
 }
 

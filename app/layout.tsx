@@ -4,6 +4,8 @@ import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
 import { siteConfig } from "@/lib/siteConfig";
+import { siteOrigin } from "@/lib/siteHost";
+import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
@@ -21,10 +23,34 @@ const bodyFont = Inter({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: siteConfig.title,
-  description: siteConfig.description,
-};
+/**
+ * Site-wide defaults, inherited by every route (CMS pages override them in the catch-all's
+ * generateMetadata). `metadataBase` turns relative image/canonical paths into the absolute URLs
+ * that social crawlers require. openGraph/twitter are replaced, not merged, by a child route,
+ * so pages that set their own must repeat the image.
+ */
+export async function generateMetadata(): Promise<Metadata> {
+  const { ogImage, twitterSite } = siteConfig;
+  return {
+    metadataBase: parseOrigin(await siteOrigin()),
+    title: siteConfig.title,
+    description: siteConfig.description,
+    openGraph: {
+      type: "website",
+      siteName: siteConfig.name,
+      title: siteConfig.title,
+      description: siteConfig.description,
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: twitterSite || undefined,
+      title: siteConfig.title,
+      description: siteConfig.description,
+      images: [ogImage.url],
+    },
+  };
+}
 
 // Optimizely Web Experimentation / Personalization project id. Public by design
 // (it ends up in a client-side script URL), so it uses the NEXT_PUBLIC_ prefix.
