@@ -1,0 +1,2428 @@
+{
+  "site": {
+    "parent_container_key": "4a4633b41b987da93e75e4f025079517",
+    "deployed_url": "https://seneca.optimoey.com",
+    "locale": "en"
+  },
+  "conventions": {
+    "experience": "Every page is a BlankExperience. Every block is a sectionEnabled-only component: put each one directly in the experience outline, in the order given. Do not wrap them in BlankSection rows or columns.",
+    "pages": "Create pages in the order given (it sets the menu order). Use the given content key for each page. The page goes under \"parent\" (a content key) with routeSegment = the last segment of \"path\". Page-level \"properties\" are set on the page itself.",
+    "values": "url properties take a plain string. Arrays of url take a list of strings. link values are {text,url,title,target}. richText values are {\"html\": \"<p>...</p>\"} with one continuous HTML string. Items of an array of embedded components are each wrapped as {\"properties\":{...}}. Omit properties that are not listed.",
+    "shared": "A block with \"shared\" is an existing published shared block: reference it by its content key ({\"reference\":\"cms://content/<key>\"}), do not create a copy."
+  },
+  "pages": [
+    {
+      "path": "/irving",
+      "displayName": "Irving",
+      "key": "8a7cab7084ac287a2ddaa289582b827f",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "Slots, high stakes bingo, bus groups and concessions at Seneca Gaming & Entertainment Irving, 11099 Route 5, Irving, NY."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Irving",
+          "properties": {
+            "Heading": "Irving",
+            "Subheading": "Seneca Gaming & Entertainment Irving",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Welcome to Irving",
+          "properties": {
+            "Heading": "Welcome to Seneca Irving",
+            "Text": "Over 650 video gaming machines, high stakes bingo with the highest payouts in the region, bus group packages and free soft drinks and coffee while you play. Find us at 11099 Route 5, Irving, NY 14081.",
+            "Buttons": [
+              {
+                "text": "Call 716-549-4389",
+                "url": "tel:+17165494389"
+              },
+              {
+                "text": "Get Directions",
+                "url": "https://www.google.com/maps/search/?api=1&query=11099%20Route%205%2C%20Irving%2C%20NY%2014081",
+                "target": "_blank"
+              }
+            ],
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Explore Irving",
+          "properties": {
+            "Heading": "Explore Irving",
+            "Layout": "cards",
+            "Columns": "4",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Irving Slots",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
+                  "ImageAlt": "Slot machines",
+                  "Text": {
+                    "html": "<p>Over 650 machines, from penny slots to $10 credits.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Irving Slots",
+                      "url": "/irving/gaming-floor"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Irving Bingo Hall",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg",
+                  "ImageAlt": "Bingo hall",
+                  "Text": {
+                    "html": "<p>High stakes bingo with thousands paid out every session.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Bingo Hall",
+                      "url": "/irving/bingo-hall"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Irving Bus Groups",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+                  "ImageAlt": "Bus group",
+                  "Text": {
+                    "html": "<p>Day trips with incentives for riders and group leaders.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Bus Groups",
+                      "url": "/irving/irving-bus-groups"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Concessions",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg",
+                  "ImageAlt": "Sub sandwich",
+                  "Text": {
+                    "html": "<p>Grab a bite and enjoy free soft drinks and coffee while you play.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Concessions",
+                      "url": "/irving/concessions"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/irving/gaming-floor",
+      "displayName": "Irving Slots",
+      "key": "fed1ed4460b40133c3c70ae9d0c5ca6e",
+      "parent": "8a7cab7084ac287a2ddaa289582b827f",
+      "parentPath": "/irving",
+      "properties": {
+        "MetaDescription": "Over 650 video gaming machines in smoking and non-smoking areas at Seneca Gaming & Entertainment Irving. Bet from 1¢ to $10, with $1,000s won daily."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Irving Slots",
+          "properties": {
+            "Heading": "Irving Slots",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Current Promotions",
+          "properties": {
+            "Heading": "Current Promotions",
+            "Intro": "Seneca gives you even more ways to win!",
+            "Layout": "cards",
+            "Columns": "4",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "December Calendar",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-IRVING-1920w.jpg",
+                  "ImageAlt": "December Calendar"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Holiday Cash Hot Seats",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/holiday_cash_hot_seats_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Holiday Cash Hot Seats"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Holiday Earn and Get",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Earn_and_Get_DEC_IRV_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Holiday Earn and Get"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Win N Play 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Win_n_Play_2026_8-5x11--1--1920w.webp",
+                  "ImageAlt": "Win N Play 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Tribal Free Play 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-1a721985-2486efcb-1920w.webp",
+                  "ImageAlt": "Tribal Free Play 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Super Senior 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-05e3dfe3-b153c320-1920w.webp",
+                  "ImageAlt": "Super Senior 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Play More Get More",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/play_more_get_more-8af89c76-1920w.webp",
+                  "ImageAlt": "Play More Get More"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "New Member 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_IRV_8-5x11_revised_OCT-cfc33c23-1920w.webp",
+                  "ImageAlt": "New Member 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Drive For Five 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp",
+                  "ImageAlt": "Drive For Five 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Drive into the Holidays Event",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive+Into+the+Holidays+Jackpot+Poster_8.5x11-1920w.png",
+                  "ImageAlt": "Drive into the Holidays Event"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Start Playing",
+          "properties": {
+            "Heading": "Start Playing!",
+            "Subheading": "New Games! More Games!",
+            "Body": {
+              "html": "<p>Seneca Gaming & Entertainment in Irving currently features over 650 video gaming machines in Smoking & Non-Smoking areas! You can bet 1&cent;, 5&cent;, 10&cent;, 25&cent;, $1, $5 and $10 credits. $1,000s in cash won daily!</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageAlt": "Start Playing!",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Enjoy a Night Hitting the Slots",
+          "properties": {
+            "Heading": "Enjoy a night hitting the slots",
+            "Body": {
+              "html": "<p>Nothing beats the thrill of hitting a big-time jackpot. If you're looking for an unbeatable gaming experience in Irving, NY, visit Seneca Gaming & Entertainment. With over 650 unique machines, you're sure to find one that's the perfect game for you. We have all kinds of fan favorites, including...</p><p><br/></p><ul><li><strong>Colossal Wizards</strong></li><li><strong>Spartacus Gladiator of Rome</strong></li><li><strong>Forbidden Dragons</strong></li></ul><p><br/></p><p>You can bet as low as a single penny and as high as $10, so your stake is up to you. We're open every day between 9:30 a.m. to 2 a.m., so don't wait to visit! Get in touch with us today if you have any questions about our gaming floor.</p>"
+            },
+            "MediaPosition": "left",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Game Room Hours",
+          "properties": {
+            "Heading": "Game Room Hours",
+            "Body": {
+              "html": "<p><strong>Sun – Thursday:</strong><br>9:30am – 2:00am</p><p><strong>Fri & Saturday:</strong><br>9:30am – 4:00am</p>"
+            },
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Play",
+          "properties": {
+            "Heading": "How to Play",
+            "Body": {
+              "html": "<p>If using a card</p><ol><li>Insert card into the Video Gaming Machine</li><li>Machine will read \"Please Wait\" while your card is verified on the game</li></ol><p>If using Cash</p><ol><li>Insert cash into the bill acceptor</li><li>Play Machine</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg",
+            "ImageAlt": "How to Play",
+            "MediaPosition": "left",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Cash Out",
+          "properties": {
+            "Heading": "How to Cash Out",
+            "Subheading": "Please cash out before you leave or all credits will be lost!",
+            "Body": {
+              "html": "<ol><li>Please print your ticket before leaving the machine.</li><li>You have 180 days to cash out your ticket.</li><li>Tickets can be redeemed at any kiosk or at the cashier's cage.</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageAlt": "How to Cash Out",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Meet the Winners",
+          "properties": {
+            "Heading": "Meet the Winners",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Jose",
+                  "Text": {
+                    "html": "<p>$91,473.36 <br>Shadow of Dream Catcher</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg",
+                  "ImageAlt": "Jose",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/irving/bingo-hall",
+      "displayName": "Irving Bingo Hall",
+      "key": "2aaf5ba8ff82857054eec7205e2f79b0",
+      "parent": "8a7cab7084ac287a2ddaa289582b827f",
+      "parentPath": "/irving",
+      "properties": {
+        "MetaDescription": "High stakes bingo in Irving, NY, with the highest bingo payouts in Western New York and thousands paid out every session."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Irving Bingo",
+          "properties": {
+            "Heading": "Irving Bingo",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Current Promotions",
+          "properties": {
+            "Heading": "Current Promotions",
+            "Intro": "Seneca gives you even more ways to win!",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "December Schedule",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_Bingo_2026-IRVING-1920w.jpg",
+                  "ImageAlt": "December Schedule"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "12 Holiday Gifts",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/12_holiday_gifts_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "12 Holiday Gifts"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "New Year's Eve Bingo",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Years_Eve_Bingo_2026_8.5x11-139c1532-1920w.jpg",
+                  "ImageAlt": "New Year's Eve Bingo"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Get Playing",
+          "properties": {
+            "Heading": "Get Playing",
+            "Subheading": "Become a Bingo professional in no time!",
+            "Body": {
+              "html": "<p>Seneca Gaming & Entertainment in Irving, NY, is the best place for high stakes bingo in Western New York! We offer the highest bingo payouts in the region with thousands paid out every session!</p><ul><li>Seneca Star: 19#'s – $9,171</li><li>Players Choice: $1,100</li><li>Aqua Game: Layer Cake</li><li>Mystery # (AM Session): $1,199</li><li>Mystery # (PM Session): $36</li><li>Jumping Jackpot: 52#'s – $2,377</li><li>Regular G-Ball: $1,928</li><li>10K Progressive: 48#'s<br/></li></ul>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "ImageAlt": "Get Playing",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Current Bingo Sheets",
+          "properties": {
+            "Heading": "Current Bingo Sheets",
+            "Slides": [
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_1pm_August_2026_Page_1-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_1pm_August_2026_Page_2-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_7pm_August_2026_Page_1-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Wed_7pm_August_2026_Page_2-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Fri_Sat_7pm_August_2026_Page_1-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Fri_Sat_7pm_August_2026_Page_2-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sat_1pm_August_2026_Page_1-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sat_1pm_August_2026_Page_2-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sun_7pm_August_2026__Page_1-1920w.jpg",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sun_7pm_August_2026__Page_2-1920w.jpg"
+            ],
+            "ImageAlt": "Current Bingo Sheets",
+            "MediaPosition": "left",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Welcome to High Stakes Bingo",
+          "properties": {
+            "Heading": "Welcome to high stakes bingo in Irving",
+            "Body": {
+              "html": "<p>You can't find a better spot to play bingo in Irving, NY than Seneca Gaming & Entertainment. You won't regret visiting us for bingo because...</p><p><br/></p><p><strong>We offer a wide range of prizes, from large jackpots to special items during certain events</strong></p><p><strong>We host multiple sessions throughout the week, so you can stop by at a time that works with your schedule</strong></p><p><strong>We offer both traditional bingo and electronic bingo, so you can choose how you want to play</strong></p><p><br/></p><p>It doesn't get better than bingo with us! Reach out to us now to learn more about what we offer at our bingo hall.</p>"
+            },
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Bingo Hall Hours",
+          "properties": {
+            "Heading": "Bingo Hall Hours",
+            "Body": {
+              "html": "<p><strong>Wednesday:</strong><br>Sales start at 11:00 am<br>Main session at 1:00 pm<br>Evening sales start at 5:00 pm and session at 7:00 pm!</p><p><strong>Friday:</strong><br>Sales start at 5 pm<br>Sessions at 7 pm!</p><p><strong>Saturday:</strong><br>Sales start at 11:00 am<br>Sessions at 1:00 pm <br>Evening sales start at 5:00 pm<br> Session starts at 7:00 pm</p><p><strong>Sunday:</strong><br>Sales start at 5:00 pm<br>Session starts at 7:00 pm</p>"
+            },
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Bingo Lingo",
+          "properties": {
+            "Heading": "Bingo Lingo",
+            "Body": {
+              "html": "<p><strong>Admission</strong><br>A paper or electronic purchase required to participate in a bingo session. The admission or (Buy-In) can be purchased at the main Bingo Hall entrance located at the front.</p><p><strong>Bingo Event</strong><br>An event game is referring to a type of pull-tab game or seal card that is designed so that certain prizes are played along with a bingo game.</p><p><strong>Bingo Pattern</strong><br>A predetermined pattern that is required to win a bingo game. The pattern for each game is announced by the Bingo Caller and is displayed on the bingo program and on various display boards throughout the Bingo Hall.</p><p><strong>Bingo Program</strong><br>A schedule of all the games that will be played during each session. Bingo programs are available throughout the Bingo Hall.</p><p><strong>Coverall (Full Card)</strong><br>A bingo pattern that requires all 25 squares on the bingo card face to win.</p><p><strong>Crazy Bingo</strong><br>A bingo game that rotates the specific pattern to similar images that can be won also.</p><p><strong>Daubers</strong><br>Bingo ink marker used to daub papers. These can be purchased in the Bingo Hall.</p><p><strong>Electronic Bingo</strong><br>If you are looking for the easiest way to play bingo, electronic \"Champ-E\" is the best bet! It is a hands-free Bingo device that allows you to play multiple cards at once – up to 300 faces per game!</p><p><strong>Boards Bingo</strong><br>A lighted, wall hung unit where numbers and bingo patterns are displayed. These electronic boards light up showing the pattern, ball monitor, the number of balls called, and highlights the last number called by flashing or blinking.</p><p><strong>Floor Associate</strong><br>A designated Bingo employee responsible for all sales, prize awards, and payouts.</p><p><strong>House Rules</strong><br>A set of general rules and regulations for management. The House Rules are displayed on posters in the hall. (12/24 subject to change)</p><p><strong>Mystery Number</strong><br>A special progressive award that is purchased at Admissions that gives you a chance at a progressive jackpot .</p><p><strong>Paper</strong><br>Pre-printed paper that contains 25 squares arranged in five vertical columns and five horizontal rows and includes a free space in the middle \"N\" column.</p><p><strong>Payout</strong><br>The prize amount set for each Bingo game or the percentage of sales paid out by the house.</p><p><strong>Pull Tabs / Instants</strong><br>A game of chance using a folded or branded paper ticket or card with perforated break-open tabs. Each pull tab or instant tickets has multiple chances to win prizes.</p><p><strong>Serial Number</strong><br>The number printed above the \"N\" of each bingo face to identify the authorized paper in play for each session.</p><p><strong>Specials</strong><br>These are bingo games that are optional with your admission. The special games are Usually 3-On singled sheets that may be purchased at Admissions or from a Bingo Floor Associate.</p><p><strong>Early Birds</strong><br>Special games played prior to the start of the regular/main bingo session. They consist of double bingo games and patterns with a split pot prize award for each game.</p><p><strong>Wild Numbers</strong><br>A bingo game and pattern in which the first number called is a wild number. Daub all numbers ending in that number.</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Bingo House Rules (PDF)",
+                "url": "https://irp.cdn-website.com/5bf2bbc4/files/uploaded/Revised-Bingo-House-Rules.pdf",
+                "target": "_blank"
+              }
+            ],
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Meet the Winners",
+          "properties": {
+            "Heading": "Meet the Winners",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Big winner!",
+                  "Text": {
+                    "html": "<p>harley davidson</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg",
+                  "ImageAlt": "Big winner!",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Gary",
+                  "Text": {
+                    "html": "<p>$8,126.00 <br>G-Ball(Bingo)</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg",
+                  "ImageAlt": "Gary",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Linda",
+                  "Text": {
+                    "html": "<p>$34,173.00 <br>Seneca Star (Bingo)</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg",
+                  "ImageAlt": "Linda",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/irving/irving-bus-groups",
+      "displayName": "Irving Bus Groups",
+      "key": "5b19612f4d971d8fc9c57e10ae9d8ed3",
+      "parent": "8a7cab7084ac287a2ddaa289582b827f",
+      "parentPath": "/irving",
+      "properties": {
+        "MetaDescription": "Seneca Gaming & Entertainment Irving welcomes bus groups any day of the week, with incentives for riders and group leaders."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Irving Bus Groups",
+          "properties": {
+            "Heading": "Irving Bus Groups",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Book Now",
+          "properties": {
+            "Heading": "Book Now",
+            "Subheading": "716-945-4080",
+            "Body": {
+              "html": "<p>Seneca Gaming and Entertainment Irving welcomes bus groups any day of the week and offers competitive incentives for both the riders and bus group leader. Check out our current bus policy to book your bus group today! With over 35 years of experience in dealing with bus groups, we are your right choice for an exciting day trip playing high stakes bingo, and over 340 gaming machines!</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "ImageAlt": "Book Now",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Have Any Questions",
+          "properties": {
+            "Heading": "Have Any Questions?",
+            "Text": "Contact us at irving.busgroups@senecagames.net or call us at 716-945-4080. Check out our current Bus Group Policy to start the process of setting up your first trip to Seneca Gaming and Entertainment Irving!",
+            "Buttons": [
+              {
+                "text": "Email Us",
+                "url": "mailto:irving.busgroups@senecagames.net"
+              },
+              {
+                "text": "Download Our Bus Policy",
+                "url": "https://irp.cdn-website.com/b47366d8/files/uploaded/Revised+Bus+Policy_IRVING_SAL_2026.pdf",
+                "target": "_blank"
+              }
+            ],
+            "Background": "blue"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Frequently Asked Questions",
+          "properties": {
+            "Heading": "Frequently Asked Questions",
+            "Body": {
+              "html": "<p><strong>How do I go about setting up a Bus Group with SG&E Irving?</strong><br>If you are planning a trip, you must contact us by Email to irvingbusgroups@senecagames.net. All Bus Coordinators will be eligible for incentives provided the following guidelines are met. A company bus is used. (No personal vehicles will be eligible). The company name, address and phone number must be visible on the exterior of the bus for security purposes.</p><p><strong>What is a Bus Coordinator?</strong><br>Bus Coordinators will be defined as the group leader who has contacted Seneca Gaming and Entertainment to schedule the bus trip. Bus Coordinators may not act as the driver and Bus Coordinator on the same scheduled bus trip.</p><p><strong>What is a Bus Manifest?</strong><br>A Bus Manifest is a log of all the Bus Riders who will be coming on the Bus to our facility. The final clean Bus Manifest must be delivered to a Customer Service Department employee for verification for all incentives. If the final submitted Bus Manifest doesn't meet the standards of a clean manifest, a blank manifest will be issued to the Bus Coordinator to fill out.</p><p><strong>What incentives do you offer Bus Riders coming to your facility?</strong><br>All qualified riders, including the Bus Coordinator and Driver will receive the following incentive package during scheduled trips: We offer a $25 Free Play for the Game Room (Slots). Also, if the bus rider is a New Member, they'll receive $15 off Bingo Admissions upon spending $50 or more.</p><p><strong>What are the qualifications for incentives for a bus rider?</strong><br>To qualify for incentives and be considered a qualified rider, a valid State issued photo ID or passport is required to sign up for a Seneca Elite Player's Club Card. Bus rider must utilize their Seneca Elite Player's Club Card at the time of their free play enrollment. Riders must have a bus pass and be on the manifest to receive the promotional free play for the game room.</p><p><strong>What are the requirements for Bus Incentive Packages?</strong><br>All Bus Coordinators must email 2 weeks prior to schedule a bus trip with an anticipated number of riders, Bus Company used, sessions attending and a valid phone number for the Bus Coordinator. Upon approval of the scheduled bus trip, the Marketing Department will issue a bus manifest. (Manifests will be issued via Email.) A bus manifest is required upon arrival. All Bus Coordinators must call 30-60 minutes prior to arrival with an exact count of riders and estimated arrival time so all staff can be properly prepared. Bus Coordinators must contact a Seneca Gaming and Entertainment representative by 12pm or 6pm, depending on the desired Bingo Session the group is attending. Any trip cancellations must be called in and emailed as soon as possible.</p><p><strong>What happens upon the arrival of a Bus Group?</strong><br>Prior to arrival it is the Bus Coordinators responsibility to educate their riders with House Rules, gaming operations including bingo schedules and all functionalities of their bus rider incentives. Upon arrival riders must remain seated until the group has been accounted for as well as being addressed by a Customer Service Department employee. All riders must report to Customer Service upon entering the facility. Failure to do so can result in the loss of bus rider incentive distribution. Bus Groups attending Bingo Sessions must arrive to our facility no later than 12:30pm for Matinee Sessions and 6:30pm for Evening Sessions. Adequate timing is mandatory in order for Seneca Gaming and Entertainment staff to fully accommodate each group's visit. Failure to arrive to the facility within these time frames will result in the retraction of incentives for the group.</p><p><strong>Do You need a Seneca Elite Players Club Card to receive incentives as a Bus Rider?</strong><br>ALL bus riders will be required to have a Seneca Elite Player's Club Card in order to receive any incentives. Riders without a valid State issued photo ID or passport will not receive incentives. All valid photo IDs used to sign up for a Seneca Elite Player's Club Card must be an acceptable form of identification determined by approved Policies and Procedures.</p><p><strong>Can patrons who wish to be a part of the bus group drive up themselves?</strong><br>Seneca Gaming and Entertainment will not include \"drive ins\" as a part of your count. No Exceptions! If the bus group has an additional vehicle to accommodate an \"overflow\" then the vehicle must be included in the proof of liability insurance provided to Seneca Gaming and Entertainment. The Salamanca Bus Group Email must be notified of an additional vehicle at least 48 hours in advance of the scheduled trip.</p>"
+            },
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/irving/concessions",
+      "displayName": "Concessions",
+      "key": "a7a6fe9f5578810cb8c7c65195663809",
+      "parent": "8a7cab7084ac287a2ddaa289582b827f",
+      "parentPath": "/irving",
+      "properties": {
+        "MetaDescription": "Delicious food and free self-serve soft drinks and coffee while you play bingo at Seneca Gaming & Entertainment Irving."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Concessions",
+          "properties": {
+            "Heading": "Concessions",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Eat",
+          "properties": {
+            "Heading": "Eat",
+            "Subheading": "Looking for something delicious?",
+            "Body": {
+              "html": "<p>Stop in at our concessions stand and get some delicious food while playing Bingo!</p><p><br/></p><p>We offer free self serve refreshments at our bar -unlimited soft drinks and coffee!</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Reach Out Now",
+                "url": "/contact-us"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Sub-1920w.jpg",
+            "ImageAlt": "Eat",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Concession & Retail Hours",
+          "properties": {
+            "Heading": "Concession & Retail Hours",
+            "Body": {
+              "html": "<p><strong>Monday, Tuesday:</strong><br>Closed</p><p><strong>Wednesday:</strong><br>11:00 am - 8:30 pm</p><p><strong>Thursday:</strong><br>Closed</p><p><strong>Friday:</strong><br>11:00 am - 8:30 pm</p><p><strong>Saturday:</strong><br>11:00 am - 8:30 pm</p><p><strong>Sunday:</strong><br>3:00 pm – 8:30 pm</p>"
+            },
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Events and Rules",
+          "properties": {
+            "Layout": "cards",
+            "Columns": "2",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Events at Irving",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg",
+                  "ImageAlt": "Events at Irving",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Text": {
+                    "html": "<p>Find your way to one of the most spectacular casino nights in WNY with our top-class events.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Reach Out Now",
+                      "url": "/contact-us"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Rules, Info, and More",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg",
+                  "ImageAlt": "Rules, Info, and More",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Text": {
+                    "html": "<p>Our comprehensive guide provides all the information you need to play responsibly.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Learn More",
+                      "url": "/rule-info-and-more"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/salamanca",
+      "displayName": "Salamanca",
+      "key": "7b8226687fb37e6a32729eab87c94fa7",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "Slots, high stakes bingo, poker, bus groups and Jazzy's Place at Seneca Gaming & Entertainment Salamanca, 768 Broad St, Salamanca, NY."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Salamanca",
+          "properties": {
+            "Heading": "Salamanca",
+            "Subheading": "Seneca Gaming & Entertainment Salamanca",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Welcome to Salamanca",
+          "properties": {
+            "Heading": "Welcome to Seneca Salamanca",
+            "Text": "More than 340 video gaming machines, high stakes bingo, dealerless electronic poker, bus group packages and Jazzy's Place for lunch and dinner. Find us at 768 Broad St, Salamanca, NY 14779.",
+            "Buttons": [
+              {
+                "text": "Call 716-945-4080",
+                "url": "tel:+17169454080"
+              },
+              {
+                "text": "Get Directions",
+                "url": "https://www.google.com/maps/search/?api=1&query=768%20Broad%20St%2C%20Salamanca%2C%20NY%2014779",
+                "target": "_blank"
+              }
+            ],
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Explore Salamanca",
+          "properties": {
+            "Heading": "Explore Salamanca",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Salamanca Slots",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+                  "ImageAlt": "Slot machines",
+                  "Text": {
+                    "html": "<p>Over 340 machines in smoking and non-smoking areas.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Salamanca Slots",
+                      "url": "/salamanca/game-room-salamanca"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Salamanca Bingo Hall",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+                  "ImageAlt": "Bingo cards",
+                  "Text": {
+                    "html": "<p>The highest bingo payouts in the region, every session.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Bingo Hall",
+                      "url": "/salamanca/salamanca-bingo-hall"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Salamanca Poker",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Seneca+Tournament+of+Champions+-+Web-1920w.jpg",
+                  "ImageAlt": "Seneca Tournament of Champions",
+                  "Text": {
+                    "html": "<p>Four dealerless electronic tables, cash games and tournaments.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Poker",
+                      "url": "/salamanca/salamanca-poker"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Bus Groups",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+                  "ImageAlt": "Bus group",
+                  "Text": {
+                    "html": "<p>Day trips with incentives for riders and group leaders.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Bus Groups",
+                      "url": "/salamanca/bus-groups"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Jazzy's Place",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg",
+                  "ImageAlt": "Jazzy's Place",
+                  "Text": {
+                    "html": "<p>Daily lunch and dinner specials and the Friday Fish Fry.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Jazzy's Place",
+                      "url": "/salamanca/jazzys-place"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/salamanca/game-room-salamanca",
+      "displayName": "Salamanca Slots",
+      "key": "def96d945c5eb4d8f0138fd66b390e11",
+      "parent": "7b8226687fb37e6a32729eab87c94fa7",
+      "parentPath": "/salamanca",
+      "properties": {
+        "MetaDescription": "Over 340 video gaming machines in smoking and non-smoking areas at Seneca Gaming & Entertainment Salamanca. $1,000s in cash won daily."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Salamanca Slots",
+          "properties": {
+            "Heading": "Salamanca Slots",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Current Promotions",
+          "properties": {
+            "Heading": "Current Promotions",
+            "Intro": "Seneca gives you even more ways to win!",
+            "Layout": "cards",
+            "Columns": "4",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "December Calendar",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-SAL-1920w.jpg",
+                  "ImageAlt": "December Calendar"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Snowy Slot Tournament",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Snowy_Slot_Tournament_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Snowy Slot Tournament"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Tribal Free Play 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-b829d9fc-1920w.webp",
+                  "ImageAlt": "Tribal Free Play 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Super Senior 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-05e3dfe3-b153c320-1920w.webp",
+                  "ImageAlt": "Super Senior 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Play More Get More",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/play_more_get_more_SAL-5d0be546-1920w.webp",
+                  "ImageAlt": "Play More Get More"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "New Member 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_IRV_8-5x11_revised_OCT-cfc33c23-1920w.webp",
+                  "ImageAlt": "New Member 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Drive for Five 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp",
+                  "ImageAlt": "Drive for Five 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Cool Christmas Cash",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Cool_Christmas_Cash_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Cool Christmas Cash"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Get Playing",
+          "properties": {
+            "Heading": "Get Playing",
+            "Subheading": "New Games! More Games!",
+            "Body": {
+              "html": "<p>Seneca Gaming in Salamanca currently features over 340 video gaming machines in Smoking & Non-Smoking areas! You can bet 1&cent;, 5&cent;, 10&cent;, 25&cent;, $1, $5 and $10 credits. $1,000s in cash won daily!</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageAlt": "Get Playing",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Game Room Hours",
+          "properties": {
+            "Heading": "Game Room Hours",
+            "Body": {
+              "html": "<p><strong>Sun – Thursday:</strong><br>9:30am – 1:00am</p><p><strong>Fri & Saturday:</strong><br>9:30am – 2:00am</p>"
+            },
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Play",
+          "properties": {
+            "Heading": "How to Play",
+            "Body": {
+              "html": "<ol><li>Insert card into the Video Gaming Machine for promotions and to earn points.</li><li>Machine will read \"Please Wait\" while your card is verified on the game</li><li>Insert cash into the bill acceptor</li><li>Play Machine.</li><li>Press Cash Out or Collect button when done playing and take your ticket with your money on it</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg",
+            "ImageAlt": "How to Play",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Cash Out",
+          "properties": {
+            "Heading": "How to Cash Out",
+            "Subheading": "Please cash out before you leave or all credits will be lost!",
+            "Body": {
+              "html": "<ol><li>Please print your ticket before leaving the machine.</li><li>You have 180 days to cash out your ticket.</li><li>Tickets can be redeemed at any kiosk or at the cashier's cage.</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageAlt": "How to Cash Out",
+            "MediaPosition": "right",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Meet the Winners",
+          "properties": {
+            "Heading": "Meet the Winners",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$11,112.50 <br>Rich little piggies</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$12,121.80 <br>Lazer Lock</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$10,796.99 <br>Ultimate Fire Link</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/salamanca/salamanca-bingo-hall",
+      "displayName": "Salamanca Bingo Hall",
+      "key": "605f88411d3f50749721dd506fa8c42b",
+      "parent": "7b8226687fb37e6a32729eab87c94fa7",
+      "parentPath": "/salamanca",
+      "properties": {
+        "MetaDescription": "High stakes bingo in Salamanca, NY, with the highest bingo payouts in the region and thousands paid out every session."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Salamanca Bingo Hall",
+          "properties": {
+            "Heading": "Salamanca Bingo Hall",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Current Promotions",
+          "properties": {
+            "Heading": "Current Promotions",
+            "Intro": "Seneca gives you even more ways to win!",
+            "Layout": "cards",
+            "Columns": "2",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Bingo Blitz",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Bingo_Blitz_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Bingo Blitz"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Christmas Cash Bingo",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Christmas_Cash_Extravaganza_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Christmas Cash Bingo"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Get Playing",
+          "properties": {
+            "Heading": "Get Playing",
+            "Subheading": "Become a Bingo professional in no time!",
+            "Body": {
+              "html": "<p>Seneca Gaming and Entertainment in Salamanca, NY, is the best place for High Stakes Bingo in Western New York! We offer the highest bingo payouts in the region with thousands paid out every session!</p><ul><li>Seneca Star: $4,611</li><li>Pick 7 Jackpot: $1,750</li><li>Triple Dare Red: $15,000</li><li>Triple Dare White: $33,660</li><li>Triple Dare Blue: $86,400</li><li>Must Go Progressive: $13,285</li><li>Mystery # Thursday: $185</li><li>Mystery # Friday: $1,791</li><li>Mystery # Saturday: $805</li><li>Mystery # Sunday: $218</li><li>Mystery # Matinee (Wed - Sun): $965</li><li>G-Ball: $2,750</li><li>Spree: $5,800</li><li>10K: 52#'s<br/></li></ul>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_256354603-1920w.jpg",
+            "ImageAlt": "Get Playing",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Current Bingo Sheets",
+          "properties": {
+            "Heading": "Current Bingo Sheets",
+            "Slides": [
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/750-1599-1920w.png",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Evening+-500-1920w.png",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New+Schedule+Layout+-500+Saturday-1-1920w.png",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New+Schedule+Layout+-500-1-1920w.png",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Weekend+Schedule+New+Patterns-1920w.png"
+            ],
+            "ImageAlt": "Current Bingo Sheets",
+            "MediaPosition": "left",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Bingo Hall Hours",
+          "properties": {
+            "Heading": "Bingo Hall Hours",
+            "Body": {
+              "html": "<p><strong>Wednesday:</strong><br>Sales start at 11:00 am<br>Session at 1:00 pm</p><p><strong>Thursday:</strong><br>Sales start at 5 pm<br>Sessions at 7 pm</p><p><strong>Friday:</strong><br>Sales start at 5 pm<br>Sessions at 7 pm</p><p><strong>Saturday:</strong><br>Sales start at 11:00 am<br>Sessions at 1:00 pm <br>Evening sales start at 5:00 pm<br> Session starts at 7:00 pm</p><p><strong>Sunday:</strong><br>Sales start at 11:00 am<br>Session starts at 1:00 pm</p>"
+            },
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Bingo Lingo",
+          "properties": {
+            "Heading": "Bingo Lingo",
+            "Body": {
+              "html": "<p><strong>Admission</strong><br>The necessary purchase required to participate in a bingo session. The admission or (Buy-In) can be purchased at the main Bingo Hall entrance located at the front.</p><p><strong>Bingo Pattern</strong><br>A predetermined pattern that is required to win a bingo game. The pattern for each game is announced by the Bingo Caller and is displayed on the bingo program and on various display boards throughout the Bingo Hall.</p><p><strong>Bingo Program</strong><br>A schedule of all the games that will be played during each session. Bingo programs are available throughout the Bingo Hall.</p><p><strong>Tear Open</strong><br>A single game of face(s) that are folded and sealed concealing the pre-called numbers until tore open.</p><p><strong>Coverall (Full Card)</strong><br>A bingo pattern that requires all 25 squares on the bingo card face to win.</p><p><strong>Crazy Bingo</strong><br>A bingo game that rotates the specific pattern to similar images that can be won also.</p><p><strong>Daubers</strong><br>Bingo ink marker used to daub papers. These can be purchased in the Bingo Hall.</p><p><strong>Electronic Bingo</strong><br>If you are looking for the easiest way to play bingo, electronic \"TABE\" is the best bet! It is a hands-free Bingo device that allows you to play multiple cards at once – up to 300 faces per game!</p><p><strong>Flash Bingo</strong><br>A lighted, wall hung unit where numbers and bingo patterns are displayed. These electronic boards light up showing the pattern, ball monitor, the number of balls called, and highlights the last number called by flashing or blinking.</p><p><strong>Floor Associate</strong><br>A designated Bingo employee responsible for all sales, prize awards, and payouts.</p><p><strong>House Rules</strong><br>A set of general rules and regulations for management. The House Rules are displayed on posters throughout the hall.</p><p><strong>Mystery Number</strong><br>A special progressive award that is purchased at Admissions that gives you a chance at a progressive jackpot during every regular game.</p><p><strong>Paper</strong><br>Pre-printed paper that contains numbers in 25 squares arranged in five vertical columns and five horizontal rows and includes a free space in the middle \"N\" column. This is the least expensive way to buy-in to a bingo game.</p><p><strong>Payout</strong><br>The prize amount set for each Bingo game or the percentage of sales paid out by the house.</p><p><strong>Pull Tabs / Instants</strong><br>A game of chance using a folded or branded paper ticket or card with perforated break-open tabs. Each pull tab or instant tickets has multiple chances to win prizes.</p><p><strong>Serial Number</strong><br>The number printed above the \"N\" of each bingo face to identify the authorized paper in play for each session.</p><p><strong>Specials</strong><br>These are bingo games that are optional with your admission. The special games are Usually 3-On singled sheets that may be purchased at Admissions or from a Bingo Floor Associate.</p><p><strong>Warm-ups / Early Birds</strong><br>Special games played prior to the start of the regular/main bingo session. They consist of double bingo games and patterns with a split pot prize award for each game.</p><p><strong>Wild Numbers</strong><br>A bingo game and pattern in which the first number called is a wild number. Daub all numbers ending in that number.</p>"
+            },
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/salamanca/salamanca-poker",
+      "displayName": "Salamanca Poker",
+      "key": "1070aa720dbcc705db92d9762d063ef7",
+      "parent": "7b8226687fb37e6a32729eab87c94fa7",
+      "parentPath": "/salamanca",
+      "properties": {
+        "MetaDescription": "Four dealerless electronic poker tables with Texas Hold’em, Omaha, cash games and monthly tournaments at Seneca Gaming & Entertainment Salamanca."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Salamanca Poker",
+          "properties": {
+            "Heading": "Salamanca Poker",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Current Promotions",
+          "properties": {
+            "Heading": "Current Promotions",
+            "Intro": "Seneca gives you even more ways to win!",
+            "Layout": "cards",
+            "Columns": "2",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "December Saturday Registration",
+                  "Buttons": [
+                    {
+                      "text": "Register Here!",
+                      "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=D2BoLvqLaEyexbFB_jA2peUzpw7Fd8JGgnLg84V4NNlUNFo2WExFWVVXTTNKN1ZZM0JFN09DUVlYMi4u&route=shorturl",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "December Sunday Registration",
+                  "Buttons": [
+                    {
+                      "text": "Register Here!",
+                      "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=D2BoLvqLaEyexbFB_jA2peUzpw7Fd8JGgnLg84V4NNlUOFZOT1kxMjNUSFhWN0s5VFNYVjVSTUJSTC4u&route=shorturl",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Tournament of Champions",
+          "properties": {
+            "Heading": "Upcoming Tournaments",
+            "Subheading": "Seneca Tournament of Champions",
+            "Body": {
+              "html": "<p>Late entry: Players will be allowed to enter late until the end of round 3. This enables us to accommodate more than the 32-player threshold.</p><p><br/></p><p>Chips Bonus: Patrons that play a cash game at least 1 hour prior to the start of the tournament will receive 1000 bonus chips toward that respective session. There will be no 1-hour chip bonus for the championship tournament.</p><p><br/></p><p>Loyalty Bonus: Patrons that play in at least 9 of the 13 eligible sessions (championship Friday is excluded) will automatically receive 3,000 extra chips in the Championship. 7,500 chip bonus is the most a player can earn toward the championship session. There will be no 1 hour chip bonus for the championship tournament.</p><p><br/></p><p>7500 is the most a player can earn. If second place qualifies for the 9-session loyalty bonus, he/she will only receive 7500 in the championship. </p><p><br/></p>"
+            },
+            "Buttons": [
+              {
+                "text": "Register Here!",
+                "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=D2BoLvqLaEyexbFB_jA2peUzpw7Fd8JGgnLg84V4NNlUNjdHTDlXNUVQQTYxR0sxVDE1T0VWN1BFSi4u&route=shorturl",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Seneca+Tournament+of+Champions+-+Web-1920w.jpg",
+            "ImageAlt": "Tournament of Champions",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Winner Takes All",
+          "properties": {
+            "Heading": "Winner Takes All Poker Tournaments",
+            "Body": {
+              "html": "<p><strong>1- Table: $100 Buy-in; 1-Table: $150 Buy-in. $10 will be withheld as a tournament fee.</strong></p><p>Seneca Gaming & Entertainment reserves the right to change/modify the tournament at any time. </p><p><br/></p><p>Play a cash game at least 1 hour AFTER the conclusion of the tournament, Earn 1000 extra chips toward either a Saturday or Sunday tournament. </p><p>Each table winner will also earn one entry into the Winner-Takes-All Free Roll Tournament on January 27th, 2027, where players can win up to $1,000. Players may earn only one entry into the Free Roll Tournament. If a table winner has already qualified, the Free Roll entry will be awarded to the highest finishing player at that table who has not yet qualified.<br/></p>"
+            },
+            "Buttons": [
+              {
+                "text": "Register Here!",
+                "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=D2BoLvqLaEyexbFB_jA2peUzpw7Fd8JGgnLg84V4NNlUQkJJRllZNERaUDlNMEExNTFRV1BOS0IzMS4u&route=shorturl",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Winner+Take+All+Poker+Tournaments-1920w.jpg",
+            "ImageAlt": "Winner Takes All",
+            "MediaPosition": "right",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Poker Community",
+          "properties": {
+            "Heading": "Join the official seneca poker and gaming community",
+            "Body": {
+              "html": "<p><strong>For questions and inquiries please contact poker@senecagames.net</strong></p>"
+            },
+            "Buttons": [
+              {
+                "text": "Join Us On Facebook!",
+                "url": "https://www.facebook.com/groups/senecagamingpoker/",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/download+%2826%29-1920w.png",
+            "ImageAlt": "Join the official seneca poker and gaming community",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Game Room Hours",
+          "properties": {
+            "Heading": "Game Room Hours",
+            "Body": {
+              "html": "<p><strong>Sunday - Thursday: 9:30 am -1:00am</strong></p><p><strong>Friday & Saturday: 9:30 am - 2:00 am</strong></p>"
+            },
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Play",
+          "properties": {
+            "Heading": "How to Play",
+            "Body": {
+              "html": "<ol><li>Insert card into the Video Gaming Machine for promotions and to earn points.</li><li>Machine will read \"Please Wait\" while your card is verified on the game</li><li>Insert cash into the bill acceptor</li><li>Play Machine.</li><li>Press Cash Out or Collect button when done playing and take your ticket with your money on it</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/ef036248-19b4-4966-92c1-8190de367604-1920w.jpg",
+            "ImageAlt": "How to Play",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Cash Out",
+          "properties": {
+            "Heading": "How to Cash Out",
+            "Subheading": "Please cash out before you leave or all credits will be lost!",
+            "Body": {
+              "html": "<ol><li>Touch screen to claim all prizes you may have won</li><li>Press Cash Out or Collect, pull voucher from machine and players club card.</li><li>\"Please Wait\" as game thanks you for playing</li><li>Please cash out at the Cashier's Cage or take your card to another game</li><li>Please make sure you press CASH OUT or COLLECT and retrieve your cashout voucher before leaving the machine.</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageAlt": "How to Cash Out",
+            "MediaPosition": "right",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Meet the Winners",
+          "properties": {
+            "Heading": "Meet the Winners",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Meet the winners",
+                  "Text": {
+                    "html": "<p>$11,112.50<br>Rich little piggies</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
+                  "ImageAlt": "Meet the winners",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$12,121.80<br>Lazer Lock</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/salamanca/bus-groups",
+      "displayName": "Bus Groups",
+      "key": "40dfc6eb159c41e27fdde7a23bfd36e7",
+      "parent": "7b8226687fb37e6a32729eab87c94fa7",
+      "parentPath": "/salamanca",
+      "properties": {
+        "MetaDescription": "Seneca Gaming & Entertainment Salamanca welcomes bus groups any day of the week, with incentives for riders and group leaders."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Bus Groups",
+          "properties": {
+            "Heading": "Bus Groups",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Book Now",
+          "properties": {
+            "Heading": "Book Now",
+            "Subheading": "Salamanca Bus Groups",
+            "Body": {
+              "html": "<p>Seneca Gaming and Entertainment Salamanca welcomes bus groups any day of the week and offers competitive incentives for both the riders and bus group leader. Check out our current bus policy to book your bus group today! With over 35 years of experience in dealing with bus groups, we are your right choice for an exciting day trip playing high stakes bingo, and over 340 gaming machines!</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_salamanca_bus2-1920w.jpg",
+            "ImageAlt": "Book Now",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Have Any Questions",
+          "properties": {
+            "Heading": "Have Any Questions?",
+            "Text": "Contact us at salamanca.busgroups@senecagames.net or call us at 716-945-4080. Check out our current Bus Group Policy to start the process of setting up your first trip to Seneca Gaming and Entertainment Salamanca!",
+            "Buttons": [
+              {
+                "text": "Email Us",
+                "url": "mailto:salamanca.busgroups@senecagames.net"
+              },
+              {
+                "text": "Download Our Bus Policy",
+                "url": "https://irp.cdn-website.com/b47366d8/files/uploaded/Revised+Bus+Policy_IRVING_SAL_2026.pdf",
+                "target": "_blank"
+              }
+            ],
+            "Background": "blue"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Frequently Asked Questions",
+          "properties": {
+            "Heading": "Frequently Asked Questions",
+            "Body": {
+              "html": "<p><strong>How do I go about setting up a Bus Group with SG&E Salamanca?</strong><br>If you are planning a trip, you must contact us by Email to salamanca.busgroups@senecagames.net. All Bus Coordinators will be eligible for incentives provided the following guidelines are met. A company bus is used. (No personal vehicles will be eligible). The company name, address and phone number must be visible on the exterior of the bus for security purposes.</p><p><strong>What is a Bus Coordinator?</strong><br>Bus Coordinators will be defined as the group leader who has contacted Seneca Gaming and Entertainment to schedule the bus trip. Bus Coordinators may not act as the driver and Bus Coordinator on the same scheduled bus trip.</p><p><strong>What is a Bus Manifest?</strong><br>A Bus Manifest is a log of all the Bus Riders who will be coming on the Bus to our facility. The final clean Bus Manifest must be delivered to a Customer Service Department employee for verification for all incentives. If the final submitted Bus Manifest doesn't meet the standards of a clean manifest, a blank manifest will be issued to the Bus Coordinator to fill out.</p><p><strong>What incentives do you offer Bus Riders coming to your facility?</strong><br>All qualified riders, including the Bus Coordinator and Driver will receive the following incentive package during scheduled trips: We offer a $25 Free Play for the Game Room (Slots). Also, if the bus rider is a New Member, they'll receive $15 off Bingo Admissions upon spending $50 or more.</p><p><strong>What are the qualifications for incentives for a bus rider?</strong><br>To qualify for incentives and be considered a qualified rider, a valid State issued photo ID or passport is required to sign up for a Seneca Elite Player's Club Card. Bus rider must utilize their Seneca Elite Player's Club Card at the time of their free play enrollment. Riders must have a bus pass and be on the manifest to receive the promotional free play for the game room.</p><p><strong>What are the requirements for Bus Incentive Packages?</strong><br>All Bus Coordinators must email 2 weeks prior to schedule a bus trip with an anticipated number of riders, Bus Company used, sessions attending and a valid phone number for the Bus Coordinator. Upon approval of the scheduled bus trip, the Marketing Department will issue a bus manifest. (Manifests will be issued via Email.) A bus manifest is required upon arrival. All Bus Coordinators must call 30-60 minutes prior to arrival with an exact count of riders and estimated arrival time so all staff can be properly prepared. Bus Coordinators must contact a Seneca Gaming and Entertainment representative by 12pm or 6pm, depending on the desired Bingo Session the group is attending. Any trip cancellations must be called in and emailed as soon as possible.</p><p><strong>What happens upon the arrival of a Bus Group?</strong><br>Prior to arrival it is the Bus Coordinators responsibility to educate their riders with House Rules, gaming operations including bingo schedules and all functionalities of their bus rider incentives. Upon arrival riders must remain seated until the group has been accounted for as well as being addressed by a Customer Service Department employee. All riders must report to Customer Service upon entering the facility. Failure to do so can result in the loss of bus rider incentive distribution. Bus Groups attending Bingo Sessions must arrive to our facility no later than 12:30pm for Matinee Sessions and 6:30pm for Evening Sessions. Adequate timing is mandatory in order for Seneca Gaming and Entertainment staff to fully accommodate each group's visit. Failure to arrive to the facility within these time frames will result in the retraction of incentives for the group.</p><p><strong>Do You need a Seneca Elite Players Club Card to receive incentives as a Bus Rider?</strong><br>ALL bus riders will be required to have a Seneca Elite Player's Club Card in order to receive any incentives. Riders without a valid State issued photo ID or passport will not receive incentives. All valid photo IDs used to sign up for a Seneca Elite Player's Club Card must be an acceptable form of identification determined by approved Policies and Procedures.</p><p><strong>Can patrons who wish to be a part of the bus group drive up themselves?</strong><br>Seneca Gaming and Entertainment will not include \"drive ins\" as a part of your count. No Exceptions! If the bus group has an additional vehicle to accommodate an \"overflow\" then the vehicle must be included in the proof of liability insurance provided to Seneca Gaming and Entertainment. The Salamanca Bus Group Email must be notified of an additional vehicle at least 48 hours in advance of the scheduled trip.</p>"
+            },
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/salamanca/jazzys-place",
+      "displayName": "Jazzy's Place",
+      "key": "921bc1799eeb9a4809bbcdfafa7a13f7",
+      "parent": "7b8226687fb37e6a32729eab87c94fa7",
+      "parentPath": "/salamanca",
+      "properties": {
+        "MetaDescription": "Daily lunch and dinner specials and the Friday Fish Fry at Jazzy's Place, inside Seneca Gaming & Entertainment Salamanca."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Jazzy's Place",
+          "properties": {
+            "Heading": "Jazzy's Place",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Hungry While Having Fun",
+          "properties": {
+            "Heading": "Hungry while Having Fun?",
+            "Subheading": "Then take a break and enjoy our newly opened Jazzy's Place!",
+            "Body": {
+              "html": "<p>We offer a large assortment of menu options along with a delectable daily special for lunch and dinner! Check out our Friday Fish Fry available while supplies last every Friday! We have the best fish in town at the best price!</p>"
+            },
+            "Buttons": [
+              {
+                "text": "View Menu",
+                "url": "https://irp.cdn-website.com/5bf2bbc4/files/uploaded/1_%283%29.png",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_gallery-1-1920w.jpg",
+            "ImageAlt": "Hungry while Having Fun?",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Jazzy's Place Hours",
+          "properties": {
+            "Heading": "Jazzy's Place Hours",
+            "Body": {
+              "html": "<p><strong>Monday, Tuesday:</strong><br>Closed</p><p><strong>Wednesday:</strong><br>11:00 am - 4:30 pm</p><p><strong>Thursday:</strong><br>12:00 pm - 8:30 pm</p><p><strong>Friday:</strong><br>12:00 pm - 8:30 pm</p><p><strong>Saturday:</strong><br>12:00 pm - 8:30 pm</p><p><strong>Sunday:</strong><br>11:00 am - 4:30 pm</p>"
+            },
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Behind the Dedication",
+          "properties": {
+            "Heading": "Behind the dedication",
+            "Subheading": "Jazzy's place Story",
+            "Body": {
+              "html": "<p>In October 2016 Seneca Gaming and Entertainment reopened their concessions department as \"Jazzy's Place\". It was dedicated to a very special person. Seneca Gaming and Entertainment became the second home of one very special dedicated employee, family member and long-time friend Janice \"Jazzy\" Crowe. \"Jazzy\" spent over 25+ years in the kitchen and anyone who was lucky enough to know \"Jazzy\" knew her infectious smile, her amusing laughter and that incredible personality. Unfortunately, we lost our friend \"Jazzy\" to a short hard fought battle with cancer in 2015. It is with Great Honor that Seneca Gaming & Entertainment has dedicated her second home in loving memory of our devoted, loved and deeply missed Janice \"Jazzy\" Crowe. \"Jazzy's\" years of service; 1987-2015.</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_jazzy_story-1920w.jpg",
+            "ImageAlt": "Behind the dedication",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/oil-spring",
+      "displayName": "Oil Spring",
+      "key": "e446592fb7ec6657a0e78231348f02f9",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "Slots and monthly promotions at Seneca Gaming & Entertainment Oil Spring, 5374 W Shore Rd, Cuba, NY."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Oil Spring",
+          "properties": {
+            "Heading": "Oil Spring",
+            "Subheading": "Seneca Gaming & Entertainment Oil Spring",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Welcome to Oil Spring",
+          "properties": {
+            "Heading": "Welcome to Seneca Oil Spring",
+            "Text": "New games, more games and monthly promotions. Find us at 5374 W Shore Rd, Cuba, NY 14727.",
+            "Buttons": [
+              {
+                "text": "Call 716-780-8787",
+                "url": "tel:+17167808787"
+              },
+              {
+                "text": "Get Directions",
+                "url": "https://www.google.com/maps/search/?api=1&query=5374%20W%20Shore%20Rd%2C%20Cuba%2C%20NY%2014727",
+                "target": "_blank"
+              }
+            ],
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Oil Spring Slots",
+          "properties": {
+            "Heading": "Oil Spring Slots",
+            "Body": {
+              "html": "<p>See the latest promotions, our newest games and how to cash out at the Oil Spring game room.</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Oil Spring Slots",
+                "url": "/oil-spring/game-room-oil-spring"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageAlt": "Slot machines",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/oil-spring/game-room-oil-spring",
+      "displayName": "Oil Spring Slots",
+      "key": "b344c793e343b2de36902d67d88d15a2",
+      "parent": "e446592fb7ec6657a0e78231348f02f9",
+      "parentPath": "/oil-spring",
+      "properties": {
+        "MetaDescription": "New games, more games and monthly promotions at the Seneca Gaming & Entertainment Oil Spring game room in Cuba, NY."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Oil Spring Slots",
+          "properties": {
+            "Heading": "Oil Spring Slots",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Current Promotions",
+          "properties": {
+            "Heading": "Current Promotions",
+            "Intro": "Seneca gives you even more ways to win!",
+            "Layout": "cards",
+            "Columns": "4",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "December Calendar",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/DEC_Calendar_SLOTS_2026-OS-1920w.jpg",
+                  "ImageAlt": "December Calendar"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Holiday Cash Giveaway",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/holiday_cash_giveaway_2026_8.5x11-1920w.jpg",
+                  "ImageAlt": "Holiday Cash Giveaway"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Tribal Free Play 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Tribal_Free_Play_IRV_2026_8-5x11-b829d9fc-1920w.webp",
+                  "ImageAlt": "Tribal Free Play 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Super Senior 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Super_Senior_2026_8-5x11_revised_OCT-7ae66d38-1920w.webp",
+                  "ImageAlt": "Super Senior 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "New Member 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/New_Member_2026_OS_8-5x11_revised_OCT-e6c8a14b-1920w.webp",
+                  "ImageAlt": "New Member 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Drive for Five 2026",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Drive_for_Five_FP_2026_IRV_8-5x11_revised_OCT-c51ebd0c-1920w.webp",
+                  "ImageAlt": "Drive for Five 2026"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Birthday Freeplay 2025",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Birthday_Freeplay_2025_SAL-02d3b449-be48b2c5-1920w.webp",
+                  "ImageAlt": "Birthday Freeplay 2025"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Oil Spring Game Room",
+          "properties": {
+            "Heading": "Oil Spring Game Room",
+            "Subheading": "New Games! More Games!",
+            "Body": {
+              "html": "<p>5374 West Shore Road </p><p>Cuba, NY 14727 United States</p><p><br/></p><p>844-715-3789</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/pexels-photo-29790831-1920w.jpeg",
+            "ImageAlt": "Oil Spring Game Room",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "How to Cash Out",
+          "properties": {
+            "Heading": "How to Cash Out",
+            "Subheading": "Please cash out before you leave or all credits will be lost!",
+            "Body": {
+              "html": "<ol><li>Please print your ticket before leaving the machine.</li><li>You have 180 days to cash out your ticket.</li><li>Tickets can be redeemed at any kiosk or at the cashier's cage.</li></ol>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_601057655-1920w.jpg",
+            "ImageAlt": "How to Cash Out",
+            "MediaPosition": "left",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/winter-heat",
+      "displayName": "Winter Heat",
+      "key": "644c9909a41ca9166533c8129a6ba1ad",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "The Winter Heat Big Bingo schedule at Seneca Gaming & Entertainment."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Winter Heat",
+          "properties": {
+            "Heading": "Winter Heat",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_1+%283%29-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Big Bingo Schedule Page 1",
+          "properties": {
+            "Heading": "Big Bingo Schedule",
+            "Subheading": "Page 1",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_1+%283%29-1920w.jpg",
+            "ImageAlt": "Winter Heat Big Bingo schedule, page 1",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Big Bingo Schedule Page 2",
+          "properties": {
+            "Heading": "Big Bingo Schedule",
+            "Subheading": "Page 2",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/Big_Bingo_Schedule_2026_page_2-1-1920w.jpg",
+            "ImageAlt": "Winter Heat Big Bingo schedule, page 2",
+            "MediaPosition": "right",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/winners",
+      "displayName": "Winners",
+      "key": "9f3f469bb6c8a1679e1544165335ef12",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "Meet the latest jackpot winners at Seneca Gaming & Entertainment. Our winners bring in thousands every day."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Winners",
+          "properties": {
+            "Heading": "Winners",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2541068097-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Ready to Hit a Jackpot",
+          "properties": {
+            "Heading": "Ready to hit a jackpot?",
+            "Subheading": "Check out some of our winners and their prizes",
+            "Body": {
+              "html": "<p>It doesn't get better than a big win on the slots or getting bingo in a high stakes game. If you want to test your luck, visit Seneca Gaming & Entertainment in Irving, NY. Our winners bring in thousands every day, including recent winners like...</p><p><br/></p><p><strong>Jane D – hit a $10,000 jackpot on Spartacus Gladiator of Rome</strong></p><p><strong>Sam P. - won $5,000 on Li'l Red</strong></p><p><strong>Jose – took home $91,473.36 from Shadow of Dream Catcher</strong></p><p><br/></p><p>No matter what your favorite game is, you always have a chance to win big! Visit us soon for your chance at walking away with an exciting prize.</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Take a Gamble",
+                "url": "/contact-us"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/dl2-1920w.jpg",
+            "ImageAlt": "Ready to hit a jackpot?",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Meet the Winners",
+          "properties": {
+            "Heading": "Meet the Winners",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Jose",
+                  "Text": {
+                    "html": "<p>$91,473.36 <br>Shadow of Dream Catcher</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg",
+                  "ImageAlt": "Jose",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Big winner!",
+                  "Text": {
+                    "html": "<p>harley davidson</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg",
+                  "ImageAlt": "Big winner!",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Gary",
+                  "Text": {
+                    "html": "<p>$8,126.00 <br>G-Ball(Bingo)</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg",
+                  "ImageAlt": "Gary",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Linda",
+                  "Text": {
+                    "html": "<p>$34,173.00 <br>Seneca Star (Bingo)</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg",
+                  "ImageAlt": "Linda",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$11,112.50 <br>Rich little piggies</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$12,121.80 <br>Lazer Lock</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Winner",
+                  "Text": {
+                    "html": "<p>$10,796.99 <br>Ultimate Fire Link</p>"
+                  },
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg",
+                  "ImageAlt": "Winner",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more",
+      "displayName": "Rules, Info & More",
+      "key": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "House rules, the Elite Players Club, comment card, jobs and more at Seneca Gaming & Entertainment."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Rules, Info & More",
+          "properties": {
+            "Heading": "Rules, Info & More",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Make the Most of Your Visit",
+          "properties": {
+            "Heading": "We Ask All Guests To Adhere To Our Casino Rules & Etiquette",
+            "Subheading": "Make The Most Of Your Visit",
+            "Body": {
+              "html": "<p>Seneca Gaming & Entertainment is all about having fun. We encourage all players to review and learn about casino rules, unacceptable behaviors, and activities, as well as our policies on electronic devices, lost or stolen items, promotions, as well as game-specific codes of conduct.</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Reach Out Now",
+                "url": "/contact-us"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "ImageAlt": "We Ask All Guests To Adhere To Our Casino Rules & Etiquette",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Rules and Info",
+          "properties": {
+            "Layout": "cards",
+            "Columns": "4",
+            "Background": "mist",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "House Rules",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/642227604_904072205709980_7484242969503376812_n-1920w.jpg",
+                  "ImageAlt": "House Rules",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Buttons": [
+                    {
+                      "text": "Learn More",
+                      "url": "/rule-info-and-more/house-rules"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Elite Player's Club",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg",
+                  "ImageAlt": "Elite Player's Club",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Buttons": [
+                    {
+                      "text": "Learn More",
+                      "url": "/rule-info-and-more/elite-players-club"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Comment Card",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg",
+                  "ImageAlt": "Comment Card",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Buttons": [
+                    {
+                      "text": "Learn More",
+                      "url": "/rule-info-and-more/comment-card"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Employment Opportunities",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/640139193_903928795724321_3659857814044972922_n-1920w.jpg",
+                  "ImageAlt": "Employment Opportunities",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Buttons": [
+                    {
+                      "text": "Learn More",
+                      "url": "/rule-info-and-more/employment-opportunities"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Business Inquiries",
+          "properties": {
+            "Heading": "Business Inquiries",
+            "Text": "For business and bus visit inquiries, email Irving.bus@senecagames.net or call 716-549-4389.",
+            "Buttons": [
+              {
+                "text": "Email Us",
+                "url": "mailto:Irving.bus@senecagames.net"
+              },
+              {
+                "text": "Call 716-549-4389",
+                "url": "tel:+17165494389"
+              }
+            ],
+            "Background": "blue"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more/news",
+      "displayName": "News",
+      "key": "c2d329639984b651ff86fbe9ae14e288",
+      "parent": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parentPath": "/rule-info-and-more",
+      "properties": {
+        "MetaDescription": "The latest news, giveaways and stories from Seneca Gaming & Entertainment."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - News",
+          "properties": {
+            "Heading": "News",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/photo1-1920w.webp",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Latest News",
+          "properties": {
+            "Heading": "Latest News",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Ed Nice Wants You to Win This New Year's Eve ATV Giveaway",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/photo1-1920w.webp",
+                  "ImageAlt": "Ed Nice Wants You to Win This New Year's Eve ATV Giveaway",
+                  "Buttons": [
+                    {
+                      "text": "Read More",
+                      "url": "https://wblk.com/seneca-irving-new-years-atv-giveaway/",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Ed nice loves all the ways to win big at seneca Gaming",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/attachment-Seneca-Gaming-December-Feature-1920w.webp",
+                  "ImageAlt": "Ed nice loves all the ways to win big at seneca Gaming",
+                  "Buttons": [
+                    {
+                      "text": "Read More",
+                      "url": "https://wblk.com/ed-nice-win-big-seneca-gaming-irving/",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Win the Weekend: Why Ed Nice Raves About the Relaxed Atmosphere at Seneca Gaming & Entertainment in Irving",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/attachment-Seneca-v3-1920w.webp",
+                  "ImageAlt": "Win the Weekend: Why Ed Nice Raves About the Relaxed Atmosphere at Seneca Gaming & Entertainment in Irving",
+                  "Buttons": [
+                    {
+                      "text": "Read More",
+                      "url": "https://wblk.com/win-the-weekend-ed-nice-seneca/",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more/house-rules",
+      "displayName": "House Rules",
+      "key": "f1e304c961b5dab8105568308347e96b",
+      "parent": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parentPath": "/rule-info-and-more",
+      "properties": {
+        "MetaDescription": "The house rules at Seneca Gaming & Entertainment, including age limits, conduct and guest policies."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - House Rules",
+          "properties": {
+            "Heading": "House Rules",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Our House Rules",
+          "properties": {
+            "Heading": "Our House Rules",
+            "Body": {
+              "html": "<p>1.No one under the age of 18 years of age is permitted on the gaming floor. Management reserves the right to deny entry.</p><p><br/></p><p>2.Seneca Gaming and Entertainment will not tolerate foul language, threatening, disruptive behavior, vandalism, or destruction of any Seneca Gaming and Entertainment property. Actions may lead to involuntary exclusion and/or charged with criminal offense.</p><p><br/></p><p>3.Outside food, soliciting, peddling, loitering, firearms, weapons, alcohol, and drugs are prohibited.</p><p><br/></p><p>4.Seneca Gaming and Entertainment is not responsible for accidents, injuries, or stoien/ioss of property.</p><p><br/></p><p>5.Reserving seats is prohibited during special promotions or events.</p><p><br/></p><p>6.All patrons must have a valid Government Issued Photo ID to cash out a Seneca Elite Card.</p><p><br/></p><p>7.Seneca Gaming and Entertainment patrons are responsible for using their own Seneca Elite Card. If a patron is using another patron's Seneca Elite Card, they will be denied any winnings and forfeit any credits.</p><p><br/></p><p>8.Patrons must cash out their own Seneca Elite Card before the end of the gaming day, or all credits/money will be forfeited.</p><p><br/></p><p>9.To claim winnings over $1 , 199.99, you must present valid Government Issued Photo ID and a Social Security Card. Seneca Gaming and Entertainment will hold unclaimed jackpots for up to thirty days.</p><p><br/></p><p>10.Promotional winners must have a valid Government Issued Photo ID to claim any prize(s). Any promotional win with a cumulative value of $600 or more in one calendar year is Subject to Form 1099-Misc (hot seats, ticket drawings, etc.).</p><p><br/></p><p>11.Residents of foreign countries without a US Tax Treaty (Canadians) will be subject to withholdings on all payouts.</p><p><br/></p><p>12.Seneca Elite Cards are required for all promotional enrollments, unless otherwise specified.</p><p><br/></p><p>13.Seneca Gaming and Entertainment is not responsible for malfunctions of any equipment including electronics. Malfunctions voids all pays and plays.</p><p><br/></p><p>14.Patrons must have a valid admission receipt to enter the Bingo session. Only one (1 ) Electronic device per person, unless specified. It is the players' responsibility to play all cards purchased, no refunds or exchanges for unused, mutilated, wet or wrongfully played paper.</p><p><br/></p><p>15.Each patron must claim their (own) winnings and must be presently playing throughout the session. Playing at the Video Gaming machines within the Bingo area is permitted when yelling bingo. Restroom breaks, food purchasing, courtesy breaks and emergencies are the only exceptions and will be limited to no more than 10 minutes.</p><p><br/></p><p>16.The patron must bingo on the last number called. It is the responsibility of the player - Not the Team Member's - to yell bingo loud enough for the caller to hear and stop the game. Once a caller closes a game, no other bingos will be honored. The number on the monitor is not official until the number is verbally called.</p><p><br/></p><p>17.Specials / Progressive Games are posted at the Bingo Admissions and at the Bingo Caller's Console. The winning patron(s) of a special / progressive game will be rewarded the posted prize amount.</p><p><br/></p><p>18.Multiple winners will share the total cash value of the game divided by the number of winners. Split payouts are rounded down to the nearest dollar.</p><p><br/></p><p>19.Management reserves the right to correct any prize payout that has been paid out incorrectly, or that contradicts the printed disclosure of those prizes.</p><p><br/></p><p>20.All prizes are non-transferable and non-refundable.</p><p><br/></p><p>21.Seneca Gaming and Entertainment is not responsible for typographical errors.</p><p><br/></p><p>22.All sales are final.</p><p><br/></p><p>23.How to cash out?</p><p><br/></p><p>Please print out your tickets before leaving the machine.</p><p><br/></p><ol><li>You have 180 days to cash out your ticket</li><li>Tickets can be redeemed at any kiosk or the cashier's cage</li></ol><p><br/></p>"
+            },
+            "Buttons": [
+              {
+                "text": "Download Our Win/Loss Statement",
+                "url": "https://irp.cdn-website.com/b47366d8/files/uploaded/Win_Loss_Statement_typeable.pdf",
+                "target": "_blank"
+              },
+              {
+                "text": "Reach Out Now",
+                "url": "/contact-us"
+              }
+            ],
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more/elite-players-club",
+      "displayName": "Elite Players Club",
+      "key": "4c573d4773a8eb342934504a7462a311",
+      "parent": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parentPath": "/rule-info-and-more",
+      "properties": {
+        "MetaDescription": "Joining the Seneca Elite Player's Club is free: store your credits, get exclusive promotions and chances at free play."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Elite Player's Club",
+          "properties": {
+            "Heading": "Elite Player's Club",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_irving_rules_1-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Seneca Elite Player's Club",
+          "properties": {
+            "Heading": "Seneca Elite Player's Club",
+            "Body": {
+              "html": "<p>Joining the Elite Player's Club is free and easy. Visit any of our locations to sign-up and start playing. The card will store all your credits, score you exclusive promotions and chances to free play!</p><p>Completely FREE to join, must be 18+ years old</p><p><strong>Keep all your rewards in one convenient place</strong></p><p><strong>Add any amount of money onto your card to get started</strong></p>"
+            },
+            "Buttons": [
+              {
+                "text": "Reach Out Now",
+                "url": "/contact-us"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/seneca_irving_rules_1-1920w.jpg",
+            "ImageAlt": "Seneca Elite Player's Club",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Getting Started",
+          "properties": {
+            "Heading": "Getting Started",
+            "Body": {
+              "html": "<p>1.Must be at least 18 years of age to participate.</p><p><br/></p><p>2. Valid acceptable government-issued photo identification with proof of age and expiration date required to obtain a Seneca Elite Player's Club Card.</p><p><br/></p><p>3. Seneca Elite Player's Club Card membership is free to join.</p><p><br/></p><p>4. Benefits are intended for the use of the person listed on the account and have no cash value.</p><p><br/></p><p>5. Membership is non-transferable and may be cancelled at the discretion of the Seneca Gaming & Entertainment Management. Points will not be eligible to transfer to any other account for any reason.</p><p><br/></p><p>6. Limit one (1) membership per person.</p><p><br/></p><p>7. To redeem rewards, Seneca Elite Player's Club Cards and valid acceptable government-issued photo identification must be presented.</p><p><br/></p><p>8. Seneca Elite Player's Club Card accounts with no activity (i.e. no point earnings) for 365 consecutive days will forfeit/expire any unredeemed points or offers, and purged any time thereafter.</p><p><br/></p><p>9. Points earned through promotions cannot be used toward the qualification of other promotions.</p><p><br/></p><p>10. It is the member's responsibility to properly insert/check in/swipe their Seneca Elite Player's Club Card into the machine when playing the Video Gaming Machines, playing Poker (non-tournament play) and purchasing their bingo admission.</p><p><br/></p><p>11. Management reserves the right to adjust point balances and/or an account/membership status due to computer error, machine malfunction, operator error, fraud or other misuse of the Seneca Elite Player's Club Card without notifying the membership holder.</p><p><br/></p><p>12. Each member is responsible for selecting a Personal Identification Number (PIN) for his or her Seneca Elite Player's Club Card account. Each member must keep this PIN confidential and secure, and is responsible for any activity on his or her account when the account is accessed by using this PIN.</p><p><br/></p><p>13. Seneca Gaming & Entertainment will collect and use the personal information on a members account for marketing/promotional and other business related purposes.</p><p><br/></p><p>14. In order to be eligible for the Seneca Elite Player's Club Card benefits, direct marketing promotions, incentives and rewards, members are responsible for notifying Seneca Gaming & Entertainment of any name, address, phone number or email change(s). Seneca Gaming & Entertainment is not responsible for lost or misdirected correspondence.</p><p><br/></p><p>15. Management reserves the right to revoke, modify or revise qualifications for receiving coupons, discounts, offers, points, invitations and comps at any time, without prior notice.</p><p><br/></p><p>16. Seneca Elite Player's Club Cards remain the property of Seneca Gaming & Entertainment. Seneca Gaming & Entertainment is not responsible for lost, stolen or misused Seneca Elite Player's Club Cards or points redeemed.</p><p><br/></p><p>17. Seneca Gaming & Entertainment Management reserves the right to cancel, revoke, amend or modify this program at any time.</p><p><br/></p><p>18. Fraudulent use of the card, including point theft, will result in the loss of Seneca Elite Player's Club Card membership and all privileges may be permanently revoked.</p><p><br/></p><p>19. Seneca Gaming & Entertainment and/or its designee may use names, pictures and likenesses of members for promotional purposes without further compensation.</p><p><br/></p><p>20. Member's use of the Seneca Elite Player's Club Card indicates acceptance of the foregoing rules and all the terms and conditions of the Seneca Elite Player's Club Card.</p><p><br/></p><p>21. Individuals prohibited from gambling by Seneca Gaming & Entertainment or Seneca Gaming Authority (SGA) will not be eligible to participate in the Seneca Elite Player's Club Card program as a promotional basis.</p><p><br/></p><p>22. In consideration of, and as a strict condition of individual's participation in this promotion, winners, heirs and personal representatives hereby waive and release all rights, claims, demands and/or causes of action against Seneca Gaming & Entertainment.</p><p><br/></p><p>23. All benefits will be awarded in compliance with all Seneca Gaming & Entertainment and SGA rules and regulations promulgated there under.</p><p><br/></p><p>24. Other restrictions may apply.</p><p><br/></p><p>Management reserves the right to modify or discontinue this program anytime without prior notice. Seneca Gaming & Entertainment is not responsible for typographical errors.</p><p><br/></p><p><strong>PLEASE CASH OUT BEFORE YOU LEAVE OR ALL CREDITS WILL BE LOST!</strong><br/></p>"
+            },
+            "MediaPosition": "left",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more/comment-card",
+      "displayName": "Comment Card",
+      "key": "6049c28bff026c904a014175e67be48e",
+      "parent": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parentPath": "/rule-info-and-more",
+      "properties": {
+        "MetaDescription": "Tell Seneca Gaming & Entertainment what we do well and where our services can improve."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Comment Card",
+          "properties": {
+            "Heading": "Comment Card",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Let Us Know What You Think",
+          "properties": {
+            "Heading": "Let Us Know What You Think!",
+            "Text": "As a valued guest, your feedback is extremely important to us. Please take a moment to fill out our comment card below. It will help identify what we do well, and where you think our services can improve.",
+            "Buttons": [
+              {
+                "text": "Reach Out Now",
+                "url": "/contact-us"
+              }
+            ],
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more/employment-opportunities",
+      "displayName": "Employment Opportunities",
+      "key": "9e2ec44b7b8402f76e93fce8e5c5f7ac",
+      "parent": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parentPath": "/rule-info-and-more",
+      "properties": {
+        "MetaDescription": "Join the team at Seneca Gaming & Entertainment. Apply online or pick up an application at any of our locations."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Employment Opportunities",
+          "properties": {
+            "Heading": "Employment Opportunities",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Interested in Joining Our Team",
+          "properties": {
+            "Heading": "Interested in joining our team?",
+            "Body": {
+              "html": "<p>You may also pick up an application at any of our locations Or download the application below (Adobe Acrobat app required):</p><p>Please Submit completed applications/resumes to:</p><p><br/></p><p>sthompson@senecagames.net or Erin.Spring@senecagames.net</p><p><br/></p><p>Pre-employment Drug Screen and SGA Licensing Background are required for employment.</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Apply Online",
+                "url": "https://senecagaming.bamboohr.com/careers",
+                "target": "_blank"
+              },
+              {
+                "text": "Download Application",
+                "url": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:a4aab6a9-9362-4ecc-a34f-0e89492789bd",
+                "target": "_blank"
+              }
+            ],
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/rule-info-and-more/win-loss-statement",
+      "displayName": "Win/Loss Statement",
+      "key": "2b595106895a9434859dbbc63949cda0",
+      "parent": "a2fff8cd310ab80498ce7b904ebe979d",
+      "parentPath": "/rule-info-and-more",
+      "properties": {
+        "MetaDescription": "Download the Seneca Gaming & Entertainment win/loss statement form."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Win/Loss Statement",
+          "properties": {
+            "Heading": "Win/Loss Statement",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/weflawerlgverkg-1920w.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Download Our Win/Loss Statement",
+          "properties": {
+            "Heading": "Download Our Win/Loss Statement",
+            "Buttons": [
+              {
+                "text": "Download Statement",
+                "url": "https://irp.cdn-website.com/b47366d8/files/uploaded/Win_Loss_Statement_typeable.pdf",
+                "target": "_blank"
+              }
+            ],
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    },
+    {
+      "path": "/contact-us",
+      "displayName": "Contact Us",
+      "key": "04cc5b858cc9e8aff80edb0c1a489e75",
+      "parent": "4a4633b41b987da93e75e4f025079517",
+      "parentPath": "/",
+      "properties": {
+        "MetaDescription": "Contact Seneca Gaming & Entertainment in Irving, Salamanca and Oil Spring, New York."
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Contact Us",
+          "properties": {
+            "Heading": "Contact Us",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Our Locations",
+          "properties": {
+            "Heading": "Come and Play!",
+            "Intro": "Our Locations",
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Irving",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-e81a0e8a-240w.jpg",
+                  "ImageAlt": "Seneca Gaming & Entertainment Irving",
+                  "Text": {
+                    "html": "<p><strong>716-549-4389</strong><br>11099 Route 5, Irving, NY 14081</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Call Irving",
+                      "url": "tel:+17165494389"
+                    },
+                    {
+                      "text": "Get Directions",
+                      "url": "https://www.google.com/maps/search/?api=1&query=11099%20Route%205%2C%20Irving%2C%20NY%2014081",
+                      "target": "_blank"
+                    },
+                    {
+                      "text": "Visit Irving",
+                      "url": "/irving"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Salamanca",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/sal-280w+%282%29-240w.jpg",
+                  "ImageAlt": "Seneca Gaming & Entertainment Salamanca",
+                  "Text": {
+                    "html": "<p><strong>716-945-4080</strong><br>768 Broad St, Salamanca, NY 14779</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Call Salamanca",
+                      "url": "tel:+17169454080"
+                    },
+                    {
+                      "text": "Get Directions",
+                      "url": "https://www.google.com/maps/search/?api=1&query=768%20Broad%20St%2C%20Salamanca%2C%20NY%2014779",
+                      "target": "_blank"
+                    },
+                    {
+                      "text": "Visit Salamanca",
+                      "url": "/salamanca"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Oil Spring",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-280w+%281%29-240w.jpg",
+                  "ImageAlt": "Seneca Gaming & Entertainment Oil Spring",
+                  "Text": {
+                    "html": "<p><strong>716-780-8787</strong><br>5374 W Shore Rd, Cuba, NY 14727</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Call Oil Spring",
+                      "url": "tel:+17167808787"
+                    },
+                    {
+                      "text": "Get Directions",
+                      "url": "https://www.google.com/maps/search/?api=1&query=5374%20W%20Shore%20Rd%2C%20Cuba%2C%20NY%2014727",
+                      "target": "_blank"
+                    },
+                    {
+                      "text": "Visit Oil Spring",
+                      "url": "/oil-spring"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Have Questions",
+          "properties": {
+            "Heading": "Have questions?",
+            "Text": "We're here for all your questions to give the most up to date information.",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    }
+  ]
+}

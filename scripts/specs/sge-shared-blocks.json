@@ -1,0 +1,21 @@
+{
+  "folder": { "name": "Seneca Shared Blocks", "parent": "env:ASSET_BASE_FOLDER_ID" },
+  "contentType": "SgeSignupForm",
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "displayName": "Stay in the Loop Sign-up Form",
+      "key": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d",
+      "properties": {
+        "Heading": "Stay in the Loop!",
+        "Text": "Enter your email to receive exclusive promotions, updates, and special offers.",
+        "EmailLabel": "Email",
+        "ButtonLabel": "Send Message",
+        "SuccessMessage": "Thank you for signing up! Watch your inbox for exclusive promotions and special offers.",
+        "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/cyber-1920w.jpg",
+        "Background": "white"
+      }
+    }
+  ]
+}

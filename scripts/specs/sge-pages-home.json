@@ -1,0 +1,285 @@
+{
+  "site": {
+    "parent_container_key": "4a4633b41b987da93e75e4f025079517",
+    "deployed_url": "http://seneca.optimoey.com",
+    "locale": "en"
+  },
+  "conventions": {
+    "experience": "Every page is a BlankExperience. Every block below is a sectionEnabled-only component: put each one directly in the experience outline, in the order given. Do not wrap them in BlankSection rows or columns.",
+    "values": "url properties take a plain string. Arrays of url take a list of strings. link values are {text,url,title,target}. richText values are {\"html\": \"<p>...</p>\"} with ONE continuous HTML string (no newlines between tags). Items of an array of embedded components are each wrapped as {\"properties\":{...}}. Omit properties that are not listed.",
+    "shared": "An item with \"shared\" is an existing published shared block: reference it by its content key, do not create a copy."
+  },
+  "pages": [
+    {
+      "path": "/",
+      "displayName": "Seneca Gaming & Entertainment",
+      "homepage": true,
+      "note": "UPDATE the existing start page 4a4633b41b987da93e75e4f025079517 in place (keep its display name). It currently has an empty composition.",
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Seneca Offers More",
+          "properties": {
+            "Heading": "Seneca Offers More",
+            "Subheading": "More Winning. More Comfort. More Entertainment.",
+            "Tagline": "Nothing Else Comes Close.",
+            "VideoUrl": "https://vid.cdn-website.com/b47366d8/videos/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v-v.mp4",
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v.v2.0000000-1920w.jpg",
+            "Size": "tall"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "View Our Locations",
+          "properties": {
+            "Heading": "View Our Locations",
+            "Layout": "logos",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Irving",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-280w.jpg",
+                  "ImageAlt": "Seneca Gaming & Entertainment Irving",
+                  "Buttons": [
+                    {
+                      "text": "Irving",
+                      "url": "/irving"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Salamanca",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/logo-sge-salamanca-1-280w.jpg",
+                  "ImageAlt": "Seneca Gaming & Entertainment Salamanca",
+                  "Buttons": [
+                    {
+                      "text": "Salamanca",
+                      "url": "/salamanca"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Oil Spring",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-spring-logo-1+%281%29-280w.jpg",
+                  "ImageAlt": "Seneca Gaming & Entertainment Oil Spring",
+                  "Buttons": [
+                    {
+                      "text": "Oil Spring",
+                      "url": "/oil-spring"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "You Deserve the Best in Class",
+          "properties": {
+            "Heading": "You Deserve the Best in Class",
+            "Text": "Three locations across Western New York, more than 650 machines and thousands of jackpots paid out every month. From penny slots to $10 machines, electronic bingo to dealerless poker, there's a seat with your name on it. No kiosks or robots, just friendly people and great games.",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Latest and Greatest Slot Additions",
+          "properties": {
+            "Heading": "Latest and Greatest Slot Additions",
+            "Body": {
+              "html": "<p>We're constantly adding new and favorite games! Some recent additions to hit the floor include Mariachi Fortunes Trio, Gold Nudge, Firecracker Fortunes, Cash Master Blaster &amp; more!</p>"
+            },
+            "Slides": [
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_dl-1920w.webp",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_ttt-1920w.webp",
+              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_sl-1920w.webp"
+            ],
+            "ImageAlt": "New slot game",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Where It All Happens",
+          "properties": {
+            "Heading": "Seneca Gaming & Entertainment Is Where It All Happens",
+            "Buttons": [
+              {
+                "text": "Take a Gamble",
+                "url": "/contact-us"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
+            "ImageAlt": "Guests enjoying the gaming floor",
+            "MediaPosition": "right",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeJackpotCounter",
+          "name": "2026 Jackpot Payout",
+          "properties": {
+            "CurrencySymbol": "$",
+            "Amount": "10706234",
+            "Heading": "2026 Jackpot Payout",
+            "Subheading": "Thousands of jackpots are won every month!",
+            "Footnote": "* From All 3 Locations – Through 12/23",
+            "Background": "charcoal"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Bingo, Slots and Poker",
+          "properties": {
+            "Layout": "cards",
+            "Columns": "3",
+            "Background": "white",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Bingo",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg",
+                  "ImageAlt": "Bingo hall",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Text": {
+                    "html": "<p>Whether you daub or play electronic, with the help of our friendly team of employees, you'll become a bingo pro in no time!</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Irving",
+                      "url": "/irving/bingo-hall"
+                    },
+                    {
+                      "text": "Salamanca",
+                      "url": "/salamanca/salamanca-bingo-hall"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Slots",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
+                  "ImageAlt": "Slot machines",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Text": {
+                    "html": "<p>You're in luck! Seneca Gaming &amp; Entertainment is Western New York's premier Class II location for the biggest jackpot payouts with your best chances to win big.</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Irving",
+                      "url": "/irving/gaming-floor"
+                    },
+                    {
+                      "text": "Salamanca",
+                      "url": "/salamanca/game-room-salamanca"
+                    },
+                    {
+                      "text": "Oil Spring",
+                      "url": "/oil-spring/game-room-oil-spring"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Poker",
+                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
+                  "ImageAlt": "Poker chips and cards",
+                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
+                  "Text": {
+                    "html": "<p><strong>(Salamanca Only)</strong></p><p>4 dealerless electronic poker tables. Texas Hold'em and Omaha. Cash games available during operating hours!</p>"
+                  },
+                  "Buttons": [
+                    {
+                      "text": "Take a Gamble",
+                      "url": "/salamanca/salamanca-poker"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Where Fame Meets Fortune",
+          "properties": {
+            "Heading": "Where Fame Meets Fortune!",
+            "Body": {
+              "html": "<p>Looking for plans for a fun night out? Want to try your luck on over 650 machines? At Seneca Gaming &amp; Entertainment, we provide everything you need for the ultimate gaming experience. Whether you want to play on our penny slots, $10 machines or are interested in joining us for a special bingo night, we have something for everyone. Every day, we pay out thousands of dollars to our winners, so winnings are just around the corner!</p><p>We take pride in being one of the go-to gaming and entertainment centers in Western New York. Stop by soon to join the fun!</p>"
+            },
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/slot+2026.png",
+            "ImageAlt": "Slot machine",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Events",
+          "properties": {
+            "Heading": "There's Always Something New to Do!",
+            "Subheading": "Seneca Gaming & Entertainment Events",
+            "Body": {
+              "html": "<p>Find your way to one of the most spectacular WNY casino nights out with our top-class events.</p>"
+            },
+            "Buttons": [
+              {
+                "text": "Take a Gamble",
+                "url": "/irving/bingo-hall"
+              }
+            ],
+            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/shutterstock_2541068097.jpg",
+            "ImageAlt": "Friends celebrating a night out",
+            "MediaPosition": "right",
+            "Background": "mist"
+          }
+        },
+        {
+          "contentType": "SgeCtaBand",
+          "name": "Jazzy's Place",
+          "properties": {
+            "Heading": "Jazzy's Place",
+            "Text": "Come see us for one of the best fish fries in WNY!",
+            "Buttons": [
+              {
+                "text": "View Location",
+                "url": "/salamanca/jazzys-place"
+              }
+            ],
+            "Background": "blue"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Who We Are",
+          "properties": {
+            "Heading": "Who We Are",
+            "Subheading": "We Want to Give You a Quality Experience",
+            "Body": {
+              "html": "<p>We're here to serve you. No kiosks or robots, just experienced and courteous staff who deliver quality service and helpful information every day.</p>"
+            },
+            "VideoUrl": "https://vid.cdn-website.com/5bf2bbc4/videos/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29-v.mp4",
+            "ImageUrl": "https://irp.cdn-website.com/5bf2bbc4/dms3rep/multi/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29.v2.0000000.jpg",
+            "ImageAlt": "Seneca Gaming & Entertainment team and guests",
+            "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeSignupForm",
+          "name": "Stay in the Loop Sign-up Form",
+          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+        }
+      ]
+    }
+  ]
+}
