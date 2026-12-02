@@ -266,6 +266,7 @@
 .example pre { margin: 0; padding: 14px 16px; overflow-x: auto; }
 .code pre code,
 .example pre code { font-size: 0.92rem; line-height: 1.6; white-space: pre; }
+.promptBox pre code { white-space: pre-wrap; overflow-wrap: anywhere; } /* a prompt is a paragraph, so it wraps instead of scrolling */
 .what {
   font-size: 0.93rem;
   margin: -8px 0 18px 4px;

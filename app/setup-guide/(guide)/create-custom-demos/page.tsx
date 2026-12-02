@@ -3,6 +3,8 @@ import s from '../../setup-guide.module.css';
 import Toc, { type TocItem } from '../../_components/Toc';
 import { recordView } from '../../_lib/recordView';
 import MarkDesktop from '../../_sections/MarkDesktop';
+import Rebrand from '../../_sections/Rebrand';
+import Recreate from '../../_sections/Recreate';
 import CustomDemosIntro from '../../_sections/CustomDemosIntro';
 import { ComingBack, EnvReference, GroundRules, Ready } from '../../_sections/Reference';
 import { DEFAULT_FOLDERS } from '../../_lib/folders';
@@ -19,6 +21,8 @@ const TOC_ITEMS: TocItem[] = [
   { href: '#run', label: 'Run the commands' },
   { href: '#after', label: 'After the commands have run' },
   { href: '#mark', label: 'Set up Mark Desktop' },
+  { href: '#rebrand', label: 'Rebrand your demo site' },
+  { href: '#recreate', label: 'Be creative: recreate pages' },
   { href: '#later', label: 'Coming back later' },
   { href: '#rules', label: 'Ground rules' },
   { href: '#envref', label: '.env reference' },
@@ -42,6 +46,8 @@ export default async function CreateCustomDemosPage() {
         <CustomDemosIntro />
         <Ready container={DEFAULT_FOLDERS.container} />
         <MarkDesktop />
+        <Rebrand />
+        <Recreate />
         <ComingBack />
         <GroundRules />
         <EnvReference />
