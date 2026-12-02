@@ -14,6 +14,8 @@ export type NavLink = { label: string; href: string; external?: boolean };
 /** One of the three Seneca casinos, shown as a column in the footer and a phone number in the top bar. */
 export type Location = {
   name: string;
+  /** The location's landing page (the parent of its pages in the CMS tree); the footer heading links here. */
+  href: string;
   /** Small badge image in /public. */
   badge: string;
   links: NavLink[];
@@ -32,12 +34,13 @@ const INSTAGRAM = 'https://www.instagram.com/senecagaming/';
 const locations = [
   {
     name: 'Irving',
+    href: '/irving',
     badge: '/locations/irving.jpg',
     links: [
-      { label: 'Irving Slots', href: '/gaming-floor' },
-      { label: 'Irving Bingo Hall', href: '/bingo-hall' },
-      { label: 'Irving Bus Groups', href: '/irving-bus-groups' },
-      { label: 'Concessions', href: '/concessions' },
+      { label: 'Irving Slots', href: '/irving/gaming-floor' },
+      { label: 'Irving Bingo Hall', href: '/irving/bingo-hall' },
+      { label: 'Irving Bus Groups', href: '/irving/irving-bus-groups' },
+      { label: 'Concessions', href: '/irving/concessions' },
     ],
     phone: '716-549-4389',
     addressLines: ['11099 Route 5', 'Irving, NY 14081'],
@@ -46,13 +49,14 @@ const locations = [
   },
   {
     name: 'Salamanca',
+    href: '/salamanca',
     badge: '/locations/salamanca.jpg',
     links: [
-      { label: 'Salamanca Slots', href: '/game-room-salamanca' },
-      { label: 'Salamanca Bingo Hall', href: '/salamanca-bingo-hall' },
-      { label: 'Salamanca Poker', href: '/salamanca-poker' },
-      { label: 'Bus Groups', href: '/bus-groups' },
-      { label: "Jazzy's Place", href: '/jazzys-place' },
+      { label: 'Salamanca Slots', href: '/salamanca/game-room-salamanca' },
+      { label: 'Salamanca Bingo Hall', href: '/salamanca/salamanca-bingo-hall' },
+      { label: 'Salamanca Poker', href: '/salamanca/salamanca-poker' },
+      { label: 'Bus Groups', href: '/salamanca/bus-groups' },
+      { label: "Jazzy's Place", href: '/salamanca/jazzys-place' },
     ],
     phone: '716-945-4080',
     addressLines: ['768 Broad St', 'Salamanca, NY 14779'],
@@ -61,8 +65,9 @@ const locations = [
   },
   {
     name: 'Oil Spring',
+    href: '/oil-spring',
     badge: '/locations/oil-spring.jpg',
-    links: [{ label: 'Oil Spring Slots', href: '/game-room-oil-spring' }],
+    links: [{ label: 'Oil Spring Slots', href: '/oil-spring/game-room-oil-spring' }],
     phone: '716-780-8787',
     addressLines: ['5374 W Shore Rd', 'Cuba, NY 14727'],
     facebook: 'https://www.facebook.com/senecagamingoilspring/',
@@ -95,7 +100,11 @@ export const siteConfig = {
   logoLightSrc: '/seneca-logo-white.png',
   logoAlt: 'Seneca Gaming & Entertainment',
 
-  /** The three casinos: footer columns, plus the phone numbers in the top bar. */
+  /**
+   * The three casinos: footer columns, plus the phone numbers in the top bar.
+   * Link addresses follow the CMS page tree: a location page (/irving, /salamanca, /oil-spring)
+   * with its pages below it, which is also what builds the header dropdowns.
+   */
   locations,
 
   /** Extra links on the right of the top utility bar (the phone numbers are added automatically). */
@@ -115,10 +124,27 @@ export const siteConfig = {
    * site, so it now leads to the Elite Players Club page (membership info and sign-up).
    */
   accountLabel: 'Elite Players Club',
-  accountHref: '/elite-players-club',
+  accountHref: '/rule-info-and-more/elite-players-club',
 
   /** Footer. */
   footerTagline: 'More Winning. More Comfort. More Entertainment.',
+  /**
+   * Row of links under the location columns, for the pages that are not under a location.
+   * Addresses follow the CMS page tree (the main menu shows the same pages).
+   */
+  footerLinksLabel: 'More from Seneca',
+  footerLinks: [
+    { label: 'Winter Heat', href: '/winter-heat' },
+    { label: 'Winners', href: '/winners' },
+    { label: 'Rules, Info & More', href: '/rule-info-and-more' },
+    { label: 'News', href: '/rule-info-and-more/news' },
+    { label: 'House Rules', href: '/rule-info-and-more/house-rules' },
+    { label: 'Elite Players Club', href: '/rule-info-and-more/elite-players-club' },
+    { label: 'Comment Card', href: '/rule-info-and-more/comment-card' },
+    { label: 'Employment Opportunities', href: '/rule-info-and-more/employment-opportunities' },
+    { label: 'Win/Loss Statement', href: '/rule-info-and-more/win-loss-statement' },
+    { label: 'Contact Us', href: '/contact-us' },
+  ] satisfies NavLink[],
   footerLegal: 'Copyright © Seneca Gaming & Entertainment | All Rights Reserved',
   footerLegalLinks: [] as NavLink[],
 } as const;

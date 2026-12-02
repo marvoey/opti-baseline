@@ -3,8 +3,9 @@ import { siteConfig, telHref } from '@/lib/siteConfig';
 
 /**
  * Seneca footer: charcoal background, white logo and tagline on top, then one
- * column per casino (badge, page links, phone, address, Facebook and Instagram)
- * and a copyright line. The locations come from siteConfig.locations.
+ * column per casino (badge, page links, phone, address, Facebook and Instagram),
+ * a row of links to the other pages, and a copyright line. The locations and
+ * links come from siteConfig (locations, footerLinks).
  *
  * Facebook and Instagram are drawn inline (outline style): lucide-react 1.x no
  * longer ships brand icons.
@@ -75,7 +76,11 @@ const Footer = () => (
               height={84}
               className="mb-4 h-auto w-40 rounded-lg"
             />
-            <h4 className="font-display text-2xl tracking-wide text-white">{loc.name} Location</h4>
+            <h4 className="font-display text-2xl tracking-wide text-white">
+              <Link href={loc.href} className="transition-colors hover:text-blue-300">
+                {loc.name} Location
+              </Link>
+            </h4>
             <ul className="mt-4 space-y-2 text-sm">
               {loc.links.map((link) => (
                 <li key={link.label}>
@@ -121,6 +126,20 @@ const Footer = () => (
           </div>
         ))}
       </div>
+
+      {siteConfig.footerLinks.length > 0 ? (
+        <nav aria-label={siteConfig.footerLinksLabel} className="mt-12 border-t border-white/15 pt-8">
+          <ul className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-center text-sm">
+            {siteConfig.footerLinks.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="text-white/80 transition-colors hover:text-white">
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ) : null}
     </div>
 
     <div className="border-t border-white/15">
