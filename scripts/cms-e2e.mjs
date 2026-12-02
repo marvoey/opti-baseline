@@ -177,7 +177,9 @@ function analyze(content, knownTypes) {
     if (!isObj(value)) return;
 
     const meta = value._metadata;
-    if (value.__typename && meta?.key && !meta.types?.includes('_Page')) {
+    // Media (images, videos) referenced by a content reference are assets, not shared blocks: the
+    // block REST check below does not apply to them, and they have no component to render.
+    if (value.__typename && meta?.key && !meta.types?.includes('_Page') && !meta.types?.includes('_Media')) {
       // A nested content item resolved through a content reference (shared block).
       const fields = Object.entries(value).filter(([k, v]) => !k.startsWith('_') && k !== '__typename' && v !== null && v !== '');
       if (!stats.shared.has(meta.key)) stats.shared.set(meta.key, value.__typename);

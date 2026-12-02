@@ -1,6 +1,8 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { SgeButtons, SgeImage, SgeProse, sgeBackground, sgeButtonsField, sgeTone } from './sgeUi';
+import { SgeButtons, SgeProse, sgeBackground, sgeButtonsField, sgeTone } from './sgeUi';
+import { mediaOf, resolveImage, resolveImages } from './sgeMedia';
+import SgeImage from '../app/_components/SgeImage';
 
 /**
  * [SGE] Media + Text: a heading, text and buttons beside a picture, a video or a
@@ -9,6 +11,9 @@ import { SgeButtons, SgeImage, SgeProse, sgeBackground, sgeButtonsField, sgeTone
  *
  * The slideshow is plain CSS scroll-snap (swipe on a phone, scroll or arrow keys on a
  * laptop), so it needs no client script and every slide is in the page HTML.
+ *
+ * Images are CMS media items (built-in ImageMedia); the old image URL fields are kept,
+ * deprecated, as the fallback for content that has no media yet.
  */
 export const SgeMediaTextContentType = contentType({
   key: 'SgeMediaText',
@@ -40,10 +45,11 @@ export const SgeMediaTextContentType = contentType({
       sortOrder: 30,
     },
     ...sgeButtonsField(40, 3),
-    ImageUrl: {
-      type: 'url',
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
       displayName: 'Image',
-      description: 'Link to a photo. Used when there is no video or slideshow.',
+      description: 'Photo beside the text, picked from the media library. Used when there is no video or slideshow.',
       sortOrder: 50,
     },
     ImageAlt: {
@@ -59,13 +65,13 @@ export const SgeMediaTextContentType = contentType({
       description: 'Link to an MP4 video that plays silently on a loop. Replaces the image and slideshow.',
       sortOrder: 60,
     },
-    Slides: {
+    SlidesMedia: {
       type: 'array',
       displayName: 'Slideshow images',
-      description: 'Links to two or more photos to show as a swipeable slideshow. Replaces the single image.',
+      description: 'Two or more photos from the media library, shown as a swipeable slideshow. Replaces the single image.',
       sortOrder: 70,
       maxItems: 10,
-      items: { type: 'url' },
+      items: { type: 'contentReference', allowedTypes: ['_image'] },
     },
     MediaPosition: {
       type: 'string',
@@ -78,6 +84,20 @@ export const SgeMediaTextContentType = contentType({
       ],
     },
     ...sgeBackground(90),
+    ImageUrl: {
+      type: 'url',
+      displayName: 'Image URL (deprecated)',
+      description: 'Deprecated: use the Image field. Still shown when that field is empty.',
+      sortOrder: 950,
+    },
+    Slides: {
+      type: 'array',
+      displayName: 'Slideshow image URLs (deprecated)',
+      description: 'Deprecated: use the Slideshow images field. Still shown when that field is empty.',
+      sortOrder: 970,
+      maxItems: 10,
+      items: { type: 'url' },
+    },
   },
 });
 
@@ -89,8 +109,10 @@ export default function SgeMediaText({ content }: Props) {
   const tone = sgeTone(content.Background, 'white');
 
   const video = content.VideoUrl?.default;
-  const slides = (content.Slides ?? []).map((slide) => slide?.default).filter((src): src is string => !!src);
-  const image = content.ImageUrl?.default;
+  const slides = resolveImages(content.SlidesMedia, content.Slides);
+  const slidesField = (content.SlidesMedia ?? []).some((s) => mediaOf(s)) ? 'SlidesMedia' : 'Slides';
+  const image = resolveImage(content.ImageMedia, content.ImageUrl);
+  const imageField = mediaOf(content.ImageMedia) ? 'ImageMedia' : 'ImageUrl';
   const hasMedia = !!(video || slides.length > 0 || image);
   const mediaRight = content.MediaPosition === 'right';
   const alt = content.ImageAlt ?? content.Heading ?? '';
@@ -104,7 +126,7 @@ export default function SgeMediaText({ content }: Props) {
             {video ? (
               <video
                 src={video}
-                poster={image ?? undefined}
+                poster={image?.src}
                 autoPlay
                 muted
                 loop
@@ -116,31 +138,38 @@ export default function SgeMediaText({ content }: Props) {
               />
             ) : slides.length > 0 ? (
               <div
-                {...pa('Slides')}
+                {...pa(slidesField)}
                 role="group"
                 aria-roledescription="carousel"
                 aria-label={content.Heading ?? undefined}
                 tabIndex={0}
                 className="flex snap-x snap-mandatory gap-3 overflow-x-auto rounded-2xl pb-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800"
               >
-                {slides.map((src, i) => (
-                  <SgeImage
-                    key={src + i}
-                    src={src}
-                    alt={`${alt} ${i + 1}`.trim()}
-                    eager={i === 0}
-                    className={`aspect-[4/3] shrink-0 snap-center rounded-2xl object-cover ${
+                {slides.map((slide, i) => (
+                  <div
+                    key={slide.src + i}
+                    className={`relative aspect-[4/3] shrink-0 snap-center overflow-hidden rounded-2xl ${
                       slides.length > 1 ? 'w-[85%]' : 'w-full'
                     }`}
-                  />
+                  >
+                    <SgeImage
+                      image={slide}
+                      fill
+                      alt={`${alt} ${i + 1}`.trim()}
+                      eager={i === 0}
+                      sizes="(min-width: 1152px) 480px, (min-width: 768px) 40vw, 85vw"
+                      className="object-cover"
+                    />
+                  </div>
                 ))}
               </div>
             ) : image ? (
               <SgeImage
-                src={image}
+                image={image}
                 alt={alt}
-                attrs={pa('ImageUrl')}
-                className="w-full rounded-2xl object-cover"
+                sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
+                attrs={pa(imageField)}
+                className="h-auto w-full rounded-2xl object-cover"
               />
             ) : null}
           </div>

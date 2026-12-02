@@ -1,12 +1,17 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { SgeButtons, SgeImage, SgeProse, sgeBackground, sgeTone } from './sgeUi';
+import { SgeButtons, SgeProse, sgeBackground, sgeTone } from './sgeUi';
+import { resolveImage } from './sgeMedia';
+import SgeImage from '../app/_components/SgeImage';
 
 /**
  * One card in the grid. This is an EMBEDDED item type: it lives inside the card
  * grid's "Cards" list, so editors add, reorder and remove cards in place and each
  * card keeps its own picture, title, text and buttons together. It has no
  * compositionBehaviors on purpose, so it cannot be dropped on a page by itself.
+ *
+ * The photo and the small logo are CMS media items (built-in ImageMedia); the old URL
+ * fields are kept, deprecated, as the fallback for cards that have no media yet.
  */
 export const SgeCardItemContentType = contentType({
   key: 'SgeCardItem',
@@ -15,10 +20,11 @@ export const SgeCardItemContentType = contentType({
   description: 'One card in a card grid: a picture, a title, some text and buttons.',
   mayContainTypes: [],
   properties: {
-    ImageUrl: {
-      type: 'url',
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
       displayName: 'Image',
-      description: 'Link to the card photo (or the logo, in the logo row layout).',
+      description: 'The card photo (or the logo, in the logo row layout), picked from the media library.',
       sortOrder: 10,
     },
     ImageAlt: {
@@ -27,10 +33,11 @@ export const SgeCardItemContentType = contentType({
       description: 'Short description of the picture, read aloud for people who cannot see it.',
       sortOrder: 20,
     },
-    LogoUrl: {
-      type: 'url',
+    LogoMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
       displayName: 'Small logo',
-      description: 'Optional small logo shown on the corner of the photo.',
+      description: 'Optional small logo on the corner of the photo, picked from the media library.',
       sortOrder: 30,
     },
     Title: {
@@ -52,6 +59,18 @@ export const SgeCardItemContentType = contentType({
       sortOrder: 60,
       maxItems: 4,
       items: { type: 'link' },
+    },
+    ImageUrl: {
+      type: 'url',
+      displayName: 'Image URL (deprecated)',
+      description: 'Deprecated: use the Image field. Still shown when that field is empty.',
+      sortOrder: 910,
+    },
+    LogoUrl: {
+      type: 'url',
+      displayName: 'Small logo URL (deprecated)',
+      description: 'Deprecated: use the Small logo field. Still shown when that field is empty.',
+      sortOrder: 930,
     },
   },
 });
@@ -127,23 +146,27 @@ const COLUMN_CLASS: Record<string, string> = {
   '4': 'sm:grid-cols-2 lg:grid-cols-4',
 };
 
-function CardView({ card }: { card: Card }) {
-  const image = card.ImageUrl?.default;
-  const logo = card.LogoUrl?.default;
+/** How wide a card photo renders, per breakpoint, for each "Cards per row" choice. */
+const COLUMN_SIZES: Record<string, string> = {
+  '2': '(min-width: 1152px) 560px, (min-width: 640px) 50vw, 100vw',
+  '3': '(min-width: 1152px) 370px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+  '4': '(min-width: 1152px) 270px, (min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw',
+};
+
+function CardView({ card, sizes }: { card: Card; sizes: string }) {
+  const image = resolveImage(card.ImageMedia, card.ImageUrl);
+  const logo = resolveImage(card.LogoMedia, card.LogoUrl);
   const hasText = (card.Text?.json?.children?.length ?? 0) > 0;
   return (
     <li className="flex flex-col overflow-hidden rounded-t-[20px] rounded-b-2xl bg-white text-charcoal shadow-lg">
       {image ? (
-        <div className="relative">
-          <SgeImage
-            src={image}
-            alt={card.ImageAlt ?? card.Title ?? ''}
-            className="aspect-[4/3] w-full object-cover"
-          />
+        <div className="relative aspect-[4/3] w-full">
+          <SgeImage image={image} fill alt={card.ImageAlt ?? card.Title ?? ''} sizes={sizes} className="object-cover" />
           {logo ? (
             <SgeImage
-              src={logo}
+              image={logo}
               alt=""
+              sizes="120px"
               className="absolute bottom-3 left-3 h-12 w-auto rounded-lg bg-white/90 p-1"
             />
           ) : null}
@@ -159,13 +182,14 @@ function CardView({ card }: { card: Card }) {
 }
 
 function LogoView({ card }: { card: Card }) {
-  const image = card.ImageUrl?.default;
+  const image = resolveImage(card.ImageMedia, card.ImageUrl);
   if (!image) return null;
   const href = card.Buttons?.find((button) => !!button?.url?.default)?.url?.default;
   const picture = (
     <SgeImage
-      src={image}
+      image={image}
       alt={card.ImageAlt ?? card.Title ?? ''}
+      sizes="(min-width: 768px) 260px, 200px"
       className="h-20 w-auto rounded-lg md:h-24"
     />
   );
@@ -188,6 +212,7 @@ export default function SgeCardGrid({ content }: Props) {
   const tone = sgeTone(content.Background, 'white');
   const cards = content.Cards ?? [];
   const logos = content.Layout === 'logos';
+  const columns = COLUMN_CLASS[content.Columns ?? ''] ? (content.Columns as string) : '3';
 
   return (
     <section {...pa(block)} className={`w-full px-4 py-12 md:px-6 md:py-16 ${tone.section}`}>
@@ -214,9 +239,9 @@ export default function SgeCardGrid({ content }: Props) {
             ))}
           </ul>
         ) : (
-          <ul {...pa('Cards')} className={`grid gap-6 md:gap-8 ${COLUMN_CLASS[content.Columns ?? ''] ?? COLUMN_CLASS['3']}`}>
+          <ul {...pa('Cards')} className={`grid gap-6 md:gap-8 ${COLUMN_CLASS[columns]}`}>
             {cards.map((card, i) => (
-              <CardView key={i} card={card} />
+              <CardView key={i} card={card} sizes={COLUMN_SIZES[columns]} />
             ))}
           </ul>
         )}

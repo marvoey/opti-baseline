@@ -5,7 +5,8 @@ import { RichText } from '@optimizely/cms-sdk/react/richText';
  * Shared building blocks for the [SGE] content blocks (Sge*.tsx in this folder).
  *
  * One place for the things every Seneca block repeats: the background-colour choice,
- * the pill button, the picture tag and the formatted-text wrapper. All colours are the
+ * the pill button and the formatted-text wrapper. Images render through
+ * app/_components/SgeImage.tsx (next/image), with CMS media first (cms/sgeMedia.ts). All colours are the
  * theme tokens from app/globals.css (blue-*, charcoal, mist), so a rebrand there
  * reskins every block. No next/* or lucide-react imports: the CLI bundler used by
  * `cms:push` cannot resolve them.
@@ -157,38 +158,6 @@ export function SgeButtons({
         </a>
       ))}
     </div>
-  );
-}
-
-/* ----------------------------------------------------------------- images */
-
-/**
- * Plain <img> (next/image cannot be imported here). `attrs` carries the on-page
- * editing markers from `pa('Field')`.
- */
-export function SgeImage({
-  src,
-  alt,
-  className,
-  attrs,
-  eager = false,
-}: {
-  src: string;
-  alt: string;
-  className?: string;
-  attrs?: Record<string, string>;
-  eager?: boolean;
-}) {
-  return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={src}
-      alt={alt}
-      {...attrs}
-      loading={eager ? 'eager' : 'lazy'}
-      decoding="async"
-      className={className}
-    />
   );
 }
 

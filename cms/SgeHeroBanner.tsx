@@ -1,11 +1,16 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { SgeButtons, SgeImage, sgeButtonsField } from './sgeUi';
+import { SgeButtons, sgeButtonsField } from './sgeUi';
+import { mediaOf, resolveImage } from './sgeMedia';
+import SgeImage from '../app/_components/SgeImage';
 
 /**
  * [SGE] Hero Banner: the big band at the top of a page. On the home page it is
  * the tall looping-video hero; on inner pages it is the shorter title band
  * (set Size to Compact). Section block: it fills the full page width.
+ *
+ * The background image is a CMS media item (built-in ImageMedia); the old image URL
+ * field is kept, deprecated, as the fallback for content that has no media yet.
  */
 export const SgeHeroBannerContentType = contentType({
   key: 'SgeHeroBanner',
@@ -44,10 +49,11 @@ export const SgeHeroBannerContentType = contentType({
       description: 'Link to an MP4 video that plays silently on a loop behind the text.',
       sortOrder: 50,
     },
-    ImageUrl: {
-      type: 'url',
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
       displayName: 'Background image',
-      description: 'Link to a photo. Shown behind the text, or while the video loads.',
+      description: 'Photo behind the text, also shown while the video loads, picked from the media library.',
       sortOrder: 60,
     },
     Size: {
@@ -60,6 +66,12 @@ export const SgeHeroBannerContentType = contentType({
         { value: 'compact', displayName: 'Compact' },
       ],
     },
+    ImageUrl: {
+      type: 'url',
+      displayName: 'Background image URL (deprecated)',
+      description: 'Deprecated: use the Background image field. Still shown when that field is empty.',
+      sortOrder: 960,
+    },
   },
 });
 
@@ -70,7 +82,8 @@ export default function SgeHeroBanner({ content }: Props) {
   const block = (content as { __composition?: { key: string } }).__composition;
   const compact = content.Size === 'compact';
   const video = content.VideoUrl?.default;
-  const image = content.ImageUrl?.default;
+  const image = resolveImage(content.ImageMedia, content.ImageUrl);
+  const imageField = mediaOf(content.ImageMedia) ? 'ImageMedia' : 'ImageUrl';
 
   return (
     <section
@@ -81,18 +94,12 @@ export default function SgeHeroBanner({ content }: Props) {
     >
       {/* Photo first: it is the fallback while the video loads and for visitors who prefer less motion. */}
       {image ? (
-        <SgeImage
-          src={image}
-          alt=""
-          eager
-          attrs={pa('ImageUrl')}
-          className="absolute inset-0 -z-20 h-full w-full object-cover"
-        />
+        <SgeImage image={image} fill preload sizes="100vw" attrs={pa(imageField)} className="-z-20 object-cover" />
       ) : null}
       {video ? (
         <video
           src={video}
-          poster={image ?? undefined}
+          poster={image?.src}
           autoPlay
           muted
           loop

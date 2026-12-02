@@ -1,7 +1,9 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import SgeSignupFormClient from '../app/_components/SgeSignupFormClient';
-import { SgeImage, sgeBackground, sgeTone } from './sgeUi';
+import { sgeBackground, sgeTone } from './sgeUi';
+import { mediaOf, resolveImage } from './sgeMedia';
+import SgeImage from '../app/_components/SgeImage';
 
 /**
  * [SGE] Sign-up Form: "Stay in the loop" email sign-up with a heading, text and an
@@ -11,6 +13,9 @@ import { SgeImage, sgeBackground, sgeTone } from './sgeUi';
  * The form itself is a small client component (app/_components/SgeSignupFormClient.tsx),
  * because showing the thank-you message needs a script. It does not send the address
  * anywhere yet: see the comment in that file to connect a real service.
+ *
+ * The picture is a CMS media item (built-in ImageMedia); the old image URL field is kept,
+ * deprecated, as the fallback.
  */
 export const SgeSignupFormContentType = contentType({
   key: 'SgeSignupForm',
@@ -55,10 +60,11 @@ export const SgeSignupFormContentType = contentType({
       isLocalized: true,
       sortOrder: 50,
     },
-    ImageUrl: {
-      type: 'url',
+    ImageMedia: {
+      type: 'contentReference',
+      allowedTypes: ['_image'],
       displayName: 'Image',
-      description: 'Optional link to a photo shown beside the form.',
+      description: 'Optional photo beside the form, picked from the media library.',
       sortOrder: 60,
     },
     ImageAlt: {
@@ -69,6 +75,12 @@ export const SgeSignupFormContentType = contentType({
       sortOrder: 65,
     },
     ...sgeBackground(70),
+    ImageUrl: {
+      type: 'url',
+      displayName: 'Image URL (deprecated)',
+      description: 'Deprecated: use the Image field. Still shown when that field is empty.',
+      sortOrder: 960,
+    },
   },
 });
 
@@ -82,7 +94,8 @@ export default function SgeSignupForm({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const block = (content as { __composition?: { key: string } }).__composition;
   const tone = sgeTone(content.Background, 'white');
-  const image = content.ImageUrl?.default;
+  const image = resolveImage(content.ImageMedia, content.ImageUrl);
+  const imageField = mediaOf(content.ImageMedia) ? 'ImageMedia' : 'ImageUrl';
 
   return (
     <section {...pa(block)} className={`w-full px-4 py-12 md:px-6 md:py-16 ${tone.section}`}>
@@ -113,10 +126,11 @@ export default function SgeSignupForm({ content }: Props) {
         </div>
         {image ? (
           <SgeImage
-            src={image}
+            image={image}
             alt={content.ImageAlt ?? ''}
-            attrs={pa('ImageUrl')}
-            className="w-full rounded-2xl object-cover"
+            sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
+            attrs={pa(imageField)}
+            className="h-auto w-full rounded-2xl object-cover"
           />
         ) : null}
       </div>
