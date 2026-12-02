@@ -1,10 +1,9 @@
 import s from '../setup-guide.module.css';
 import { Check } from '../_components/controls';
-import { Figure, Pin } from '../_components/Figure';
-import { ProjectPath } from '../_components/FolderSetup';
 import { Callout, Card, Cmd, Example, ModKey, Only, Step, StopKey } from '../_components/ui';
 import ApiKeys from './ApiKeys';
 import MainEnv from './MainEnv';
+import MarkInstall from './MarkInstall';
 import { FACILITATOR } from '../_lib/contact';
 
 /** Steps 9–12: connect the project to the CMS and run it (Step 10, the API keys, is in ApiKeys.tsx). The live session on Nov 24, 2026 has passed, so everyone now does these on their own. */
@@ -25,7 +24,7 @@ function ConnectToCms() {
         <li>create the settings file that connects your site to the CMS</li>
         <li>get your API keys from the CMS and add them to that file</li>
         <li>check the connection, add the project’s two content types to your CMS, and start the website</li>
-        <li>install Mark Desktop, choose your CMS instance in it, and give it your project folder</li>
+        <li>install Mark Desktop</li>
       </ol>
       <Callout kind="tip" title="Before you start">
         Check you can sign in to your CMS with your Optimizely account. Step 10 needs <b>administrator access</b> there,
@@ -35,8 +34,6 @@ function ConnectToCms() {
     </Card>
   );
 }
-const W = { os: 'win', mode: 'wsl' } as const; // WSL (advanced)
-
 function Step9() {
   return (
     <Step n={9} title="Add your .env file" meta="About 3 min">
@@ -279,184 +276,6 @@ function Step11() {
   );
 }
 
-const MARK_DOWNLOAD = 'https://www.optimizely.com/downloads/ai';
-const MARK_DOCS = 'https://docs.optimizely.com/agent-platform/docs/mark-desktop-app';
-
-/**
- * Step 12: Mark Desktop. Order matters: install (a), log in and select the CMS product instance (b), then
- * add the project folder as a Workspace (c). Source: the Mark Desktop app docs (MARK_DOCS) and the download
- * page (MARK_DOWNLOAD), which offers Windows, Mac and Linux downloads.
- */
-function Step12() {
-  return (
-    <Step n={12} title="Set up Mark Desktop" meta="About 10 min">
-      <p>
-        <b>Mark Desktop</b> is the Mark app for your computer. Unlike Mark in a web browser, it can work with files on your
-        laptop, so Mark can read your project and help build your demo site. In this step you install it, tell it which
-        CMS to use, and give it your project folder.
-      </p>
-
-      <h3>a. Download and install Mark Desktop</h3>
-      <ol>
-        <li>
-          Open the download page:{' '}
-          <a href={MARK_DOWNLOAD} target="_blank" rel="noopener noreferrer">
-            optimizely.com/downloads/ai
-          </a>
-          .
-        </li>
-        <li>
-          The page offers <b>Windows</b>, <b>Mac</b> and <b>Linux</b>. Choose{' '}
-          <Only os="win" as="b">Windows</Only>
-          <Only os="mac" as="b">Mac</Only> in the drop-down, then click <b>Download app</b>.
-        </li>
-        <li>
-          Open the downloaded file and follow the steps on screen to install it.
-          <Only os="mac" as="span"> Mark Desktop needs <b>macOS 13 or later</b>.</Only>
-        </li>
-        <li>
-          When it’s finished, open <b>Mark</b>
-          <Only os="win" as="span"> from the Start menu</Only>
-          <Only os="mac" as="span"> from your Applications folder</Only>, if it hasn’t opened by itself.
-        </li>
-      </ol>
-      <Only os="win">
-        <Only mode="wsl">
-          <Callout kind="tip" title="Using WSL?">
-            Install Mark Desktop on Windows, not inside Ubuntu. It can still open your project folder in Ubuntu.
-          </Callout>
-        </Only>
-      </Only>
-      <p className={s.what}>
-        By downloading Mark Desktop you agree to Optimizely’s Agent Platform Desktop App Terms, linked on the download page.
-        More help:{' '}
-        <a href={MARK_DOCS} target="_blank" rel="noopener noreferrer">
-          Mark Desktop documentation
-        </a>
-        .
-      </p>
-      <Check id="s12-install" />
-
-      <h3>b. Log in and choose your CMS instance</h3>
-      <ol>
-        <li>
-          In Mark Desktop, click <b>Log in</b> and sign in with your Optimizely account (Opti ID). That’s the same account
-          you use for the CMS.
-        </li>
-        <li>
-          Choose your <b>Organization</b> and <b>Instance</b> from the two drop-down lists, then click <b>Go</b>. Pick the
-          same Organization that’s shown at the top left of your CMS, next to the Optimizely logo. If a list has only one
-          choice, pick that one. You can switch later, so you can’t get this wrong.
-        </li>
-        <li>
-          The Mark chat page opens. Look at its <b>top-right corner</b> for <b>Select Product Instance</b> (marker{' '}
-          <Pin n={1} />
-          ). Click it and choose <b>your CMS instance</b>.
-        </li>
-      </ol>
-      <Figure
-        src="/setup-guide/mark/mark-select-instance.png"
-        width={1310}
-        height={376}
-        alt="The Mark chat page. Marker 1 is on the Select Product Instance button in the top-right corner. Marker 2 is on the Workspaces button above the chat box."
-      >
-        <Pin n={1} /> <b>Select Product Instance</b>, top right: choose your CMS here. <Pin n={2} /> <b>Workspaces</b>,
-        above the chat box: you’ll use it in part c.
-      </Figure>
-      <Callout kind="warn" title="Pick the CMS from Step 10">
-        Your organization may have several product instances, for example other CMSs or Web Experimentation. Choose the
-        CMS you got your API keys from in Step 10. Its name is shown in the bar at the top of the CMS, after{' '}
-        <i>Content Management System</i>, for example <i>Content Management System (jsmith001: Production)</i>. While the
-        button still says <b>Select Product Instance</b>, no instance is chosen yet.
-      </Callout>
-      <p>
-        <b>Why it matters:</b> Mark works with the product instance chosen here. If none is chosen, or the wrong one, Mark
-        can’t see your CMS, or it looks at a different one. This is a separate choice from the one at login: the login
-        picks your Mark account, and this button picks the Optimizely product Mark works with.
-      </p>
-      <Check id="s12-instance" />
-
-      <h3>c. Give Mark your project folder</h3>
-      <p>
-        Mark can only open folders you add to its <b>Workspaces</b>. First, get your project folder’s full location (its{' '}
-        <i>path</i>):
-      </p>
-      <Only os="mac">
-        <Cmd
-          c="pwd"
-          what={
-            <>
-              Prints the full path of the folder the terminal is in. Run it in a terminal whose prompt includes{' '}
-              <code>opti-baseline-main</code>.
-            </>
-          }
-        />
-        <ProjectPath kind="mac" />
-        <p>
-          Select the line it prints and copy it (<kbd>Cmd ⌘</kbd> <kbd>C</kbd>).
-        </p>
-      </Only>
-      <Only {...N}>
-        <Cmd
-          c="(Get-Location).Path"
-          what={
-            <>
-              Prints the full path of the folder the terminal is in. Run it in a terminal whose prompt includes{' '}
-              <code>opti-baseline-main</code>.
-            </>
-          }
-        />
-        <ProjectPath kind="native" />
-        <p>
-          Select the line it prints and copy it (<kbd>Ctrl</kbd> <kbd>C</kbd>).
-        </p>
-      </Only>
-      <Only {...W}>
-        <Cmd
-          c="explorer.exe ."
-          what={
-            <>
-              Opens the project folder in Windows File Explorer. Run it in a terminal whose prompt includes{' '}
-              <code>opti-baseline-main</code>.
-            </>
-          }
-        />
-        <p>Click the address bar at the top of File Explorer and copy the path. It looks like this:</p>
-        <ProjectPath kind="wsl" />
-      </Only>
-      <p>Then, in Mark Desktop:</p>
-      <ol>
-        <li>
-          Click <b>Workspaces</b>, just above the chat box (marker <Pin n={2} />
-          ), then <b>Add Workspace</b>.
-        </li>
-        <li>
-          A folder window opens. Go to your project folder by pasting the path:
-          <Only os="mac" as="span">
-            {' '}
-            press <kbd>Cmd ⌘</kbd> <kbd>Shift</kbd> <kbd>G</kbd>, paste with <kbd>Cmd ⌘</kbd> <kbd>V</kbd>, press{' '}
-            <kbd>Enter</kbd>, then click <b>Open</b>.
-          </Only>
-          <Only os="win" as="span">
-            {' '}
-            click the address bar at the top of the window, paste with <kbd>Ctrl</kbd> <kbd>V</kbd>, press <kbd>Enter</kbd>,
-            then click <b>Select Folder</b>.
-          </Only>
-        </li>
-        <li>
-          Click <b>Done</b>. Your folder, <code>opti-baseline-main</code>, appears in the list.
-        </li>
-      </ol>
-      <Callout kind="tip" title="Add only this project folder">
-        Mark can read and change everything inside a workspace, so don’t add your whole home folder. Mark Desktop asks you to
-        pick a smaller folder if you try. To take access away later, click <b>Workspaces</b> and then <b>Remove</b> next to
-        the folder.
-      </Callout>
-      <Check id="s12" />
-    </Step>
-  );
-}
-
 export default function SessionSteps() {
   return (
     <>
@@ -465,7 +284,7 @@ export default function SessionSteps() {
       <Step9 />
       <ApiKeys />
       <Step11 />
-      <Step12 />
+      <MarkInstall />
     </>
   );
 }

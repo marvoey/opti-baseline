@@ -1,32 +1,47 @@
+import Link from 'next/link';
 import s from '../setup-guide.module.css';
 import { FolderName } from '../_components/FolderSetup';
 import { SiteCommands, SiteInputs } from '../_components/SiteSetup';
-import { Callout, Card, Cmd, Cmds, Help, ModKey, Only, StopKey } from '../_components/ui';
+import OpenProject from '../_components/OpenProject';
+import { ReadyNotice } from '../_components/ReadyNotice';
+import WhatHappened from '../_components/WhatHappened';
+import { Card, Cmd, Cmds, Help, ModKey, Only, StopKey } from '../_components/ui';
 import { SHELL_FILES } from './PrepSteps';
 import { FACILITATOR } from '../_lib/contact';
 
 const N = { os: 'win', mode: 'native' } as const; // PowerShell (default)
 const W = { os: 'win', mode: 'wsl' } as const; // WSL (advanced)
 
-export function Ready() {
+/**
+ * The two cards at the heart of the Create Custom Demos page: the reader tells the guide about their
+ * site, then gets the commands that create it. `container` is the container folder name to show in the
+ * "created in" sentence instead of the reader's own (see SiteCommands).
+ */
+export function Ready({ container }: { container?: string }) {
   return (
-    <Card id="ready" className={s.ready}>
-      <h2>You’re ready. You’re free to build.</h2>
-      <p>
-        When every box above is ticked, your laptop is set up. You’ll create <b>your</b> demo site with
-        one command. Tell the guide about your site and your commands appear below, ready to copy.
-      </p>
-      <SiteInputs />
-      <SiteCommands />
-      <Callout kind="warn" title="Check before you create">
-        The preview needs the <code>.env</code> from Steps 9 and 10 and changes nothing. The second command creates your site’s
-        own folder, settings and pages in your CMS, so <b>only run it once the preview looks right</b>.
-      </Callout>
-      <p>
-        It starts from the <code>.env</code> you build in Steps 9 and 10. That file decides where your new site is created in the CMS.
-        Your site runs on your own laptop, at a <code>http://localhost:…</code> address. <a href="#mainenv">Here is how</a>.
-      </p>
-    </Card>
+    <>
+      <Card id="ready" className={s.ready}>
+        <h2>Create your demo site</h2>
+        <ReadyNotice />
+        <p>
+          Your laptop is set up. You’ll create <b>your</b> demo site with
+          one command. Tell the guide about your site here, and your commands appear further down, ready to copy.
+        </p>
+        <SiteInputs />
+      </Card>
+      <Card id="before">
+        <h2>Before you run the commands</h2>
+        <OpenProject />
+      </Card>
+      <Card id="run">
+        <h2>Run the commands</h2>
+        <SiteCommands container={container} />
+      </Card>
+      <Card id="after">
+        <h2>After the commands have run</h2>
+        <WhatHappened container={container} />
+      </Card>
+    </>
   );
 }
 
@@ -435,7 +450,7 @@ export function Troubleshooting() {
         <p>
           Check the button in the top-right corner of Mark. It should show your CMS instance (the one from Step 10), not{' '}
           <b>Select Product Instance</b> or another product. Click it and choose your CMS. See{' '}
-          <a href="#s12">Step 12</a>, part b.
+          <Link href="/setup-guide/create-custom-demos#mark">Set up Mark Desktop</Link>, part a.
         </p>
       </Help>
 
@@ -678,7 +693,7 @@ export function EnvReference() {
       <p>
         You fill in the main file yourself in Steps 9 and 10, and
         the <code>site:new</code> command writes each new site’s file from it. This table explains what’s inside, and what{' '}
-        <code>site:new</code> does with each line. The full story is in <a href="#mainenv">Why the main .env matters</a>.
+        <code>site:new</code> does with each line. The full story is in <Link href="/setup-guide#mainenv">Why the main .env matters</Link>.
       </p>
       <table>
         <thead>

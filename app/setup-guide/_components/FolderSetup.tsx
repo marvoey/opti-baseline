@@ -8,8 +8,8 @@ import { Cmds, Example, Only } from './ui';
 import { REPO_CLONE_URL } from '../_lib/repo';
 
 /**
- * Step 7's two folder names. The reader types them once; the folder picture, the commands to copy
- * and the example paths in Step 12 all follow what was typed.
+ * Step 7's two folder names. The reader types them once; the folder picture and the commands to copy
+ * follow what was typed.
  */
 
 const N = { os: 'win', mode: 'native' } as const; // PowerShell (default)
@@ -56,9 +56,10 @@ export function FolderName({ which }: { which: keyof Folders }) {
   return <>{useGuide().folders[which]}</>;
 }
 
-/** The folder layout with the reader's own names. */
-export function FolderTree() {
-  const { folders } = useGuide();
+/** The folder layout with the reader's own names, or with `names` when a page wants fixed example names. */
+export function FolderTree({ names }: { names?: Folders }) {
+  const guide = useGuide();
+  const folders = names ?? guide.folders;
   const rows: [left: string, note?: string][] = [
     [folders.container, 'holds all your demo work'],
     [`├─ ${folders.main}`, 'the main project’s folder'],
@@ -130,15 +131,4 @@ export function CloneCommands() {
       </Only>
     </>
   );
-}
-
-/** What the project folder’s full path looks like on this computer (Step 12). */
-export function ProjectPath({ kind }: { kind: 'mac' | 'native' | 'wsl' }) {
-  const { container, main } = useGuide().folders;
-  const line = {
-    mac: `/Users/jsmith/${container}/${main}/opti-baseline-main`,
-    native: `C:\\Users\\jsmith\\${container}\\${main}\\opti-baseline-main`,
-    wsl: `\\\\wsl.localhost\\Ubuntu\\home\\jsmith\\${container}\\${main}\\opti-baseline-main`,
-  }[kind];
-  return <Example lines={[line]} />;
 }

@@ -26,7 +26,7 @@ export type StoredProgress = {
   winMode?: 'native' | 'wsl';
   /** The container and main folder names chosen in Step 7. Absent for the suggested names. */
   folders?: Folders;
-  /** What was typed in "You're ready": site name, opportunity and the optional short name and prefix. Absent while empty. */
+  /** What was typed in Create Custom Demos: site name, opportunity and the optional short name and prefix. Absent while empty. */
   site?: SiteInput;
   updatedAt?: string;
 };

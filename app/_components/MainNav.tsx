@@ -87,7 +87,6 @@ const MainNav = async ({ locale }: { locale?: string }) => {
         <Link href="/" title="Go to home page" className="flex items-center gap-3" data-cms-field="brand_logo">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} width={105} height={36} className="h-9 w-auto" />
-          <span className="hidden border-l-2 border-dark-fir pl-3 text-sm font-bold sm:inline">{siteConfig.siteLabel}</span>
         </Link>
 
         <nav className="hidden items-center gap-2 text-sm font-semibold lg:flex" aria-label="Main">

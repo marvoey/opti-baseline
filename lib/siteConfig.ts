@@ -32,8 +32,6 @@ export const siteConfig = {
   /** Header logo (place the asset in /public). The SVG stays sharp at every size. */
   logoSrc: '/logo.svg',
   logoAlt: 'Optimizely',
-  /** Small label next to the logo, so people know which site they are on. */
-  siteLabel: 'Setup guide',
 
   /** Top utility bar. Empty: the bar is not shown. */
   topNavLinks: [] as NavLink[],
@@ -45,7 +43,10 @@ export const siteConfig = {
   /** Label for the start page (the CMS names it after the site). */
   homeNavLabel: 'Home',
   /** Links that are not CMS pages, appended after the tree. */
-  mainNavExtraLinks: [{ label: 'The guide', href: '/setup-guide' }] as NavLink[],
+  mainNavExtraLinks: [
+    { label: 'The guide', href: '/setup-guide' },
+    { label: 'Create Custom Demos', href: '/setup-guide/create-custom-demos' },
+  ] as NavLink[],
   /** Header call-to-action button. */
   primaryCta: { label: 'Create your account', href: '/setup-guide/signup' } satisfies NavLink,
   /** Account / sign-in link. */

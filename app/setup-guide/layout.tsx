@@ -6,9 +6,9 @@ import s from './setup-guide.module.css';
 /**
  * Layout for /setup-guide: the colleague setup guide.
  *
- * It sits outside app/[locale], so it is not a CMS page and uses none of the site chrome
- * (nav, footer). proxy.ts excludes /setup-guide so the request is not rewritten into the
- * CMS catch-all. Styles come only from setup-guide.module.css.
+ * It sits outside app/[locale], so it is not a CMS page. The global site header and footer come
+ * from the root layout (app/layout.tsx). proxy.ts excludes /setup-guide so the request is not
+ * rewritten into the CMS catch-all. Styles come only from setup-guide.module.css.
  */
 
 // Roboto is the brand fallback for Die Grotesk (body) and VC Nudge (headlines), which are licensed.

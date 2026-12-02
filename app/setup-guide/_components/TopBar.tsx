@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import s from '../setup-guide.module.css';
 import { logout } from '../actions';
@@ -8,8 +7,6 @@ export default function TopBar({ name, facilitator }: { name: string; facilitato
   return (
     <header className={s.topbar}>
       <div className={s.topbarIn}>
-        {/* public/logo.svg is the Optimizely primary logo (740 × 254). */}
-        <Image className={s.logo} src="/logo.svg" alt="Optimizely" width={105} height={36} loading="eager" />
         <div className={s.spacer} />
         <span className={s.segLabel}>Computer</span>
         <OsSwitch />

@@ -11,7 +11,10 @@ const by = (mac: ReactNode, native: ReactNode, wsl: ReactNode = mac) => (
   </>
 );
 
-const ITEMS: { href: string; n?: number; label: ReactNode }[] = [
+export type TocItem = { href: string; n?: number; label: ReactNode };
+
+/** The contents of the guide page. */
+const GUIDE_ITEMS: TocItem[] = [
   { href: '#start', label: 'Before you start' },
   { href: '#basics', label: 'Terminal basics' },
   { href: '#vscode', label: 'Find the terminal in VS Code' },
@@ -28,20 +31,20 @@ const ITEMS: { href: string; n?: number; label: ReactNode }[] = [
   { href: '#s9', n: 9, label: 'Add your .env file' },
   { href: '#s10', n: 10, label: 'Get your API keys' },
   { href: '#s11', n: 11, label: 'Check it works' },
-  { href: '#s12', n: 12, label: 'Set up Mark Desktop' },
-  { href: '#ready', label: 'You’re ready' },
-  { href: '#later', label: 'Coming back later' },
+  { href: '#s12', n: 12, label: 'Install Mark Desktop' },
+  { href: '#recap', label: 'What you’ve done' },
   { href: '#rules', label: 'Ground rules' },
   { href: '#help', label: 'Troubleshooting' },
   { href: '#envref', label: '.env reference' },
 ];
 
-export default function Toc() {
+/** The side contents list. Defaults to the guide's own; other pages pass their `items`. */
+export default function Toc({ items = GUIDE_ITEMS }: { items?: TocItem[] }) {
   return (
     <nav className={s.toc} aria-label="Contents">
       <div className={s.tocTitle}>On this page</div>
       <ul className={s.tocList}>
-        {ITEMS.map(({ href, n, label }) => (
+        {items.map(({ href, n, label }) => (
           <li key={href}>
             <a href={href}>
               {n !== undefined && <span className={s.tocNum}>{n}</span>}

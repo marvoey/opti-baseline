@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="t d">
+  <title id="t">The Explorer in VS Code, with the project name highlighted</title>
+  <desc id="d">Simplified drawing. The Explorer is the file list on the left of the VS Code window. Under the word EXPLORER, the first line is the project name, opti-baseline-main, with a green frame around it. Below it are the project's folders and files, such as app, cms, public and package.json.</desc>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif; fill: #cccccc; }
+    .mono { font-family: Menlo, Consolas, monospace; }
+    .head { font-size: 11px; font-weight: 700; letter-spacing: .08em; fill: #bbbbbb; }
+    .name { font-size: 13px; font-weight: 700; fill: #ffffff; }
+    .row { font-size: 13px; }
+    .note { font-size: 16px; font-weight: 700; fill: #08251a; }
+    .sub { font-size: 14px; fill: #08251a; }
+  </style>
+
+  <!-- sidebar -->
+  <rect x="20" y="20" width="300" height="260" rx="10" fill="#181818"/>
+  <rect x="20" y="20" width="300" height="30" rx="10" fill="#181818"/>
+  <text class="head" x="38" y="41">EXPLORER</text>
+  <text x="296" y="41" text-anchor="end" style="font-size:14px;fill:#bbbbbb;letter-spacing:2px">···</text>
+
+  <!-- project name row, highlighted -->
+  <rect x="26" y="56" width="288" height="30" rx="6" fill="#2a2d2e"/>
+  <path d="M38 67l6 5-6 5z" fill="#cccccc" transform="rotate(90 41 72)"/>
+  <text class="name" x="52" y="76">opti-baseline-main</text>
+  <rect x="24" y="54" width="292" height="34" rx="8" fill="none" stroke="#abff44" stroke-width="3"/>
+
+  <!-- the project's folders and files -->
+  <g class="row">
+    <path d="M44 103l5 4-5 4z" fill="#cccccc"/><text x="62" y="112">app</text>
+    <path d="M44 125l5 4-5 4z" fill="#cccccc"/><text x="62" y="134">cms</text>
+    <path d="M44 147l5 4-5 4z" fill="#cccccc"/><text x="62" y="156">lib</text>
+    <path d="M44 169l5 4-5 4z" fill="#cccccc"/><text x="62" y="178">public</text>
+    <text x="62" y="200">.env</text>
+    <text x="62" y="222">.env.example</text>
+    <text x="62" y="244">package.json</text>
+  </g>
+
+  <!-- callout -->
+  <path d="M322 71h44" stroke="#08251a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M332 62l-10 9 10 9" fill="none" stroke="#08251a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="note" x="378" y="66">Your main project</text>
+  <text class="sub" x="378" y="88">If the first line under EXPLORER</text>
+  <text class="sub" x="378" y="108">says opti-baseline-main, you’re in</text>
+  <text class="sub" x="378" y="128">the right VS Code window.</text>
+</svg>

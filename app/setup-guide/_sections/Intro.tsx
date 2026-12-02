@@ -77,7 +77,7 @@ export function BeforeYouStart() {
           <code>.env</code> file and get your private keys from the CMS. That needs administrator access to the CMS.
         </li>
         <li>
-          <b>Your Optimizely account.</b> In Step 12 you’ll install the <b>Mark Desktop</b> app and sign in to it.
+          <b>Your Optimizely account.</b> In Step 12 you’ll install the <b>Mark Desktop</b> app. You’ll sign in to it later, on the Create Custom Demos page.
           Nothing to install for it before then.
         </li>
       </ul>

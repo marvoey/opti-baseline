@@ -17,6 +17,7 @@
   --n3: #e4f0da;
   --blue: #91dbda;
   --line: #cfe3bf;
+  --site-nav: 66px; /* height of the global sticky site header (MainNav) */
   --r: 32px;
   --r-sm: 16px;
   --display: var(--sg-font-display), 'Roboto Condensed', system-ui, sans-serif;
@@ -24,7 +25,7 @@
   --mono: var(--sg-font-mono), ui-monospace, Menlo, Consolas, monospace;
 
   flex: 1 0 auto;
-  min-height: 100vh;
+  min-height: calc(100vh - var(--site-nav));
   background: var(--n3);
   color: var(--fir);
   font-family: var(--body);
@@ -83,7 +84,7 @@
 /* ---------- Top bar ---------- */
 .topbar {
   position: sticky;
-  top: 0;
+  top: var(--site-nav); /* sits just under the global site header */
   z-index: 20;
   background: var(--n1);
   border-bottom: 2px solid var(--fir);
@@ -146,7 +147,7 @@
 }
 .toc {
   position: sticky;
-  top: 90px;
+  top: calc(var(--site-nav) + 90px);
   align-self: start;
   background: var(--n1);
   border-radius: var(--r);
@@ -166,8 +167,14 @@
   border-radius: var(--r);
   padding: 32px 36px;
   margin-bottom: 24px;
-  scroll-margin-top: 90px; /* keep headings clear of the sticky top bar */
+  scroll-margin-top: calc(var(--site-nav) + 90px); /* keep headings clear of the sticky bars */
 }
+.page h3[id] { scroll-margin-top: calc(var(--site-nav) + 90px); }
+/* Values in the "Your site is called…" sentence that come from the inputs: the prefix, and the new site's folder names. */
+.hlPrefix,
+.hlFolder { border-radius: 6px; padding: 0 0.25em; font-weight: 700; }
+.hlPrefix { background: var(--blue); }
+.hlFolder { background: var(--lf); }
 .hero {
   background: var(--lf);
   display: grid;
@@ -204,6 +211,25 @@
 .page .stepHead h2 { margin: 0.15em 0 0.1em; }
 .meta { font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
 .ready { background: var(--lf); }
+.recap { background: var(--lf); }
+.recapList { list-style: none; margin: 16px 0; padding: 0; display: grid; gap: 8px; }
+.recapList li { display: flex; gap: 12px; align-items: flex-start; }
+.recapMark { flex: none; width: 1.4em; font-weight: 700; text-align: center; }
+.recapDone .recapMark { color: var(--fir); }
+.recapTodo { opacity: 0.7; }
+.lockNote { margin: 10px 0 0; }
+.recap .primaryButton:disabled { cursor: not-allowed; }
+.primaryLink {
+  display: inline-block;
+  font: 700 1rem/1.2 var(--body);
+  color: var(--fir);
+  background: var(--n1);
+  border: 2px solid var(--fir);
+  border-radius: 999px;
+  padding: 12px 22px;
+  text-decoration: none;
+}
+.page .primaryLink:hover { background: var(--grass); }
 .foot { text-align: center; font-size: 0.85rem; padding-top: 10px; font-family: var(--mono); }
 
 /* ---------- Command boxes and examples ---------- */

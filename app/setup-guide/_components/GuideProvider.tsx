@@ -11,11 +11,11 @@ import {
   typedFolderName,
   type Folders,
 } from '../_lib/folders';
-import { EMPTY_SITE, finishedSite, finishedSiteField, isEmptySite, typedSiteField, type SiteInput } from '../_lib/site';
+import { EMPTY_SITE, finishedSite, finishedSiteField, isEmptySite, typedSiteInto, type SiteInput } from '../_lib/site';
 
 /**
  * Guide state for the signed-in colleague: chosen computer, Windows terminal (PowerShell or WSL),
- * shell, the two folder names from Step 7, the site name and opportunity from "You're ready", ticked boxes,
+ * shell, the two folder names from Step 7, the site name and opportunity from Create Custom Demos, ticked boxes,
  * and saving.
  *
  * The server renders the page with the progress stored in the CMS (and, for a first visit, a
@@ -193,7 +193,7 @@ export function GuideProvider({ initial, children }: { initial: Initial; childre
         setTypedFolders((prev) => ({ ...prev, [which]: finishedFolderName(prev[which]) || DEFAULT_FOLDERS[which] }));
       },
       setSiteField: (which, raw) => {
-        setTypedSite((prev) => ({ ...prev, [which]: typedSiteField(which, raw) }));
+        setTypedSite((prev) => typedSiteInto(prev, which, raw));
         changed();
       },
       finishSiteField: (which) => {

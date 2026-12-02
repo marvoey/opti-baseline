@@ -2,6 +2,7 @@ import 'server-only';
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
+import { cache } from 'react';
 import { guideConfig } from './config';
 import { getUserByKey, type GuideUser } from './users';
 
@@ -64,14 +65,17 @@ export async function endSession() {
   store.set(SESSION_COOKIE, '', { httpOnly: true, path: '/setup-guide', maxAge: 0 });
 }
 
-/** The signed-in account, or null. Re-checks the CMS record on every call. */
-export async function currentUser(): Promise<GuideUser | null> {
+/**
+ * The signed-in account, or null. Re-checks the CMS record on every request. React's cache() shares the
+ * answer within one request, so a layout and the page below it do one CMS lookup between them.
+ */
+export const currentUser = cache(async (): Promise<GuideUser | null> => {
   const payload = decode((await cookies()).get(SESSION_COOKIE)?.value);
   if (!payload) return null;
   const user = await getUserByKey(payload.k);
   if (!user || user.disabled || !user.passwordHash || passwordVersion(user.passwordHash) !== payload.pv) return null;
   return user;
-}
+});
 
 /** For pages: the signed-in account, or a redirect to the sign-in page. */
 export async function requireUser(): Promise<GuideUser> {

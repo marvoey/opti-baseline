@@ -49,8 +49,6 @@ export const CHECKS = {
   's11-push': 'yarn cms:push added them, and yarn cms:align now says passed',
   s11b: 'http://localhost:3034 loads in the browser',
   's12-install': 'Mark Desktop is installed and opens',
-  's12-instance': 'I’m logged in, and my CMS instance is selected at the top right of Mark',
-  s12: 'My project folder is added under Workspaces in Mark Desktop',
 } as const;
 
 export type CheckId = keyof typeof CHECKS;
@@ -110,7 +108,7 @@ const LEGACY_WSL_IDS: Record<string, CheckId> = {
   // "Get your API keys" became Step 10: "Check it works" (was 10) is now Step 11, "Mark Desktop" (was 11) is Step 12.
   s10a: 's11a',
   s10b: 's11b',
-  s11: 's12',
+  s11: 's12-install',
 };
 
 type SavedProgress = { checks: string[]; os?: Os; shell?: Shell; winMode?: WinMode; updatedAt?: string };

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { ReactNode } from 'react';
 import s from '../setup-guide.module.css';
 import { Callout, Card, Example, Help, cx } from '../_components/ui';
@@ -211,7 +212,7 @@ export default function MainEnv() {
         <div>
           <b>Set by the command</b>
           <code>SITE_BRANCH</code>, <code>SITE_PREFIX</code> and <code>SITE_NAME</code> come from what you type in{' '}
-          <a href="#ready">You’re ready</a>.{' '}
+          <Link href="/setup-guide/create-custom-demos">Create Custom Demos</Link>.{' '}
           <code>PORT</code> is the first free number from 3035. <code>MARK_TOOLS_TOKEN</code> is a new random value for
           each site.
         </div>
@@ -235,7 +236,7 @@ export default function MainEnv() {
 
       <h3>Read the plan before anything is created</h3>
       <p>
-        The preview command at the end of this page ends with <code>--dry</code>. A dry run prints a plan and changes
+        The preview command on the <Link href="/setup-guide/create-custom-demos">Create Custom Demos</Link> page ends with <code>--dry</code>. A dry run prints a plan and changes
         nothing, so it’s where you check that your main <code>.env</code> did its job:
       </p>
       <Example

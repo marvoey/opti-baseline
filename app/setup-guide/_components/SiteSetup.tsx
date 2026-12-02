@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useId, useState } from 'react';
 import s from '../setup-guide.module.css';
 import { MAX_FOLDER_NAME } from '../_lib/folders';
@@ -16,7 +17,7 @@ import { useGuide } from './GuideProvider';
 import { Callout, Cmd } from './ui';
 
 /**
- * "You're ready": the reader types a site name and an opportunity (both required). The short site name
+ * Create Custom Demos: the reader types a site name and an opportunity (both required). The short site name
  * and a three-letter prefix are worked out from them, and can be replaced in two optional boxes. The two
  * `yarn site:new:local` commands (a preview with --dry, and the real one) are built from the result.
  * Rules live in _lib/site.ts.
@@ -28,14 +29,14 @@ const REQUIRED: Field[] = [
   {
     which: 'name',
     label: 'Site name',
-    hint: 'What your demo site is called, for example Acme Corp.',
+    hint: 'The name people will read, for example Acme Corp. Write it the way you would say it out loud, with capitals and spaces, not as a code or short name. It’s used as the site’s name in the CMS and as text in your custom site, such as the browser tab title.',
     placeholder: 'Acme Corp',
     max: MAX_SITE_NAME,
   },
   {
     which: 'opportunity',
     label: 'Opportunity',
-    hint: 'The customer or deal it’s for, for example acme. It becomes a folder next to your main project folder.',
+    hint: 'The customer or deal it’s for. It fills in from the site name as lower case with dashes, for example acme-corp. You can change it. It becomes a folder next to your main project folder.',
     placeholder: 'acme',
     max: MAX_FOLDER_NAME,
   },
@@ -66,8 +67,8 @@ export function SiteInputs() {
     {
       which: 'prefix',
       label: 'Prefix (optional)',
-      hint: `Exactly ${PREFIX_LENGTH} letters, in lower case. It starts the names of your content types, like AcmHeroBlock for acm. Leave empty to use the one we worked out.`,
-      placeholder: auto.prefix || 'acm',
+      hint: `Exactly ${PREFIX_LENGTH} letters. It starts the names of your content types, like AcmHeroBlock for Acm. The first letter is made a capital for you. Leave empty to use the one we worked out.`,
+      placeholder: typeKeyPrefix(auto.prefix || 'acm'),
       max: PREFIX_LENGTH,
     },
   ];
@@ -124,7 +125,8 @@ export function SiteInputs() {
 }
 
 /** The preview and the real command, or a note asking for the missing boxes. */
-export function SiteCommands() {
+/** `container` replaces the reader's own container folder name in the sentence about where the site is created. */
+export function SiteCommands({ container }: { container?: string }) {
   const { site, folders } = useGuide();
   const result = resolveSite(site, folders.main);
   if (!result.ok) {
@@ -139,13 +141,31 @@ export function SiteCommands() {
     <>
       <p className={s.what} data-testid="site-summary">
         Your site is called <b>{name}</b>. Its short name is <code>{shortName}</code> and its prefix is{' '}
-        <code>{prefix}</code>
-        {site.shortName || site.prefix ? ' (the ones you typed are used)' : ''}. Your content types will be named like{' '}
-        <code>{typeKeyPrefix(prefix)}HeroBlock</code>, and the site is created in{' '}
         <code>
-          {folders.container}/{opportunity}/opti-baseline-{shortName}
+          <span className={s.hlPrefix}>{typeKeyPrefix(prefix)}</span>
+        </code>
+        {site.shortName || site.prefix ? ' (the ones you typed are used)' : ''}. Your content types will be named like{' '}
+        <code>
+          <span className={s.hlPrefix}>{typeKeyPrefix(prefix)}</span>HeroBlock
+        </code>
+        , and the site is created in{' '}
+        <code>
+          {container ?? folders.container}/<span className={s.hlFolder}>{opportunity}</span>/opti-baseline-
+          <span className={s.hlFolder}>{shortName}</span>
         </code>
         .
+        {container && (
+          <>
+            {' '}
+            <i>
+              Remember: <code>{container}</code> is whatever you named your container folder in{' '}
+              <Link href="/setup-guide#s7">Step 7</Link>.
+            </i>
+          </>
+        )}
+      </p>
+      <p>
+        Run the following 2 commands, one at a time, in the terminal you opened in the section above.
       </p>
       <Cmd
         c={siteCommand(result, true)}
@@ -153,8 +173,11 @@ export function SiteCommands() {
         total={2}
         what={
           <>
-            <b>Preview.</b> Checks everything and prints what it would do. It changes nothing, so run this one first. If
-            it says the prefix is already used, type a different three letters under “Change the short name or prefix”.
+            <b>Preview.</b> Checks everything and prints what it would do. It changes nothing, so run this one first, as
+            often as you like. When it finishes without an error, you’ll see your site name and an address starting with{' '}
+            <code>http://localhost:</code>. If it says the prefix is already used, type a different three letters under
+            “Change the short name or prefix”. For any other error, fix it first (see{' '}
+            <Link href="/setup-guide#help">Troubleshooting</Link>).
           </>
         }
       />
@@ -164,14 +187,11 @@ export function SiteCommands() {
         total={2}
         what={
           <>
-            <b>Create your site.</b> The same command without <code>--dry</code>. It changes your CMS, so only run it
-            once the preview above looks right.
+            <b>Create your site.</b> The same command without <code>--dry</code>. It creates a start page, an asset
+            folder and an application in your CMS, so only run it once the preview has run without an error.
           </>
         }
       />
-      <p>
-        Run both in the terminal inside your main project, the one whose prompt includes <code>opti-baseline-main</code>.
-      </p>
     </>
   );
 }

@@ -1,5 +1,6 @@
 'use client';
 
+import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import s from '../setup-guide.module.css';
 import { CHECKS, type CheckId, type Os, type Shell, type WinMode } from '../_lib/checks';
@@ -89,9 +90,11 @@ export function ShellControl() {
   );
 }
 
-/** Progress through all the steps. */
+/** Progress through the guide's steps. Hidden on Create Custom Demos, which is not part of those steps. */
 export function Progress() {
   const { percent } = useGuide();
+  const onGuide = !usePathname().startsWith('/setup-guide/create-custom-demos');
+  if (!onGuide) return null;
   return (
     <div className={s.progress}>
       <span role="status" aria-live="polite">

@@ -3,6 +3,7 @@ import { Roboto, Roboto_Condensed } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
+import SiteChrome from "./_components/SiteChrome";
 import { siteConfig } from "@/lib/siteConfig";
 import { siteOrigin } from "@/lib/siteHost";
 import { parseOrigin } from "@/lib/seo";
@@ -68,7 +69,8 @@ export default function RootLayout({
       className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        {children}
+        {/* Global layout: header + footer around every page. See app/_components/SiteChrome.tsx. */}
+        <SiteChrome>{children}</SiteChrome>
         {/*
           Optimizely Web Experimentation snippet, loaded via next/script.
 

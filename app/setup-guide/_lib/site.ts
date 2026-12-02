@@ -1,9 +1,9 @@
 /**
- * What a reader types in "You're ready" to get their `yarn site:new:local` commands:
+ * What a reader types in Create Custom Demos to get their `yarn site:new:local` commands:
  *   name         the site's display name, e.g. "Acme Corp"          (--name "Acme Corp")
  *   opportunity  the customer or deal, kept as a folder name        (--opp acme)
  *   shortName    optional: replaces the short site name worked out from the name (acme-corp)
- *   prefix       optional: replaces the three-letter prefix worked out from the names (acm)
+ *   prefix       optional: replaces the three-letter prefix worked out from the names (Acm)
  * An empty shortName or prefix means "use the one we worked out".
  *
  * Keep in step with validateInputs() in scripts/site-new.mjs:
@@ -42,16 +42,20 @@ export function typedSiteName(raw: string): string {
 /** The finished name: no space at the end. Empty when nothing usable was typed. */
 export const finishedSiteName = (typed: string) => typedSiteName(typed).trim();
 
-/** Prefix box: plain letters only, all lower case ("ACM" and "Acm" both become "acm"), at most three. */
+/**
+ * Prefix box: plain letters only, at most three, always in Pascal case (a capital first letter, the rest lower
+ * case): "acm", "ACM" and "aCm" all become "Acm". That is how site:new writes it in the content type keys.
+ */
 export function typedPrefix(raw: string): string {
-  return raw
+  const letters = raw
     .normalize('NFKD')
     .replace(/[^A-Za-z]/g, '')
     .slice(0, PREFIX_LENGTH)
     .toLowerCase();
+  return letters.charAt(0).toUpperCase() + letters.slice(1);
 }
 
-/** How the prefix starts the content type keys site:new creates: acm -> Acm (AcmHeroBlock). */
+/** How the prefix starts the content type keys site:new creates: Acm (AcmHeroBlock). The prefix is already Pascal case, so this only guards against a value that is not. */
 export const typeKeyPrefix = (prefix: string) => prefix.charAt(0).toUpperCase() + prefix.slice(1);
 
 /** Short name box: a folder-style name (lower case, digits, single dashes), at most 40 characters. */
@@ -63,6 +67,20 @@ export function typedSiteField(which: keyof SiteInput, raw: string): string {
   if (which === 'name') return typedSiteName(raw);
   if (which === 'prefix') return typedPrefix(raw);
   return which === 'shortName' ? typedShortName(raw) : typedFolderName(raw);
+}
+
+/**
+ * The site after typing `raw` into one box. Typing the site name also fills in the opportunity ("Acme Corp" ->
+ * "acme-corp"), as long as the opportunity is empty or still the one filled in from the previous name. Once the
+ * person types their own opportunity it is left alone.
+ */
+export function typedSiteInto(site: SiteInput, which: keyof SiteInput, raw: string): SiteInput {
+  const value = typedSiteField(which, raw);
+  const next = { ...site, [which]: value };
+  if (which === 'name' && (site.opportunity === '' || site.opportunity === siteShortName(site.name))) {
+    next.opportunity = siteShortName(value);
+  }
+  return next;
 }
 
 /** What a box keeps when the person leaves it. */
@@ -94,7 +112,8 @@ export function parseSite(v: unknown): SiteInput | null {
   for (const f of fields) {
     const value = o[f] ?? '';
     if (typeof value !== 'string') return null;
-    site[f] = value;
+    // Prefixes saved before they were kept in Pascal case ("acm") still load, and become "Acm".
+    site[f] = f === 'prefix' && /^[A-Za-z]{0,3}$/.test(value) ? typedPrefix(value) : value;
   }
   const clean = finishedSite(site);
   return fields.every((f) => clean[f] === site[f]) ? site : null;
