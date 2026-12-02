@@ -3,15 +3,15 @@ import path from 'node:path';
 import DevQuickLinksMenu, { type QuickLink } from './DevQuickLinksMenu';
 
 // Route folders (relative to app/) whose pages are listed in the menu.
-const ROUTE_ROOTS = ['demo', 'admin'];
+const ROUTE_ROOTS = ['demo'];
 const PAGE_FILE = /^page\.(tsx|ts|jsx|js|mdx)$/;
 
 // Static files served from public/ that should also appear in the menu. Hard-coded
 // on purpose (never derived from user input); a file only shows up if it exists.
 const STATIC_FILES: { label: string; file: string }[] = [
   {
-    label: 'Sandler Demo Agenda',
-    file: 'Jackson Hewitt – Mark on CMS 13 Sandler Demo Agenda.html',
+    label: 'JH Working Session (2 Dec)',
+    file: 'jh-working-session-2-dec.html',
   },
 ];
 
@@ -56,7 +56,7 @@ export default function DevQuickLinks() {
   );
   for (const { label, file } of STATIC_FILES) {
     if (fs.existsSync(path.join(process.cwd(), 'public', file))) {
-      // encodeURIComponent: the file name contains spaces and an en dash.
+      // encodeURIComponent keeps the link safe if a file name ever needs escaping.
       links.push({ label, href: '/' + encodeURIComponent(file), isStatic: true });
     }
   }
