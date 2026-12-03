@@ -8,6 +8,7 @@ import {
 import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
 import { requireEnv } from '@/lib/env';
 
+import AprimoAssetPicker, { AprimoAssetPickerContentType } from './AprimoAssetPicker';
 import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
@@ -49,6 +50,7 @@ export const registeredContentTypes = [
   PageContentType,
   // Blocks
   RichTextContentType,
+  AprimoAssetPickerContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -62,5 +64,6 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    AprimoAssetPicker,
   },
 });
