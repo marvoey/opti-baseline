@@ -126,11 +126,24 @@ export type SgeLink =
   | null
   | undefined;
 
-/** Row of pill buttons. Links without a label are skipped. */
+/**
+ * "Ticket" badge: a small navy label with notched sides, in the Seneca heading font, that turns gold on
+ * hover. The notches are two small circles in the surface colour, so tickets are made for white
+ * surfaces (the cards). Theme colours only: navy, gold and white come from app/globals.css.
+ */
+const TICKET_CLASS = [
+  'relative inline-flex min-h-8 items-center rounded-md bg-navy px-4 py-1 font-display text-base tracking-wider text-white transition-colors',
+  "before:absolute before:-left-1 before:top-1/2 before:size-2 before:-translate-y-1/2 before:rounded-full before:bg-white before:content-['']",
+  "after:absolute after:-right-1 after:top-1/2 after:size-2 after:-translate-y-1/2 after:rounded-full after:bg-white after:content-['']",
+  'hover:bg-gold hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy',
+].join(' ');
+
+/** Row of buttons: big pill buttons (default) or small ticket badges. Links without a label are skipped. */
 export function SgeButtons({
   links,
   tone,
   fallback = 'white',
+  variant = 'pill',
   className = '',
 }: {
   links: SgeLink[] | null | undefined;
@@ -138,13 +151,15 @@ export function SgeButtons({
   tone: string | null | undefined;
   /** Background the block uses when none is chosen. */
   fallback?: SgeTone;
+  /** `pill` = big buttons for any background; `ticket` = small badges for white surfaces such as cards. */
+  variant?: 'pill' | 'ticket';
   className?: string;
 }) {
   const items = (links ?? []).filter((link) => !!link?.text);
   if (items.length === 0) return null;
-  const classes = sgeTone(tone, fallback).button;
+  const classes = variant === 'ticket' ? TICKET_CLASS : sgeTone(tone, fallback).button;
   return (
-    <div className={`flex flex-wrap gap-3 ${className}`}>
+    <div className={`flex flex-wrap ${variant === 'ticket' ? 'gap-2.5' : 'gap-3'} ${className}`}>
       {items.map((link, i) => (
         <a
           key={i}

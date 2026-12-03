@@ -150,6 +150,7 @@
           "properties": {
             "Layout": "cards",
             "Columns": "3",
+            "CardAlign": "center",
             "Background": "white",
             "Cards": [
               {
@@ -158,8 +159,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg",
                   "ImageMedia": "cms://content/22034de1ab5480f0f184a62b3b9cb224",
                   "ImageAlt": "Bingo hall",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>Whether you daub or play electronic, with the help of our friendly team of employees, you'll become a bingo pro in no time!</p>"
                   },
@@ -181,8 +180,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
                   "ImageMedia": "cms://content/54e4d5c57ea571511efb82a81b8a548c",
                   "ImageAlt": "Slot machines",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>You're in luck! Seneca Gaming &amp; Entertainment is Western New York's premier Class II location for the biggest jackpot payouts with your best chances to win big.</p>"
                   },
@@ -208,8 +205,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
                   "ImageMedia": "cms://content/bf63a87d36f29b4e1611f5649e368925",
                   "ImageAlt": "Poker chips and cards",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p><strong>(Salamanca Only)</strong></p><p>4 dealerless electronic poker tables. Texas Hold'em and Omaha. Cash games available during operating hours!</p>"
                   },

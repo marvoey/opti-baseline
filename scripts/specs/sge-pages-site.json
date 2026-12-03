@@ -339,9 +339,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg",
                   "ImageMedia": "cms://content/6c49aeeecca8d052cbd4d15df1d53c54",
-                  "ImageAlt": "Jose",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Jose"
                 }
               }
             ]
@@ -519,9 +517,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg",
                   "ImageMedia": "cms://content/b83f64f8398be161c59c11c916791da8",
-                  "ImageAlt": "Big winner!",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Big winner!"
                 }
               },
               {
@@ -532,9 +528,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg",
                   "ImageMedia": "cms://content/709106a8e7418814158192fdc475f432",
-                  "ImageAlt": "Gary",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Gary"
                 }
               },
               {
@@ -545,9 +539,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg",
                   "ImageMedia": "cms://content/11051f8ed497d67ce423eae764af6faf",
-                  "ImageAlt": "Linda",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Linda"
                 }
               }
             ]
@@ -701,8 +693,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg",
                   "ImageMedia": "cms://content/dfa5ad59f42036ee6bb1db86c02a94af",
                   "ImageAlt": "Events at Irving",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>Find your way to one of the most spectacular casino nights in WNY with our top-class events.</p>"
                   },
@@ -720,8 +710,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg",
                   "ImageMedia": "cms://content/d3f95ff6c15a47f9b1113f531b9ecc51",
                   "ImageAlt": "Rules, Info, and More",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Text": {
                     "html": "<p>Our comprehensive guide provides all the information you need to play responsibly.</p>"
                   },
@@ -1060,9 +1048,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/624bd5fcf336aed7ad2516b6482ec71d",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               },
               {
@@ -1073,9 +1059,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/c46021286f8f005f7298d7778a83f7d1",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               },
               {
@@ -1086,9 +1070,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/4f95376500b01c1d97f0558df36973e8",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               }
             ]
@@ -1402,9 +1384,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/624bd5fcf336aed7ad2516b6482ec71d",
-                  "ImageAlt": "Meet the winners",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Meet the winners"
                 }
               },
               {
@@ -1415,9 +1395,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/c46021286f8f005f7298d7778a83f7d1",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               }
             ]
@@ -1890,9 +1868,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/jose-1920w.jpg",
                   "ImageMedia": "cms://content/6c49aeeecca8d052cbd4d15df1d53c54",
-                  "ImageAlt": "Jose",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Jose"
                 }
               },
               {
@@ -1903,9 +1879,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner1-1920w.jpg",
                   "ImageMedia": "cms://content/b83f64f8398be161c59c11c916791da8",
-                  "ImageAlt": "Big winner!",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Big winner!"
                 }
               },
               {
@@ -1916,9 +1890,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner2-1920w.jpg",
                   "ImageMedia": "cms://content/709106a8e7418814158192fdc475f432",
-                  "ImageAlt": "Gary",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Gary"
                 }
               },
               {
@@ -1929,9 +1901,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/winner3-1920w.jpg",
                   "ImageMedia": "cms://content/11051f8ed497d67ce423eae764af6faf",
-                  "ImageAlt": "Linda",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Linda"
                 }
               },
               {
@@ -1942,9 +1912,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_1824-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/624bd5fcf336aed7ad2516b6482ec71d",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               },
               {
@@ -1955,9 +1923,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3542-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/c46021286f8f005f7298d7778a83f7d1",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               },
               {
@@ -1968,9 +1934,7 @@
                   },
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/IMG_3566-scaled-1920w.jpg",
                   "ImageMedia": "cms://content/4f95376500b01c1d97f0558df36973e8",
-                  "ImageAlt": "Winner",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c"
+                  "ImageAlt": "Winner"
                 }
               }
             ]
@@ -2039,8 +2003,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/642227604_904072205709980_7484242969503376812_n-1920w.jpg",
                   "ImageMedia": "cms://content/c9cdaf7adc40a14831349bcbf7a14c6e",
                   "ImageAlt": "House Rules",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -2055,8 +2017,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/home2-1920w.jpg",
                   "ImageMedia": "cms://content/d3f95ff6c15a47f9b1113f531b9ecc51",
                   "ImageAlt": "Elite Player's Club",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -2071,8 +2031,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/shutterstock_2614036523-1920w.jpg",
                   "ImageMedia": "cms://content/dfa5ad59f42036ee6bb1db86c02a94af",
                   "ImageAlt": "Comment Card",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",
@@ -2087,8 +2045,6 @@
                   "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/640139193_903928795724321_3659857814044972922_n-1920w.jpg",
                   "ImageMedia": "cms://content/05a7c8511e8fba8e1833c6743b56ffd5",
                   "ImageAlt": "Employment Opportunities",
-                  "LogoUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/seneca_logo-1+%281%29.png",
-                  "LogoMedia": "cms://content/89c0582421d108b55a57da680791820c",
                   "Buttons": [
                     {
                       "text": "Learn More",

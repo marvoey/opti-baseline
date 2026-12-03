@@ -11,7 +11,8 @@ import SgeImage from '../app/_components/SgeImage';
  * compositionBehaviors on purpose, so it cannot be dropped on a page by itself.
  *
  * The photo and the small logo are CMS media items (built-in ImageMedia); the old URL
- * fields are kept, deprecated, as the fallback for cards that have no media yet.
+ * fields are kept, deprecated, as the fallback for cards that have no media yet. The logo
+ * sits in its own row between the photo and the title, as on senecagames.com.
  */
 export const SgeCardItemContentType = contentType({
   key: 'SgeCardItem',
@@ -37,7 +38,7 @@ export const SgeCardItemContentType = contentType({
       type: 'contentReference',
       allowedTypes: ['_image'],
       displayName: 'Small logo',
-      description: 'Optional small logo on the corner of the photo, picked from the media library.',
+      description: 'Optional small logo shown above the card title, picked from the media library.',
       sortOrder: 30,
     },
     Title: {
@@ -124,6 +125,26 @@ export const SgeCardGridContentType = contentType({
         { value: '4', displayName: '4' },
       ],
     },
+    CardAlign: {
+      type: 'string',
+      displayName: 'Card text alignment',
+      description: 'Line up the logo, title, text and buttons on each card: Left or Centered. Default: Left.',
+      sortOrder: 45,
+      enum: [
+        { value: 'left', displayName: 'Left' },
+        { value: 'center', displayName: 'Centered' },
+      ],
+    },
+    ButtonStyle: {
+      type: 'string',
+      displayName: 'Card button style',
+      description: 'How the buttons on each card look: small Ticket badges or the standard Pill buttons. Default: Ticket badges.',
+      sortOrder: 47,
+      enum: [
+        { value: 'ticket', displayName: 'Ticket badges' },
+        { value: 'pill', displayName: 'Pill buttons' },
+      ],
+    },
     Cards: {
       type: 'array',
       displayName: 'Cards',
@@ -153,7 +174,7 @@ const COLUMN_SIZES: Record<string, string> = {
   '4': '(min-width: 1152px) 270px, (min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw',
 };
 
-function CardView({ card, sizes }: { card: Card; sizes: string }) {
+function CardView({ card, sizes, centered, ticket }: { card: Card; sizes: string; centered: boolean; ticket: boolean }) {
   const image = resolveImage(card.ImageMedia, card.ImageUrl);
   const logo = resolveImage(card.LogoMedia, card.LogoUrl);
   const hasText = hasRichText(card.Text?.json);
@@ -162,20 +183,19 @@ function CardView({ card, sizes }: { card: Card; sizes: string }) {
       {image ? (
         <div className="relative aspect-[4/3] w-full">
           <SgeImage image={image} fill alt={card.ImageAlt ?? card.Title ?? ''} sizes={sizes} className="object-cover" />
-          {logo ? (
-            <SgeImage
-              image={logo}
-              alt=""
-              sizes="120px"
-              className="absolute bottom-3 left-3 h-12 w-auto rounded-lg bg-white/90 p-1"
-            />
-          ) : null}
         </div>
       ) : null}
-      <div className="flex flex-1 flex-col gap-3 p-5 md:p-6">
+      <div className={`flex flex-1 flex-col gap-3 p-5 md:p-6 ${centered ? 'items-center text-center' : ''}`}>
+        {/* Logo row above the title, 100px wide like senecagames.com: no box needed on the white card. */}
+        {logo ? <SgeImage image={logo} alt="" sizes="100px" className="h-auto w-[100px] object-contain" /> : null}
         {card.Title ? <h3 className="text-3xl">{card.Title}</h3> : null}
         {hasText ? <SgeProse content={card.Text?.json} /> : null}
-        <SgeButtons links={card.Buttons} tone="white" className="mt-auto pt-2" />
+        <SgeButtons
+          links={card.Buttons}
+          tone="white"
+          variant={ticket ? 'ticket' : 'pill'}
+          className={`mt-auto pt-2 ${centered ? 'justify-center' : ''}`}
+        />
       </div>
     </li>
   );
@@ -213,6 +233,8 @@ export default function SgeCardGrid({ content }: Props) {
   const cards = content.Cards ?? [];
   const logos = content.Layout === 'logos';
   const columns = COLUMN_CLASS[content.Columns ?? ''] ? (content.Columns as string) : '3';
+  const centered = content.CardAlign === 'center';
+  const ticket = content.ButtonStyle !== 'pill';
 
   return (
     <section {...pa(block)} className={`w-full px-4 py-12 md:px-6 md:py-16 ${tone.section}`}>
@@ -241,7 +263,7 @@ export default function SgeCardGrid({ content }: Props) {
         ) : (
           <ul {...pa('Cards')} className={`grid gap-6 md:gap-8 ${COLUMN_CLASS[columns]}`}>
             {cards.map((card, i) => (
-              <CardView key={i} card={card} sizes={COLUMN_SIZES[columns]} />
+              <CardView key={i} card={card} sizes={COLUMN_SIZES[columns]} centered={centered} ticket={ticket} />
             ))}
           </ul>
         )}
