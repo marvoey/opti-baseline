@@ -185,3 +185,20 @@ export function SgeProse({
     </div>
   );
 }
+
+/**
+ * True when a rich text value (`Field.json`) has content. The SDK delivers it either as an object or
+ * as a serialized JSON string, depending on the query, so both are accepted (as the SDK renderer does).
+ */
+export function hasRichText(value: unknown): boolean {
+  let node: unknown = value;
+  if (typeof value === 'string') {
+    try {
+      node = JSON.parse(value);
+    } catch {
+      return value.trim().length > 0;
+    }
+  }
+  const children = (node as { children?: unknown } | null | undefined)?.children;
+  return Array.isArray(children) && children.length > 0;
+}

@@ -1,16 +1,18 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { SgeButtons, SgeProse, sgeBackground, sgeButtonsField, sgeTone } from './sgeUi';
+import { SgeButtons, SgeProse, hasRichText, sgeBackground, sgeButtonsField, sgeTone } from './sgeUi';
 import { mediaOf, resolveImage, resolveImages } from './sgeMedia';
 import SgeImage from '../app/_components/SgeImage';
+import SgeSlideshowClient from '../app/_components/SgeSlideshowClient';
 
 /**
  * [SGE] Media + Text: a heading, text and buttons beside a picture, a video or a
- * swipeable slideshow. The most reusable block on the site: most "image next to
- * text" bands on the home page and the location pages are this block.
+ * slideshow. The most reusable block on the site: most "image next to text" bands on
+ * the home page and the location pages are this block.
  *
- * The slideshow is plain CSS scroll-snap (swipe on a phone, scroll or arrow keys on a
- * laptop), so it needs no client script and every slide is in the page HTML.
+ * The slideshow shows one full-width slide at a time with arrows and dots (client
+ * component app/_components/SgeSlideshowClient.tsx). Every slide is still in the page
+ * HTML, and swiping works on a phone. The frame takes the shape of the first image.
  *
  * Images are CMS media items (built-in ImageMedia); the old image URL fields are kept,
  * deprecated, as the fallback for content that has no media yet.
@@ -111,12 +113,15 @@ export default function SgeMediaText({ content }: Props) {
   const video = content.VideoUrl?.default;
   const slides = resolveImages(content.SlidesMedia, content.Slides);
   const slidesField = (content.SlidesMedia ?? []).some((s) => mediaOf(s)) ? 'SlidesMedia' : 'Slides';
+  // Frame shape from the first slide's real size (CMS media knows it); 4:3 when unknown.
+  const first = slides.find((s) => s.width && s.height);
+  const ratio = first ? `${first.width} / ${first.height}` : '4 / 3';
   const image = resolveImage(content.ImageMedia, content.ImageUrl);
   const imageField = mediaOf(content.ImageMedia) ? 'ImageMedia' : 'ImageUrl';
   const hasMedia = !!(video || slides.length > 0 || image);
   const mediaRight = content.MediaPosition === 'right';
   const alt = content.ImageAlt ?? content.Heading ?? '';
-  const hasBody = (content.Body?.json?.children?.length ?? 0) > 0;
+  const hasBody = hasRichText(content.Body?.json);
 
   return (
     <section {...pa(block)} className={`w-full px-4 py-12 md:px-6 md:py-16 ${tone.section}`}>
@@ -137,32 +142,19 @@ export default function SgeMediaText({ content }: Props) {
                 className="aspect-video w-full rounded-2xl object-cover"
               />
             ) : slides.length > 0 ? (
-              <div
-                {...pa(slidesField)}
-                role="group"
-                aria-roledescription="carousel"
-                aria-label={content.Heading ?? undefined}
-                tabIndex={0}
-                className="flex snap-x snap-mandatory gap-3 overflow-x-auto rounded-2xl pb-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800"
-              >
+              <SgeSlideshowClient label={content.Heading ?? alt} ratio={ratio} attrs={pa(slidesField)}>
                 {slides.map((slide, i) => (
-                  <div
+                  <SgeImage
                     key={slide.src + i}
-                    className={`relative aspect-[4/3] shrink-0 snap-center overflow-hidden rounded-2xl ${
-                      slides.length > 1 ? 'w-[85%]' : 'w-full'
-                    }`}
-                  >
-                    <SgeImage
-                      image={slide}
-                      fill
-                      alt={`${alt} ${i + 1}`.trim()}
-                      eager={i === 0}
-                      sizes="(min-width: 1152px) 480px, (min-width: 768px) 40vw, 85vw"
-                      className="object-cover"
-                    />
-                  </div>
+                    image={slide}
+                    fill
+                    alt={`${alt} ${i + 1}`.trim()}
+                    eager={i === 0}
+                    sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
+                    className="object-contain"
+                  />
                 ))}
-              </div>
+              </SgeSlideshowClient>
             ) : image ? (
               <SgeImage
                 image={image}

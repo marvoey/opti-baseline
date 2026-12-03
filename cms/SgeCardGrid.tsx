@@ -1,6 +1,6 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
-import { SgeButtons, SgeProse, sgeBackground, sgeTone } from './sgeUi';
+import { SgeButtons, SgeProse, hasRichText, sgeBackground, sgeTone } from './sgeUi';
 import { resolveImage } from './sgeMedia';
 import SgeImage from '../app/_components/SgeImage';
 
@@ -156,7 +156,7 @@ const COLUMN_SIZES: Record<string, string> = {
 function CardView({ card, sizes }: { card: Card; sizes: string }) {
   const image = resolveImage(card.ImageMedia, card.ImageUrl);
   const logo = resolveImage(card.LogoMedia, card.LogoUrl);
-  const hasText = (card.Text?.json?.children?.length ?? 0) > 0;
+  const hasText = hasRichText(card.Text?.json);
   return (
     <li className="flex flex-col overflow-hidden rounded-t-[20px] rounded-b-2xl bg-white text-charcoal shadow-lg">
       {image ? (
