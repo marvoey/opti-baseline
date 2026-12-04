@@ -31,10 +31,10 @@ type ToneClasses = {
 };
 
 const BUTTON_BASE =
-  'inline-flex items-center justify-center rounded-full border-2 border-transparent px-6 py-3 text-base font-medium transition-colors';
-const BUTTON_ON_LIGHT = `${BUTTON_BASE} bg-blue-800 text-white hover:border-blue-950`;
-const BUTTON_ON_DARK = `${BUTTON_BASE} bg-blue-800 text-white hover:border-white`;
-const BUTTON_ON_BLUE = `${BUTTON_BASE} bg-white text-blue-800 hover:border-blue-950`;
+  'inline-flex items-center justify-center rounded-[15px] border border-transparent px-5 py-2.5 text-base font-bold uppercase tracking-[0.04em] transition-colors';
+const BUTTON_ON_LIGHT = `${BUTTON_BASE} bg-blue-800 text-white hover:bg-blue-900`;
+const BUTTON_ON_DARK = `${BUTTON_BASE} bg-blue-800 text-white hover:bg-white hover:text-blue-800`;
+const BUTTON_ON_BLUE = `${BUTTON_BASE} bg-white text-blue-800 hover:bg-blue-950 hover:text-white`;
 
 const TONES: Record<SgeTone, ToneClasses> = {
   white: {
@@ -127,15 +127,13 @@ export type SgeLink =
   | undefined;
 
 /**
- * "Ticket" badge: a small navy label with notched sides, in the Seneca heading font, that turns gold on
- * hover. The notches are two small circles in the surface colour, so tickets are made for white
- * surfaces (the cards). Theme colours only: navy, gold and white come from app/globals.css.
+ * Card button (the "Ticket badges" setting): on the Niagara theme this is the site's secondary button,
+ * white with a light grey border and brand-blue uppercase text, as on the promotion cards of
+ * senecaniagaracasino.com. Theme colours only (blue-*, rule), so a rebrand in app/globals.css reskins it.
  */
 const TICKET_CLASS = [
-  'relative inline-flex min-h-8 items-center rounded-md bg-navy px-4 py-1 font-display text-base tracking-wider text-white transition-colors',
-  "before:absolute before:-left-1 before:top-1/2 before:size-2 before:-translate-y-1/2 before:rounded-full before:bg-white before:content-['']",
-  "after:absolute after:-right-1 after:top-1/2 after:size-2 after:-translate-y-1/2 after:rounded-full after:bg-white after:content-['']",
-  'hover:bg-gold hover:text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy',
+  'inline-flex min-h-9 items-center rounded-[15px] border border-rule bg-white px-4 py-1.5 font-display text-sm font-bold uppercase tracking-[0.04em] text-blue-800 transition-colors',
+  'hover:border-blue-800 hover:bg-blue-800 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800',
 ].join(' ');
 
 /** Row of buttons: big pill buttons (default) or small ticket badges. Links without a label are skipped. */

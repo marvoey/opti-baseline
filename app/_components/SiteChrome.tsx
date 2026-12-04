@@ -8,9 +8,10 @@ import Footer from './Footer';
  * /preview experience shell so the Visual Builder preview matches the published
  * page. The main nav is built from the CMS content tree for `locale`.
  *
- * The wrapper carries the `seneca-theme` class (heading fonts, see app/globals.css),
- * so the Seneca look applies to the public site chrome. `flex-1` lets the body grow so the footer sits at the bottom (the root
- * <body> is `min-h-full flex flex-col`).
+ * The wrapper carries the `seneca-theme` class (Seneca Niagara heading fonts, see
+ * app/globals.css) and the body carries `niagara-content` (Roboto Slab paragraphs), so the
+ * Niagara look applies to the public site only, never to /admin. `flex-1` lets the body grow
+ * so the footer sits at the bottom (the root <body> is `min-h-full flex flex-col`).
  */
 export default function SiteChrome({
   children,
@@ -24,7 +25,7 @@ export default function SiteChrome({
     <div className="seneca-theme flex flex-1 flex-col">
       <TopNav />
       <MainNav locale={locale} />
-      <div className="flex-1">{children}</div>
+      <div className="niagara-content flex-1">{children}</div>
       <Footer />
     </div>
   );

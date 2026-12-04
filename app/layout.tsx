@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Staatliches, DM_Sans } from "next/font/google";
+import { Poppins, Roboto_Slab } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
@@ -9,18 +9,25 @@ import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
-// Seneca headings: Staatliches, the tall all-caps condensed face used on senecagames.com.
-// It ships in a single weight (400).
-const displayFont = Staatliches({
+// Seneca Niagara (senecaniagaracasino.com): Poppins for headings, navigation and buttons
+// (uppercase, 600-800) and Roboto Slab for paragraph copy.
+const displayFont = Poppins({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400", "600", "700", "800"],
 });
 
-// Seneca body copy: DM Sans.
-const bodyFont = DM_Sans({
+const bodyFont = Poppins({
   variable: "--font-body",
   subsets: ["latin"],
+  weight: ["400", "600", "700", "800"],
+});
+
+// Paragraph copy on the Niagara site (p, li); see .seneca-theme in app/globals.css.
+const slabFont = Roboto_Slab({
+  variable: "--font-slab",
+  subsets: ["latin"],
+  weight: ["400", "700"],
 });
 
 /**
@@ -65,7 +72,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
+      className={`${displayFont.variable} ${bodyFont.variable} ${slabFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}

@@ -22,8 +22,8 @@ export default function GlobalError({
     <html lang="en">
       <body
         style={{
-          fontFamily: '"DM Sans", Arial, Helvetica, sans-serif',
-          color: '#242424',
+          fontFamily: 'Poppins, Arial, Helvetica, sans-serif',
+          color: '#333333',
           display: 'flex',
           minHeight: '100vh',
           alignItems: 'center',
