@@ -1,0 +1,422 @@
+{
+  "folder": {
+    "name": "Seneca Shared Content",
+    "parent": "env:ASSET_BASE_FOLDER_ID"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e41041aaa27930fa3678d4ad2a573a16",
+      "displayName": "Social Club by Seneca promo",
+      "contentType": "SgeMediaText",
+      "properties": {
+        "Heading": "Social Club by Seneca",
+        "Subheading": "Get More for Your Play",
+        "Body": {
+          "html": "<p>Social Club by Seneca is the way to get more for your play. Earn and redeem points and enjoy all the perks we offer for our loyal customers.</p>"
+        },
+        "Buttons": [
+          {
+            "text": "Join the Club",
+            "url": "/casino/social-club-by-seneca"
+          },
+          {
+            "text": "Social Club Login",
+            "url": "https://seneca.joingo.com/?sceneId=204660",
+            "target": "_blank"
+          }
+        ],
+        "ImageUrl": "https://senecaniagaracasino.com/media/dwwli21c/photo-social-club-cards.jpg",
+        "ImageMedia": "cms://content/f71350ffafd46f1a3804b04deea13c8f",
+        "ImageAlt": "Seneca Social Club cards",
+        "MediaPosition": "left",
+        "Background": "mist"
+      }
+    },
+    {
+      "key": "0ffa43242b589abe9a5f075d9d980e8d",
+      "displayName": "Social Club Perks",
+      "contentType": "SgeCardGrid",
+      "properties": {
+        "Heading": "Social Club Perks",
+        "Intro": "More ways to win, all year long.",
+        "Layout": "cards",
+        "Columns": "3",
+        "Cards": [
+          {
+            "properties": {
+              "Title": "New Member Sign Up",
+              "Text": {
+                "html": "<p>New Members sign up today at Seneca Niagara Resort &amp; Casino</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/kuijv0lc/src_01_prnewmemberupdates_10725285189_web_sac_820-x-410.jpg",
+              "ImageMedia": "cms://content/3ef96848dc39bb3f8426d317c808486c",
+              "ImageAlt": "New Member Sign Up",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/new-member-sign-up-at-seneca-niagara",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Happy Birthday To You",
+              "Text": {
+                "html": "<p>We love birthdays! Come celebrate yours with Free Slot Play &amp; a gift of your choice at Seneca Niagara Resort &amp; Casino.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/wm1nns1h/src_01_dmbdayemail_10811716800_web_snc_820-x-410.jpg",
+              "ImageMedia": "cms://content/ed8d61054a19c06b05aeb10cd0795a31",
+              "ImageAlt": "Happy Birthday To You",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/it-is-your-day",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Better Than Before! 50+ Perks",
+              "Text": {
+                "html": "<p>Enjoy more perks every Monday at Seneca Niagara Resort &amp; Casino!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/4gsaumr2/src_0726_pr50plusupdate_11736370520_web_820-x-410.jpg",
+              "ImageMedia": "cms://content/c0a5567ff039773577b2d27c2807e755",
+              "ImageAlt": "Better Than Before! 50+ Perks",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/new-perks-for-guests-50-and-above-at-seneca-niagara",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Monthly Jackpot Celebration",
+              "Text": {
+                "html": "<p>Winning twice has never been so easy at Seneca Niagara Resort &amp; Casino!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/1b0bu5ak/src_01_pr2024jackpotdrawings_5125532150_snc_820x410_webgraphics_v1.webp",
+              "ImageMedia": "cms://content/118a3d0517e7e83738fa650f27d986e2",
+              "ImageAlt": "Monthly Jackpot Celebration",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/seneca-niagara-jackpot-celebration",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Military Exclusive",
+              "Text": {
+                "html": "<p>We’re honoring our vets and active military all year with Free Slot Play &amp; more at Seneca Resorts &amp; Casinos.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/ki0hdzhv/src_0726_prvetsnwupdates_11767523813_web_820-x-410.jpg",
+              "ImageMedia": "cms://content/3dd75f1e58d50b34034eb8670af67c50",
+              "ImageAlt": "Military Exclusive",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/military-exclusive-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Get a $50 Seneca One Stop Gift Card",
+              "Text": {
+                "html": "<p>Use your Social Club player points to receive a $50 Seneca One Stop Gift Card</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/52jb2pmh/src_04_senecaonestoppromo_1193026486_820x410.jpg",
+              "ImageMedia": "cms://content/6be090e0c10d264b639114f06e96d8e9",
+              "ImageAlt": "Get a $50 Seneca One Stop Gift Card",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/get-a-50-seneca-one-stop-gift-card",
+                  "target": "_blank"
+                }
+              ]
+            }
+          }
+        ],
+        "Background": "white"
+      }
+    },
+    {
+      "key": "a147694fb8a2683f0eb0da512dbb6e29",
+      "displayName": "Sports Lounge & Game Day Wins",
+      "contentType": "SgeCardGrid",
+      "properties": {
+        "Heading": "Game Day Wins",
+        "Intro": "Sports Lounge offers and giveaways at every Seneca Resorts & Casinos property.",
+        "Layout": "cards",
+        "Columns": "3",
+        "Cards": [
+          {
+            "properties": {
+              "Title": "Punt, Pass & Pick Showdown",
+              "Text": {
+                "html": "<p>Visit Seneca Resorts &amp; Casinos to make your predictions on each Bills game for a shot at a Free Slot Play prize!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/stnfj4ie/src_0926_prpuntpasspick_12656505502_wgraphics_820x410_v1.jpg",
+              "ImageMedia": "cms://content/c5bd04eac9c1b59ed4cacc2eb7344b2e",
+              "ImageAlt": "Punt, Pass & Pick Showdown",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/pick-bills-games-to-win-free-slot-play-seneca-resorts",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Win a Minimum of $10,000 Cash",
+              "Text": {
+                "html": "<p>Don’t miss out on New York’s only Officially Sanctioned Football Survivor Pool exclusively at Seneca Resorts &amp; Casinos!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/japi1rbz/src_07_sbsurvivorpool_9503847545_web_820-x-410.jpg",
+              "ImageMedia": "cms://content/a1610e891500c4fe41a2d1f2fe356ea0",
+              "ImageAlt": "Win a Minimum of $10,000 Cash",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/win-a-minimum-of-10-000-cash-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Score a FREE Drink with Your Bet",
+              "Text": {
+                "html": "<p>Get more for your bets with this perk from The Sports Lounge at any Seneca Resorts &amp; Casinos location.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/zamd2b2p/src_07_sbdrinkvoucher_1439079658_web_820x410.webp",
+              "ImageMedia": "cms://content/8d261a1ff9bb72ac8d8ed5720dee75c1",
+              "ImageAlt": "Score a FREE Drink with Your Bet",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/score-a-free-drink-with-your-bet",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Win Buffalo Bills Tickets",
+              "Text": {
+                "html": "<p>Head to the new Highmark Stadium this season, compliments of Seneca Resorts &amp; Casino!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/pgtafjoi/src_0826_ptrbillstixcontest_12603496610_webgraphic_820x410_v2.jpg",
+              "ImageMedia": "cms://content/63b8a5f1578f39d05373880601767d03",
+              "ImageAlt": "Win Buffalo Bills Tickets",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/win-buffalo-bills-tickets-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Win Tickets To A Home Game",
+              "Text": {
+                "html": "<p>Cheer on the Buffalo Sabres® compliments of Seneca Resorts &amp; Casinos!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/gjcdqipw/src_0926_ptrsabressuiteticketgvy_13005539977_webgraphics_820x410_v1.jpg",
+              "ImageMedia": "cms://content/202d4d6c0f5c3ce3fc742cc67ca24d66",
+              "ImageAlt": "Win Tickets To A Home Game",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/win-tickets-to-a-home-game-at-seneca-resorts",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Win A Bandits Suite",
+              "Text": {
+                "html": "<p>Celebrate Fan Appreciation Night the ultimate way at Seneca Resorts &amp; Casinos!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/3j3l0wtn/src_1126_ptrbanditsgvy_13425788145_web_820-x-410.jpg",
+              "ImageMedia": "cms://content/d819199c43f8b2a2f0f4f53758fdf8c5",
+              "ImageAlt": "Win A Bandits Suite",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/win-a-bandits-suite-at-seneca-resorts",
+                  "target": "_blank"
+                }
+              ]
+            }
+          }
+        ],
+        "Background": "mist"
+      }
+    },
+    {
+      "key": "58aa0f67c35027f1520f44f9942faead",
+      "displayName": "Ticket Exchanges",
+      "contentType": "SgeCardGrid",
+      "properties": {
+        "Heading": "Ticket Exchanges",
+        "Intro": "Bring your ticket stub to any Seneca Resorts & Casinos property for Free Slot Play.",
+        "Layout": "cards",
+        "Columns": "4",
+        "Cards": [
+          {
+            "properties": {
+              "Title": "Buffalo Bills Ticket Exchange",
+              "Text": {
+                "html": "<p>Keep the thrills of the New Highmark Stadium going! Visit Seneca Resort &amp; Casinos and receive Free Slot Play with your ticket stub.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/etxngqk5/src_08_ptrbillsticketexchange_12336062986_web_v4_820-x-410.jpg",
+              "ImageMedia": "cms://content/7b23b4901a623d16062bab84508eaed3",
+              "ImageAlt": "Buffalo Bills Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/buffalo-bills-ticket-exchange-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Buffalo Sabres® Ticket Exchange",
+              "Text": {
+                "html": "<p>Visit Seneca Resorts &amp; Casinos before or after an action-packed game at KeyBank Center and receive Free Slot Play with your ticket stub.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/tdye1qdv/src_0926_ptrsabres_12685690671_web_820-x-410.jpg",
+              "ImageMedia": "cms://content/f27cccfa99425545ea4722a6bbc74546",
+              "ImageAlt": "Buffalo Sabres® Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/buffalo-sabres-ticket-exchange-at-seneca-casinos/",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Buffalo Bandits Ticket Exchange",
+              "Text": {
+                "html": "<p>Embrace the excitement of Banditland! Head to Seneca Resorts &amp; Casinos before or after the game and receive Free Slot Play with your ticket stub.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/me3peeek/src_1026_ptrbanditscreative_13240799252_web_820-x-410.jpg",
+              "ImageMedia": "cms://content/2532ee32c583db5686c7387b0517a4c2",
+              "ImageAlt": "Buffalo Bandits Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/buffalo-bandits-ticket-exchange-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Rochester Americans Ticket Exchange",
+              "Text": {
+                "html": "<p>Visit the Social Club at Seneca Resorts &amp; Casinos before or after each home game to redeem!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/2nnbryl5/src_0926_ptramerkscreative_13006663414_web_src_820-x-410.jpg",
+              "ImageMedia": "cms://content/db215edf27efe729e13578759d38c9f7",
+              "ImageAlt": "Rochester Americans Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/rochester-americans-ticket-exchange-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "Rochester Knighthawks Ticket Exchange",
+              "Text": {
+                "html": "<p>Keep the action going before or after the game! Visit Seneca Resorts &amp; Casinos and receive Free Slot Play with your ticket stub.</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/1ydlakpm/src_1126_ptrknighthawks_13231376743_webgraphics_820x410_v1.jpg",
+              "ImageMedia": "cms://content/039c39feead9d8c0750da3ad24b8b3ad",
+              "ImageAlt": "Rochester Knighthawks Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/rochester-knighthawks-ticket-exchange-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "University at Buffalo Football Ticket Exchange",
+              "Text": {
+                "html": "<p>Keep the excitement going before or after the game at Seneca Resorts &amp; Casinos! Show your UB Football Home Game ticket stub at the Social Club and instantly receive Free Slot Play!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/hzsfnjdh/src_0726_ptrbullsticketexchange_12578318179_web_v2_820-x-410.jpg",
+              "ImageMedia": "cms://content/546d096cf4eb1fefc6b53994c4d2f113",
+              "ImageAlt": "University at Buffalo Football Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/university-at-buffalo-football-ticket-exchange-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "Title": "University at Buffalo Basketball Ticket Exchange",
+              "Text": {
+                "html": "<p>Enjoy Free Slot Play at Seneca Resorts &amp; Casinos with your UB Basketball home game ticket!</p>"
+              },
+              "ImageUrl": "https://senecaniagaracasino.com/media/q0zdh2mo/src_1026_ptrubbasketballte_12995963198_webgraphics_820x410_v1.jpg",
+              "ImageMedia": "cms://content/e975e691e63622b53b182739d9651165",
+              "ImageAlt": "University at Buffalo Basketball Ticket Exchange",
+              "Buttons": [
+                {
+                  "text": "Learn more",
+                  "url": "https://senecaniagaracasino.com/offers/university-at-buffalo-basketball-ticket-exchange-at-seneca-casinos",
+                  "target": "_blank"
+                }
+              ]
+            }
+          }
+        ],
+        "Background": "white"
+      }
+    }
+  ]
+}

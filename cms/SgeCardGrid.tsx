@@ -188,7 +188,7 @@ function CardView({ card, sizes, centered, ticket }: { card: Card; sizes: string
       <div className={`flex flex-1 flex-col gap-3 p-5 md:p-6 ${centered ? 'items-center text-center' : ''}`}>
         {/* Logo row above the title, 100px wide like senecagames.com: no box needed on the white card. */}
         {logo ? <SgeImage image={logo} alt="" sizes="100px" className="h-auto w-[100px] object-contain" /> : null}
-        {card.Title ? <h3 className="text-3xl">{card.Title}</h3> : null}
+        {card.Title ? <h3 className="text-xl leading-tight md:text-2xl">{card.Title}</h3> : null}
         {hasText ? <SgeProse content={card.Text?.json} /> : null}
         <SgeButtons
           links={card.Buttons}

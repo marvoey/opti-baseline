@@ -12,9 +12,12 @@
   "pages": [
     {
       "path": "/",
-      "displayName": "Seneca Gaming & Entertainment",
+      "displayName": "Seneca Niagara Resort & Casino",
       "homepage": true,
-      "note": "UPDATE the existing start page 4a4633b41b987da93e75e4f025079517 in place (keep its display name). It currently has an empty composition.",
+      "renameHome": true,
+      "properties": {
+        "MetaDescription": "Seneca Niagara Resort & Casino in Niagara Falls, NY USA boasts a AAA Four-Diamond hotel with 604 rooms, exciting full-service casino & top-tier amenities."
+      },
       "blocks": [
         {
           "contentType": "SgeHeroBanner",
@@ -23,63 +26,20 @@
             "Heading": "Seneca Offers More",
             "Subheading": "More Winning. More Comfort. More Entertainment.",
             "Tagline": "Nothing Else Comes Close.",
-            "VideoUrl": "https://vid.cdn-website.com/b47366d8/videos/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v-v.mp4",
-            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/T4Dw9ZrtRfqoFEXCboll_ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1%2B%281080p%29-v.v2.0000000-1920w.jpg",
-            "ImageMedia": "cms://content/4f0aaceb2004bc2f76029ca944c1bdfe",
-            "Size": "tall"
-          }
-        },
-        {
-          "contentType": "SgeCardGrid",
-          "name": "View Our Locations",
-          "properties": {
-            "Heading": "View Our Locations",
-            "Layout": "logos",
-            "Background": "white",
-            "Cards": [
+            "ImageUrl": "https://senecaniagaracasino.com/media/tsidl35x/snc_h1_homepage_fixed.jpg",
+            "ImageMedia": "cms://content/3805497a379ea0574bb74957c7bfe8b1",
+            "Buttons": [
               {
-                "properties": {
-                  "Title": "Irving",
-                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/irv-280w.jpg",
-                  "ImageMedia": "cms://content/9fff63d6dd4074bc273b48ea3a600875",
-                  "ImageAlt": "Seneca Gaming & Entertainment Irving",
-                  "Buttons": [
-                    {
-                      "text": "Irving",
-                      "url": "/irving"
-                    }
-                  ]
-                }
+                "text": "Book a Room",
+                "url": "https://book.rguest.com/onecart/wbe/room/1107/Seneca-Niagara",
+                "target": "_blank"
               },
               {
-                "properties": {
-                  "Title": "Salamanca",
-                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/logo-sge-salamanca-1-280w.jpg",
-                  "ImageMedia": "cms://content/e2db854d7547332b3ae94d6b452a89fa",
-                  "ImageAlt": "Seneca Gaming & Entertainment Salamanca",
-                  "Buttons": [
-                    {
-                      "text": "Salamanca",
-                      "url": "/salamanca"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Oil Spring",
-                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/oil-spring-logo-1+%281%29-280w.jpg",
-                  "ImageMedia": "cms://content/644f03cef704a9daad790005fc8684cc",
-                  "ImageAlt": "Seneca Gaming & Entertainment Oil Spring",
-                  "Buttons": [
-                    {
-                      "text": "Oil Spring",
-                      "url": "/oil-spring"
-                    }
-                  ]
-                }
+                "text": "Promotions",
+                "url": "/casino/promotions"
               }
-            ]
+            ],
+            "Size": "tall"
           }
         },
         {
@@ -87,8 +47,14 @@
           "name": "You Deserve the Best in Class",
           "properties": {
             "Heading": "You Deserve the Best in Class",
-            "Text": "Three locations across Western New York, more than 650 machines and thousands of jackpots paid out every month. From penny slots to $10 machines, electronic bingo to dealerless poker, there's a seat with your name on it. No kiosks or robots, just friendly people and great games.",
-            "Background": "mist"
+            "Text": "Experience AAA Four Diamond accommodations and unparalleled world-class gaming in one incredible stay. Enjoy exquisite dining, boutique shopping, and luxurious hotel amenities, all within walking distance from the magnificent Niagara Falls.",
+            "Buttons": [
+              {
+                "text": "View Rooms",
+                "url": "/stay/rooms-suites"
+              }
+            ],
+            "Background": "white"
           }
         },
         {
@@ -97,200 +63,191 @@
           "properties": {
             "Heading": "Latest and Greatest Slot Additions",
             "Body": {
-              "html": "<p>We're constantly adding new and favorite games! Some recent additions to hit the floor include Mariachi Fortunes Trio, Gold Nudge, Firecracker Fortunes, Cash Master Blaster &amp; more!</p>"
+              "html": "<p>We’re constantly adding new and favorite games! Some recent additions to hit the floor include Mariachi Fortunes Trio, Gold Nudge, Firecracker Fortunes, Cash Master Blaster &amp; more!</p>"
             },
-            "Slides": [
-              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_dl-1920w.webp",
-              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_ttt-1920w.webp",
-              "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/src_02_adslotscampaign_10881660472_web_snc_sl-1920w.webp"
-            ],
-            "SlidesMedia": [
-              "cms://content/3aff3cfa57d47266f7e399ff665c5abe",
-              "cms://content/fb44d7c1ed2ed4a2956fef29ec3d549b",
-              "cms://content/ca35e999a401204174b838ef2817dd20"
-            ],
-            "ImageAlt": "New slot game",
-            "MediaPosition": "left",
-            "Background": "white"
-          }
-        },
-        {
-          "contentType": "SgeMediaText",
-          "name": "Where It All Happens",
-          "properties": {
-            "Heading": "Seneca Gaming & Entertainment Is Where It All Happens",
             "Buttons": [
               {
-                "text": "Take a Gamble",
-                "url": "/contact-us"
+                "text": "Learn More",
+                "url": "/casino/slots"
               }
             ],
-            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/a33ee708-4439-4962-8350-f04c4e2421ef.jpg",
-            "ImageMedia": "cms://content/b31ccd66c8acebb55f7ff76809ccc792",
-            "ImageAlt": "Guests enjoying the gaming floor",
-            "MediaPosition": "right",
+            "ImageAlt": "New slot games at Seneca Niagara",
+            "Slides": [
+              "https://senecaniagaracasino.com/media/iljbwhts/src_02_adslotscampaign_10881660472_web_snc_dl.jpg",
+              "https://senecaniagaracasino.com/media/mohafscu/src_02_adslotscampaign_10881660472_web_snc_ttt.jpg",
+              "https://senecaniagaracasino.com/media/k51hyvee/src_02_adslotscampaign_10881660472_web_snc_sl.jpg"
+            ],
+            "SlidesMedia": [
+              "cms://content/cfbc45d35c8f127a1dc088c36b7695a2",
+              "cms://content/7857b4f7c39b7560abbe7d8d14d7a65f",
+              "cms://content/ff720d9b471fe0c2b1ddb9723ee24e04"
+            ],
+            "MediaPosition": "left",
             "Background": "mist"
-          }
-        },
-        {
-          "contentType": "SgeJackpotCounter",
-          "name": "2026 Jackpot Payout",
-          "properties": {
-            "CurrencySymbol": "$",
-            "Amount": "10706234",
-            "Heading": "2026 Jackpot Payout",
-            "Subheading": "Thousands of jackpots are won every month!",
-            "Footnote": "* From All 3 Locations – Through 12/23",
-            "Background": "charcoal"
           }
         },
         {
           "contentType": "SgeCardGrid",
-          "name": "Bingo, Slots and Poker",
+          "name": "Gaming, Dining and Golf",
           "properties": {
+            "Heading": "Nothing Else Comes Close",
             "Layout": "cards",
             "Columns": "3",
             "CardAlign": "center",
-            "Background": "white",
             "Cards": [
               {
                 "properties": {
-                  "Title": "Bingo",
-                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home1.jpg",
-                  "ImageMedia": "cms://content/22034de1ab5480f0f184a62b3b9cb224",
-                  "ImageAlt": "Bingo hall",
+                  "Title": "Gaming",
                   "Text": {
-                    "html": "<p>Whether you daub or play electronic, with the help of our friendly team of employees, you'll become a bingo pro in no time!</p>"
+                    "html": "<p>If you’re seeking the thrill of the game, Seneca Niagara is the place for you. We offer over 80 tables of live-action gaming plus more than 2,700 slot machines. That’s a lot of ways to win!</p>"
                   },
+                  "ImageUrl": "https://senecaniagaracasino.com/media/5yddmfii/snc-c1-casino-night-slots.webp",
+                  "ImageMedia": "cms://content/43e6a31869b61a6b3cf4b167bd0a652e",
+                  "ImageAlt": "Happy man at a slot machine",
                   "Buttons": [
                     {
-                      "text": "Irving",
-                      "url": "/irving/bingo-hall"
-                    },
-                    {
-                      "text": "Salamanca",
-                      "url": "/salamanca/salamanca-bingo-hall"
+                      "text": "Find Your Game",
+                      "url": "/casino"
                     }
                   ]
                 }
               },
               {
                 "properties": {
-                  "Title": "Slots",
-                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/home2.jpg",
-                  "ImageMedia": "cms://content/54e4d5c57ea571511efb82a81b8a548c",
-                  "ImageAlt": "Slot machines",
+                  "Title": "Dining",
                   "Text": {
-                    "html": "<p>You're in luck! Seneca Gaming &amp; Entertainment is Western New York's premier Class II location for the biggest jackpot payouts with your best chances to win big.</p>"
+                    "html": "<p>You may be seated. We offer nine dining options, from premium dining to burgers and ice cream. Show up hungry; we’ve got you covered.</p>"
                   },
+                  "ImageUrl": "https://senecaniagaracasino.com/media/okmd2tot/snc-c1-friends-dining-wine.webp",
+                  "ImageMedia": "cms://content/3860e6838fab353016d4871a2b629445",
+                  "ImageAlt": "Friends toasting with wine glasses",
                   "Buttons": [
                     {
-                      "text": "Irving",
-                      "url": "/irving/gaming-floor"
-                    },
-                    {
-                      "text": "Salamanca",
-                      "url": "/salamanca/game-room-salamanca"
-                    },
-                    {
-                      "text": "Oil Spring",
-                      "url": "/oil-spring/game-room-oil-spring"
+                      "text": "Our Menus",
+                      "url": "/dining-bars"
                     }
                   ]
                 }
               },
               {
                 "properties": {
-                  "Title": "Poker",
-                  "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/pexels-photo-30563481.jpeg",
-                  "ImageMedia": "cms://content/bf63a87d36f29b4e1611f5649e368925",
-                  "ImageAlt": "Poker chips and cards",
+                  "Title": "Golf",
                   "Text": {
-                    "html": "<p><strong>(Salamanca Only)</strong></p><p>4 dealerless electronic poker tables. Texas Hold'em and Omaha. Cash games available during operating hours!</p>"
+                    "html": "<p>Our beautiful Hickory Stick Golf Club lets you take in the region’s stunning Shellbark Hickory trees while you enjoy a relaxing round.</p>"
                   },
+                  "ImageUrl": "https://senecaniagaracasino.com/media/nysnfcd3/snc-c1-golf-player.webp",
+                  "ImageMedia": "cms://content/b2bcd318d2dfa5d0c07ea42a063d8cbf",
+                  "ImageAlt": "Golfer on the course",
                   "Buttons": [
                     {
-                      "text": "Take a Gamble",
-                      "url": "/salamanca/salamanca-poker"
+                      "text": "Book a Tee Time",
+                      "url": "https://senecahickorystick.com/",
+                      "target": "_blank"
                     }
                   ]
                 }
               }
-            ]
-          }
-        },
-        {
-          "contentType": "SgeMediaText",
-          "name": "Where Fame Meets Fortune",
-          "properties": {
-            "Heading": "Where Fame Meets Fortune!",
-            "Body": {
-              "html": "<p>Looking for plans for a fun night out? Want to try your luck on over 650 machines? At Seneca Gaming &amp; Entertainment, we provide everything you need for the ultimate gaming experience. Whether you want to play on our penny slots, $10 machines or are interested in joining us for a special bingo night, we have something for everyone. Every day, we pay out thousands of dollars to our winners, so winnings are just around the corner!</p><p>We take pride in being one of the go-to gaming and entertainment centers in Western New York. Stop by soon to join the fun!</p>"
-            },
-            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/slot+2026.png",
-            "ImageMedia": "cms://content/11c6e9e77a3f9aa28cc0a6a7c6f5e949",
-            "ImageAlt": "Slot machine",
-            "MediaPosition": "left",
+            ],
             "Background": "white"
           }
         },
         {
           "contentType": "SgeMediaText",
-          "name": "Events",
+          "name": "An Enhanced Stay Is on the Way",
           "properties": {
-            "Heading": "There's Always Something New to Do!",
-            "Subheading": "Seneca Gaming & Entertainment Events",
+            "Heading": "An Enhanced Stay Is on the Way",
+            "Subheading": "Your future favorite room is coming in 2027!",
             "Body": {
-              "html": "<p>Find your way to one of the most spectacular WNY casino nights out with our top-class events.</p>"
+              "html": "<p>Guest room renovations are on the horizon, bringing modern updates and a fresh new style.</p>"
             },
             "Buttons": [
               {
-                "text": "Take a Gamble",
-                "url": "/irving/bingo-hall"
+                "text": "View Rooms",
+                "url": "/stay/rooms-suites"
               }
             ],
-            "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/shutterstock_2541068097.jpg",
-            "ImageMedia": "cms://content/b0b4779b6c509f4729852e55a528a15e",
-            "ImageAlt": "Friends celebrating a night out",
+            "ImageUrl": "https://senecaniagaracasino.com/media/iv4dvn5l/snc_1026_htlhotelreno_13221405195_websocial_670-x-335.jpg",
+            "ImageMedia": "cms://content/012cb3505cebac5f893103c2df176e72",
+            "ImageAlt": "Renovated guest room preview",
             "MediaPosition": "right",
+            "Background": "white"
+          }
+        },
+        {
+          "contentType": "SgeCardGrid",
+          "name": "Around the Falls",
+          "properties": {
+            "Heading": "Around the Falls",
+            "Intro": "Discover nonstop thrills and natural wonders at Seneca Niagara, where world-class gaming meets the majesty of Niagara Falls.",
+            "Layout": "cards",
+            "Columns": "3",
+            "Cards": [
+              {
+                "properties": {
+                  "Title": "Turn Your Stay Into A Story Worth Retelling",
+                  "Text": {
+                    "html": "<p>Experience adventure at Seneca Niagara Resort &amp; Casino, where the roar of Niagara Falls and thrilling Class V rapids await. This itinerary combines an exhilarating Whirlpool Jet Boat Tour with a scenic visit to Old Fort Niagara.</p>"
+                  },
+                  "ImageUrl": "https://senecaniagaracasino.com/media/y0sd4j35/niagra-september.jpg",
+                  "ImageMedia": "cms://content/6accea0186036aa3461371b0f3d06eac",
+                  "ImageAlt": "Turn Your Stay Into A Story Worth Retelling",
+                  "Buttons": [
+                    {
+                      "text": "Read More",
+                      "url": "https://senecaniagaracasino.com/around-the-falls/day-trips-niagara-falls/",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Cool Down and Glow Up",
+                  "Text": {
+                    "html": "<p>Escape the hustle of Niagara Falls and enter a serene world at The Spa at Seneca. Enjoy treatments like a soothing Oxygen Facial, CBD-infused massage, or hydrating body wrap, all aimed at helping you reset and radiate.</p>"
+                  },
+                  "ImageUrl": "https://senecaniagaracasino.com/media/oq3lqu4r/niagra-091925.jpg",
+                  "ImageMedia": "cms://content/08d02a92f14bf75f9840ad3253b79349",
+                  "ImageAlt": "Spa and resort experiences at Seneca Niagara",
+                  "Buttons": [
+                    {
+                      "text": "Read More",
+                      "url": "https://senecaniagaracasino.com/around-the-falls/cool-down-and-glow-up-spa-and-resort-experiences-at-seneca-niagara/",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              },
+              {
+                "properties": {
+                  "Title": "Your Falls-Side Escape, On Your Terms",
+                  "Text": {
+                    "html": "<p>From solo escapes to business-meets-leisure weekends, Seneca Niagara Resort &amp; Casino puts you steps from the Falls with high-stakes thrills, spa-level relaxation, and everything in between.</p>"
+                  },
+                  "ImageUrl": "https://senecaniagaracasino.com/media/agkeyb51/niagara.webp",
+                  "ImageMedia": "cms://content/cf7261e06838e30598b3a09b30513f58",
+                  "ImageAlt": "Niagara Falls",
+                  "Buttons": [
+                    {
+                      "text": "Read More",
+                      "url": "https://senecaniagaracasino.com/around-the-falls/niagara-falls-luxury-resort-weekend-getaways/",
+                      "target": "_blank"
+                    }
+                  ]
+                }
+              }
+            ],
             "Background": "mist"
           }
         },
         {
-          "contentType": "SgeCtaBand",
-          "name": "Jazzy's Place",
-          "properties": {
-            "Heading": "Jazzy's Place",
-            "Text": "Come see us for one of the best fish fries in WNY!",
-            "Buttons": [
-              {
-                "text": "View Location",
-                "url": "/salamanca/jazzys-place"
-              }
-            ],
-            "Background": "blue"
-          }
-        },
-        {
           "contentType": "SgeMediaText",
-          "name": "Who We Are",
-          "properties": {
-            "Heading": "Who We Are",
-            "Subheading": "We Want to Give You a Quality Experience",
-            "Body": {
-              "html": "<p>We're here to serve you. No kiosks or robots, just experienced and courteous staff who deliver quality service and helpful information every day.</p>"
-            },
-            "VideoUrl": "https://vid.cdn-website.com/5bf2bbc4/videos/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29-v.mp4",
-            "ImageUrl": "https://irp.cdn-website.com/5bf2bbc4/dms3rep/multi/ftKfWFbaQynicRVu1xw8_v5_ny_buffalo_senecagamingandentertainment_30_1920x1080_104619_1+%281080p%29.v2.0000000.jpg",
-            "ImageMedia": "cms://content/5148c5814460f7f6bc0001c20a7abee4",
-            "ImageAlt": "Seneca Gaming & Entertainment team and guests",
-            "MediaPosition": "right",
-            "Background": "white"
-          }
+          "name": "Social Club by Seneca",
+          "shared": "e41041aaa27930fa3678d4ad2a573a16"
         },
         {
           "contentType": "SgeSignupForm",
-          "name": "Stay in the Loop Sign-up Form",
+          "name": "Seneca Niagara Email Sign-up",
           "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
         }
       ]

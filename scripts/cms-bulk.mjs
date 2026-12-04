@@ -74,8 +74,14 @@ const out = (...a) => {
 };
 
 // ── Value wrapping ──────────────────────────────────────────────────────────
-const wrap = (props = {}) => Object.fromEntries(Object.entries(props).map(([k, v]) => [k, { value: v }]));
-const unwrap = (props = {}) => Object.fromEntries(Object.entries(props).map(([k, v]) => [k, v && typeof v === 'object' && 'value' in v ? v.value : v]));
+// Arrays of embedded components (for example the Cards of a card grid) hold items shaped
+// {properties:{...}}: their inner properties are wrapped and unwrapped too, as in sge-pages.
+const isPlainObject = (v) => v && typeof v === 'object' && !Array.isArray(v);
+const mapItems = (v, fn) =>
+  Array.isArray(v) ? v.map((item) => (isPlainObject(item) && isPlainObject(item.properties) ? { ...item, properties: fn(item.properties) } : item)) : v;
+const wrap = (props = {}) => Object.fromEntries(Object.entries(props).map(([k, v]) => [k, { value: mapItems(v, wrap) }]));
+const unwrap = (props = {}) =>
+  Object.fromEntries(Object.entries(props).map(([k, v]) => [k, mapItems(v && typeof v === 'object' && 'value' in v ? v.value : v, unwrap)]));
 
 function resolveKeyRef(ref) {
   if (!ref) return undefined;

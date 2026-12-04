@@ -8,16 +8,17 @@
   "publish": true,
   "items": [
     {
-      "displayName": "Stay in the Loop Sign-up Form",
+      "displayName": "Seneca Niagara Email Sign-up",
       "key": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d",
       "properties": {
-        "Heading": "Stay in the Loop!",
-        "Text": "Enter your email to receive exclusive promotions, updates, and special offers.",
+        "Heading": "Get the Inside Scoop",
+        "Text": "Sign up for Seneca Niagara emails and be the first to hear about promotions, concerts and exclusive offers.",
         "EmailLabel": "Email",
-        "ButtonLabel": "Send Message",
-        "SuccessMessage": "Thank you for signing up! Watch your inbox for exclusive promotions and special offers.",
-        "ImageUrl": "https://irp.cdn-website.com/b47366d8/dms3rep/multi/opt/cyber-1920w.jpg",
-        "ImageMedia": "cms://content/d1e030b493626de643d951661bc0cd14",
+        "ButtonLabel": "Sign Up",
+        "SuccessMessage": "Thanks for signing up! Watch your inbox for the latest from Seneca Niagara.",
+        "ImageUrl": "https://senecaniagaracasino.com/media/sn0hqgaw/snc-c1-friends-casino-night-slots.jpg",
+        "ImageMedia": "cms://content/57e6c411659dcc48368d4521d7fff067",
+        "ImageAlt": "Friends celebrating a win at the slots at Seneca Niagara",
         "Background": "white"
       }
     }

@@ -11,6 +11,7 @@
  * A block with "shared": "<key>" references an existing shared block instead of embedding one.
  * Optional per page: "key" (32 hex), "parent" (content key), "properties" (page-level fields such as
  * MetaDescription). Pages are created in spec order, which sets their order in the menu.
+ * The start page keeps its CMS display name unless its entry has "renameHome": true.
  *
  * Idempotent: content keys and composition node ids are deterministic, and a page whose
  * published composition already matches the spec is left alone (no new version).
@@ -117,7 +118,9 @@ function fingerprint(comp) {
 async function versionsOf(cms, key, locale) {
   const { data, status } = await cms.get(`/v1/content/${key}/versions`, { query: { locales: locale, pageSize: 100 }, allow: [404] });
   if (status === 404) return null;
-  const items = (data?.items ?? []).filter((v) => !v.locale || v.locale === locale);
+  // Personalization variations (v.variation set, e.g. "Fall") are separate versions of the same page:
+  // never pick one as the page's latest version, or a variation draft would be overwritten and published.
+  const items = (data?.items ?? []).filter((v) => (!v.locale || v.locale === locale) && !v.variation);
   const byNum = (a, b) => Number(b.version) - Number(a.version);
   return {
     latest: [...items].sort(byNum)[0] ?? null,
@@ -208,7 +211,8 @@ async function main() {
       );
       // A new version without routeSegment gets one derived from the display name, so check it too.
       const routeSame = isHome || current?.routeSegment === segments.at(-1);
-      const same = current && fingerprint(current.composition) === fingerprint(composition) && propsSame && routeSame;
+      const nameSame = !isHome || !page.renameHome || current?.displayName === page.displayName;
+      const same = current && fingerprint(current.composition) === fingerprint(composition) && propsSame && routeSame && nameSame;
       if (!same && args.explain && current) {
         const a = fingerprint(current.composition);
         const b = fingerprint(composition);
@@ -229,7 +233,7 @@ async function main() {
 
       let version = vers.latest.version;
       if (!same) {
-        const displayName = isHome ? current?.displayName ?? page.displayName : page.displayName;
+        const displayName = isHome && !page.renameHome ? current?.displayName ?? page.displayName : page.displayName;
         const route = isHome ? {} : { routeSegment: segments.at(-1) };
         if (isPublished || vers.latest.status === 'previous') {
           await cms.post(`/v1/content/${key}/versions`, { locale, displayName, composition, ...pageProps, ...route });

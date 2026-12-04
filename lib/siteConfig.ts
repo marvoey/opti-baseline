@@ -119,11 +119,11 @@ export const siteConfig = {
    */
   footerLinksLabel: 'Seneca Niagara',
   footerLinks: [
-    { label: 'Win/Loss Statement', href: '/rule-info-and-more/win-loss-statement' },
-    { label: 'Meetings & Weddings', href: `${LIVE}/meetings-weddings/`, external: true },
+    { label: 'Win/Loss Statement', href: '/casino/win-loss-statement' },
+    { label: 'Meetings & Weddings', href: '/meetings-weddings' },
     { label: 'About Us', href: `${LIVE}/about-us/`, external: true },
     { label: 'FAQs', href: `${LIVE}/frequently-asked-questions/`, external: true },
-    { label: 'Contact Us', href: '/contact-us' },
+    { label: 'Contact Us', href: '/contact' },
     { label: 'Gift Cards', href: `${LIVE}/gift-cards/`, external: true },
     { label: 'Careers', href: 'https://thebest8hours.com/', external: true },
     { label: 'Credit Application', href: 'https://www.nccreports.com/application/?senecaniagara', external: true },

@@ -33,7 +33,7 @@
  *   --only <text>   only images whose file name contains <text>
  *   --no-publish    leave created / updated items as drafts
  *
- * Rights: the images belong to Seneca Gaming & Entertainment and are used for a private demo. Media is
+ * Rights: the images belong to Seneca Gaming Corporation (senecaniagaracasino.com) and are used for a private demo. Media is
  * uploaded as plain assets, so it is public on the CMS host.
  */
 
@@ -50,7 +50,12 @@ const PUBLISH = !args['no-publish'];
 const LINK = Boolean(args.link);
 const FOLDER_NAME = 'Seneca Images';
 const MAP_FILE = join(ROOT, 'scripts/specs/sge-media-map.json');
-const SPEC_FILES = ['scripts/specs/sge-pages-home.json', 'scripts/specs/sge-pages-site.json', 'scripts/specs/sge-shared-blocks.json'];
+const SPEC_FILES = [
+  'scripts/specs/sge-pages-home.json',
+  'scripts/specs/sge-pages-site.json',
+  'scripts/specs/sge-shared-blocks.json',
+  'scripts/specs/snc-shared-blocks.json',
+];
 /** Legacy URL field -> media field next to it. */
 const FIELDS = { ImageUrl: 'ImageMedia', LogoUrl: 'LogoMedia', Slides: 'SlidesMedia' };
 const MAX_WIDTH = 1920;
