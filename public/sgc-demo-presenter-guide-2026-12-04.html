@@ -110,6 +110,7 @@ body.fb .reveal .slides section.stack{background:none;width:auto}
 <div id="bar">
   <div class="seg"><span class="lbl">Demo site</span><button data-site="live">Live</button><button data-site="local">Local :3038</button></div>
   <div class="seg"><span class="lbl">CMS links</span><button data-cmsmode="direct">Direct</button><button data-cmsmode="start">Start page</button></div>
+  <div class="seg"><span class="lbl">Shared window</span><span class="lbl" id="sharedState" style="border-left:2px solid var(--fir)">Checking…</span></div>
   <div class="seg"><a href="#/prep" id="prepCount">Prep 0/0</a></div>
 </div>
 
@@ -128,7 +129,7 @@ body.fb .reveal .slides section.stack{background:none;width:auto}
   </p>
   <div class="g3" style="margin-top:22px">
     <div class="card" style="background:#fff"><h3>Moving around</h3><p class="small"><span class="kbd">→</span> <span class="kbd">←</span> next or previous part · <span class="kbd">↓</span> <span class="kbd">↑</span> steps inside a part · <span class="kbd">Esc</span> all slides · <span class="kbd">L</span> live or local demo site</p></div>
-    <div class="card legend" style="background:#fff"><h3>Link colours</h3><p class="small"><span class="lk sm">Green</span> opens the demo site · <span class="lk cms sm">Blue</span> opens the CMS. Both open a new tab.</p></div>
+    <div class="card legend" style="background:#fff"><h3>Link colours</h3><p class="small"><span class="lk sm">Green</span> opens the demo site · <span class="lk cms sm">Blue</span> opens the CMS. Both open a new tab in your shared window (see the toolbar).</p></div>
     <div class="card" style="background:#fff"><h3>Toolbar, top right</h3><p class="small">Switch the demo site between live and local, switch CMS links to the start page if direct links fail, and track your prep. Ticks are saved in this browser.</p></div>
   </div>
 </section>
@@ -1026,6 +1027,38 @@ Write in a warm, upbeat voice for guests 21 and over. Save it as a draft. Don't 
     document.querySelectorAll('#bar [data-site]').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-site') === siteMode); });
     document.querySelectorAll('#bar [data-cmsmode]').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-cmsmode') === cmsMode); });
   }
+  // Open demo links as new tabs in the window you share. That window runs sgc-shared-window.html,
+  // which opens each URL we send over this channel. If it isn't open (or the browser blocks the
+  // pop-up) we fall back to a normal new tab next to this guide.
+  var ch = ('BroadcastChannel' in window) ? new BroadcastChannel('sgc-demo') : null;
+  var pending = {}, seq = 0, sharedUp = false, lastPong = 0;
+  function showShared(){
+    var el = document.getElementById('sharedState');
+    if (!el) return;
+    sharedUp = Date.now() - lastPong < 4000;
+    el.textContent = sharedUp ? 'Connected' : 'Not open: open sgc-shared-window.html in the window you share';
+    el.style.background = sharedUp ? 'var(--lf)' : '';
+  }
+  if (ch) {
+    ch.onmessage = function(e){
+      var m = e.data || {};
+      if (m.type === 'pong') { lastPong = Date.now(); showShared(); }
+      else if (m.type === 'ack' && pending[m.id]) { var p = pending[m.id]; delete pending[m.id]; clearTimeout(p.t); if (!m.ok) p.fallback(); }
+    };
+    setInterval(function(){ ch.postMessage({ type: 'ping' }); showShared(); }, 2000);
+    ch.postMessage({ type: 'ping' });
+  }
+  showShared();
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[data-path], a[data-key], a[data-cms]');
+    if (!a || !ch || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+    e.preventDefault();
+    var url = a.href, id = ++seq;
+    var fallback = function(){ window.open(url, '_blank', 'noopener'); };
+    pending[id] = { fallback: fallback, t: setTimeout(function(){ delete pending[id]; fallback(); }, 700) };
+    ch.postMessage({ type: 'open', id: id, url: url });
+  });
+
   function setSite(m){ siteMode = m; store.set('site', m); applyLinks(); }
   document.querySelectorAll('#bar [data-site]').forEach(function(b){ b.addEventListener('click', function(){ setSite(b.getAttribute('data-site')); }); });
   document.querySelectorAll('#bar [data-cmsmode]').forEach(function(b){ b.addEventListener('click', function(){ cmsMode = b.getAttribute('data-cmsmode'); store.set('cms', cmsMode); applyLinks(); }); });

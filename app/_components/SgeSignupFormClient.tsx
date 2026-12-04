@@ -63,6 +63,10 @@ export default function SgeSignupFormClient({
           type="email"
           required
           autoComplete="email"
+          // Password managers inject an icon next to inputs before React hydrates, which causes a
+          // hydration mismatch. This is a plain contact field, so ask them to leave it alone.
+          data-lpignore="true"
+          data-1p-ignore
           aria-label={label ? undefined : ariaLabel || undefined}
           className={inputClassName}
         />
