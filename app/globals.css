@@ -58,7 +58,7 @@ body {
 /*
  * Seneca headings: Staatliches (tall, condensed, all-caps) for h1-h3, with
  * the h2 in italics, as on senecagames.com. Scoped to the site chrome wrapper
- * (SiteChrome) so /admin and /setup-guide keep their native look.
+ * (SiteChrome).
  * Staatliches has a single weight, so keep it at 400 to avoid fake bold.
  */
 .seneca-theme h1,

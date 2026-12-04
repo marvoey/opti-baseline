@@ -43,7 +43,37 @@ function collectLinks(dir: string, segments: string[]): QuickLink[] {
   return links;
 }
 
+// Walks public/ and returns a link for every .html file, so dropping a file in there is enough
+// to get it listed. The URL is the file's path under public/ (they're served as-is).
+function collectHtmlLinks(dir: string, segments: string[]): QuickLink[] {
+  let entries: fs.Dirent[];
+  try {
+    entries = fs.readdirSync(dir, { withFileTypes: true });
+  } catch {
+    return [];
+  }
+
+  const links: QuickLink[] = [];
+  for (const entry of [...entries].sort((a, b) => a.name.localeCompare(b.name))) {
+    if (entry.isDirectory()) {
+      links.push(...collectHtmlLinks(path.join(dir, entry.name), [...segments, entry.name]));
+    } else if (entry.isFile() && /\.html?$/i.test(entry.name)) {
+      links.push({
+        label: toLabel(entry.name.replace(/\.html?$/i, '')),
+        href: '/' + [...segments, entry.name].map(encodeURIComponent).join('/'),
+        file: true,
+      });
+    }
+  }
+  return links;
+}
+
 export default function DevQuickLinks() {
-  const links = [HOME_LINK, ...collectLinks(path.join(process.cwd(), 'app'), [])];
+  const cwd = process.cwd();
+  const links = [
+    HOME_LINK,
+    ...collectLinks(path.join(cwd, 'app'), []),
+    ...collectHtmlLinks(path.join(cwd, 'public'), []),
+  ];
   return <DevQuickLinksMenu links={links} />;
 }

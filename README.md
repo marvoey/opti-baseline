@@ -8,7 +8,6 @@ shared CMS instance.
 - Content types are code: `cms/*.tsx` (definition + React component), registered in `cms/registry.ts`.
 - The main nav is built from the CMS content tree (`lib/navTree.ts`); the rest of the chrome comes
   from `lib/siteConfig.ts`, colours from `app/globals.css`.
-- `/admin` is a content type inspector behind HTTP Basic auth (`ADMIN_PASSWORD`).
 
 ## Spin up a new demo
 

@@ -9,8 +9,7 @@ import Footer from './Footer';
  * page. The main nav is built from the CMS content tree for `locale`.
  *
  * The wrapper carries the `seneca-theme` class (heading fonts, see app/globals.css),
- * so the Seneca look applies to the public site only and /admin keeps its own
- * styling. `flex-1` lets the body grow so the footer sits at the bottom (the root
+ * so the Seneca look applies to the public site chrome. `flex-1` lets the body grow so the footer sits at the bottom (the root
  * <body> is `min-h-full flex flex-col`).
  */
 export default function SiteChrome({
