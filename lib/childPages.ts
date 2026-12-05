@@ -16,8 +16,8 @@ import { resolveImage, type SgeImageSource, type UrlValue } from '../cms/sgeMedi
  *          (heroes are wide strips, so they are the last choice)
  *   link   the page URL
  *
- * Cached like the main navigation (60 seconds, tag 'nav-tree'), so publishing,
- * renaming, moving or reordering a child shows up within a minute.
+ * Cached like the main navigation (10 seconds, tag 'nav-tree'), so publishing,
+ * renaming, moving or reordering a child shows up as soon as Graph has indexed it.
  * Relative imports only: cms:push bundles this file through cms/SgeListingPage.tsx.
  */
 
@@ -31,7 +31,7 @@ export type ChildPage = {
   image: SgeImageSource | null;
 };
 
-const REVALIDATE_SECONDS = 60;
+const REVALIDATE_SECONDS = 10;
 /** Graph rejects a limit above 100. */
 const LIMIT = 100;
 

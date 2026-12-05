@@ -13,8 +13,15 @@ import { siteOrigin } from '@/lib/siteHost';
  * CMS sort order (the order pages are arranged in the content tree), then name.
  * Labels are the page display names.
  *
+ * "Hide from menu" (HideFromMenu, a boolean on BlankExperience and SgeListingPage) leaves a
+ * page and every page under it out of the nav; the pages stay published and reachable.
+ * On BlankExperience the field exists in the CMS only (the SDK's built-in type does not
+ * declare it), so it is read here and nowhere else. Unset means shown.
+ *
  * Publishing, renaming, moving or reordering a page in the CMS updates the nav
- * (within REVALIDATE_SECONDS, or immediately via revalidateTag('nav-tree')).
+ * (within REVALIDATE_SECONDS plus the time Graph needs to index the change, or immediately
+ * via revalidateTag('nav-tree')). The cache serves the previous copy while it refreshes, so
+ * keep the window short: with 60 seconds a reorder could take two page loads to show.
  */
 
 export type NavNode = {
@@ -31,7 +38,7 @@ export type NavTree = {
   items: NavNode[];
 };
 
-const REVALIDATE_SECONDS = 60;
+const REVALIDATE_SECONDS = 10;
 /** Graph rejects a limit above 100, so large trees are fetched in pages. */
 const PAGE_SIZE = 100;
 const MAX_PAGES = 10;
@@ -59,6 +66,12 @@ const QUERY = /* GraphQL */ `
             hierarchical
           }
         }
+        ... on BlankExperience {
+          HideFromMenu
+        }
+        ... on SgeListingPage {
+          HideFromMenu
+        }
       }
     }
   }
@@ -70,6 +83,8 @@ type GraphPage = {
     sortOrder: number | null;
     url: { hierarchical: string | null } | null;
   };
+  /** Only on BlankExperience and SgeListingPage; undefined for other page types. */
+  HideFromMenu?: boolean | null;
 };
 
 /** "/en/a/b/" or "/a/b/" -> ["a", "b"] (drops the default-locale prefix if present). */
@@ -79,7 +94,7 @@ function segmentsOf(path: string, localeSegment: string): string[] {
   return parts;
 }
 
-type Flat = { segments: string[]; label: string; sortOrder: number };
+type Flat = { segments: string[]; label: string; sortOrder: number; hidden: boolean };
 
 function buildTree(pages: GraphPage[], locale: string): NavTree {
   const localeSegment = locale === DEFAULT_LOCALE ? '' : locale;
@@ -91,17 +106,25 @@ function buildTree(pages: GraphPage[], locale: string): NavTree {
       segments: segmentsOf(path, localeSegment),
       label: page._metadata.displayName?.trim() || path,
       sortOrder: page._metadata.sortOrder ?? 0,
+      hidden: page.HideFromMenu === true,
     });
   }
+
+  // "Hide from menu" removes the page and its whole subtree. The start page is the root of
+  // everything, so its flag only hides the home entry itself, never the rest of the menu.
+  const hiddenRoots = flat.filter((f) => f.hidden && f.segments.length > 0).map((f) => f.segments);
+  const underHidden = (segments: string[]) =>
+    hiddenRoots.some((root) => root.length <= segments.length && root.every((s, i) => segments[i] === s));
+  const visible = flat.filter((f) => (f.segments.length === 0 ? !f.hidden : !underHidden(f.segments)));
 
   const hrefOf = (segments: string[]) =>
     localizePath(segments.length ? `/${segments.join('/')}/` : '/', locale);
 
-  const homeEntry = flat.find((f) => f.segments.length === 0);
+  const homeEntry = visible.find((f) => f.segments.length === 0);
   const nodes = new Map<string, NavNode & { sortOrder: number }>();
   const key = (segments: string[]) => segments.join('/');
 
-  for (const f of flat) {
+  for (const f of visible) {
     if (f.segments.length === 0) continue;
     nodes.set(key(f.segments), {
       label: f.label,
@@ -114,7 +137,7 @@ function buildTree(pages: GraphPage[], locale: string): NavTree {
   // Attach each page to its nearest published ancestor; orphans (a folder with
   // no page of its own in between) go to the top level.
   const roots: (NavNode & { sortOrder: number })[] = [];
-  for (const f of flat) {
+  for (const f of visible) {
     const node = nodes.get(key(f.segments));
     if (!node) continue;
     let parent: (NavNode & { sortOrder: number }) | undefined;

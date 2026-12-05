@@ -25,6 +25,13 @@ export const SgeListingPageContentType = contentType({
   description: 'A landing page that lists the pages under it automatically, as cards. Add blocks around the list in Visual Builder.',
   mayContainTypes: ['*'],
   properties: {
+    HideFromMenu: {
+      type: 'boolean',
+      displayName: 'Hide from menu',
+      description:
+        'Tick to leave this page, and the pages under it, out of the main menu. The page stays published and can still be opened by its address.',
+      sortOrder: 5,
+    },
     ListHeading: {
       type: 'string',
       displayName: 'List heading',
