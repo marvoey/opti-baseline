@@ -12,6 +12,8 @@
  * Optional per page: "key" (32 hex), "parent" (content key), "properties" (page-level fields such as
  * MetaDescription). Pages are created in spec order, which sets their order in the menu.
  * The start page keeps its CMS display name unless its entry has "renameHome": true.
+ * "contentType" (default BlankExperience) creates the page as another experience type, for example
+ * SgeListingPage. An existing page keeps its type: a different contentType is reported as an error.
  *
  * Idempotent: content keys and composition node ids are deterministic, and a page whose
  * published composition already matches the spec is left alone (no new version).
@@ -185,6 +187,9 @@ async function main() {
       const meta = await cms.get(`/v1/content/${key}`, { allow: [404] });
       const exists = meta.status !== 404;
       if (isHome && !exists) throw new Error(`start page ${key} not found`);
+      if (exists && page.contentType && meta.data?.contentType && meta.data.contentType !== page.contentType) {
+        throw new Error(`exists as ${meta.data.contentType}, spec says ${page.contentType} (a page cannot change type)`);
+      }
 
       if (!exists) {
         if (DRY) {
@@ -193,7 +198,7 @@ async function main() {
         }
         await cms.post('/v1/content', {
           key,
-          contentType: 'BlankExperience',
+          contentType: page.contentType ?? 'BlankExperience',
           container: parentKey,
           initialVersion: { displayName: page.displayName, locale, routeSegment: segments.at(-1), composition, ...pageProps },
         });

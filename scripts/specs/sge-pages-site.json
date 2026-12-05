@@ -27,7 +27,6 @@
             "Heading": "Casino",
             "Subheading": "All the Action You Crave",
             "ImageUrl": "https://senecaniagaracasino.com/media/pp0j4vxp/snc-h2-casino-floor.jpg",
-            "ImageMedia": "cms://content/f0f6e200d56ca4cade660a622f5684e8",
             "Size": "compact"
           }
         },
@@ -66,7 +65,6 @@
                     "html": "<p>From classic favorites to the latest reels, penny spins to $100 pulls, we have the perfect game for you.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/axinic5p/snc-c1-slots.jpg",
-                  "ImageMedia": "cms://content/ff13633dcc85ab6c43900ee488344f9a",
                   "ImageAlt": "Slot machines",
                   "Buttons": [
                     {
@@ -83,7 +81,6 @@
                     "html": "<p>Whether you’re new to a game and want to learn how to play or a seasoned pro, our table games are here for you.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/2xqlf23w/src_table_games_logo_c1_670x335.jpg",
-                  "ImageMedia": "cms://content/ecb88528b17e84f2f276d85d6667185b",
                   "ImageAlt": "Dice on a table",
                   "Buttons": [
                     {
@@ -100,7 +97,6 @@
                     "html": "<p>The Sports Lounge allows you to bet on all your favorite teams as well as races, matches, and events.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/dyvhza1o/src_sportsbet_logo_c1_670x335.jpg",
-                  "ImageMedia": "cms://content/b1ac00f45033434bb433cc5b58c5db28",
                   "ImageAlt": "Football field with the Sports Lounge logo",
                   "Buttons": [
                     {
@@ -129,7 +125,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/sn0hqgaw/snc-c1-friends-casino-night-slots.jpg",
-            "ImageMedia": "cms://content/57e6c411659dcc48368d4521d7fff067",
             "ImageAlt": "Four friends celebrating at a slot machine",
             "MediaPosition": "right",
             "Background": "white"
@@ -145,9 +140,17 @@
     {
       "path": "/casino/promotions",
       "displayName": "Promotions",
-      "key": "c2d329639984b651ff86fbe9ae14e288",
+      "key": "dbde392a204003bad7e207661af44e72",
+      "contentType": "SgeListingPage",
       "parent": "a2fff8cd310ab80498ce7b904ebe979d",
       "properties": {
+        "ListHeading": "This Month at Seneca Niagara",
+        "ListIntro": "Promotions, tournaments and giveaways. Pick one for the details.",
+        "ListPosition": "after",
+        "SortBy": "tree",
+        "Columns": "3",
+        "CardButtonLabel": "Learn More",
+        "Background": "mist",
         "MetaDescription": "Check out the latest promotions at Seneca Niagara! From giveaways to contests, we’ve got more ways to win big."
       },
       "blocks": [
@@ -158,7 +161,6 @@
             "Heading": "Promotions",
             "Subheading": "Seneca gives you even more ways to win!",
             "ImageUrl": "https://senecaniagaracasino.com/media/pp0j4vxp/snc-h2-casino-floor.jpg",
-            "ImageMedia": "cms://content/f0f6e200d56ca4cade660a622f5684e8",
             "Buttons": [
               {
                 "text": "December Promotions Calendar",
@@ -168,237 +170,283 @@
             ],
             "Size": "compact"
           }
-        },
+        }
+      ]
+    },
+    {
+      "path": "/casino/promotions/new-member-sign-up",
+      "displayName": "New Member Sign Up",
+      "key": "47b9d1a22f8cc6dfff89253e1e3b500f",
+      "parent": "dbde392a204003bad7e207661af44e72",
+      "properties": {
+        "MetaDescription": "New Members sign up today at Seneca Niagara Resort & Casino"
+      },
+      "blocks": [
         {
-          "contentType": "SgeCardGrid",
-          "name": "This Month at Seneca Niagara",
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - New Member Sign Up",
           "properties": {
-            "Heading": "This Month at Seneca Niagara",
-            "Intro": "Promotions, tournaments and events only at Seneca Niagara.",
-            "Layout": "cards",
-            "Columns": "3",
-            "Cards": [
-              {
-                "properties": {
-                  "Title": "New Year New Fortune Sweepstakes",
-                  "Text": {
-                    "html": "<p>Earn entries starting December 1 at Seneca Niagara Resort &amp; Casino for your chance to start 2027 with a CASH win!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/gjridxey/snc_1226_protpcashdrawings_12674743414_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/cd59249341f6f49d08ab0bfab9c9474c",
-                  "ImageAlt": "New Year New Fortune Sweepstakes",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/win-you-share-of-over-30-000-cash-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Santa's Prize Stash Swipe & Win",
-                  "Text": {
-                    "html": "<p>The countdown to Christmas is on at Seneca Niagara Resort &amp; Casino with daily instant prizes!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/4abcl1bw/snc_1226_pradventcalendar_12683437538_webgraphics_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/1ebc97f673bf092336977734d78e66b0",
-                  "ImageAlt": "Santa's Prize Stash Swipe & Win",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/25-days-of-instant-wins-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Switch It Up Hot Seats",
-                  "Text": {
-                    "html": "<p>Play in December for this Santa-approved hybrid gaming console at Seneca Niagara Resort &amp; Casino!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/u3lho3uc/snc_1226_prnintendohotseats_12866823340_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/71f50a73c42a5675e27cfb9fc9b8f75e",
-                  "ImageAlt": "Switch It Up Hot Seats",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/win-a-nintendo-switch-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Niagara Winter Classic Blackjack Tournament",
-                  "Text": {
-                    "html": "<p>Kick off winter with weekly tournament play at Seneca Niagara Resort &amp; Casino!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/14eh1ufb/snc_1226_prblackjacktourn_12682349415_webgraphics_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/cdfad536516910257fb2fd4b399542ad",
-                  "ImageAlt": "Niagara Winter Classic Blackjack Tournament",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/win-your-share-of-15-000-in-cash-prizes-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Tailgate Ticket Hot Seats",
-                  "Text": {
-                    "html": "<p>Spin the reels this Bills season at Seneca Niagara Resort &amp; Casino for a shot at seats to a home game!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/3uofdnj4/src_0926_prbillshotseats_12656428632_webgraphics_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/1980ef9a1523563b0bd50fc74999a3ac",
-                  "ImageAlt": "Tailgate Ticket Hot Seats",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/tailgate-ticket-hot-seats-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Thursdays That Sleigh!",
-                  "Text": {
-                    "html": "<p>Ho-Ho-Holiday Happy Hours at Seneca Niagara Resort &amp; Casino where you can jingle, mingle, and toast the season with merry themes in December.</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/qqbjpnp0/src_1126_sethursdayssleigh_13384072107_web_820-x-410_snc.jpg",
-                  "ImageMedia": "cms://content/b72a7da4fe081486fcf6a6ad4521b6c6",
-                  "ImageAlt": "Thursdays That Sleigh!",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/thursdays-that-sleigh-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "New Year's Eve Featuring Rev Run",
-                  "Text": {
-                    "html": "<p>It’s an old-school hip-hop New Year’s Eve with the legendary Rev Run from RUN DMC at Seneca Niagara Resort &amp; Casino!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/1y2gxgdf/src_1026_adnyepromo_13328482022_sncwebgraphic_820x410_v2.jpg",
-                  "ImageMedia": "cms://content/569c655011796d36c9134333b159156f",
-                  "ImageAlt": "New Year's Eve Featuring Rev Run",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/new-years-eve-featuring-rev-run-at-seneca-niagara/",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Lonestar",
-                  "Text": {
-                    "html": "<p>Get ready for a hit-packed night as Lonestar takes to the Stir stage, kicking off the Country Fever Weekend at Seneca Niagara Resort &amp; Casino!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/ay0bn0do/snc_0127_entcountryweekendlonestar_13430531589_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/a95a5b8d683e8d12536efa88d7092a86",
-                  "ImageAlt": "Lonestar",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/lonestar-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "A Boot Stompin' Good Time",
-                  "Text": {
-                    "html": "<p>Saddle up for a Country-packed weekend at Seneca Niagara Resort &amp; Casino, sponsored by WYRK and featuring line dancing, and a FREE live performance from the ACM Award-winning band Lonestar!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/14ca0bzn/snc_0127_secountryweekend_13430479156_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/41ff98e2cc9de06b6183aeefd9dcce53",
-                  "ImageAlt": "A Boot Stompin' Good Time",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/a-boot-stompin-good-time-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Game Day Meal Plan",
-                  "Text": {
-                    "html": "<p>Tackle your hunger with this tasty Earn &amp; Get at Seneca Niagara Resort &amp; Casino!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/ut1llglo/snc_09-26_prgamedaybuffet_11990467359_wgraphics_820-x-410.jpg",
-                  "ImageMedia": "cms://content/250cf0c3b7e7502c72d0d78becd98a43",
-                  "ImageAlt": "Game Day Meal Plan",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/score-a-free-buffet-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              },
-              {
-                "properties": {
-                  "Title": "Pick The Playmaker Drawings",
-                  "Text": {
-                    "html": "<p>Wager at the Sports Lounge at Seneca Niagara Resort &amp; Casino for wins up to $300 CASH!</p>"
-                  },
-                  "ImageUrl": "https://senecaniagaracasino.com/media/njlmlm0l/snc_1226_sbpicktheplayer_12294553908_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/9a3727161b2c6b864222dc917566a53b",
-                  "ImageAlt": "Pick The Playmaker Drawings",
-                  "Buttons": [
-                    {
-                      "text": "Learn more",
-                      "url": "https://senecaniagaracasino.com/offers/get-in-on-all-cash-wins-at-seneca-niagara",
-                      "target": "_blank"
-                    }
-                  ]
-                }
-              }
-            ],
-            "Background": "white"
+            "Heading": "New Member Sign Up",
+            "Subheading": "Social Club by Seneca",
+            "ImageUrl": "https://senecaniagaracasino.com/media/wkbptkye/snc-h2-stir-bar-wide.jpg",
+            "Size": "compact"
           }
         },
         {
-          "contentType": "SgeCardGrid",
-          "name": "Social Club Perks (shared)",
-          "shared": "0ffa43242b589abe9a5f075d9d980e8d"
+          "contentType": "SgeMediaText",
+          "name": "New Member Sign Up details",
+          "properties": {
+            "Heading": "New Members Sign Up Today",
+            "Subheading": "Join Social Club by Seneca and get rewarded on day one.",
+            "Body": {
+              "html": "<p>New members sign up today and get:</p><ul><li>$15 Free Slot Play, $15 Free Table Bet or a FREE Buffet at Full.Plate Eatery, and the chance to earn more!</li><li>New Canadian members: $20 Free Slot Play, $20 Free Table Bet or a FREE Buffet at Full.Plate Eatery.</li><li>BONUS: Earn 3 points on any slot machine or table game within 24 hours of enrollment for a chance to swipe &amp; win $15 – $100 Free Slot Play or Free Table Bet.</li></ul><p>Sign up at the Social Club for your Social Club card, then head to the Promotional Kiosk to claim your first reward!</p><h4>All Your Rewards, Right in the App</h4><p>Download the SENECA app to check your point balance, view offers, book hotel stays, view dining menus, buy show tickets and more.</p><p><em>Offer valid on day of enrollment only and cannot be combined with any other offer. Must be a newly enrolled Social Club by Seneca member. Must be 21 years or older to register for a Social Club card at Seneca Niagara Resort &amp; Casino, Seneca Allegany Resort &amp; Casino or Seneca Buffalo Creek Casino. Bus groups are not eligible to participate in New Member offer.</em></p>"
+            },
+            "Buttons": [
+              {
+                "text": "All Promotions",
+                "url": "/casino/promotions"
+              },
+              {
+                "text": "Social Club Login",
+                "url": "https://seneca.joingo.com/?sceneId=204660",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://senecaniagaracasino.com/media/kuijv0lc/src_01_prnewmemberupdates_10725285189_web_sac_820-x-410.jpg",
+            "ImageAlt": "New Member Sign Up",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/casino/promotions/tailgate-ticket-hot-seats",
+      "displayName": "Tailgate Ticket Hot Seats",
+      "key": "d23cf52952735c9873de6bd473252cf2",
+      "parent": "dbde392a204003bad7e207661af44e72",
+      "properties": {
+        "MetaDescription": "Spin the reels this Bills season at Seneca Niagara Resort & Casino for a shot at seats to a home game!"
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Tailgate Ticket Hot Seats",
+          "properties": {
+            "Heading": "Tailgate Ticket Hot Seats",
+            "Subheading": "Thursday, December 10 · 8 PM",
+            "ImageUrl": "https://senecaniagaracasino.com/media/wkbptkye/snc-h2-stir-bar-wide.jpg",
+            "Size": "compact"
+          }
         },
         {
-          "contentType": "SgeCardGrid",
-          "name": "Game Day Wins (shared)",
-          "shared": "a147694fb8a2683f0eb0da512dbb6e29"
+          "contentType": "SgeMediaText",
+          "name": "Tailgate Ticket Hot Seats details",
+          "properties": {
+            "Heading": "Win Buffalo Bills Tickets",
+            "Body": {
+              "html": "<p>At each drawing time, five lucky winners will head to the Punch Board for a shot at up to $400 Free Slot Play or tickets to a Bills home game!</p><h4>Thursday, December 10 · 8 PM</h4><p><strong>Prizes:</strong> win up to $400 Free Slot Play or 2 tickets to a Buffalo Bills regular season home game!</p><p><em>Valid at Seneca Niagara Resort &amp; Casino and Seneca Buffalo Creek Casino only. Social Club card must be inserted at time of drawings. Must be age 21+ with valid government-issued photo ID and Social Club card. Seneca Gaming Corporation reserves the right to modify, cancel, or revoke this offer without notice. Other terms and restrictions may apply. For complete details, visit the Social Club.</em></p>"
+            },
+            "Buttons": [
+              {
+                "text": "All Promotions",
+                "url": "/casino/promotions"
+              },
+              {
+                "text": "Social Club Login",
+                "url": "https://seneca.joingo.com/?sceneId=204660",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://senecaniagaracasino.com/media/3uofdnj4/src_0926_prbillshotseats_12656428632_webgraphics_820x410_v1.jpg",
+            "ImageAlt": "Tailgate Ticket Hot Seats",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/casino/promotions/winter-classic-blackjack-tournament",
+      "displayName": "Niagara Winter Classic Blackjack Tournament",
+      "key": "7a7192bceb0b82a6b308876886563f5b",
+      "parent": "dbde392a204003bad7e207661af44e72",
+      "properties": {
+        "MetaDescription": "Kick off winter with weekly tournament play at Seneca Niagara Resort & Casino!"
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Niagara Winter Classic Blackjack Tournament",
+          "properties": {
+            "Heading": "Niagara Winter Classic Blackjack Tournament",
+            "Subheading": "Wednesdays in December · 7 PM – 9 PM",
+            "ImageUrl": "https://senecaniagaracasino.com/media/wkbptkye/snc-h2-stir-bar-wide.jpg",
+            "Size": "compact"
+          }
         },
         {
-          "contentType": "SgeCardGrid",
-          "name": "Ticket Exchanges (shared)",
-          "shared": "58aa0f67c35027f1520f44f9942faead"
+          "contentType": "SgeMediaText",
+          "name": "Niagara Winter Classic Blackjack Tournament details",
+          "properties": {
+            "Heading": "Win Your Share of $15,000 in Cash & Prizes",
+            "Body": {
+              "html": "<p>Earn two points to play in this exciting head-to-head tournament where the weekly top 3 highest scores receive a prize, up to $1,500 CASH!</p><h4>Wednesdays in December · 7 PM – 9 PM</h4><p>Earn 2 points between 6 AM and 9 PM.</p><h4>Top 3 Weekly Scores Win</h4><ul><li>1st Place · $1,500 CASH</li><li>2nd Place · $1,250 CASH</li><li>3rd Place · $750 Free Table Bet</li></ul><p>Check in at any Promotional Kiosk between 6:30 PM and 9 PM, then head to the Table Games Tournament Area to play head-to-head with a Dealer at an open table.</p><p><strong>BONUS:</strong> earn an additional 2 points for an additional entry to play again for a higher score. Limit one bonus entry.</p><p><em>Valid at Seneca Niagara Resort &amp; Casino only. Must be a rated player age 21+ with valid government-issued photo ID and Social Club card. Must be present to win or prize will be halved. Must claim halved prize within 72 hours or forfeited. Seneca Gaming Corporation reserves the right to modify, cancel, or revoke this offer without notice. Other terms and restrictions may apply. For complete details, visit the Social Club.</em></p>"
+            },
+            "Buttons": [
+              {
+                "text": "All Promotions",
+                "url": "/casino/promotions"
+              },
+              {
+                "text": "Social Club Login",
+                "url": "https://seneca.joingo.com/?sceneId=204660",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://senecaniagaracasino.com/media/14eh1ufb/snc_1226_prblackjacktourn_12682349415_webgraphics_820x410_v1.jpg",
+            "ImageAlt": "Niagara Winter Classic Blackjack Tournament",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/casino/promotions/new-year-new-fortune-sweepstakes",
+      "displayName": "New Year New Fortune Sweepstakes",
+      "key": "a88b1e8fb6c4417e1c0f1163fa7f65b0",
+      "parent": "dbde392a204003bad7e207661af44e72",
+      "properties": {
+        "MetaDescription": "Earn entries starting December 1 at Seneca Niagara Resort & Casino for your chance to start 2027 with a CASH win!"
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - New Year New Fortune Sweepstakes",
+          "properties": {
+            "Heading": "New Year New Fortune Sweepstakes",
+            "Subheading": "Saturday, December 26 · Stir",
+            "ImageUrl": "https://senecaniagaracasino.com/media/wkbptkye/snc-h2-stir-bar-wide.jpg",
+            "Size": "compact"
+          }
         },
         {
-          "contentType": "SgeSignupForm",
-          "name": "Seneca Niagara Email Sign-up",
-          "shared": "a7c3e91d5b2f4e08b6d1c4f9e2a73b5d"
+          "contentType": "SgeMediaText",
+          "name": "New Year New Fortune Sweepstakes details",
+          "properties": {
+            "Heading": "Winners Every 30 Minutes!",
+            "Body": {
+              "html": "<p>Get a jump start on ringing in 2027 with all-CASH prizes, up to $7,272! Earn entries December 1 – 26.</p><h4>Cash Drawings · Saturday, December 26 at Stir</h4><ul><li>6 PM · $270 CASH · 2 winners</li><li>6:30 PM · $2,027 CASH · 2 winners</li><li>7 PM · $2,727 CASH · 2 winners</li><li>7:30 PM · $7,272 CASH · 2 winners</li><li>8 PM · $7,202 CASH · 2 winners</li></ul><p><em>Valid at Seneca Niagara Resort &amp; Casino only. Must be age 21+ with valid government-issued photo ID and Social Club card. Must be present to win. Limit one prize per participant. Activate entries 15 minutes prior to each drawing time. Insert Social Club card in and out of slot machine five (5) minutes prior to the end of activation to ensure all entries have been activated. Points earned through point multiplier promotions are not eligible to earn entries. Seneca Gaming Corporation reserves the right to modify, cancel, or revoke this offer without notice. Other terms and restrictions may apply. Visit the Social Club for complete details.</em></p>"
+            },
+            "Buttons": [
+              {
+                "text": "All Promotions",
+                "url": "/casino/promotions"
+              },
+              {
+                "text": "Social Club Login",
+                "url": "https://seneca.joingo.com/?sceneId=204660",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://senecaniagaracasino.com/media/gjridxey/snc_1226_protpcashdrawings_12674743414_web_820-x-410.jpg",
+            "ImageAlt": "New Year New Fortune Sweepstakes",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/casino/promotions/santas-prize-stash-swipe-win",
+      "displayName": "Santa's Prize Stash Swipe & Win",
+      "key": "419649496a30b1636d9640ce68b74d66",
+      "parent": "dbde392a204003bad7e207661af44e72",
+      "properties": {
+        "MetaDescription": "The countdown to Christmas is on at Seneca Niagara Resort & Casino with daily instant prizes!"
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Santa's Prize Stash Swipe & Win",
+          "properties": {
+            "Heading": "Santa's Prize Stash Swipe & Win",
+            "Subheading": "December 1 – 25",
+            "ImageUrl": "https://senecaniagaracasino.com/media/wkbptkye/snc-h2-stir-bar-wide.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Santa's Prize Stash Swipe & Win details",
+          "properties": {
+            "Heading": "Unlock Daily Holiday Joy!",
+            "Body": {
+              "html": "<p>Swipe once for FREE each day to reveal your instant daily prize, including Free Slot Play, Free Table Bet, Dining Dollars, Retail Credit, Spa Credit, Tier Credits, and Drawing Entries for a chance at your share of $5,000 CASH!</p><h4>December 1 – 25</h4><p>Swipe once daily for FREE, Noon – 8 PM. Limit one swipe per guest, per promotional day.</p><h4>Weekly Drawings · 8:15 PM</h4><ul><li>Fridays, December 4, 11 &amp; 18 · $1,000 CASH · 1 winner</li><li>Friday, December 25 · $1,000 CASH · 2 winners</li></ul><p><em>Valid at Seneca Niagara Resort &amp; Casino only. Must be age 21+ with valid, government-issued photo ID and Social Club card. One offer per promotional period. Weekly cash prize must be claimed within five (5) minutes of announcement, or prize is reduced to $500 cash. Cash prizes must be claimed within 72 hours. Seneca Gaming Corporation reserves the right to modify, cancel, or revoke this offer without notice. Other terms and restrictions may apply.</em></p>"
+            },
+            "Buttons": [
+              {
+                "text": "All Promotions",
+                "url": "/casino/promotions"
+              },
+              {
+                "text": "Social Club Login",
+                "url": "https://seneca.joingo.com/?sceneId=204660",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://senecaniagaracasino.com/media/4abcl1bw/snc_1226_pradventcalendar_12683437538_webgraphics_820x410_v1.jpg",
+            "ImageAlt": "Santa's Prize Stash Swipe & Win",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
+        }
+      ]
+    },
+    {
+      "path": "/casino/promotions/switch-it-up-hot-seats",
+      "displayName": "Switch It Up Hot Seats",
+      "key": "4d5aa54ba4aff160b885320c82abee04",
+      "parent": "dbde392a204003bad7e207661af44e72",
+      "properties": {
+        "MetaDescription": "Play in December for this Santa-approved hybrid gaming console at Seneca Niagara Resort & Casino!"
+      },
+      "blocks": [
+        {
+          "contentType": "SgeHeroBanner",
+          "name": "Hero - Switch It Up Hot Seats",
+          "properties": {
+            "Heading": "Switch It Up Hot Seats",
+            "Subheading": "Tuesdays in December · Noon – 6 PM",
+            "ImageUrl": "https://senecaniagaracasino.com/media/wkbptkye/snc-h2-stir-bar-wide.jpg",
+            "Size": "compact"
+          }
+        },
+        {
+          "contentType": "SgeMediaText",
+          "name": "Switch It Up Hot Seats details",
+          "properties": {
+            "Heading": "Win a Nintendo Switch",
+            "Body": {
+              "html": "<p>Be playing your favorite slots at each drawing time for a shot at a brand-new Nintendo Switch!</p><h4>Tuesdays in December</h4><p>Drawings every half hour, Noon – 6 PM.</p><ul><li>Noon – 2:30 PM · Nintendo Switch · 1 winner each drawing</li><li>3 PM – 6 PM · Nintendo Switch · 2 winners each drawing</li></ul><p><em>Valid at Seneca Niagara Resort &amp; Casino only. Must be age 21+ with valid government-issued photo ID and Social Club card. Social Club card must be inserted at time of drawings. Seneca Gaming Corporation reserves the right to modify, cancel, or revoke this offer without notice. Other terms and restrictions may apply. For complete details, visit the Social Club.</em></p>"
+            },
+            "Buttons": [
+              {
+                "text": "All Promotions",
+                "url": "/casino/promotions"
+              },
+              {
+                "text": "Social Club Login",
+                "url": "https://seneca.joingo.com/?sceneId=204660",
+                "target": "_blank"
+              }
+            ],
+            "ImageUrl": "https://senecaniagaracasino.com/media/u3lho3uc/snc_1226_prnintendohotseats_12866823340_web_820-x-410.jpg",
+            "ImageAlt": "Switch It Up Hot Seats",
+            "MediaPosition": "left",
+            "Background": "white"
+          }
         }
       ]
     },
@@ -418,7 +466,6 @@
             "Heading": "Social Club by Seneca",
             "Subheading": "Get More for Your Play",
             "ImageUrl": "https://senecaniagaracasino.com/media/x40jdwwc/snc-h2-slot-machines.jpg",
-            "ImageMedia": "cms://content/c8c6fe47a94710479219d2089222e958",
             "Buttons": [
               {
                 "text": "Login",
@@ -449,7 +496,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/dwwli21c/photo-social-club-cards.jpg",
-            "ImageMedia": "cms://content/f71350ffafd46f1a3804b04deea13c8f",
             "ImageAlt": "Seneca Social Club cards",
             "MediaPosition": "left",
             "Background": "white"
@@ -469,8 +515,7 @@
             "Buttons": [
               {
                 "text": "New Member Offer",
-                "url": "https://senecaniagaracasino.com/offers/new-member-sign-up-at-seneca-niagara",
-                "target": "_blank"
+                "url": "/casino/promotions/new-member-sign-up"
               }
             ],
             "Background": "navy"
@@ -494,7 +539,6 @@
             "Heading": "Slots",
             "Subheading": "Feel the Rush of the Reels",
             "ImageUrl": "https://senecaniagaracasino.com/media/y52bxkrf/snc-slots-graphics-2026_1200x250_v1.jpg",
-            "ImageMedia": "cms://content/6134e6b0932d83001fbdb58532ba5082",
             "Size": "compact"
           }
         },
@@ -507,7 +551,6 @@
               "html": "<p>Experience the thrill of the area’s hottest games with your choice of over 2,100 reel and video slots, including the latest video poker and timeless classics. Chase a wild jackpot on exciting linked progressives, or take your game to the next level with high-limit slots for bigger bets and even bigger wins.</p><p>From penny spins to $100 pulls with nostalgic favorites and cutting-edge new releases, your perfect game is waiting!</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/axinic5p/snc-c1-slots.jpg",
-            "ImageMedia": "cms://content/ff13633dcc85ab6c43900ee488344f9a",
             "ImageAlt": "Slot machines on the gaming floor",
             "MediaPosition": "right",
             "Background": "white"
@@ -526,11 +569,6 @@
               "https://senecaniagaracasino.com/media/k51hyvee/src_02_adslotscampaign_10881660472_web_snc_sl.jpg",
               "https://senecaniagaracasino.com/media/iljbwhts/src_02_adslotscampaign_10881660472_web_snc_dl.jpg",
               "https://senecaniagaracasino.com/media/mohafscu/src_02_adslotscampaign_10881660472_web_snc_ttt.jpg"
-            ],
-            "SlidesMedia": [
-              "cms://content/ff720d9b471fe0c2b1ddb9723ee24e04",
-              "cms://content/cfbc45d35c8f127a1dc088c36b7695a2",
-              "cms://content/7857b4f7c39b7560abbe7d8d14d7a65f"
             ],
             "MediaPosition": "left",
             "Background": "mist"
@@ -551,7 +589,6 @@
                     "html": "<p>Three new games with characters that bring their own unique features, giving you brand new twists and chances to win!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/k51hyvee/src_02_adslotscampaign_10881660472_web_snc_sl.jpg",
-                  "ImageMedia": "cms://content/ff720d9b471fe0c2b1ddb9723ee24e04",
                   "ImageAlt": "Spooky Link"
                 }
               },
@@ -562,7 +599,6 @@
                     "html": "<p>This high-seas adventure brings back fan-favorite characters, the mischievous Devil and the wild-eyed Shark, into a pirate-themed world bursting with action and rewards, with cash-on-reels excitement, free games and an expanding Hold &amp; Spin bonus.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/iljbwhts/src_02_adslotscampaign_10881660472_web_snc_dl.jpg",
-                  "ImageMedia": "cms://content/cfbc45d35c8f127a1dc088c36b7695a2",
                   "ImageAlt": "Devil's Lock & Shark's Lock Slice 'N Dice"
                 }
               },
@@ -573,7 +609,6 @@
                     "html": "<p>Three vibrant pots, each tied to a distinct bonus feature that can trigger individually, or combine for explosive action in a single feature. The Tiger roars, the Dragon soars, and the Ox charges!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/mohafscu/src_02_adslotscampaign_10881660472_web_snc_ttt.jpg",
-                  "ImageMedia": "cms://content/7857b4f7c39b7560abbe7d8d14d7a65f",
                   "ImageAlt": "Triple Treasure Pot"
                 }
               }
@@ -627,7 +662,6 @@
             "Heading": "Table Games",
             "Subheading": "Here’s Your Game Plan",
             "ImageUrl": "https://senecaniagaracasino.com/media/porhnygd/snc-h2-table-games-felt.jpg",
-            "ImageMedia": "cms://content/274d3f322f1dfa85867f682028063398",
             "Size": "compact"
           }
         },
@@ -655,7 +689,6 @@
                     "html": "<p>The action of Texas Hold’em combined with player vs. dealer play.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/1bwjjs14/src_07_adotttablebet_4745931848_ultimate-texas-hold-em.webp",
-                  "ImageMedia": "cms://content/fee1125f589bd4877fb7d82085e7098e",
                   "ImageAlt": "Ultimate Texas Hold’em",
                   "Buttons": [
                     {
@@ -673,7 +706,6 @@
                     "html": "<p>Play against the dealer in this strategic card game where you try to get as close to 21 as possible without going over. Think your ace is waiting for you?</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/vxbfvoyr/src_07_adotttablebet_4745931848_src_07_adotttablebet_4745931848_blackjack.webp",
-                  "ImageMedia": "cms://content/388fd3f33c9591f13f8771f534db1f42",
                   "ImageAlt": "Blackjack",
                   "Buttons": [
                     {
@@ -691,7 +723,6 @@
                     "html": "<p>One of the most popular chance games in the world. Stack it on the pass line and play the odds to land a lucky 7 winner.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/smvisnkq/src_07_adotttablebet_4745931848_craps.webp",
-                  "ImageMedia": "cms://content/25b1aa0baac942094067c89a38630695",
                   "ImageAlt": "Craps",
                   "Buttons": [
                     {
@@ -709,7 +740,6 @@
                     "html": "<p>Red...or black? Pick a color, pick a number, or spread it all around in this classic table game where a little white ball can be your best friend.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/uixhsgop/src_07_adotttablebet_4745931848_roulette.webp",
-                  "ImageMedia": "cms://content/2e1f0f9d5622d01dbaaa398478b87274",
                   "ImageAlt": "Roulette",
                   "Buttons": [
                     {
@@ -727,7 +757,6 @@
                     "html": "<p>Nine is the number of choice in this vintage card game—where each face card is worth zero and you play against the banker for the jackpot.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/3qugsda3/snc-c1-table-game-mini-baccarat.jpg",
-                  "ImageMedia": "cms://content/811b9bd31d82378054e12f73c97b38f8",
                   "ImageAlt": "Mini Baccarat",
                   "Buttons": [
                     {
@@ -745,7 +774,6 @@
                     "html": "<p>Combining the best parts of Texas Hold’em, Let it Ride, and Three-Card Poker, Mississippi Stud features a five-card hand with three in the community. Instead of competing against the dealer, you can raise or fold as the cards are revealed. Beat a pair of jacks, and you’ll win.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/v3ydk04u/snc-c1-table-game-mississippi-stud.jpg",
-                  "ImageMedia": "cms://content/ecc457242f47b1728714ccef71be4159",
                   "ImageAlt": "Mississippi Stud",
                   "Buttons": [
                     {
@@ -763,7 +791,6 @@
                     "html": "<p>Kick back and enjoy the easy pace of the five-card Poker game, where players wager on the hands created by their three cards and two community cards.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/cilbqjlk/snc-c1-table-game-let-it-ride-bonus.jpg",
-                  "ImageMedia": "cms://content/5d6d39c32f1dd20c681fd0686ab7654e",
                   "ImageAlt": "Let It Ride Bonus ®",
                   "Buttons": [
                     {
@@ -781,7 +808,6 @@
                     "html": "<p>In this Poker version of Pai Gow Tiles, each player tries to create two winning hands from seven cards, a five-card big hand and a two-card small hand.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/4kmhizmj/snc-c1-table-game-pai-gow-poker.jpg",
-                  "ImageMedia": "cms://content/e34d3b4c3c3b117d7a5cb31c87519294",
                   "ImageAlt": "Pai Gow Poker",
                   "Buttons": [
                     {
@@ -799,7 +825,6 @@
                     "html": "<p>The original version of Poker, Three Card Poker pits each player against the dealer to get the best hand in a game of chance and strategy.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/qsaeswaa/snc-c1-table-game-three-card-poker.jpg",
-                  "ImageMedia": "cms://content/8a96ac8c9db7cbff4ae916729ac0ef5d",
                   "ImageAlt": "Three Card Poker",
                   "Buttons": [
                     {
@@ -817,7 +842,6 @@
                     "html": "<p>In this variation on Blackjack, four 10-spot cards are removed from the deck and a player’s 21 will always beat out the dealer’s 21.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/3julszba/src_07_adotttablebet_4745931848_spanish-21.webp",
-                  "ImageMedia": "cms://content/3100b831e271e6f6f24b48f818f65c78",
                   "ImageAlt": "Spanish 21",
                   "Buttons": [
                     {
@@ -841,7 +865,6 @@
               "html": "<h3>Blackjack</h3><p><strong>House Money</strong>: win instantly if your first two cards are Ace-King suited, a straight flush, a pair or a straight. Winnings can be added to your standard Blackjack wager.</p><p><strong>Be the Set “21”</strong>: wager on your first two cards being a pair. A pair pays 10 to 1, a suited pair 15 to 1.</p><p><strong>Royal Match 21</strong>: wager on your first two cards being the same suit. A Royal Match (King-Queen suited) pays 25 to 1, two suited cards pay 2.5 to 1.</p><h3>Baccarat</h3><p><strong>Dragon Bonus</strong>: place your wager before cards are dealt. The bonus pays up to 30 to 1, based on how many points you win by.</p><h3>Pai Gow Poker</h3><p><strong>Fortune Pai Gow Poker</strong>: wager $5 or more on the Fortune Bonus for an ENVY BUTTON. The ENVY BONUS pays out on 4 of a Kind or better by any player.</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/vxbfvoyr/src_07_adotttablebet_4745931848_src_07_adotttablebet_4745931848_blackjack.webp",
-            "ImageMedia": "cms://content/388fd3f33c9591f13f8771f534db1f42",
             "ImageAlt": "Blackjack table",
             "MediaPosition": "right",
             "Background": "white"
@@ -870,7 +893,6 @@
             "Heading": "The Sports Lounge",
             "Subheading": "Western New York’s hottest place to bet on the biggest games & your favorite sports",
             "ImageUrl": "https://senecaniagaracasino.com/media/n4xofq20/sports_lounge_hero_103024_pc.jpg",
-            "ImageMedia": "cms://content/146550de9c555e08c65f1be37dcd5ddd",
             "Size": "compact"
           }
         },
@@ -883,7 +905,6 @@
               "html": "<p>Bet on all your favorite sports, games and fights, including pro football, pro hockey, college sports, boxing and much more. You decide what to bet on, whether it’s points, money lines or planning to parlay your way to a big win.</p><p>Take in the games and matches on big-screen TVs, place your bets, and order a nosh all in one place: the Sports Lounge at Seneca Niagara.</p><p>Mobile betting services are not available, but we offer something BETTER. Kiosks are open 24/7 and counters are open daily, and at the Sports Lounge you get paid CASH winnings instantly!</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/51ek4dqc/19_snc_sportslounge_blueblack_final.png",
-            "ImageMedia": "cms://content/27a62f6b177aade3031df74eb9faef53",
             "ImageAlt": "The Sports Lounge at Seneca Niagara",
             "MediaPosition": "right",
             "Background": "white"
@@ -920,7 +941,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/lt0l5xnl/betonbuffalo-grass.png",
-            "ImageMedia": "cms://content/66deac966ca03b2d5ccdfdb7e2aae667",
             "ImageAlt": "#BetOnBuffalo at The Sports Lounge",
             "MediaPosition": "left",
             "Background": "white"
@@ -942,7 +962,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/npba5pix/src_sportsbet_c1_670x335.jpg",
-            "ImageMedia": "cms://content/6bb58ed7f8b13e356b691ce8c53577b0",
             "ImageAlt": "Build Your Own Bet",
             "MediaPosition": "right",
             "Background": "mist"
@@ -990,7 +1009,6 @@
             "Heading": "Win/Loss Statement",
             "Subheading": "Social Club by Seneca",
             "ImageUrl": "https://senecaniagaracasino.com/media/x40jdwwc/snc-h2-slot-machines.jpg",
-            "ImageMedia": "cms://content/c8c6fe47a94710479219d2089222e958",
             "Size": "compact"
           }
         },
@@ -1016,7 +1034,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/dwwli21c/photo-social-club-cards.jpg",
-            "ImageMedia": "cms://content/f71350ffafd46f1a3804b04deea13c8f",
             "ImageAlt": "Seneca Social Club cards",
             "MediaPosition": "right",
             "Background": "white"
@@ -1055,7 +1072,6 @@
             "Heading": "Dining & Bars",
             "Subheading": "From Grab a Bite to Date Night, We’ve Got You Covered",
             "ImageUrl": "https://senecaniagaracasino.com/media/0v3fzjfl/diningbarswebbannerimage2.jpg",
-            "ImageMedia": "cms://content/4644760e35479dd33562e8733ca52bc6",
             "Buttons": [
               {
                 "text": "Reservations",
@@ -1090,7 +1106,6 @@
                     "html": "<p>Our signature dining option where we have created an elegant experience centered around delicious dining.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/bbwn1whc/untitled-1.jpg",
-                  "ImageMedia": "cms://content/290c007a517df8dc1b7c70cb5a23bfd4",
                   "ImageAlt": "The Western Door Steakhouse",
                   "Buttons": [
                     {
@@ -1112,7 +1127,6 @@
                     "html": "<p>Enjoy our authentic Italian kitchen. We treat Italian food as it should be—unhurried, uncomplicated, and uncompromisingly fresh.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/fn1lb5mv/seafood5052_670x325.jpg",
-                  "ImageMedia": "cms://content/12de1a38c8e60105e3608f1c6662da73",
                   "ImageAlt": "la Cascata",
                   "Buttons": [
                     {
@@ -1134,7 +1148,6 @@
                     "html": "<p>Savor a refreshing take on authentic Asian cuisine, from sushi to noodles to signature dishes like Cantonese duck.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ofeljjmq/lemongrasspork670x325.jpg",
-                  "ImageMedia": "cms://content/c3a687cc615ebb0d7f6a4a034ad0e260",
                   "ImageAlt": "Koi",
                   "Buttons": [
                     {
@@ -1156,7 +1169,6 @@
                     "html": "<p>Take a seat and enjoy casual dining with a flair for unique flavors, from Asian to Italian to delectable desserts.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/lq1lgrzw/fishfry670x325.jpg",
-                  "ImageMedia": "cms://content/7faefbc42496982e245aea412b2240ed",
                   "ImageAlt": "Three Sisters Café",
                   "Buttons": [
                     {
@@ -1174,7 +1186,6 @@
                     "html": "<p>Fill your plate again and again with a diverse selection of classic and specialty dishes to fit every appetite.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/husfzqxr/cutting-station670x325.jpg",
-                  "ImageMedia": "cms://content/7773bb8789c292bc715f235b25a64d09",
                   "ImageAlt": "Full.Plate Eatery",
                   "Buttons": [
                     {
@@ -1191,7 +1202,6 @@
                     "html": "<p>Offering hand-crafted cocktails and small plates, the perfect spot to gather and enjoy the simpler side of life.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/4xwgdiul/lounge101925.jpg",
-                  "ImageMedia": "cms://content/0faf633a7c043a2107fb6a1d1a141855",
                   "ImageAlt": "Lounge 101",
                   "Buttons": [
                     {
@@ -1209,7 +1219,6 @@
                     "html": "<p>Catch the game on the massive 43-foot HD screen. Pull up a chair and play video poker. Gather your friends and dance the night away with live bands and DJs on select nights.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/10ihajru/womendancing670x325.jpg",
-                  "ImageMedia": "cms://content/7d08af66571f484c60a1fee56ef1d3fb",
                   "ImageAlt": "Stir",
                   "Buttons": [
                     {
@@ -1226,7 +1235,6 @@
                     "html": "<p>Grab your morning starter, mid-day pick-up, or late-night snack. Enjoy aromatic coffee blends, artisan bowls, salads, sandwiches, fresh plates &amp; plenty of sweets!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/vubk1xsw/croissants.webp",
-                  "ImageMedia": "cms://content/c59d880c00ae7c44a7733d2841bc06cc",
                   "ImageAlt": "Bear Claw Café",
                   "Buttons": [
                     {
@@ -1244,7 +1252,6 @@
                     "html": "<p>Pizza, hand-helds &amp; drinks. Grab a slice &amp; get back in the game!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/35dbyl03/chzpep670x325.jpg",
-                  "ImageMedia": "cms://content/c84600ee23fbb2c5736d08f00b7f24a4",
                   "ImageAlt": "Slice-N-Dice",
                   "Buttons": [
                     {
@@ -1262,7 +1269,6 @@
                     "html": "<p>Slip into Aces Lounge and enjoy a laid-back vibe with cool, infused cocktails. Bring your “A” game – the night begins here.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/nxvd5sry/aces0802-820x410.jpg",
-                  "ImageMedia": "cms://content/f89ae3a096e28438b490ffb2ea125b9c",
                   "ImageAlt": "Aces Casino Bar",
                   "Buttons": [
                     {
@@ -1280,7 +1286,6 @@
                     "html": "<p>Located directly next to our Sports Lounge sportsbook, enjoy your favorite beverages while you catch every minute of the game.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/bicokn22/untitled-1.jpg",
-                  "ImageMedia": "cms://content/8a641ab47a868de5a35b3623fd05c0b4",
                   "ImageAlt": "Keno Bar",
                   "Buttons": [
                     {
@@ -1327,7 +1332,6 @@
             "Heading": "The Western Door Steakhouse",
             "Subheading": "Elegance Reimagined",
             "ImageUrl": "https://senecaniagaracasino.com/media/ojkj3bqr/bannercomp_5_1600x300.jpg",
-            "ImageMedia": "cms://content/4305fe737795617fe454bfcaaefc4c9d",
             "Buttons": [
               {
                 "text": "Reserve Your Table",
@@ -1363,7 +1367,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/h3padwwa/snc_0726_fbwinespectator_12459922215_web_600-x-464.jpg",
-            "ImageMedia": "cms://content/4813654824d0a91e8e49eb9494dd7d75",
             "ImageAlt": "The Western Door Steakhouse",
             "MediaPosition": "right",
             "Background": "white"
@@ -1391,13 +1394,6 @@
               "https://senecaniagaracasino.com/media/aibbstkg/oysters_charcuterie8010-edit.jpg",
               "https://senecaniagaracasino.com/media/eyufd55b/tomahawk8054-edit.jpg"
             ],
-            "SlidesMedia": [
-              "cms://content/233fc4399839ef2b5d2ea474bf2d7312",
-              "cms://content/e1f987194ef7d7fb0e3e36e9b83007d6",
-              "cms://content/1270f27b2590a3e80826719a0c5efe76",
-              "cms://content/7360da24f0db8dd71235c539d7ede412",
-              "cms://content/58d3e805c395e4c7558db6bd73114590"
-            ],
             "MediaPosition": "left",
             "Background": "mist"
           }
@@ -1417,7 +1413,6 @@
                     "html": "<p>Big Plays + Hot Pizza = The Perfect Game Day at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/4ahdjk25/snc_09_fnbsliceplusstirfootballseason_10011151445_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/6cca57652b9f63ab889a8b2c09339d5a",
                   "ImageAlt": "Touchdowns & Toppings",
                   "Buttons": [
                     {
@@ -1435,7 +1430,6 @@
                     "html": "<p>Enjoy a mid-week wine down by adding a glass to your meal at Seneca Niagara Resort &amp; Casino.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/0ulj3xtv/snc_11_fnbfullplatewinewednesdays_18256578417_web_01.jpg",
-                  "ImageMedia": "cms://content/ac9c7d310d71ad870e262d94c673b3ce",
                   "ImageAlt": "Wine Wednesdays",
                   "Buttons": [
                     {
@@ -1473,7 +1467,6 @@
             "Heading": "la Cascata",
             "Subheading": "An Authentic Italian Kitchen",
             "ImageUrl": "https://senecaniagaracasino.com/media/5fibi2eg/lasagna8336-edit_1600x300.jpg",
-            "ImageMedia": "cms://content/5f42394e12f86c8bf858359c3ba9bccb",
             "Buttons": [
               {
                 "text": "Reserve Your Table",
@@ -1509,7 +1502,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/mladvfri/4w4a2650_1.jpg",
-            "ImageMedia": "cms://content/cb93fde4439907831461bdfcd23f1a88",
             "ImageAlt": "la Cascata",
             "MediaPosition": "right",
             "Background": "white"
@@ -1539,15 +1531,6 @@
               "https://senecaniagaracasino.com/media/f4pmxnyc/la-cascata-cannoli-image.jpg",
               "https://senecaniagaracasino.com/media/3ebfizz5/la-cascata-brushetta-image.jpg"
             ],
-            "SlidesMedia": [
-              "cms://content/a75fd1d35551645837fdddc43054010b",
-              "cms://content/e8fbdddedf059dd6191f193de953eaff",
-              "cms://content/c54bd370f7020bb7a9b308365da894bd",
-              "cms://content/f3c0fa34279f33e6deaa1f1d70f3ac47",
-              "cms://content/99ce9abe112918cb5af8f4ff5731fbd9",
-              "cms://content/25d60c18062b033d1e4b9331f0b5d6ea",
-              "cms://content/f199546a3c6f470982e979c74e63eeef"
-            ],
             "MediaPosition": "left",
             "Background": "mist"
           }
@@ -1567,7 +1550,6 @@
                     "html": "<p>Bring the family to Seneca Niagara Resort &amp; Casino for a holly jolly meal!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ofydazac/snc_1226_fbfullplatesantabrunch_13017389925_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/402022eb07fd1efe043c017723dad1a4",
                   "ImageAlt": "Brunch With Santa",
                   "Buttons": [
                     {
@@ -1585,7 +1567,6 @@
                     "html": "<p>Enjoy a mid-week wine down by adding a glass to your meal at Seneca Niagara Resort &amp; Casino.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/0ulj3xtv/snc_11_fnbfullplatewinewednesdays_18256578417_web_01.jpg",
-                  "ImageMedia": "cms://content/ac9c7d310d71ad870e262d94c673b3ce",
                   "ImageAlt": "Wine Wednesdays",
                   "Buttons": [
                     {
@@ -1624,7 +1605,6 @@
             "Subheading": "Far East Flavors",
             "VideoUrl": "https://senecaniagaracasino.com/media/xrqlh3yl/screen-recording-2025-08-12-at-20956-pm-2-1.webm",
             "ImageUrl": "https://senecaniagaracasino.com/media/plzfaysa/koi-image.jpg",
-            "ImageMedia": "cms://content/6319599e432de7092426fe6c17726723",
             "Buttons": [
               {
                 "text": "Reserve Your Table",
@@ -1665,7 +1645,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/plzfaysa/koi-image.jpg",
-            "ImageMedia": "cms://content/6319599e432de7092426fe6c17726723",
             "ImageAlt": "Koi",
             "MediaPosition": "right",
             "Background": "white"
@@ -1689,7 +1668,6 @@
               "html": "<p>Chef Mickey Chan is the newest member of Seneca Niagara’s culinary team. A native of Vietnam, Chef Chan lived in various cities throughout the country, including Ho Chi Minh City, Hai Duong, and Haiphong. Chef Chan honed his culinary skills while training in China and Canada before his most recent role in St. Louis, Missouri. There, he served as an Area Chef for Ameristar Casino, playing a key role during the opening of their resort in Black Hawk, Colorado. When he’s not busy at work, Chef Chan enjoys spending his time with his wife, son, and daughter, skiing, swimming, and, of course, cooking! Chef Chan’s main passions are his food and his desire to deliver outstanding dishes and service along with exceptional and memorable dining experiences.</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/i1gpib3s/4w4a6176-edit.jpg",
-            "ImageMedia": "cms://content/3936e24612db7e972d137f891521d400",
             "ImageAlt": "Chef Mickey Chan",
             "MediaPosition": "left",
             "Background": "white"
@@ -1710,7 +1688,6 @@
                     "html": "<p>Bring the family to Seneca Niagara Resort &amp; Casino for a holly jolly meal!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ofydazac/snc_1226_fbfullplatesantabrunch_13017389925_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/402022eb07fd1efe043c017723dad1a4",
                   "ImageAlt": "Brunch With Santa",
                   "Buttons": [
                     {
@@ -1728,7 +1705,6 @@
                     "html": "<p>Big Plays + Hot Pizza = The Perfect Game Day at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/4ahdjk25/snc_09_fnbsliceplusstirfootballseason_10011151445_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/6cca57652b9f63ab889a8b2c09339d5a",
                   "ImageAlt": "Touchdowns & Toppings",
                   "Buttons": [
                     {
@@ -1766,7 +1742,6 @@
             "Heading": "Full.Plate Eatery",
             "Subheading": "An Endless Options Eatery at Seneca Niagara",
             "ImageUrl": "https://senecaniagaracasino.com/media/ykral24d/snc_hero_full_plate_eatery_090723.webp",
-            "ImageMedia": "cms://content/401c6c85653b7d7c64aeecbaa9345c18",
             "Buttons": [
               {
                 "text": "See the Menu",
@@ -1797,7 +1772,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/fz2b4pfb/img1.jpg",
-            "ImageMedia": "cms://content/280ca4bcfe2635686568f7847811cac8",
             "ImageAlt": "Full.Plate Eatery",
             "MediaPosition": "right",
             "Background": "white"
@@ -1824,12 +1798,6 @@
               "https://senecaniagaracasino.com/media/r5meikcn/turkey7947-2-edit.jpg",
               "https://senecaniagaracasino.com/media/l1afz4ua/crablegs7962-2-edit.jpg"
             ],
-            "SlidesMedia": [
-              "cms://content/3663531c1d81f1fad0f58f69dbaeaa7b",
-              "cms://content/6a5e34221ad799c3335862c6eaf64da2",
-              "cms://content/858befc1b2ca3bd52c8a33283e348921",
-              "cms://content/389a647d4418879b57ca7cb6efe4614d"
-            ],
             "MediaPosition": "left",
             "Background": "mist"
           }
@@ -1849,7 +1817,6 @@
                     "html": "<p>Enjoy a mid-week wine down by adding a glass to your meal at Seneca Niagara Resort &amp; Casino.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/0ulj3xtv/snc_11_fnbfullplatewinewednesdays_18256578417_web_01.jpg",
-                  "ImageMedia": "cms://content/ac9c7d310d71ad870e262d94c673b3ce",
                   "ImageAlt": "Wine Wednesdays",
                   "Buttons": [
                     {
@@ -1867,7 +1834,6 @@
                     "html": "<p>Bring the family to Seneca Niagara Resort &amp; Casino for a holly jolly meal!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ofydazac/snc_1226_fbfullplatesantabrunch_13017389925_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/402022eb07fd1efe043c017723dad1a4",
                   "ImageAlt": "Brunch With Santa",
                   "Buttons": [
                     {
@@ -1905,7 +1871,6 @@
             "Heading": "Stir",
             "Subheading": "Create a Stir at Seneca Niagara!",
             "ImageUrl": "https://senecaniagaracasino.com/media/0v3fzjfl/diningbarswebbannerimage2.jpg",
-            "ImageMedia": "cms://content/4644760e35479dd33562e8733ca52bc6",
             "Buttons": [
               {
                 "text": "Stir Lineup",
@@ -1924,7 +1889,6 @@
               "html": "<p>Your ultimate nightlife escape is our in-the-round feature bar, where every moment is magical. At Stir, we offer the perfect mix of high-energy vibes &amp; refreshing libations. Grab a seat &amp; a drink, play video poker, catch a game on our 43-foot HD screen and let loose on the dance floor with Live bands and DJs on select nights. Create a stir!</p><h4>Hours</h4><ul><li>Sunday: 10 AM – 1 AM</li><li>Monday: 10 AM – 1 AM</li><li>Tuesday: 10 AM – 1 AM</li><li>Wednesday: 10 AM – 1 AM</li><li>Thursday: 10 AM – 1 AM</li><li>Friday: 10 AM – 2 AM</li><li>Saturday: 10 AM – 2 AM</li></ul>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/j1ffh5su/snc_09_adstirwebupdate_5084440630_v1.webp",
-            "ImageMedia": "cms://content/8fc3ce6fa20642ff77ca0c41099f7760",
             "ImageAlt": "Stir",
             "MediaPosition": "right",
             "Background": "white"
@@ -1969,7 +1933,6 @@
                     "html": "<p>Cheers to Good Friends &amp; Great Prices at Lounge 101 at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/yxyj0bva/snc_11_fnblounge101happyhour_7711950560_web_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/1a7e6302a11364338523fdbd59614d01",
                   "ImageAlt": "Happy Hour",
                   "Buttons": [
                     {
@@ -1987,7 +1950,6 @@
                     "html": "<p>Big Plays + Hot Pizza = The Perfect Game Day at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/4ahdjk25/snc_09_fnbsliceplusstirfootballseason_10011151445_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/6cca57652b9f63ab889a8b2c09339d5a",
                   "ImageAlt": "Touchdowns & Toppings",
                   "Buttons": [
                     {
@@ -2025,7 +1987,6 @@
             "Heading": "Escape to Niagara",
             "Subheading": "AAA Four Diamond Resort & Casino",
             "ImageUrl": "https://senecaniagaracasino.com/media/d5updzmy/untitled-15.jpg",
-            "ImageMedia": "cms://content/7b3ac09db9375b5f3a416a67e9e97667",
             "Buttons": [
               {
                 "text": "Book a Room",
@@ -2075,7 +2036,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/iv4dvn5l/snc_1026_htlhotelreno_13221405195_websocial_670-x-335.jpg",
-            "ImageMedia": "cms://content/012cb3505cebac5f893103c2df176e72",
             "ImageAlt": "Renovated guest room preview",
             "MediaPosition": "right",
             "Background": "mist"
@@ -2096,7 +2056,6 @@
                     "html": "<p>Make the most of your trip by finding the package that’s right for you when you book a stay at our 4-diamond hotel.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ur0kl0c4/untitled-14.jpg",
-                  "ImageMedia": "cms://content/ab93aa0b73375a023b59fb0e8424f308",
                   "ImageAlt": "Champagne bottle and glasses with city view",
                   "Buttons": [
                     {
@@ -2113,7 +2072,6 @@
                     "html": "<p>Ready to explore beyond Seneca Niagara? Discover what awaits you nearby at one of the most beautiful locations in North America.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ocvdaoc3/untitled-24.jpg",
-                  "ImageMedia": "cms://content/95a870491fea065d610476dba418ce30",
                   "ImageAlt": "Niagara Falls",
                   "Buttons": [
                     {
@@ -2130,7 +2088,6 @@
                     "html": "<p>Lounge poolside with a book or splash around with your friends. Our pool is the perfect place to relax and recharge.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/21vpr3li/snc-c1-amenities-pool.jpg",
-                  "ImageMedia": "cms://content/4428fcfb0b6594f3d4ca66260f6b8be4",
                   "ImageAlt": "Pool area"
                 }
               },
@@ -2141,7 +2098,6 @@
                     "html": "<p>Pamper yourself with a luxurious massage, a beautifying facial, or a relaxing pedicure and more at our elegant spa.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/x2raqgmk/untitled-21.jpg",
-                  "ImageMedia": "cms://content/c3491d9bb1a0ab2e1012e7b9c046fe6e",
                   "ImageAlt": "Spa interior",
                   "Buttons": [
                     {
@@ -2158,7 +2114,6 @@
                     "html": "<p>From designer women’s accessories and high-end menswear to authentic Native American gifts and electronics, the shops at Seneca Niagara have it all.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/azemkje0/untitled-22.jpg",
-                  "ImageMedia": "cms://content/23845d8e0cc4eca91e2119d382572dcd",
                   "ImageAlt": "Shopping area",
                   "Buttons": [
                     {
@@ -2200,7 +2155,6 @@
             "Heading": "Rooms & Suites",
             "Subheading": "The Comforts of Home, The Excitements of Vacation",
             "ImageUrl": "https://senecaniagaracasino.com/media/dmynlo50/snc-h2-corner-suites-king.jpg",
-            "ImageMedia": "cms://content/94603976e3829504cd1e59977ea2059b",
             "Buttons": [
               {
                 "text": "Book Now",
@@ -2231,7 +2185,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/kq0hj224/snc-c1-corner-suites-king.jpg",
-            "ImageMedia": "cms://content/0645ca3c4e3ecab20e7812e7c3845055",
             "ImageAlt": "Corner suite with king bed",
             "MediaPosition": "left",
             "Background": "white"
@@ -2252,7 +2205,6 @@
                     "html": "<p>With a decadent pillow-top king bed plus all standard amenities, this room is an ideal place to rest, relax, and refresh.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/lzghutba/snc-c1-deluxe-king-room.jpg",
-                  "ImageMedia": "cms://content/5029d7716b84fcfedaed0b8e8ae5331e",
                   "ImageAlt": "Deluxe Room: One King Bed",
                   "Buttons": [
                     {
@@ -2275,7 +2227,6 @@
                     "html": "<p>Two pillow-top queen beds and all standard amenities makes this room perfect for families or friends.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/o4xn1onb/snc-c1-deluxe-two-queens-room.jpg",
-                  "ImageMedia": "cms://content/6cb6aefa287d0849f182bad0dcd6abec",
                   "ImageAlt": "Deluxe Room: Two Queen Beds",
                   "Buttons": [
                     {
@@ -2298,7 +2249,6 @@
                     "html": "<p>Enjoy breathtaking views of the skylines of both Niagara Falls, USA and Canada. With a decadent pillow-top king bed plus all standard amenities, this room is an ideal place to rest, relax, and refresh.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/t5nnxkjf/snc-c1-deluxe-fallside-king-room.jpg",
-                  "ImageMedia": "cms://content/8c55b20a33dc9826548e51c5c713fb5c",
                   "ImageAlt": "Deluxe Fallside Room: One King Bed",
                   "Buttons": [
                     {
@@ -2321,7 +2271,6 @@
                     "html": "<p>Enjoy breathtaking views of the skylines of both Niagara Falls, USA and Canada. With a decadent pillow-top king bed plus all standard amenities, this room is an ideal place to rest, relax, and refresh.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ygppx043/snc-c1-deluxe-fallside-two-queens-room.jpg",
-                  "ImageMedia": "cms://content/3f3c845c48d0765a8091b1f03e1a1a75",
                   "ImageAlt": "Deluxe Fallside Room: Two Queen Beds",
                   "Buttons": [
                     {
@@ -2344,7 +2293,6 @@
                     "html": "<p>For that special getaway or just to treat yourself, our corner suites feature a whirlpool tub in the living area with corner views.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/kq0hj224/snc-c1-corner-suites-king.jpg",
-                  "ImageMedia": "cms://content/0645ca3c4e3ecab20e7812e7c3845055",
                   "ImageAlt": "Corner Suite: King with Jacuzzi",
                   "Buttons": [
                     {
@@ -2391,7 +2339,6 @@
             "Heading": "Packages & Specials",
             "Subheading": "Take Advantage of These Great Deals!",
             "ImageUrl": "https://senecaniagaracasino.com/media/vc3csy41/snc_06_adexpupdate_46519467223.webp",
-            "ImageMedia": "cms://content/79c2068b0b6ca11c9ba01adc3df03c96",
             "Size": "compact"
           }
         },
@@ -2430,7 +2377,6 @@
                     "html": "<p>The longer you stay, the more you save at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/omdnk51k/src_12_rmstaylonger_18386732008_web_v2_820-x-410_snc.jpg",
-                  "ImageMedia": "cms://content/a5a09574079d8c95e23f62bf59578929",
                   "ImageAlt": "Stay Longer, Save More",
                   "Buttons": [
                     {
@@ -2448,7 +2394,6 @@
                     "html": "<p>From breakfast to late checkout, everything flows with this seamless stay at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ojzpihrt/src_0526_rmbedbreakfastpackage_11900364741_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/e299000ab9dccb6f4875c5ced2c8a412",
                   "ImageAlt": "Easy Morning Package",
                   "Buttons": [
                     {
@@ -2466,7 +2411,6 @@
                     "html": "<p>Leave your wallet in your room because everything you want is already built into this extraordinary stay at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/4neb4q3p/src_0526_rmexperiencemorepackage_11900211764_webgraphics_snc_820-x-410.jpg",
-                  "ImageMedia": "cms://content/07975d9c027cc1739e8298664d9c9303",
                   "ImageAlt": "Make It Yours Package",
                   "Buttons": [
                     {
@@ -2484,7 +2428,6 @@
                     "html": "<p>Niagara Region residents enjoy up to 30% off our best rates and exclusive perks with this nearby stay at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ro5fx2k1/src_0926_rmstaycationpackage_11982538992_web_snc_820-x-410.jpg",
-                  "ImageMedia": "cms://content/aa09af1a73e038a21c01477772b08fa3",
                   "ImageAlt": "Hometown Getaway Package",
                   "Buttons": [
                     {
@@ -2502,7 +2445,6 @@
                     "html": "<p>A serene retreat awaits you with this tranquil and indulgent stay at Seneca Niagara Resort &amp; Casino!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ghpojg22/snc_0526_rmwellnesspackage_11900324938_webs_820x410_v4.jpg",
-                  "ImageMedia": "cms://content/8e7d4636e3a9b531d2c0f94690f8847d",
                   "ImageAlt": "Wellness Escape Package",
                   "Buttons": [
                     {
@@ -2540,7 +2482,6 @@
             "Heading": "Bus Tours",
             "Subheading": "Sit Back, Relax and Get on the Road",
             "ImageUrl": "https://senecaniagaracasino.com/media/kgxhdiz0/sbc-h2-visit-bus-tour.jpg",
-            "ImageMedia": "cms://content/496826b5adbc537c2a747f054a65c14f",
             "Size": "compact"
           }
         },
@@ -2634,7 +2575,6 @@
             "Heading": "Local Attractions",
             "Subheading": "Activities Worth Sharing",
             "ImageUrl": "https://senecaniagaracasino.com/media/ocvdaoc3/untitled-24.jpg",
-            "ImageMedia": "cms://content/95a870491fea065d610476dba418ce30",
             "Size": "compact"
           }
         },
@@ -2654,7 +2594,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/ocvdaoc3/untitled-24.jpg",
-            "ImageMedia": "cms://content/95a870491fea065d610476dba418ce30",
             "ImageAlt": "Niagara Falls",
             "MediaPosition": "right",
             "Background": "white"
@@ -2957,7 +2896,6 @@
             "Heading": "The Spa at Seneca",
             "Subheading": "A Restful and Relaxing Respite",
             "ImageUrl": "https://senecaniagaracasino.com/media/4wpbgltk/snc-h2-spa-candle-towel-flower.jpg",
-            "ImageMedia": "cms://content/59014e51e0937535f975c45c0f6fa45e",
             "Buttons": [
               {
                 "text": "Book Now",
@@ -2997,7 +2935,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/x2raqgmk/untitled-21.jpg",
-            "ImageMedia": "cms://content/c3491d9bb1a0ab2e1012e7b9c046fe6e",
             "ImageAlt": "Spa interior",
             "MediaPosition": "right",
             "Background": "white"
@@ -3018,7 +2955,6 @@
                     "html": "<p>Enjoy discounts on our Medicine Wheel Facial in November.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/lpapsq0u/snc_1126_span8ivbeautynahm_13231799977_web_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/7af8658d500ded09e72dfc164b15899d",
                   "ImageAlt": "Native American Heritage Month Special",
                   "Buttons": [
                     {
@@ -3036,7 +2972,6 @@
                     "html": "<p>Glow from head to toe for your special occasions this fall &amp; winter! Holiday party, New Year’s Eve, or a special night at the Casino – look polished, look radiant, and feel refreshed with this fall and winter special.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/qeul3q3k/snc_1026_spafallwinterspecials_13125110613_webgraphics_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/65f07859b1e9a9f6f4f759a214cdf012",
                   "ImageAlt": "Glow Up Special",
                   "Buttons": [
                     {
@@ -3054,7 +2989,6 @@
                     "html": "<p>Enjoy our Healing Waters Room in luxurious comfort for less this fall and winter!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/iyyjcoqt/snc_1026_spadaypassdiscount_13125298579_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/241ff0ac1cd0d4bfc8b3f4ea8738d820",
                   "ImageAlt": "20% OFF SPA DAY PASS",
                   "Buttons": [
                     {
@@ -3072,7 +3006,6 @@
                     "html": "<p>Get \"Back to You\" with our exclusive \"Pick Two\" offer.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ewdgkz4k/spa-pc-090523.webp",
-                  "ImageMedia": "cms://content/a917af2faf150cfbfc27952b690a3cab",
                   "ImageAlt": "Renew With Two",
                   "Buttons": [
                     {
@@ -3090,7 +3023,6 @@
                     "html": "<p>Learn more about our Spa policies at the Spa &amp; Salon.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/inzpapge/buddhatowelscandles04583_670x325.jpg",
-                  "ImageMedia": "cms://content/00255dd457917cbda47e50d0d9fd09e8",
                   "ImageAlt": "Spa Etiquette",
                   "Buttons": [
                     {
@@ -3108,7 +3040,6 @@
                     "html": "<p>Elevate your body care with a blend of CBD, botanicals &amp; organic ingredients, featuring Cause Medic.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/3wcdt0x3/snc_0626_spawebupdates_12196284084_820x410.jpg",
-                  "ImageMedia": "cms://content/1861c1a0e07b680587a54cb2cac3cd79",
                   "ImageAlt": "CBD Infused Treatments",
                   "Buttons": [
                     {
@@ -3126,7 +3057,6 @@
                     "html": "<p>Taking care of yourself sometimes means letting other people take care of you. Massages are therapeutic for both your body and your mind, so let go of that tension.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/b15pfohh/ian9935_670x325.jpg",
-                  "ImageMedia": "cms://content/fa78d3a61bc6223ad87e18e82c849f3a",
                   "ImageAlt": "Massage"
                 }
               },
@@ -3137,7 +3067,6 @@
                     "html": "<p>Your body is the only one you have, so be sure to treat it to all the care and attention it deserves with one of our body scrubs, wraps, or salts.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/gshlrguz/chloemassage9959-edit_670x325.jpg",
-                  "ImageMedia": "cms://content/28da8b8d4d367b17e279ff679d078660",
                   "ImageAlt": "Body Treatments"
                 }
               },
@@ -3148,7 +3077,6 @@
                     "html": "<p>We have skincare treatments and options for whatever your skin needs, from hydration and exfoliation to peels and anti-aging services. Find your unique glow!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/v51cb1pk/chloemassage0447-670x325.jpg",
-                  "ImageMedia": "cms://content/5edf53f79477aaec57ba9bf8ea49cb1b",
                   "ImageAlt": "Skincare & Facials"
                 }
               },
@@ -3159,7 +3087,6 @@
                     "html": "<p>Elevate your glow with a custom spray tan for a natural-looking, radiant color with customizable levels.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/af0d5vgx/snc_0526_spatanningbooth_11769419814_820x410.jpg",
-                  "ImageMedia": "cms://content/d43323bb729a8c203784a2f6670b2611",
                   "ImageAlt": "Versaspa Tanning",
                   "Buttons": [
                     {
@@ -3177,7 +3104,6 @@
                     "html": "<p>N8IV Beauty is the first skincare brand created by a Native American woman and the first to be infused with acorn oil locally sourced from tribal land. Our Indigenous skincare products are developed from ancestral knowledge, passed down through generations through our plant relatives.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/2qiluloi/snc_0826_span8ivbeauty_12761905898_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/fee32b3ffaa2735c6ba64a4465543821",
                   "ImageAlt": "NOW AVAILABLE: N8iV BEAUTY SKINCARE"
                 }
               }
@@ -3195,7 +3121,6 @@
               "html": "<p>Flow into your day with a complimentary yoga session and experience the perfect blend of calm focus and gentle movement.</p><p>Sundays · 8:30 AM – 9:30 AM · Seneca Niagara Salon Reception Area. Please contact the Front Desk to reserve your spot. Space is limited.</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/ct1n1pbd/snc_11_spayoga_18225153059_web_820-x-410.jpg",
-            "ImageMedia": "cms://content/b329150e237b7a5c3940e8abbca2a801",
             "ImageAlt": "Yoga at the Spa at Seneca",
             "MediaPosition": "left",
             "Background": "white"
@@ -3219,7 +3144,6 @@
             "Heading": "Meet the Spa Team",
             "Subheading": "The Spa at Seneca",
             "ImageUrl": "https://senecaniagaracasino.com/media/4wpbgltk/snc-h2-spa-candle-towel-flower.jpg",
-            "ImageMedia": "cms://content/59014e51e0937535f975c45c0f6fa45e",
             "Size": "compact"
           }
         },
@@ -3238,7 +3162,6 @@
                     "html": "<p><strong>Massage Therapist</strong></p><p>Ian became a massage therapist in 2019 with a degree from Niagara County Community College. His desire to help people lead him to become a massage therapist. Ian is very personable and enjoys performing the Seneca Tranquility Massage.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/da1fuvjb/23_snc_4860814165_spasalon_iansherman-108_820x410.webp",
-                  "ImageMedia": "cms://content/18ed7fa9e0cdedcc0fd8014089119d86",
                   "ImageAlt": "Ian, The Spa at Seneca"
                 }
               },
@@ -3249,7 +3172,6 @@
                     "html": "<p><strong>Massage Therapist</strong></p><p>Jonell embarked on her career as a Massage Therapist in 2023. In this role, she enjoys helping clients connect with themselves through an unconventional form of mental therapy. She specializes in Deep Tissue Massage, which relieves pain with trigger point therapy. Jonell enjoys making her clients feel better and witnessing their stress and tension disappear as they leave their massage appointments.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/dzansbsk/24_snc_jonellakinsjones-820x410.jpg",
-                  "ImageMedia": "cms://content/451a58b6b2d4523418c38ca406fe25f4",
                   "ImageAlt": "Jonell, The Spa at Seneca"
                 }
               },
@@ -3260,7 +3182,6 @@
                     "html": "<p><strong>Massage Therapist</strong></p><p>Jasmine has been a Massage Therapist since 2017, receiving her degree from Niagara County Community College. She desires to help people feel better and values the craft of massage therapy. Known for her calming touch, Jasmine most enjoys performing Hot Stone Massages, especially when clients say how relaxed they feel after the service.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/3winwi5e/24_snc_jasminerankin-820x410.jpg",
-                  "ImageMedia": "cms://content/3459b73c77b6ac5fa4a7f5c22bb11927",
                   "ImageAlt": "Jasmine, The Spa at Seneca"
                 }
               },
@@ -3271,7 +3192,6 @@
                     "html": "<p><strong>Massage Therapist/Esthetician</strong></p><p>Stephanie is dually licensed as a Massage Therapist and Esthetician with 20 years of experience in the spa industry. She enjoys making people feel better and more relaxed both physically &amp; mentally. Stephanie enjoys performing hot stone massages and body treatments. Watching people unwind and relax motivates her as a therapist.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ahzbpt5i/23_snc_4860814165_spasalon_stephaniebatesdavis-113_820x410y.webp",
-                  "ImageMedia": "cms://content/599be5a7c9c4073e792365aa6aeab0ac",
                   "ImageAlt": "Stephanie, The Spa at Seneca"
                 }
               },
@@ -3282,7 +3202,6 @@
                     "html": "<p><strong>Esthetician</strong></p><p>Michele is an NYS licensed Esthetician with nearly 20 years of experience in the beauty and skincare industry. Michele believes a high standard of ethics and integrity are crucial to building long-lasting relationships with her clients. Her warm and friendly demeanor is what she is known for. Michele specializes in the Seneca Elite Facial and recommending skin care products for at-home use.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/31jnjmmn/23_snc_4860814165_spasalon_michelearonica-137_820x410.webp",
-                  "ImageMedia": "cms://content/41f65e7e2993c7608c0f2b4546a74d71",
                   "ImageAlt": "Michele, The Spa at Seneca"
                 }
               },
@@ -3293,7 +3212,6 @@
                     "html": "<p><strong>Hairstylist</strong></p><p>Dauria is a New York State licensed Cosmetologist with nearly 30 years of experience. Being a hairstylist is part of her heritage, as she follows in her father's footsteps, who was a barber. Dauria specializes in haircutting, styling, and coloring. She loves helping clients look and feel their best.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/pbecy5oa/24_snc_dauriacardarella-820x410.jpg",
-                  "ImageMedia": "cms://content/17d743e7ce348d5bd002ab65fc0b625a",
                   "ImageAlt": "Dauria, The Spa at Seneca"
                 }
               },
@@ -3304,7 +3222,6 @@
                     "html": "<p>Nail Technician</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/5s2j5cip/24_snc_maxinewalker-820x410.jpg",
-                  "ImageMedia": "cms://content/ba458c43b98b5f2650c711560ae88f77",
                   "ImageAlt": "Maxine, The Spa at Seneca"
                 }
               }
@@ -3350,7 +3267,6 @@
             "Heading": "Entertainment",
             "Subheading": "Prepare To Be Wowed",
             "ImageUrl": "https://senecaniagaracasino.com/media/e1ppdln1/src-h2-casino-lights.jpg",
-            "ImageMedia": "cms://content/6596f7c109f95d28f4c044ccc5f806f0",
             "Buttons": [
               {
                 "text": "Tickets on Ticketmaster",
@@ -3377,7 +3293,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/g44nalqn/snc-c4-event-center-facade.jpg",
-            "ImageMedia": "cms://content/4571d4e9dec48ee223063af54f96dd6f",
             "ImageAlt": "Event Center at Seneca Niagara Resort & Casino",
             "MediaPosition": "right",
             "Background": "white"
@@ -3398,7 +3313,6 @@
                     "html": "<p><strong>Multiple Dates</strong></p><p>Tickets start at $55.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/qnppq3fo/snc_12_entfrankiescinta_12280880329_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/b3a93350aa759e7c6162d7f4139c0643",
                   "ImageAlt": "Ring in the Holidays with the Showman Frankie Scinta",
                   "Buttons": [
                     {
@@ -3416,7 +3330,6 @@
                     "html": "<p><strong>Saturday, January 16, 2027</strong></p><p>2:00 PM | Tickets start at $20.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/bg0bmxq4/src_adkylebrandtsigning_13561982794_webgraphic_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/78855a02ede48f71d2696493716ae391",
                   "ImageAlt": "An Afternoon With Kyle Brandt",
                   "Buttons": [
                     {
@@ -3439,7 +3352,6 @@
                     "html": "<p><strong>Friday, February 19, 2027</strong></p><p>8:00 PM | Tickets start at $60.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ra5pe2sr/snc_0227_entstyx_13069769595_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/ea0c0047d49884b1e37421e5bbba20ef",
                   "ImageAlt": "Styx",
                   "Buttons": [
                     {
@@ -3462,7 +3374,6 @@
                     "html": "<p><strong>Multiple Dates</strong></p><p>Tickets start at $25.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/szwdnjr1/snc_0227_entthestrictlyhip_13062094462_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/9c65b6eca2d0dd4364d75509741086fe",
                   "ImageAlt": "The Strictly Hip: Masters Of The Music Of The Tragically Hip",
                   "Buttons": [
                     {
@@ -3480,7 +3391,6 @@
                     "html": "<p><strong>Saturday, March 6, 2027</strong></p><p>8:00 PM | Tickets start at $50.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/gvwjpwjm/snc_03_entdruhill_12967875666_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/491076a1a03f4e645df1de51bd2b0f6e",
                   "ImageAlt": "The History of R&B Starring Dru Hill",
                   "Buttons": [
                     {
@@ -3503,7 +3413,6 @@
                     "html": "<p><strong>Multiple Dates</strong></p><p>Tickets start at $55.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ke1dwkx3/snc_0327_entkelseycook_13191868782_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/84145255561d0b6ac21d49a1da73befa",
                   "ImageAlt": "Kelsey Cook",
                   "Buttons": [
                     {
@@ -3521,7 +3430,6 @@
                     "html": "<p><strong>Multiple Dates</strong></p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/ob1l14ff/snc_08_entbadcolegacy_11473168373_web_postponed_820-x-410.jpg",
-                  "ImageMedia": "cms://content/8e546983163d716aaf9dd039ea682aa7",
                   "ImageAlt": "Bad Co. Legacy",
                   "Buttons": [
                     {
@@ -3539,7 +3447,6 @@
                     "html": "<p><strong>Friday, April 2, 2027</strong></p><p>8:00 PM | Tickets start at $35.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/5z0gcvdo/snc_0427_entjabbawockeez_13092377672_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/3e3a4573b8bc8b4e13fefbcd9b3a4061",
                   "ImageAlt": "Jabbawockeez",
                   "Buttons": [
                     {
@@ -3562,7 +3469,6 @@
                     "html": "<p><strong>Saturday, April 24, 2027</strong></p><p>8:00 PM | Tickets start at $25.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/vezfvpzb/snc_0427_entstraightnochaser_13457068087_web_820-x-410.jpg",
-                  "ImageMedia": "cms://content/b6e4a7891769c88d73e3643a3fce1a53",
                   "ImageAlt": "Straight No Chaser: The Spring Break Tour",
                   "Buttons": [
                     {
@@ -3610,7 +3516,6 @@
                 "properties": {
                   "Title": "Paperless Ticketing",
                   "ImageUrl": "https://senecaniagaracasino.com/media/dv0oax3o/paperless-ticketing.jpg",
-                  "ImageMedia": "cms://content/e5c8de03733b87b91e23fe0d09bd65de",
                   "ImageAlt": "Paperless ticketing",
                   "Buttons": [
                     {
@@ -3625,7 +3530,6 @@
                 "properties": {
                   "Title": "Mobile Ticket Security",
                   "ImageUrl": "https://senecaniagaracasino.com/media/jurb3brv/src_07_entsafetix2824751112_web_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/a18bf7beabb3f8bd698351f19e86e7d5",
                   "ImageAlt": "SafeTix mobile tickets",
                   "Buttons": [
                     {
@@ -3640,7 +3544,6 @@
                 "properties": {
                   "Title": "Important Ticketing Information",
                   "ImageUrl": "https://senecaniagaracasino.com/media/elsnxctc/src_06_entscamsites_2770229477_web_820x410_v1.jpg",
-                  "ImageMedia": "cms://content/93d8d112a10faefccce493fe2110bcb2",
                   "ImageAlt": "Avoid ticket scam sites",
                   "Buttons": [
                     {
@@ -3678,7 +3581,6 @@
             "Heading": "Meetings & Weddings",
             "Subheading": "Enhance Your Event",
             "ImageUrl": "https://senecaniagaracasino.com/media/otsb4mte/nye-event-hero.jpg",
-            "ImageMedia": "cms://content/7529635e7ff76711ee98fe5300c1759d",
             "Buttons": [
               {
                 "text": "Get Started",
@@ -3698,7 +3600,6 @@
               "html": "<p>When you bring people together for any occasion, whether it’s a celebration or a quarterly meeting, you want to be sure that they feel taken care of. Host a meeting, conference, or wedding at Seneca Niagara and you won’t have to worry about this because we’ll take care of everything for you!</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/vjjpdird/snc-c1-meetings-weddings-lifestyle-01.webp",
-            "ImageMedia": "cms://content/d0f25b00f8580b5c77b19873533c5195",
             "ImageAlt": "Meeting at Seneca Niagara",
             "MediaPosition": "right",
             "Background": "white"
@@ -3713,7 +3614,6 @@
               "html": "<p>Seneca Niagara Resort &amp; Casino’s catering department provides innovative cuisine for both intimate parties and large-scale events. Whether it’s a simple reception, lavish banquet, or theme party, our catering staff will work with you to customize every detail and create your perfect menu.</p>"
             },
             "ImageUrl": "https://senecaniagaracasino.com/media/psehcsvt/casino-mez-nye-1.webp",
-            "ImageMedia": "cms://content/755e2e144d83d0a627ad84de9869b156",
             "ImageAlt": "Event set for a celebration",
             "MediaPosition": "left",
             "Background": "mist"
@@ -3735,7 +3635,6 @@
                     "html": "<p>From large corporate conferences to smaller meetings, we can cater to an array of needs and requests, including AV equipment setup and catering.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/vjjpdird/snc-c1-meetings-weddings-lifestyle-01.webp",
-                  "ImageMedia": "cms://content/d0f25b00f8580b5c77b19873533c5195",
                   "ImageAlt": "Meeting",
                   "Buttons": [
                     {
@@ -3753,7 +3652,6 @@
                     "html": "<p>We believe that your special day should feel like a celebration for you, not a chore. Leave the hard work to us and we’ll leave the partying to you.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/npedgwso/snc-c1-weddings-hands-rings.webp",
-                  "ImageMedia": "cms://content/bc154c0f4c0339f0a18aa4a4f57b9a37",
                   "ImageAlt": "Wedding rings",
                   "Buttons": [
                     {
@@ -3771,7 +3669,6 @@
                     "html": "<p>Fill out this form to let us know all the details about your event. Then we’ll get started on the planning and organizing for you.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/psehcsvt/casino-mez-nye-1.webp",
-                  "ImageMedia": "cms://content/755e2e144d83d0a627ad84de9869b156",
                   "ImageAlt": "Event space",
                   "Buttons": [
                     {
@@ -3824,7 +3721,6 @@
             "Heading": "Contact Us",
             "Subheading": "We want to hear from you",
             "ImageUrl": "https://senecaniagaracasino.com/media/c11fsu3x/snc-h2-about-us-outside-niagara-casino-animal-statues.jpg",
-            "ImageMedia": "cms://content/343f706d55a6b268e99a9feb06fc4b5e",
             "Size": "compact"
           }
         },
@@ -3864,7 +3760,6 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/g44nalqn/snc-c4-event-center-facade.jpg",
-            "ImageMedia": "cms://content/4571d4e9dec48ee223063af54f96dd6f",
             "ImageAlt": "Seneca Niagara Resort & Casino",
             "MediaPosition": "right",
             "Background": "mist"

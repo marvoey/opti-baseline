@@ -18,6 +18,7 @@ import SgeCardGrid, { SgeCardGridContentType, SgeCardItemContentType } from './S
 import SgeCtaBand, { SgeCtaBandContentType } from './SgeCtaBand';
 import SgeJackpotCounter, { SgeJackpotCounterContentType } from './SgeJackpotCounter';
 import SgeSignupForm, { SgeSignupFormContentType } from './SgeSignupForm';
+import SgeListingPage, { SgeListingPageContentType } from './SgeListingPage';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -53,6 +54,8 @@ export const registeredContentTypes = [
   BlankExperienceContentType,
   BlankSectionContentType,
   PageContentType,
+  // Seneca [SGE] Listing Page: an experience that lists its child pages automatically.
+  SgeListingPageContentType,
   // Blocks
   RichTextContentType,
   // Seneca [SGE] blocks. SgeCardItem is embedded inside SgeCardGrid's Cards list.
@@ -74,6 +77,7 @@ initReactComponentRegistry({
     BlankExperience,
     BlankSection,
     Page,
+    SgeListingPage,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
     SgeHeroBanner,
