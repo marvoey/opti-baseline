@@ -27,6 +27,7 @@
             "Subheading": "More Winning. More Comfort. More Entertainment.",
             "Tagline": "Nothing Else Comes Close.",
             "ImageUrl": "https://senecaniagaracasino.com/media/tsidl35x/snc_h1_homepage_fixed.jpg",
+            "ImageMedia": "cms://content/3805497a379ea0574bb74957c7bfe8b1",
             "Buttons": [
               {
                 "text": "Book a Room",
@@ -76,6 +77,11 @@
               "https://senecaniagaracasino.com/media/mohafscu/src_02_adslotscampaign_10881660472_web_snc_ttt.jpg",
               "https://senecaniagaracasino.com/media/k51hyvee/src_02_adslotscampaign_10881660472_web_snc_sl.jpg"
             ],
+            "SlidesMedia": [
+              "cms://content/cfbc45d35c8f127a1dc088c36b7695a2",
+              "cms://content/7857b4f7c39b7560abbe7d8d14d7a65f",
+              "cms://content/ff720d9b471fe0c2b1ddb9723ee24e04"
+            ],
             "MediaPosition": "left",
             "Background": "mist"
           }
@@ -96,6 +102,7 @@
                     "html": "<p>If you’re seeking the thrill of the game, Seneca Niagara is the place for you. We offer over 80 tables of live-action gaming plus more than 2,700 slot machines. That’s a lot of ways to win!</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/5yddmfii/snc-c1-casino-night-slots.webp",
+                  "ImageMedia": "cms://content/43e6a31869b61a6b3cf4b167bd0a652e",
                   "ImageAlt": "Happy man at a slot machine",
                   "Buttons": [
                     {
@@ -112,6 +119,7 @@
                     "html": "<p>You may be seated. We offer nine dining options, from premium dining to burgers and ice cream. Show up hungry; we’ve got you covered.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/okmd2tot/snc-c1-friends-dining-wine.webp",
+                  "ImageMedia": "cms://content/3860e6838fab353016d4871a2b629445",
                   "ImageAlt": "Friends toasting with wine glasses",
                   "Buttons": [
                     {
@@ -128,6 +136,7 @@
                     "html": "<p>Our beautiful Hickory Stick Golf Club lets you take in the region’s stunning Shellbark Hickory trees while you enjoy a relaxing round.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/nysnfcd3/snc-c1-golf-player.webp",
+                  "ImageMedia": "cms://content/b2bcd318d2dfa5d0c07ea42a063d8cbf",
                   "ImageAlt": "Golfer on the course",
                   "Buttons": [
                     {
@@ -158,6 +167,7 @@
               }
             ],
             "ImageUrl": "https://senecaniagaracasino.com/media/iv4dvn5l/snc_1026_htlhotelreno_13221405195_websocial_670-x-335.jpg",
+            "ImageMedia": "cms://content/012cb3505cebac5f893103c2df176e72",
             "ImageAlt": "Renovated guest room preview",
             "MediaPosition": "right",
             "Background": "white"
@@ -179,6 +189,7 @@
                     "html": "<p>Experience adventure at Seneca Niagara Resort &amp; Casino, where the roar of Niagara Falls and thrilling Class V rapids await. This itinerary combines an exhilarating Whirlpool Jet Boat Tour with a scenic visit to Old Fort Niagara.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/y0sd4j35/niagra-september.jpg",
+                  "ImageMedia": "cms://content/6accea0186036aa3461371b0f3d06eac",
                   "ImageAlt": "Turn Your Stay Into A Story Worth Retelling",
                   "Buttons": [
                     {
@@ -196,6 +207,7 @@
                     "html": "<p>Escape the hustle of Niagara Falls and enter a serene world at The Spa at Seneca. Enjoy treatments like a soothing Oxygen Facial, CBD-infused massage, or hydrating body wrap, all aimed at helping you reset and radiate.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/oq3lqu4r/niagra-091925.jpg",
+                  "ImageMedia": "cms://content/08d02a92f14bf75f9840ad3253b79349",
                   "ImageAlt": "Spa and resort experiences at Seneca Niagara",
                   "Buttons": [
                     {
@@ -213,6 +225,7 @@
                     "html": "<p>From solo escapes to business-meets-leisure weekends, Seneca Niagara Resort &amp; Casino puts you steps from the Falls with high-stakes thrills, spa-level relaxation, and everything in between.</p>"
                   },
                   "ImageUrl": "https://senecaniagaracasino.com/media/agkeyb51/niagara.webp",
+                  "ImageMedia": "cms://content/cf7261e06838e30598b3a09b30513f58",
                   "ImageAlt": "Niagara Falls",
                   "Buttons": [
                     {
