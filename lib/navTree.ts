@@ -136,23 +136,34 @@ function buildTree(pages: GraphPage[], locale: string): NavTree {
   };
 }
 
+/** Every published page of one locale for this host. */
+async function fetchPages(host: string | undefined, locale: string): Promise<GraphPage[]> {
+  const client = getClient();
+  const pages: GraphPage[] = [];
+  for (let page = 0; page < MAX_PAGES; page++) {
+    const data = (await client.request(QUERY, {
+      host,
+      locale: [locale],
+      limit: PAGE_SIZE,
+      skip: page * PAGE_SIZE,
+    })) as { _Page?: { total?: number; items?: GraphPage[] } } | undefined;
+    pages.push(...(data?._Page?.items ?? []));
+    if (pages.length >= (data?._Page?.total ?? 0)) break;
+  }
+  return pages;
+}
+
 const fetchNavTree: (host: string | undefined, locale: string) => Promise<NavTree> = unstable_cache(
   async (host: string | undefined, locale: string): Promise<NavTree> => {
-    const client = getClient();
-    const pages: GraphPage[] = [];
-    for (let page = 0; page < MAX_PAGES; page++) {
-      const data = (await client.request(QUERY, {
-        host,
-        locale: [locale],
-        limit: PAGE_SIZE,
-        skip: page * PAGE_SIZE,
-      })) as { _Page?: { total?: number; items?: GraphPage[] } } | undefined;
-      pages.push(...(data?._Page?.items ?? []));
-      if (pages.length >= (data?._Page?.total ?? 0)) break;
-    }
-    // Locale not translated yet: show the default-locale tree rather than no nav.
-    if (!pages.length && locale !== DEFAULT_LOCALE) return fetchNavTree(host, DEFAULT_LOCALE);
-    return buildTree(pages, locale);
+    const pages = await fetchPages(host, locale);
+    if (locale === DEFAULT_LOCALE) return buildTree(pages, locale);
+    // A partly translated locale: translated pages use their own name; pages not translated yet
+    // stay in the menu under the default-locale name (they open the default-locale content).
+    const localeSegment = locale;
+    const pathKey = (p: GraphPage) => segmentsOf(p._metadata.url?.hierarchical ?? '', localeSegment).join('/');
+    const translated = new Set(pages.map(pathKey));
+    const fallback = (await fetchPages(host, DEFAULT_LOCALE)).filter((p) => !translated.has(pathKey(p)));
+    return buildTree([...pages, ...fallback], locale);
   },
   ['nav-tree'],
   { revalidate: REVALIDATE_SECONDS, tags: ['nav-tree'] },

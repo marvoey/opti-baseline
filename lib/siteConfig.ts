@@ -19,6 +19,13 @@ const DONATE_URL =
   'https://netforum.uli.org/eWeb/dynamicPage.aspx?webcode=ULIAnnualFundDonation&action=add&gft_src_key=0048c849-2c5e-4585-883a-ae4b855db1f5&donotsave=yes';
 
 export const siteConfig = {
+  /**
+   * Languages shown in the language switcher (CMS locale keys). The CMS instance is shared by
+   * several demo sites, so it enables locales this site has no content in; list only the ones
+   * ULI pages are translated into. Empty = every locale enabled in the CMS.
+   */
+  languages: ['en', 'es'] as string[],
+
   /** Used for the document <title> fallback and the logo alt text. */
   name: 'Urban Land Institute',
   /** Default browser-tab title (per-page titles override via CMS MetaTitle). */

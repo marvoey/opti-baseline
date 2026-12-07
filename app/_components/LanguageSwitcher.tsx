@@ -5,6 +5,10 @@ import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Globe, ChevronDown } from 'lucide-react';
 import { LOCALES, localizePath, stripLocale, findLocale } from '@/lib/locales';
+import { siteConfig } from '@/lib/siteConfig';
+
+/** The enabled CMS locales this site is translated into (siteConfig.languages; empty = all). */
+const SHOWN = siteConfig.languages.length ? LOCALES.filter((l) => siteConfig.languages.includes(l.key)) : LOCALES;
 
 /**
  * Language switcher driven by the CMS-enabled locales (lib/locales.generated.ts).
@@ -38,10 +42,10 @@ export default function LanguageSwitcher() {
     };
   }, [open]);
 
-  if (LOCALES.length < 2) return null;
+  if (SHOWN.length < 2) return null;
 
   const { localeKey, cleanPath } = stripLocale(pathname);
-  const current = findLocale(localeKey) ?? LOCALES[0];
+  const current = findLocale(localeKey) ?? SHOWN[0];
 
   return (
     <div ref={ref} className="relative">
@@ -62,7 +66,7 @@ export default function LanguageSwitcher() {
           role="listbox"
           className="absolute right-0 z-[60] mt-1 min-w-[10rem] overflow-hidden rounded-lg border border-slate-200 bg-white py-1 shadow-lg"
         >
-          {LOCALES.map((locale) => {
+          {SHOWN.map((locale) => {
             const active = locale.key === current.key;
             return (
               <li key={locale.key} role="option" aria-selected={active}>
