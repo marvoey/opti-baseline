@@ -1,0 +1,114 @@
+{
+  "folder": "820b06a33cee2bb0f1c07a007a981362",
+  "files": [
+    {
+      "key": "f2de4b99d4c6195b0b85b8be536ce068",
+      "displayName": "[DEMO] emerging-trends-us-canada-2027-placeholder.pdf",
+      "fileName": "emerging-trends-us-canada-2027-placeholder.pdf",
+      "lines": [
+        "Emerging Trends in Real Estate (R) United States and Canada 2027",
+        "PLACEHOLDER FILE FOR THE OPTIMIZELY DEMO",
+        "This is not the real report. It stands in for the member PDF so the",
+        "demo can show a file stored in the CMS media library and gated by",
+        "the access level on the report."
+      ]
+    },
+    {
+      "key": "cbe06512a8aa5114d1c7854083d20b6b",
+      "displayName": "[DEMO] emerging-trends-europe-2027-placeholder.pdf",
+      "fileName": "emerging-trends-europe-2027-placeholder.pdf",
+      "lines": [
+        "Emerging Trends in Real Estate (R) Europe 2027",
+        "PLACEHOLDER FILE FOR THE OPTIMIZELY DEMO",
+        "This is not the real report. It stands in for the public PDF so the",
+        "demo can show a file stored in the CMS media library."
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "key": "b72e83cceaa40e8fcfefd679c0c94f91",
+      "parent": "env:HOME_PAGE_CONTENT_ID",
+      "contentType": "BlankExperience",
+      "displayName": "Research",
+      "routeSegment": "research",
+      "properties": {
+        "MetaTitle": "Research & Reports",
+        "MetaDescription": "Reports, case studies and webinars from the Urban Land Institute research library."
+      },
+      "composition": [
+        {
+          "displayName": "Research Title Band",
+          "contentType": "UliBannerBlock",
+          "properties": {
+            "Variant": "titleBand",
+            "Heading": "Research & Reports",
+            "Cta": { "url": "https://knowledge.uli.org/", "text": "Explore Knowledge Finder", "title": "Explore Knowledge Finder", "target": "_self" }
+          }
+        },
+        {
+          "displayName": "Latest Research",
+          "contentType": "UliReportListBlock",
+          "properties": {
+            "Heading": "Latest research",
+            "Intro": "Reports, case studies and webinars from the ULI research library. Members-only items show their summary to everyone and the full report to members.",
+            "MaxItems": 6
+          }
+        }
+      ]
+    },
+    {
+      "key": "e2965d897b05a487eb29dc9169b0145f",
+      "parent": "b72e83cceaa40e8fcfefd679c0c94f91",
+      "contentType": "UliResearchReport",
+      "displayName": "Emerging Trends in Real Estate® United States and Canada 2027",
+      "routeSegment": "emerging-trends-us-canada-2027",
+      "properties": {
+        "Title": "Emerging Trends in Real Estate® United States and Canada 2027",
+        "Summary": "The annual outlook from PwC and the Urban Land Institute on the markets, property types and issues that real estate leaders expect to matter most in the year ahead.",
+        "ReportType": "ResearchReport",
+        "PublishedOn": "2026-10-27T12:00:00Z",
+        "AccessLevel": "MemberOnly",
+        "Authors": [
+          { "reference": "cms://content/50fb17982b44ae4a9c49de857e089deb" },
+          { "reference": "cms://content/955e2353cac918256f1395229155a166" }
+        ],
+        "Council": [{ "reference": "cms://content/0f9ae654581c7fe1a480c3373f162a42" }],
+        "Sponsors": [{ "reference": "cms://content/3f282439801077f3b564a1a70f5a0a0b" }],
+        "CoverImage": "cms://content/aa45d4890777ef82d8d4d6ff3f3351cc",
+        "ReportFile": "cms://content/f2de4b99d4c6195b0b85b8be536ce068",
+        "RelatedEvents": [
+          { "reference": "cms://content/d87f8bf0d167391884877879092392e7" },
+          { "reference": "cms://content/9cd71a30d8b2c189ca9b2bc2530acc3c" }
+        ],
+        "Body": {
+          "html": "<h2>About this report</h2><p>Emerging Trends in Real Estate® is published every year by PwC and the Urban Land Institute. It draws on interviews and surveys of investors, developers, lenders, brokers and advisers to describe where the industry expects opportunities and risks in the coming year.</p><h2>Inside the report</h2><ul><li>The issues shaping the industry over the next year</li><li>Markets to watch across the United States and Canada</li><li>Outlook by property type</li><li>Capital markets and the cost of financing</li></ul><p><em>Demo copy written for the Optimizely demonstration. The authors shown are fictional and the attached PDF is a placeholder.</em></p>"
+        },
+        "MetaDescription": "The annual outlook from PwC and ULI on the markets, property types and issues real estate leaders expect to matter most in the year ahead."
+      }
+    },
+    {
+      "key": "e882c7da543cedd70667779dfc5a3714",
+      "parent": "b72e83cceaa40e8fcfefd679c0c94f91",
+      "contentType": "UliResearchReport",
+      "displayName": "Emerging Trends in Real Estate® Europe 2027",
+      "routeSegment": "emerging-trends-europe-2027",
+      "properties": {
+        "Title": "Emerging Trends in Real Estate® Europe 2027",
+        "Summary": "The European edition of the PwC and Urban Land Institute outlook: the cities, sectors and forces that real estate leaders across Europe expect to shape the year ahead.",
+        "ReportType": "ResearchReport",
+        "PublishedOn": "2026-11-17T12:00:00Z",
+        "AccessLevel": "Public",
+        "Authors": [{ "reference": "cms://content/e62ca057015dc1d34666e814fc09a6db" }],
+        "Council": [{ "reference": "cms://content/74d6d31bc972c9339e3470593a47c7d8" }],
+        "Sponsors": [{ "reference": "cms://content/3f282439801077f3b564a1a70f5a0a0b" }],
+        "CoverImage": "cms://content/6c43d3a5295079768e81c61d7e88740b",
+        "ReportFile": "cms://content/cbe06512a8aa5114d1c7854083d20b6b",
+        "Body": {
+          "html": "<h2>About this report</h2><p>The European edition of Emerging Trends in Real Estate® is published every year by PwC and the Urban Land Institute, based on interviews and a survey of real estate professionals across Europe.</p><h2>Inside the report</h2><ul><li>Business environment and the issues ahead</li><li>City rankings for investment and development prospects</li><li>Sector outlook</li></ul><p><em>Demo copy written for the Optimizely demonstration. The author shown is fictional and the attached PDF is a placeholder.</em></p>"
+        },
+        "MetaDescription": "The European edition of the PwC and ULI outlook on the cities, sectors and forces shaping real estate in the year ahead."
+      }
+    }
+  ]
+}

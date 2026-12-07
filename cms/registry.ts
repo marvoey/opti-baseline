@@ -23,6 +23,10 @@ import UliIntro, { UliIntroBlockContentType } from './UliIntroBlock';
 import UliCommitments, { UliCommitmentsBlockContentType, UliCommitmentContentType } from './UliCommitmentsBlock';
 import UliLinkList, { UliLinkListBlockContentType } from './UliLinkListBlock';
 import UliEventsExplorerBlock, { UliEventsExplorerBlockContentType, UliEventContentType, UliEventPreview } from './UliEventsExplorerBlock';
+import UliPerson, { UliPersonContentType } from './UliPerson';
+import UliOrganization, { UliOrganizationContentType } from './UliOrganization';
+import UliResearchReport, { UliResearchReportContentType } from './UliResearchReport';
+import UliReportList, { UliReportListBlockContentType } from './UliReportListBlock';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -77,6 +81,11 @@ export const registeredContentTypes = [
   UliCommitmentsBlockContentType,
   UliLinkListBlockContentType,
   UliEventsExplorerBlockContentType,
+  // Urban Land Institute research library: shared people and organizations, the report page, the list block
+  UliPersonContentType,
+  UliOrganizationContentType,
+  UliResearchReportContentType,
+  UliReportListBlockContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -103,5 +112,9 @@ initReactComponentRegistry({
     UliLinkListBlock: UliLinkList,
     UliEventsExplorerBlock,
     UliEvent: UliEventPreview,
+    UliPerson,
+    UliOrganization,
+    UliResearchReport,
+    UliReportListBlock: UliReportList,
   },
 });

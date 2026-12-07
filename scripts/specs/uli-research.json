@@ -1,0 +1,73 @@
+{
+  "folder": { "name": "ULI Research (demo)", "parent": "env:ASSET_BASE_FOLDER_ID", "key": "820b06a33cee2bb0f1c07a007a981362" },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "50fb17982b44ae4a9c49de857e089deb",
+      "contentType": "UliPerson",
+      "displayName": "[DEMO] Jordan Ellis",
+      "properties": {
+        "FullName": "Jordan Ellis",
+        "JobTitle": "Senior Fellow, Real Estate Economics",
+        "Company": "Urban Land Institute",
+        "Bio": { "html": "<p>Fictional author created for the Optimizely demo. Leads research on capital markets and real estate cycles.</p>" }
+      }
+    },
+    {
+      "key": "955e2353cac918256f1395229155a166",
+      "contentType": "UliPerson",
+      "displayName": "[DEMO] Maya Okafor",
+      "properties": {
+        "FullName": "Maya Okafor",
+        "JobTitle": "Director, Research and Insights",
+        "Company": "ULI Americas",
+        "Bio": { "html": "<p>Fictional author created for the Optimizely demo. Covers housing, demographics and regional markets in the Americas.</p>" }
+      }
+    },
+    {
+      "key": "e62ca057015dc1d34666e814fc09a6db",
+      "contentType": "UliPerson",
+      "displayName": "[DEMO] Sofia Lindqvist",
+      "properties": {
+        "FullName": "Sofia Lindqvist",
+        "JobTitle": "Head of Research",
+        "Company": "ULI Europe",
+        "Bio": { "html": "<p>Fictional author created for the Optimizely demo. Leads European market research and the annual outlook survey.</p>" }
+      }
+    },
+    {
+      "key": "0f9ae654581c7fe1a480c3373f162a42",
+      "contentType": "UliOrganization",
+      "displayName": "ULI Atlanta",
+      "properties": {
+        "Name": "ULI Atlanta",
+        "OrganizationType": "Council",
+        "Region": "Americas",
+        "Website": { "url": "https://atlanta.uli.org/", "text": "ULI Atlanta", "title": "ULI Atlanta", "target": "_self" }
+      }
+    },
+    {
+      "key": "3f282439801077f3b564a1a70f5a0a0b",
+      "contentType": "UliOrganization",
+      "displayName": "PwC",
+      "properties": {
+        "Name": "PwC",
+        "OrganizationType": "Sponsor",
+        "Region": "Global",
+        "Website": { "url": "https://www.pwc.com/", "text": "PwC", "title": "PwC", "target": "_blank" }
+      }
+    },
+    {
+      "key": "74d6d31bc972c9339e3470593a47c7d8",
+      "contentType": "UliOrganization",
+      "displayName": "ULI Europe",
+      "properties": {
+        "Name": "ULI Europe",
+        "OrganizationType": "Council",
+        "Region": "Europe",
+        "Website": { "url": "https://europe.uli.org/", "text": "ULI Europe", "title": "ULI Europe", "target": "_self" }
+      }
+    }
+  ]
+}

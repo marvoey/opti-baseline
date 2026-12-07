@@ -25,6 +25,8 @@
     "cms:add-props": "node --env-file=.env scripts/cms-add-props.mjs",
     "cms:media": "node --env-file=.env scripts/cms-media.mjs",
     "cms:media:link": "node --env-file=.env scripts/cms-media-link.mjs",
+    "demo:api": "node --env-file=.env scripts/demo-api.mjs",
+    "seed:uli-research": "node --env-file=.env scripts/seed-uli-research.mjs",
     "site:new": "node --env-file=.env scripts/site-new.mjs",
     "site:new:local": "node --env-file=.env scripts/site-new-local.mjs",
     "mark-tools:token": "node -e \"console.log(require('node:crypto').randomBytes(32).toString('base64url'))\"",
