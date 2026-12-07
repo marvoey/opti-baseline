@@ -110,6 +110,25 @@ published, so re-publish a page if it was published before its application exist
   a superset of the code is expected (`CMS+` in `cms:align`), not drift.
 - **Verify locally.** Deploying is not part of verification: use `yarn dev` and `yarn cms:e2e`.
 
+## Sharing a draft outside the team
+
+The preview (`/preview`, what the CMS editor shows) has a **Share draft link** button. It makes a
+link like `https://<site>/preview/share/<token>` that anyone can open, without a CMS login, to see
+the draft version you are looking at. The page is read-only, marked `noindex`, and says it is a draft.
+
+- **Why not just copy the preview URL?** Its `preview_token` is only valid for five minutes.
+- **How it works:** the token in the link is signed by the app (`lib/shareLink.ts`) and holds the
+  content key, version, locale and an expiry (24 hours, 7 days or 30 days, your choice). When
+  opened, the server asks the CMS REST API for a fresh preview token for that one version
+  (`lib/cms/previewToken.ts`) and renders it through the normal `getPreviewContent` path.
+- **Setup:** none. The signing key is derived from `OPTIMIZELY_CMS_CLIENT_SECRET`. Optionally set
+  `PREVIEW_SHARE_SECRET` (your own key) and `PREVIEW_SHARE_BASE_URL` (the public origin put in the
+  links; needed when you edit through a `localhost` preview host).
+- **Limits:** a link follows that version, so saved edits show on the reviewer's next refresh, and a
+  link cannot be withdrawn early (stateless). Rotating the signing key revokes all of them. CMS media
+  that is itself unpublished may not load for the reviewer.
+- The site must be reachable by the reviewer (deployed, or a tunnel), and must include this code.
+
 ## Environment
 
 Copy `.env.example` to `.env` for a manual setup (`site:new` writes it for you). Required to run:

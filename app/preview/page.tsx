@@ -2,6 +2,8 @@ import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
 import Script from 'next/script';
+import { PreviewToolbarSlot } from './_components/PreviewToolbar';
+import { buildShareState } from './_lib/shareState';
 
 // Preview is always per-request (preview tokens, draft versions) — never cached.
 export const dynamic = 'force-dynamic';
@@ -20,10 +22,16 @@ type Props = {
  * Uses NextPreviewComponent from /react/nextjs (SDK v3+): soft-refreshes via
  * router.refresh() on save instead of a full reload, and retries CMS media with
  * the preview token (cmsUrl).
+ *
+ * Also works out the editor toolbar shown by app/preview/layout: a "Share draft link"
+ * (a signed, expiring link to this version for someone outside the team, opening
+ * app/preview/share/[token], because the preview_token in this URL only lives five
+ * minutes) and "Open on localhost". Layouts don't get searchParams, hence the slot.
  */
 async function Page({ searchParams }: Props) {
   const params = (await searchParams) as unknown as PreviewParams;
   const content = await getClient().getPreviewContent(params);
+  const share = await buildShareState(params);
 
   const injectorSrc = new URL(
     '/util/javascript/communicationinjector.js',
@@ -37,16 +45,11 @@ async function Page({ searchParams }: Props) {
     <>
       <Script src={injectorSrc} strategy="afterInteractive" />
       <NextPreviewComponent cmsUrl={process.env.OPTIMIZELY_CMS_URL} />
-      {relativePath && (
-        <a
-          href={`http://localhost:${port}${relativePath}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="fixed top-3 right-3 z-[9999] rounded-md border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-700 shadow-md hover:bg-gray-100 transition-colors"
-        >
-          Open on localhost:{port}
-        </a>
-      )}
+      <PreviewToolbarSlot
+        share={share}
+        localhostHref={relativePath ? `http://localhost:${port}${relativePath}` : undefined}
+        localhostLabel={`Open on localhost:${port}`}
+      />
       <OptimizelyComponent content={content} />
     </>
   );
