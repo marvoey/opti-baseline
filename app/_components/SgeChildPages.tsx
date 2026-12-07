@@ -1,11 +1,16 @@
 import SgeImage from './SgeImage';
 import { SgeButtons, sgeTone } from '../../cms/sgeUi';
-import { getChildPages, type ChildSort } from '../../lib/childPages';
+import { getChildPages, type ChildPage, type ChildSort } from '../../lib/childPages';
 
 /**
- * The generated part of the [SGE] Listing Page: a card for every published page
- * directly under it, in the same card style as the [SGE] Card Grid block.
- * Server component (one cached Graph query, see lib/childPages.ts).
+ * The generated part of the [SGE] Listing Page: a card for every page directly under
+ * it, in the same card style as the [SGE] Card Grid block. Server component (one Graph
+ * query, see lib/childPages.ts).
+ *
+ * Public site: published, unexpired pages only (cached). CMS preview (a preview token is
+ * passed): the latest saved version of every child page, so editors see their drafts, new
+ * unpublished pages and expired pages in place; those cards carry a "Draft" and/or
+ * "Expired" badge and a dashed outline.
  *
  * With no child pages it renders nothing on the public site, and a short hint while
  * the page is open in the CMS editor, so editors know where the list will appear.
@@ -25,6 +30,24 @@ const COLUMN_SIZES: Record<string, string> = {
 
 const SORTS: ChildSort[] = ['tree', 'name', 'newest'];
 
+/** Editor-only status badges, in display order. */
+function badgesOf(page: ChildPage): { label: string; title: string }[] {
+  const out: { label: string; title: string }[] = [];
+  if (page.draft) {
+    out.push({
+      label: 'Draft',
+      title: 'Not published yet. Visitors see the published version, or no card if the page has never been published.',
+    });
+  }
+  if (page.expired) {
+    out.push({
+      label: 'Expired',
+      title: 'The stop-publish date has passed. Visitors no longer see this card or page. Remove the expiration in the CMS to bring it back.',
+    });
+  }
+  return out;
+}
+
 export default async function SgeChildPages({
   parentKey,
   locale,
@@ -36,6 +59,7 @@ export default async function SgeChildPages({
   buttonLabel,
   background,
   editing = false,
+  previewToken,
   headingAttrs,
   introAttrs,
 }: {
@@ -50,11 +74,13 @@ export default async function SgeChildPages({
   background?: string | null;
   /** True while the page is open in the CMS editor (shows the empty-state hint). */
   editing?: boolean;
+  /** The CMS preview token of this request: list the latest drafts and expired pages too. */
+  previewToken?: string;
   headingAttrs?: Record<string, string>;
   introAttrs?: Record<string, string>;
 }) {
   const sort = SORTS.includes(sortBy as ChildSort) ? (sortBy as ChildSort) : 'tree';
-  const pages = await getChildPages(parentKey, { locale, sort, max: maxItems });
+  const pages = await getChildPages(parentKey, { locale, sort, max: maxItems, previewToken });
   if (!pages.length && !editing) return null;
 
   const tone = sgeTone(background, 'mist');
@@ -81,37 +107,59 @@ export default async function SgeChildPages({
 
         {pages.length ? (
           <ul className={`grid gap-6 md:gap-8 ${COLUMN_CLASS[cols]}`}>
-            {pages.map((page) => (
-              <li
-                key={page.key}
-                className="flex flex-col overflow-hidden rounded-t-[20px] rounded-b-2xl bg-white text-charcoal shadow-lg"
-              >
-                {page.image ? (
-                  <a href={page.href} className="relative block aspect-[2/1] w-full" tabIndex={-1} aria-hidden="true">
-                    <SgeImage image={page.image} fill alt="" sizes={COLUMN_SIZES[cols]} className="object-cover" />
-                  </a>
-                ) : null}
-                <div className="flex flex-1 flex-col gap-3 p-5 md:p-6">
-                  <h3 className="text-xl leading-tight md:text-2xl">
-                    <a href={page.href} className="hover:text-blue-800">
-                      {page.title}
+            {pages.map((page) => {
+              const badges = badgesOf(page);
+              const flagged = badges.length > 0;
+              return (
+                <li
+                  key={page.key}
+                  data-sge-draft={page.draft ? '' : undefined}
+                  data-sge-expired={page.expired ? '' : undefined}
+                  className={`relative flex flex-col overflow-hidden rounded-t-[20px] rounded-b-2xl bg-white text-charcoal shadow-lg ${
+                    flagged ? 'outline-2 outline-offset-2 outline-dashed outline-charcoal/50' : ''
+                  }`}
+                >
+                  {flagged ? (
+                    <span className="absolute left-3 top-3 z-10 flex gap-1.5">
+                      {badges.map((b) => (
+                        <span
+                          key={b.label}
+                          title={b.title}
+                          className="rounded-full bg-charcoal px-3 py-1 text-xs font-semibold uppercase tracking-wide text-white shadow"
+                        >
+                          {b.label}
+                        </span>
+                      ))}
+                    </span>
+                  ) : null}
+                  {page.image ? (
+                    <a href={page.href} className="relative block aspect-[2/1] w-full" tabIndex={-1} aria-hidden="true">
+                      <SgeImage image={page.image} fill alt="" sizes={COLUMN_SIZES[cols]} className="object-cover" />
                     </a>
-                  </h3>
-                  {page.text ? <p className="text-base leading-relaxed text-slate">{page.text}</p> : null}
-                  <SgeButtons
-                    links={[{ text: label, title: `${label}: ${page.title}`, url: { default: page.href } }]}
-                    tone="white"
-                    variant="ticket"
-                    className="mt-auto pt-2"
-                  />
-                </div>
-              </li>
-            ))}
+                  ) : null}
+                  <div className={`flex flex-1 flex-col gap-3 p-5 md:p-6 ${flagged && !page.image ? 'pt-12 md:pt-12' : ''}`}>
+                    <h3 className="text-xl leading-tight md:text-2xl">
+                      <a href={page.href} className="hover:text-blue-800">
+                        {page.title}
+                      </a>
+                    </h3>
+                    {page.text ? <p className="text-base leading-relaxed text-slate">{page.text}</p> : null}
+                    <SgeButtons
+                      links={[{ text: label, title: `${label}: ${page.title}`, url: { default: page.href } }]}
+                      tone="white"
+                      variant="ticket"
+                      className="mt-auto pt-2"
+                    />
+                  </div>
+                </li>
+              );
+            })}
           </ul>
         ) : (
           <p className="rounded-2xl border border-dashed border-rule bg-white/60 p-8 text-center text-sm text-slate">
             No pages yet. Pages you create under this page appear here automatically, as cards built from each
-            page&rsquo;s name, meta description and images.
+            page&rsquo;s name, meta description and images. Drafts and expired pages show here in the editor;
+            visitors only see published pages that have not expired.
           </p>
         )}
       </div>

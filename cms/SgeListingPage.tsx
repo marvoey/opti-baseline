@@ -15,7 +15,11 @@ import SgeChildPages from '../app/_components/SgeChildPages';
  * Text image, then the hero) and its URL. Adding, renaming, reordering or unpublishing a
  * child page changes the list, with no list to maintain by hand.
  *
- * Data: one cached Graph query by parent key (lib/childPages.ts), rendered by
+ * On the public site the list shows published pages only. In the CMS (Visual Builder
+ * edit and preview) it shows the latest saved version of every child page: drafts,
+ * never-published pages and expired pages included, marked with Draft / Expired badges.
+ *
+ * Data: one Graph query by parent key (lib/childPages.ts), rendered by
  * app/_components/SgeChildPages.tsx.
  */
 export const SgeListingPageContentType = contentType({
@@ -63,7 +67,7 @@ export const SgeListingPageContentType = contentType({
       sortOrder: 40,
       enum: [
         { value: 'tree', displayName: 'CMS tree order' },
-        { value: 'name', displayName: 'Name (A–Z)' },
+        { value: 'name', displayName: 'Name (A\u2013Z)' },
         { value: 'newest', displayName: 'Newest first' },
       ],
     },
@@ -117,6 +121,12 @@ export const SgeListingPageContentType = contentType({
 
 type Props = { content: ContentProps<typeof SgeListingPageContentType> };
 type Meta = { _metadata?: { key?: string | null; locale?: string | null } | null };
+/**
+ * In a CMS preview (app/preview, via getPreviewContent) the SDK decorates the content with
+ * the request's preview token; getPreviewUtils reads the same field. It is absent on the
+ * public route, so it doubles as the "show drafts" switch.
+ */
+type PreviewContext = { __context?: { preview_token?: string | null } | null };
 
 export default function SgeListingPage({ content }: Props) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -124,6 +134,7 @@ export default function SgeListingPage({ content }: Props) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const nodes = ((content as any).composition?.nodes ?? []) as any[];
   const meta = (content as Meta)._metadata;
+  const previewToken = (content as PreviewContext).__context?.preview_token || undefined;
   const headingAttrs = pa('ListHeading');
   // pa() only returns attributes inside the CMS editor: use that to show the empty-list hint there.
   const editing = Object.keys(headingAttrs).length > 0;
@@ -140,6 +151,7 @@ export default function SgeListingPage({ content }: Props) {
       buttonLabel={content.CardButtonLabel}
       background={content.Background}
       editing={editing}
+      previewToken={previewToken}
       headingAttrs={headingAttrs}
       introAttrs={pa('ListIntro')}
     />
