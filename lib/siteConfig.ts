@@ -20,11 +20,11 @@ const DONATE_URL =
 
 export const siteConfig = {
   /**
-   * Languages shown in the language switcher (CMS locale keys). The CMS instance is shared by
-   * several demo sites, so it enables locales this site has no content in; list only the ones
-   * ULI pages are translated into. Empty = every locale enabled in the CMS.
+   * Languages shown in the language switcher (CMS locale keys). Empty = every locale enabled in
+   * the CMS (lib/locales.generated.ts, refreshed when `yarn dev` starts). Set a list only to hide
+   * locales this site has no content in; pages not translated yet fall back to English.
    */
-  languages: ['en', 'es'] as string[],
+  languages: [] as string[],
 
   /** Used for the document <title> fallback and the logo alt text. */
   name: 'Urban Land Institute',
