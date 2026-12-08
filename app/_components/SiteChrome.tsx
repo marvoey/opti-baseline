@@ -1,5 +1,6 @@
 import TopNav from './TopNav';
 import MainNav from './MainNav';
+import ChapterBar from './ChapterBar';
 import Footer from './Footer';
 
 /**
@@ -25,6 +26,7 @@ export default function SiteChrome({
     <div className="uli-site flex flex-1 flex-col">
       <TopNav />
       <MainNav locale={locale} />
+      <ChapterBar locale={locale} />
       <div className="flex-1">{children}</div>
       <Footer />
     </div>

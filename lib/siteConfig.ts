@@ -62,6 +62,8 @@ export const siteConfig = {
     { label: 'Asia Pacific', href: 'https://asia.uli.org/', external: true },
     { label: 'Europe', href: 'https://europe.uli.org/', external: true },
   ] satisfies NavLink[],
+  /** Local demo only: chapter sites served by this dev server, listed in the Global menu under `yarn dev`. */
+  devChapterSites: [{ label: 'ULI Atlanta (chapter demo)', href: 'http://atlanta.localhost:3037/' }] satisfies NavLink[],
   /** Member tools, each with a hover card. */
   globalTools: [
     {

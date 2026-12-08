@@ -2,6 +2,10 @@ import { headers } from 'next/headers';
 
 // Matches "localhost" or "127.0.0.1", with or without a trailing ":<port>".
 const LOCALHOST_HOST = /^(localhost|127\.0\.0\.1)(:\d+)?$/;
+// "atlanta.localhost:3037": a chapter site served by this same dev server. Browsers resolve
+// *.localhost to loopback, and the chapter's CMS application has this exact authority as its primary
+// host (http), so Graph indexes its pages under http://atlanta.localhost:3037.
+const LOCAL_SUBDOMAIN = /^[a-z0-9-]+(\.[a-z0-9-]+)*\.localhost(:\d+)?$/i;
 
 /**
  * Canonical site origin used to scope Optimizely Graph lookups by hostname
@@ -20,6 +24,7 @@ export async function siteOrigin(): Promise<string | undefined> {
   const h = await headers();
   const host = h.get('host');
   if (!host) return undefined;
+  if (LOCAL_SUBDOMAIN.test(host)) return `http://${host}`;
 
   const isLocalhost = LOCALHOST_HOST.test(host);
   if (isLocalhost) {

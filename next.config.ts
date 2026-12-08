@@ -15,6 +15,8 @@ const nextConfig: NextConfig = {
   // @optimizely/cms-cli is an oclif CLI tool — its deps (like @oclif/core) are
   // not bundleable. Tell Next.js to leave the package as a native Node require.
   serverExternalPackages: ['@optimizely/cms-cli'],
+  // Chapter demo sites are opened as <name>.localhost:<port> (see lib/siteHost.ts).
+  allowedDevOrigins: ['*.localhost'],
   experimental: {
     agentUpgrade: 'security',
   },

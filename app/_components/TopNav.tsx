@@ -40,7 +40,7 @@ const TopNav = () => (
           </Link>
           <div className={menuPanel}>
             <ul className="min-w-48 bg-blue-950 py-2 shadow-xl">
-              {siteConfig.globalSites.map((site) => (
+              {[...siteConfig.globalSites, ...(process.env.NODE_ENV === 'development' ? siteConfig.devChapterSites : [])].map((site) => (
                 <li key={site.label}>
                   <ExtLink
                     link={site}
