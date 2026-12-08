@@ -46,7 +46,7 @@ async function Page({ params }: Props) {
   }
 
   const content = await getClient()
-    .getPreviewContent({ key, ver, loc, ctx: 'preview', preview_token: minted.previewToken })
+    .getPreviewContent({ key, ver, loc, ctx: 'preview', preview_token: minted.previewToken }, { resolveTaxonomy: true })
     .catch((err: unknown) => {
       console.error(`[preview-share] could not load ${key} v${ver} (${loc}):`, err);
       return null;

@@ -1,9 +1,11 @@
-import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
+import { type PreviewParams } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, setContext, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
 import Script from 'next/script';
 import { PreviewToolbarSlot } from './_components/PreviewToolbar';
 import { buildShareState } from './_lib/shareState';
+import { loadPreview } from './_lib/loadPreview';
+import MediaPreview from './_components/MediaPreview';
 
 // Preview is always per-request (preview tokens, draft versions) — never cached.
 export const dynamic = 'force-dynamic';
@@ -30,15 +32,26 @@ type Props = {
  */
 async function Page({ searchParams }: Props) {
   const params = (await searchParams) as unknown as PreviewParams;
-  const content = await getClient().getPreviewContent(params);
-  const share = await buildShareState(params);
-  // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
-  setContext({ currentContent: content });
-
   const injectorSrc = new URL(
     '/util/javascript/communicationinjector.js',
     process.env.OPTIMIZELY_CMS_URL,
   ).href;
+
+  const loaded = await loadPreview(params);
+  if (loaded.kind === 'media') {
+    // A file the editor selected (report PDF, cover image): not a page, so no share toolbar.
+    return (
+      <>
+        <Script src={injectorSrc} strategy="afterInteractive" />
+        <NextPreviewComponent cmsUrl={process.env.OPTIMIZELY_CMS_URL} />
+        <MediaPreview media={loaded.media} />
+      </>
+    );
+  }
+  const content = loaded.content;
+  const share = await buildShareState(params);
+  // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
+  setContext({ currentContent: content });
 
   const port = process.env.PORT?.trim() || '3009';
   const relativePath = content?._metadata?.url?.default as string | undefined;
