@@ -21,7 +21,9 @@ export default function DevQuickLinksMenu({ links }: { links: QuickLink[] }) {
                 {label}
               </a>
             ) : (
-              <Link key={href} href={href} onClick={() => setOpen(false)} className={itemClass}>
+              // No prefetch: opening the menu would otherwise prefetch every route, and /admin
+              // answers with a Basic-auth 401 that makes the browser show its sign-in box.
+              <Link key={href} href={href} prefetch={false} onClick={() => setOpen(false)} className={itemClass}>
                 {label}
               </Link>
             ),
