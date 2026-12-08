@@ -29,6 +29,7 @@
     "seed:uli-research": "node --env-file=.env scripts/seed-uli-research.mjs",
     "seed:uli-chapter": "node --env-file=.env scripts/seed-uli-chapter.mjs",
     "demo:bulk": "node --env-file=.env scripts/demo-bulk.mjs",
+    "demo:check": "node --env-file=.env scripts/demo-check.mjs",
     "site:new": "node --env-file=.env scripts/site-new.mjs",
     "site:new:local": "node --env-file=.env scripts/site-new-local.mjs",
     "mark-tools:token": "node -e \"console.log(require('node:crypto').randomBytes(32).toString('base64url'))\"",

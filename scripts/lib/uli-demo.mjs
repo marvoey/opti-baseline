@@ -9,11 +9,19 @@ import { deterministicKey, normKey, sleep } from './cms-api.mjs';
 /** Fixed keys: re-running a script never creates a second copy. */
 export const K = (name) => deterministicKey('uli-chapter', name);
 
+/** Port of the local dev server, and the host of the main site (from DEPLOYED_URL). */
+export const PORT = process.env.PORT || '3037';
+export const MAIN_HOST = (() => { try { return new URL(process.env.DEPLOYED_URL).host; } catch { return 'uli.optimoey.com'; } })();
+
 export const CHAPTER = {
   appKey: 'uliatlanta',
   name: 'ULI Atlanta',
-  /** The chapter is the same front end opened as atlanta.localhost:<port> (browsers resolve *.localhost). */
-  host: 'atlanta.localhost:3037',
+  /** The chapter's real (primary) host in the CMS: a subdomain of the main site. */
+  host: `atlanta.${MAIN_HOST}`,
+  /** Its local address: the same front end opened as atlanta.localhost:<port> (the CMS preview host; browsers resolve *.localhost). */
+  localHost: `atlanta.localhost:${PORT}`,
+  /** Graph indexes the chapter's pages under its real host. */
+  graphBase: `https://atlanta.${MAIN_HOST}`,
   startKey: K('page/atlanta-home'),
   eventsPageKey: K('page/events'),
   pastKey: K('page/past-programs'),
@@ -152,4 +160,27 @@ export function localRequest(path, host, port = process.env.PORT || '3037') {
     req.on('error', reject);
     req.end();
   });
+}
+
+/** GET a path of the deployed site, without following redirects. */
+async function deployedRequest(origin, path) {
+  const res = await fetch(origin + path, { redirect: 'manual', signal: AbortSignal.timeout(30000), headers: { 'cache-control': 'no-cache', 'user-agent': 'uli-demo-check' } });
+  return { status: res.status, location: res.headers.get('location'), body: await res.text() };
+}
+
+/**
+ * Where to run the demo: "local" (the dev server on this laptop: localhost:<port> and
+ * atlanta.localhost:<port>) or "deployed" (uli.optimoey.com and atlanta.uli.optimoey.com).
+ * Chosen with --target <local|deployed>, or DEMO_TARGET in .env; local when neither is set.
+ */
+export function resolveTarget(args = {}) {
+  const mode = String(args.target ?? process.env.DEMO_TARGET ?? 'local').trim().toLowerCase();
+  if (mode !== 'local' && mode !== 'deployed') throw new Error(`--target / DEMO_TARGET must be "local" or "deployed" (got "${mode}")`);
+  const sites =
+    mode === 'local'
+      ? { global: { host: `localhost:${PORT}`, origin: `http://localhost:${PORT}` }, chapter: { host: CHAPTER.localHost, origin: `http://${CHAPTER.localHost}` } }
+      : { global: { host: MAIN_HOST, origin: `https://${MAIN_HOST}` }, chapter: { host: CHAPTER.host, origin: `https://${CHAPTER.host}` } };
+  /** GET a path on one of the two sites ("global" or "chapter") of the chosen target. */
+  const request = (site, path) => (mode === 'local' ? localRequest(path, sites[site].host) : deployedRequest(sites[site].origin, path));
+  return { mode, sites, request };
 }

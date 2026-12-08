@@ -1,3 +1,4 @@
+import { headers } from 'next/headers';
 import { siteOrigin } from '@/lib/siteHost';
 import { getNavTree } from '@/lib/navTree';
 import { DEFAULT_LOCALE } from '@/lib/locales';
@@ -14,8 +15,10 @@ async function chapterContext(): Promise<{ globalUrl: string } | null> {
   const origin = strip(await siteOrigin());
   const main = strip(process.env.DEPLOYED_URL);
   if (!origin || !main || origin === main) return null;
-  const local = /^http:\/\/[a-z0-9-]+\.localhost(:\d+)?$/i.test(origin);
-  return { globalUrl: local ? origin.replace(/^http:\/\/[a-z0-9-]+\./i, 'http://') : main };
+  // Opened as <name>.localhost:<port>: link back to plain localhost on the same port.
+  const host = (await headers()).get('host') ?? '';
+  const local = /^[a-z0-9-]+\.localhost(:\d+)?$/i.test(host);
+  return { globalUrl: local ? `http://${host.replace(/^[a-z0-9-]+\./i, '')}` : main };
 }
 
 /**

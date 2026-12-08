@@ -4,13 +4,13 @@
  * A chapter is a SECOND CMS application served by this same front end: it has its own start page
  * and page tree, but shares the content model, the shared items (events, people, organizations)
  * and the media library with ULI Global. The front end finds the site from the request host
- * (lib/siteHost.ts), so the chapter is opened as http://atlanta.localhost:3037 (browsers resolve
- * *.localhost to loopback) and needs no DNS or deployment.
+ * (lib/siteHost.ts): the chapter is https://atlanta.uli.optimoey.com once deployed, and
+ * http://atlanta.localhost:3037 on a laptop running yarn dev (registered as its CMS preview host).
  *
  * Creates, in this order (each step is idempotent: fixed keys, existing items are left alone):
  *   1. folder "ULI Atlanta (demo)" + two chapter events (shared UliEvent items)
  *   2. the chapter start page (draft)
- *   3. the CMS application "uliatlanta" (primary host atlanta.localhost:3037, never the default)
+ *   3. the CMS application "uliatlanta" (primary host atlanta.<main host>, preview host atlanta.localhost:<port>, never the default)
  *   4. the start page published (only now: Graph files a page under the host of the application
  *      that owns it AT PUBLISH TIME)
  *   5. Events (local events + two events shared with ULI Global), Past Programs, and four retired
@@ -194,7 +194,7 @@ async function main() {
     console.log(`  = application ${CHAPTER.appKey}  ${c.dim(`exists, primary host ${primary?.authority}`)}`);
     if (primary && String(primary.authority).toLowerCase() !== HOST) throw new Error(`the application exists with another primary host (${primary.authority}); fix it in the CMS`);
   } else if (DRY) {
-    console.log(`  + application ${CHAPTER.appKey}  ${c.dim(`would be created: http://${HOST} (primary, en), entry point ${start.key}, not the default`)}`);
+    console.log(`  + application ${CHAPTER.appKey}  ${c.dim(`would be created: https://${HOST} (primary) + http://${CHAPTER.localHost} (preview), entry point ${start.key}, not the default`)}`);
   } else {
     await cms.post('/v1/applications', {
       key: CHAPTER.appKey,
@@ -203,7 +203,10 @@ async function main() {
       entryPoint: `cms://content/${start.key}`,
       isDefault: false, // never take over the instance default
       useApplicationSpecificAssets: false,
-      hosts: [{ authority: HOST, type: 'primary', locale: 'en', preferredUrlScheme: 'http' }],
+      hosts: [
+        { authority: HOST, type: 'primary', locale: 'en', preferredUrlScheme: 'https' },
+        { authority: CHAPTER.localHost, type: 'preview', preferredUrlScheme: 'http' },
+      ],
       usePreviewTokens: true,
       previewUrlFormats: uliApp?.previewUrlFormats ?? DEFAULT_PREVIEW_FORMATS,
     });
@@ -215,7 +218,7 @@ async function main() {
     }
     if (!check) throw new Error('the application was created but is not readable yet; wait a moment and re-run');
     if (check.isDefault) console.log(`  ${c.yellow('! the application is marked as the instance default; change that in the CMS')}`);
-    console.log(`  + application ${CHAPTER.appKey}  ${c.green(`created: http://${HOST}`)}`);
+    console.log(`  + application ${CHAPTER.appKey}  ${c.green(`created: https://${HOST}`)}`);
   }
 
   // \u2500\u2500 4 + 5. Publish the start page, then the rest ──
@@ -239,7 +242,7 @@ async function main() {
 
   // \u2500\u2500 Graph: are the pages filed under the chapter host? \u2500\u2500
   if (!DRY) {
-    const base = `http://${HOST}`;
+    const base = `https://${HOST}`;
     const q = `query($b:String){ _Page(where:{_metadata:{url:{base:{eq:$b}}}}, limit:100){ total items{ _metadata{ displayName url{ default } } } } }`;
     let got = [];
     for (let i = 0; i < 40; i++) {
@@ -252,7 +255,7 @@ async function main() {
     if (got.length < pages.length) { failures++; console.log(c.yellow('  some pages are not indexed yet: Graph can lag by a minute; re-run to check')); }
   }
 
-  console.log(`\n  Open http://${HOST}/  ${c.dim('(Chrome and Edge resolve *.localhost on their own; WSL cannot, so scripts use a Host header)')}`);
+  console.log(`\n  Open https://${HOST}/ (deployed) or http://${CHAPTER.localHost}/ (local, needs yarn dev)  ${c.dim('(Chrome and Edge resolve *.localhost on their own; WSL cannot, so scripts use a Host header)')}`);
   finish('seed:uli-chapter', { failures });
 }
 

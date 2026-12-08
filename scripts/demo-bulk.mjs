@@ -9,32 +9,45 @@
  *                              then wait until Graph has dropped the pages and the old URLs answer 301.
  *   yarn demo:bulk restore     Undo: republish the pages and delete the redirects (for rehearsals).
  *
+ * Which site answers the old-URL check is chosen with --target <local|deployed> or DEMO_TARGET in
+ * .env (local when unset): local = atlanta.localhost:<port> (needs yarn dev), deployed =
+ * atlanta.uli.optimoey.com. The CMS and Graph are the same in both: only the check differs.
+ *
  * Archiving is done the way the CMS supports it: a new version with an expiry date in the past is
  * published (a published version itself cannot be edited). RFP 5.2.6 lists bulk operations as
  * custom: this is the "reusable script or agent, always with human review" it describes, and the
  * same job can be given to Agent Platform. In the editor, select the pages in the tree and use Move
  * to Trash for a manual bulk action, then create the [ULI] Redirect items in "ULI Redirects (demo)".
  *
- * The redirect check requests the old URL from the local dev server with the chapter's Host header.
- * Options: --no-verify (skip the waiting and checking).
+ * Options: --no-verify (skip the waiting and checking), --target <local|deployed>.
  */
 import { assertSiteContext, c, createCms, fatal, graphQuery, normKey, parseArgs, siteBanner, sleep } from './lib/cms-api.mjs';
-import { CHAPTER, LEGACY, REDIRECT_TO, localRequest, makeHelpers, wrap } from './lib/uli-demo.mjs';
+import { CHAPTER, LEGACY, REDIRECT_TO, makeHelpers, resolveTarget, wrap } from './lib/uli-demo.mjs';
 
 const args = parseArgs();
 const cmd = args._[0] ?? 'status';
 const VERIFY = !args['no-verify'];
+let target;
+try {
+  target = resolveTarget(args);
+} catch (err) {
+  console.error(err.message);
+  process.exit(1);
+}
 const norm = (p) => (p.length > 1 ? p.replace(/\/+$/, '') : p);
 
 const PAGES_Q = `query($b:String){ _Page(where:{_metadata:{url:{base:{eq:$b}}}}, limit:100){ items{ _metadata{ key url{ default } } } } }`;
-const livePaths = async () => new Set(((await graphQuery(PAGES_Q, { b: `http://${CHAPTER.host}` }))?._Page?.items ?? []).map((i) => norm(i._metadata.url?.default ?? '')));
+// Graph indexes the chapter under its real host, whichever target is chosen.
+const livePaths = async () => new Set(((await graphQuery(PAGES_Q, { b: CHAPTER.graphBase }))?._Page?.items ?? []).map((i) => norm(i._metadata.url?.default ?? '')));
+
+const unreachable = target.mode === 'local' ? 'dev server not reachable (yarn dev)' : 'site not reachable';
 
 async function oldUrl(path) {
   try {
-    const r = await localRequest(path, CHAPTER.host);
+    const r = await target.request('chapter', path);
     return r.status >= 300 && r.status < 400 ? `${r.status} \u2192 ${r.location}` : String(r.status);
   } catch {
-    return 'dev server not reachable';
+    return unreachable;
   }
 }
 
@@ -45,18 +58,19 @@ async function main() {
   const cms = createCms();
   const h = makeHelpers(cms);
   console.log(c.bold(`\ndemo:bulk ${cmd}`));
-  console.log(siteBanner(ctx) + '\n');
+  console.log(siteBanner(ctx));
+  console.log(`  target ${target.mode} \u00b7 chapter ${target.sites.chapter.origin}\n`);
   const assetsRoot = normKey(process.env.ASSET_BASE_FOLDER_ID ?? '');
 
   const redirectExists = async (l) => (await cms.get(`/v1/content/${l.redirectKey}`, { allow: [404] })).status !== 404;
 
   if (cmd === 'status') {
     const live = await livePaths();
-    console.log(`  ${'page'.padEnd(28)} ${'CMS'.padEnd(12)} ${'Graph'.padEnd(8)} ${'redirect'.padEnd(9)} old URL on the chapter site`);
+    console.log(`  ${'page'.padEnd(28)} ${'CMS'.padEnd(12)} ${'Graph'.padEnd(8)} ${'redirect'.padEnd(9)} old URL on ${target.sites.chapter.host}`);
     for (const l of LEGACY) {
       const cur = await h.current(l.key);
       const cmsState = !cur ? 'missing' : isExpired(cur) ? 'archived' : 'published';
-      console.log(`  ${l.title.padEnd(28)} ${cmsState.padEnd(12)} ${(live.has(norm(l.path) ) ? 'live' : '-').padEnd(8)} ${((await redirectExists(l)) ? 'yes' : '-').padEnd(9)} ${await oldUrl(l.path)}`);
+      console.log(`  ${l.title.padEnd(28)} ${cmsState.padEnd(12)} ${(live.has(norm(l.path)) ? 'live' : '-').padEnd(8)} ${((await redirectExists(l)) ? 'yes' : '-').padEnd(9)} ${await oldUrl(l.path)}`);
     }
     return;
   }
@@ -93,15 +107,15 @@ async function main() {
 
     if (!VERIFY) return;
     const t0 = Date.now();
-    console.log(c.dim('\n  waiting for Graph and the redirect map...'));
+    console.log(c.dim(`\n  waiting for Graph and the redirect map (${target.mode})...`));
     let gone = false;
     let answers = false;
     let graphSecs = null;
     for (let i = 0; i < 60 && !(gone && answers); i++) {
       const live = await livePaths();
       if (!gone && LEGACY.every((l) => !live.has(norm(l.path)))) { gone = true; graphSecs = (Date.now() - t0) / 1000; }
-      const probes = await Promise.all(LEGACY.map((l) => localRequest(l.path, CHAPTER.host).catch(() => null)));
-      if (probes.every((r) => r === null)) { console.log(c.yellow('  the dev server is not reachable, so the redirect itself was not checked')); answers = true; break; }
+      const probes = await Promise.all(LEGACY.map((l) => target.request('chapter', l.path).catch(() => null)));
+      if (probes.every((r) => r === null)) { console.log(c.yellow(`  ${unreachable}, so the redirect itself was not checked`)); answers = true; break; }
       answers = probes.every((r) => r && (r.status === 301 || r.status === 302));
       if (!(gone && answers)) await sleep(2000);
     }
@@ -126,10 +140,10 @@ async function main() {
       }
     }
     if (VERIFY) {
-      console.log(c.dim('\n  waiting for Graph and the redirect map...'));
+      console.log(c.dim(`\n  waiting for Graph and the redirect map (${target.mode})...`));
       for (let i = 0; i < 60; i++) {
         const live = await livePaths();
-        const codes = await Promise.all(LEGACY.map((l) => localRequest(l.path, CHAPTER.host).then((r) => r.status).catch(() => null)));
+        const codes = await Promise.all(LEGACY.map((l) => target.request('chapter', l.path).then((r) => r.status).catch(() => null)));
         if (LEGACY.every((l) => live.has(norm(l.path))) && codes.every((s) => s === 200 || s === null)) break;
         await sleep(2000);
       }
@@ -138,7 +152,7 @@ async function main() {
     return;
   }
 
-  console.log('Usage: yarn demo:bulk status|archive|restore [--no-verify]');
+  console.log('Usage: yarn demo:bulk status|archive|restore [--target local|deployed] [--no-verify]');
   process.exitCode = 1;
 }
 
