@@ -82,3 +82,12 @@ matcher: ['/((?!api|_next/static|_next/image|preview|favicon.ico|.*\\..*).*)']
 Runs on everything **except** API routes, Next.js internals (`_next/static`,
 `_next/image`), the `preview` route, `favicon.ico`, and any path containing a dot
 (static assets like `/logo.svg`).
+
+## Retired pages: [ULI] Redirect items
+
+`proxy.ts` first checks the requested path (language prefix removed) against the published
+**[ULI] Redirect** items in the CMS (old path, new path, 301 or 302) and answers a match with a real
+redirect. The map is read from Optimizely Graph by `lib/redirectMap.ts` and cached in memory for 5
+seconds, so a redirect an editor publishes is live within a few seconds of Graph indexing it. The check
+fails open: if Graph is slow or down, the last known map is used and pages keep serving. A redirect wins
+over a live page at the same path, so unpublish or delete the redirect if the page comes back.

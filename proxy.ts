@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { LOCALE_SEGMENTS } from '@/lib/locales';
 import { isAdminAuthorized, isAdminConfigured } from '@/lib/adminAuth';
+import { lookupRedirect, normalizePath } from '@/lib/redirectMap';
 
 /**
  * Next.js 16 Proxy (the replacement for Middleware) — locale clean-URLs for the
@@ -40,10 +41,26 @@ function guardAdmin(request: NextRequest) {
   });
 }
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
   if (pathname === '/admin' || pathname.startsWith('/admin/')) return guardAdmin(request);
   const seg = firstSegment(pathname);
+
+  // Retired pages: a published [ULI] Redirect item (old path -> new path) is answered with a real
+  // 301/302 before any page lookup. The map comes from Graph and is cached for a few seconds
+  // (lib/redirectMap.ts), so this is not a Graph call per request. A language prefix is kept.
+  const redirectLocale = KNOWN_LOCALE_SEGMENTS.includes(seg) ? seg : '';
+  const cleanPath = redirectLocale ? pathname.slice(redirectLocale.length + 1) || '/' : pathname;
+  if (cleanPath !== '/') {
+    const hit = await lookupRedirect(cleanPath);
+    if (hit) {
+      const internal = hit.to.startsWith('/');
+      const to = internal && redirectLocale ? `/${redirectLocale}${hit.to}` : hit.to;
+      if (!internal || normalizePath(to) !== normalizePath(pathname)) {
+        return NextResponse.redirect(new URL(internal ? to + search : to, request.url), hit.status);
+      }
+    }
+  }
 
   // Default-locale prefix is visible → redirect to the clean path (canonical/SEO).
   //   /en/vb-demo → /vb-demo

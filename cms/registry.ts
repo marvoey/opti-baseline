@@ -27,6 +27,7 @@ import UliPerson, { UliPersonContentType } from './UliPerson';
 import UliOrganization, { UliOrganizationContentType } from './UliOrganization';
 import UliResearchReport, { UliResearchReportContentType } from './UliResearchReport';
 import UliReportList, { UliReportListBlockContentType } from './UliReportListBlock';
+import UliRedirect, { UliRedirectContentType } from './UliRedirect';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -86,6 +87,8 @@ export const registeredContentTypes = [
   UliOrganizationContentType,
   UliResearchReportContentType,
   UliReportListBlockContentType,
+  // Retired-page redirects (shared items read by proxy.ts)
+  UliRedirectContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -116,5 +119,6 @@ initReactComponentRegistry({
     UliOrganization,
     UliResearchReport,
     UliReportListBlock: UliReportList,
+    UliRedirect,
   },
 });
