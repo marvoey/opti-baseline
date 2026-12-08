@@ -17,9 +17,8 @@
     'position:fixed;bottom:12px;left:' + left + 'px;z-index:9998;display:flex;flex-direction:column;align-items:flex-start;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
 
   var menu = document.createElement('div');
-  menu.hidden = true;
   menu.style.cssText =
-    'margin-bottom:8px;display:flex;flex-direction:column;gap:2px;padding:6px;min-width:148px;max-height:70vh;overflow:auto;background:#fff;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1)';
+    'margin-bottom:8px;flex-direction:column;gap:2px;padding:6px;min-width:148px;max-height:70vh;overflow:auto;background:#fff;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1)';
 
   var button = document.createElement('button');
   button.type = 'button';
@@ -39,8 +38,10 @@
   img.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block';
   button.appendChild(img);
 
+  // Closed by default. display is set here, not via the hidden attribute: the menu's own
+  // display:flex would override [hidden] and leave it showing.
   function setOpen(open) {
-    menu.hidden = !open;
+    menu.style.display = open ? 'flex' : 'none';
     button.setAttribute('aria-expanded', String(open));
   }
 
@@ -68,12 +69,13 @@
 
   button.addEventListener('click', function (e) {
     e.stopPropagation();
-    setOpen(menu.hidden);
+    setOpen(menu.style.display === 'none');
   });
   document.addEventListener('click', function (e) { if (!root.contains(e.target)) setOpen(false); });
   // Capture phase: reveal.js also listens for keys (Escape opens its overview), so close first.
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) setOpen(false); }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.style.display !== 'none') setOpen(false); }, true);
 
+  setOpen(false);
   root.appendChild(menu);
   root.appendChild(button);
   document.body.appendChild(root);
