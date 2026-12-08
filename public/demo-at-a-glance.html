@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The ULI demo at a glance</title>
+<style>
+  :root{--fir:#08251A;--mid:#0D3A29;--lf:#ABFF44;--go:#3AB533;--n2:#EFF6E9;--n3:#E4F0DA;--blue:#91DBDA;--pink:#FF99B6;--ink:#08251A;--muted:#3d5a4d;--r:16px}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+  a{color:#166E49;text-underline-offset:2px}
+  a:hover{color:var(--go)}
+  header{background:var(--fir);color:#fff;padding:40px 20px 32px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header .wrap{padding:0}
+  .eyebrow{display:inline-block;background:var(--lf);color:var(--fir);font-weight:700;font-size:13px;padding:5px 12px;border-radius:32px}
+  .internal{display:inline-block;margin-left:8px;border:1.5px solid var(--lf);color:var(--lf);font-weight:700;font-size:12px;padding:3px 10px;border-radius:32px}
+  h1{font-size:clamp(28px,4.5vw,44px);line-height:1.08;margin:14px 0 10px;letter-spacing:-.01em}
+  header p{color:#d9e8de;max-width:780px;margin:0 0 8px}
+  .meta{margin-top:14px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;color:var(--lf)}
+  nav.toc{background:var(--n2);border-bottom:1px solid var(--n3);position:sticky;top:0;z-index:5}
+  nav.toc ul{list-style:none;margin:0 auto;padding:10px 20px;max-width:1040px;display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px}
+  nav.toc a{text-decoration:none;font-weight:600}
+  main{padding:28px 0 60px}
+  h2{font-size:clamp(22px,3vw,30px);margin:48px 0 6px;scroll-margin-top:60px}
+  h2 .num{display:inline-block;background:var(--fir);color:var(--lf);border-radius:32px;font-size:15px;padding:2px 12px;margin-right:10px;vertical-align:middle}
+  h3{font-size:19px;margin:30px 0 6px}
+  .lede{color:var(--muted);margin:0 0 12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+  .card{border:1.5px solid var(--n3);border-radius:var(--r);padding:14px 16px;background:#fff}
+  .card b{display:block;margin-bottom:4px}
+  .card small{color:var(--muted)}
+  .card.big{background:var(--n2);border-color:var(--n2)}
+  .card .n{font-size:30px;font-weight:800;line-height:1;color:var(--fir)}
+  .callout{border-radius:var(--r);padding:14px 18px;margin:16px 0}
+  .callout.info{background:var(--n2);border-left:6px solid var(--go)}
+  .callout.warn{background:#fff4f7;border-left:6px solid var(--pink)}
+  .callout.note{background:#eefafa;border-left:6px solid var(--blue)}
+  .callout p{margin:.3em 0}
+  .callout ul{margin:.4em 0 .2em}
+  .scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:16px 0}
+  .scene{border:1.5px solid var(--n3);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+  .bar{background:var(--fir);color:#d9e8de;font:12px/1 ui-monospace,Menlo,Consolas,monospace;padding:9px 12px;display:flex;gap:8px;align-items:center}
+  .bar i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--lf)}
+  .bar i:nth-child(2){background:var(--blue)} .bar i:nth-child(3){background:var(--pink)}
+  .bar span{margin-left:6px;background:var(--mid);border-radius:20px;padding:4px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .scene .body{padding:12px 16px 14px;flex:1}
+  .scene .k{display:inline-block;background:var(--lf);color:var(--fir);font-weight:800;border-radius:32px;font-size:12px;padding:2px 10px;margin-bottom:6px}
+  .scene .t4{float:right;color:var(--muted);font:12px/1.8 ui-monospace,Menlo,Consolas,monospace}
+  .scene h4{margin:0 0 4px;font-size:17px}
+  .scene p{margin:.25em 0;font-size:14.5px}
+  .scene .proves{color:var(--muted);font-size:13.5px;border-top:1px dashed var(--n3);margin-top:8px;padding-top:7px}
+  .tablewrap{overflow-x:auto;margin:12px 0;border:1.5px solid var(--n3);border-radius:var(--r)}
+  table{border-collapse:collapse;width:100%;min-width:760px;font-size:14.5px}
+  th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--n3)}
+  th{background:var(--n2);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  tr:last-child td{border-bottom:0}
+  td.t{white-space:nowrap;font-weight:700}
+  td.edge{color:var(--muted);font-style:italic}
+  .pill{display:inline-block;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+  .ok{background:var(--lf)} .setup{background:var(--blue)} .talk{background:var(--n3)} .gap{background:var(--pink)}
+  .star{color:#166E49;font-weight:800}
+  .handoff{background:#fffbe6}
+  details{border:1.5px solid var(--n3);border-radius:12px;padding:10px 14px;margin:8px 0;background:#fff}
+  summary{cursor:pointer;font-weight:700}
+  details p,details ul{margin:.5em 0}
+  ul.check{list-style:none;padding:0;margin:10px 0}
+  ul.check li{position:relative;padding:8px 0 8px 34px;border-bottom:1px solid var(--n3)}
+  ul.check li::before{content:"";position:absolute;left:4px;top:11px;width:18px;height:18px;border:2px solid var(--go);border-radius:5px}
+  footer{border-top:1px solid var(--n3);padding:20px 0 40px;color:var(--muted);font-size:13px}
+  @media (max-width:640px){header{padding:28px 16px}}
+  @media print{nav.toc{display:none} header{background:#fff;color:#000} header p,.meta{color:#000} .scene,.card,.tablewrap{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">Urban Land Institute · Global CMS demo · Wed Dec 9 · product demo 11:05–11:52 ET</span><span class="internal">Internal: Optimizely and Icreon only</span>
+    <h1>The ULI demo at a glance</h1>
+    <p>The 47-minute product demo, ULI's agenda topics 1 to 4: what ULI will see, how each part answers the script ULI sent, where Icreon joins in, and what not to over-claim. Introductions, the close and next steps are run by Cat and aren't covered here.</p>
+    <p class="meta">Status as of Dec 8, 2026 · presenter: Marvin Oey</p>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Contents">
+  <ul>
+    <li><a href="#short">The short version</a></li>
+    <li><a href="#sees">What ULI sees</a></li>
+    <li><a href="#show">Run of show</a></li>
+    <li><a href="#script">ULI's script</a></li>
+    <li><a href="#straight">Straight answers</a></li>
+    <li><a href="#numbers">Numbers</a></li>
+    <li><a href="#open">Still open</a></li>
+    <li><a href="#links">Links</a></li>
+  </ul>
+</nav>
+
+<main class="wrap">
+
+  <section id="short">
+    <h2>The short version</h2>
+    <p class="lede">The demo follows ULI's own agenda in order and uses their topic names: authoring, editorial and governance, multisite and multilingual, platform overview. One story runs through all four.</p>
+    <div class="callout info">
+      <p><b>The story:</b> a council editor publishes a new research report and an event. The global team reuses them across sites and languages, and they reach ULI's own front end through an API. One workflow is easier to follow than a feature tour, and it matches ULI's real mix: 90+ councils, a research library, and a small central team.</p>
+    </div>
+    <div class="grid">
+      <div class="card big"><span class="n">5 of 5</span><br><b>things ULI asked to <i>see</i> work today</b><small>Each has been run on the demo instance, including the tags step with a restricted council editor. Watch-out: the members-only gate is a demo toggle, not real protection.</small></div>
+      <div class="card big"><span class="n">2 sites</span><br><b>ULI Global and ULI Atlanta</b><small>Same CMS, same content model, each on its own web address, with content shared between them.</small></div>
+      <div class="card big"><span class="n">1 API</span><br><b>Everything flows through Graph</b><small>The same API ULI's front end, Azure search and chatbot would read.</small></div>
+    </div>
+    <div class="callout note">
+      <p><b>What the front end is:</b> a recreation of a few uli.org pages, built with AI agents, so ULI sees content flow the way it would on their own site. ULI's team is building its own front end, so a few content model slides show what carries over: the back end.</p>
+    </div>
+  </section>
+
+  <section id="sees">
+    <h2><span class="num">1</span>What ULI sees</h2>
+    <p class="lede">Eight moments, in the order they appear. The public web addresses are live now. The CMS editor and the API are shown live.</p>
+    <div class="scenes">
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>uli.optimoey.com</span></div><div class="body">
+        <span class="k">1</span><span class="t4">Topic 1</span><h4>ULI Global, in ULI's look</h4>
+        <p>Home, About, Events and a new Research library, in ULI's colors and layout, with a language switcher.</p>
+        <p class="proves">Proves: a headless front end can look like ULI, fed entirely from the CMS.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>CMS editor · New research report</span></div><div class="body">
+        <span class="k">2</span><span class="t4">Topic 1</span><h4>An editor creates a report</h4>
+        <p>A form with six required fields. Authors, council and sponsor are picked from shared records, topics come from a governed list that editors can apply but not extend, and the PDF and cover image come from the media library. An admin can retire a duplicate topic and move the content to the one to keep.</p>
+        <p class="proves">Proves: governance is built into the form, not a training manual.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>CMS editor · Preview · Versions</span></div><div class="body">
+        <span class="k">3</span><span class="t4">Topic 1</span><h4>Preview, schedule, roll back</h4>
+        <p>Preview in the real front end, schedule publication, then compare two versions of the About page and go back to the earlier one.</p>
+        <p class="proves">Proves: anyone can see who changed what, and undo it.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>Past Programs → /events</span></div><div class="body">
+        <span class="k">4</span><span class="t4">Topic 1</span><h4>Retire pages in bulk, keep the traffic</h4>
+        <p>Four old program pages on the Atlanta site are archived at once and a redirect is created for each. Open an old address: it lands on the events page with a permanent (301) redirect, in about a second.</p>
+        <p class="proves">Proves: cleanup is one action and search ranking survives.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>CMS editor · approvals and roles</span></div><div class="body">
+        <span class="k">5</span><span class="t4">Topic 2</span><h4>A council editor's limited view</h4>
+        <p>A council editor can edit their own chapter's pages and apply topics, but can't create them. Work then goes for review and a global admin approves. <span class="pill setup">Review step: setup pending</span></p>
+        <p class="proves">Proves: local teams move fast inside global guardrails.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>atlanta.uli.optimoey.com</span></div><div class="body">
+        <span class="k">6</span><span class="t4">Topic 3</span><h4>A chapter site, and one item on two sites</h4>
+        <p>ULI Atlanta has its own pages and events. The ULI Chicago reception is one shared item that appears on both sites. Edit it once and both update, in about 3 to 5 seconds.</p>
+        <p class="proves">Proves: write once, update once, no copies to chase. The answer to ~100 WordPress sites.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>uli.optimoey.com/es</span></div><div class="body">
+        <span class="k">7</span><span class="t4">Topic 3</span><h4>Another language</h4>
+        <p>Spanish Home and Research pages. A page that isn't translated yet shows the English version instead of an error. An AI translation agent drafts and a person approves (talk track).</p>
+        <p class="proves">Proves: multilingual without multiplying the work.</p></div></div>
+      <div class="scene"><div class="bar"><i></i><i></i><i></i><span>API · GraphQL</span></div><div class="body">
+        <span class="k">8</span><span class="t4">Topic 4</span><h4>What the API returns</h4>
+        <p>One call returns a report with its authors, council, sponsor and public-or-members-only access level. Publish an item and unpublish it, with the API result after each step. Create a draft through the API.</p>
+        <p class="proves">Proves: ULI's engineers get clean, predictable content to build on.</p></div></div>
+    </div>
+  </section>
+
+  <section id="show">
+    <h2><span class="num">2</span>Run of show</h2>
+    <p class="lede">The product demo runs 47 minutes, from Cat's introduction to the hand-back for the close (greyed rows). Questions that can't be finished go on a shared follow-up list, with written answers within 48 hours.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Time (ET)</th><th>ULI topic</th><th>Min</th><th>On screen</th><th>Hand-off</th></tr></thead>
+      <tbody>
+        <tr><td class="t edge">11:00–11:05</td><td class="edge">Introductions and overview</td><td class="edge">5</td><td class="edge">Cat</td><td class="edge">Cat hands to Marvin</td></tr>
+        <tr><td class="t">11:05–11:20</td><td>1. Content authoring</td><td>15</td><td>Scenes 1–4; content model slides</td><td class="handoff"><b>Hand to Icreon.</b> 30 sec at the end: how WordPress, Sitecore and Brightspot content moves into this model.</td></tr>
+        <tr><td class="t">11:20–11:35</td><td>2. Editorial backend, permissions, governance</td><td>15</td><td>Scene 5; version history and change log</td><td class="handoff"><b>Hand to Icreon.</b> How today's WordPress and Sitecore roles map into this model.</td></tr>
+        <tr><td class="t">11:35–11:45</td><td>3. Multisite and multilingual</td><td>10</td><td>Scenes 6 and 7</td><td class="handoff"><b>Hand to Icreon.</b> Rollout in waves, council champions, training.</td></tr>
+        <tr><td class="t">11:45–11:52</td><td>4. Platform overview (technical)</td><td>7</td><td>Scene 8; delivery slide; hosting answer</td><td class="handoff"><b>Hand to Icreon.</b> NetForum, 1–2 min.</td></tr>
+        <tr><td class="t edge">11:52–12:00</td><td class="edge">What sets us apart; next steps</td><td class="edge">8</td><td class="edge">Cat and Erika</td><td class="edge">Marvin hands back to Cat</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout note">
+      <p><b>If time runs short:</b> keep all five <span class="star">★</span> items and trim the talk-track rows first (form building, editorial calendar, Entra ID and scale).</p>
+    </div>
+  </section>
+
+  <section id="script">
+    <h2><span class="num">3</span>How the demo answers ULI's script</h2>
+    <p class="lede">ULI's agenda has four topics, each with things to show and questions to answer. <span class="star">★</span> marks the five things ULI explicitly asked to <i>see</i>. Highlighted cells are where Icreon speaks.</p>
+    <p><span class="pill ok">Working</span> in place on the demo instance &nbsp; <span class="pill setup">Setup pending</span> a few minutes of CMS setup first &nbsp; <span class="pill talk">Talk track</span> slide or explanation &nbsp; <span class="pill gap">Gap</span> known limitation (see <a href="#straight">Straight answers</a>)</p>
+
+    <h3>Topic 1: Content authoring experience (15 min)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>ULI asked about</th><th>What they will see</th><th>Status</th><th>Talking point</th></tr></thead>
+      <tbody>
+        <tr><td>Creating and editing content; which fields are required</td><td>A research report form that won't publish without title, summary, format, date, access level and an author. The API refuses incomplete items too.</td><td><span class="pill ok">Working</span></td><td>Required fields come out of the content model workshop in the first month.</td></tr>
+        <tr><td>Related content, media</td><td>Authors, council and sponsor linked from shared records; PDF and cover image from the media library; related events on the report.</td><td><span class="pill ok">Working</span></td><td>People profiles: ULI hasn't decided whether the roughly 13,300 live in the CMS or stay in NetForum.</td></tr>
+        <tr><td><span class="star">★</span> Editor applies global tags but can't create them; admin merges duplicates</td><td>Signed in as a council editor, apply topics from the ULI Topics list to the US and Canada report; there is no way to create one. Then, as admin, retire the deliberate duplicate ("Affordable Housing") and re-tag the content with "Housing – Affordable and Workforce".</td><td><span class="pill ok">Working</span></td><td>No one-click merge: retire the duplicate and re-tag. See <a href="#straight">Straight answers</a>.</td></tr>
+        <tr><td>Preview, scheduling, version history, rollback</td><td>Preview in the real front end, schedule a publish, compare two versions of About and roll back.</td><td><span class="pill ok">Working</span></td><td></td></tr>
+        <tr><td><span class="star">★</span> Bulk archive from one site, and create a redirect</td><td>Four retired Atlanta pages archived together, four redirects created, old addresses answer with a 301 to the events page within about a second.</td><td><span class="pill ok">Working</span></td><td>Matches Icreon's plan: every retired URL gets a 301 to its closest equivalent, managed as content in the CMS.</td></tr>
+        <tr><td>Content modelling, formats, reuse across sites</td><td>Content model slides: 22 content types, all defined in code. Formats: report, case study, article, webinar, podcast, course.</td><td><span class="pill ok">Working</span></td><td>Programs and the magazine are not modelled yet. They follow the same pattern and get shaped with ULI in discovery.</td></tr>
+        <tr><td class="handoff">Migration</td><td class="handoff">The content model and a report created through the API.</td><td class="handoff"><span class="pill talk">Talk track</span></td><td class="handoff"><b>Hand to Icreon.</b> The API that creates a report here is the one migration scripts use.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Topic 2: Editorial backend, permissions and governance (15 min)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>ULI asked about</th><th>What they will see</th><th>Status</th><th>Talking point</th></tr></thead>
+      <tbody>
+        <tr><td>Review and approval workflow</td><td>A report sent for review by a council editor, approved by a global reviewer, then published.</td><td><span class="pill setup">Setup pending</span></td><td>Reviewers can be set per site, section and language, which suits councils working under one governance model.</td></tr>
+        <tr><td>Role-based permissions; regional teams within global guardrails</td><td>A council editor, with edit rights limited to the ULI branches, compared with a global admin's view.</td><td><span class="pill ok">Working</span></td><td class="handoff"><b>Hand to Icreon.</b> How roles map from WordPress and Sitecore. Entra ID groups sync to roles (RFP 5.4.2).</td></tr>
+        <tr><td>Ownership, publishing controls, audit and reporting</td><td>Version history showing who changed what and when; the change log.</td><td><span class="pill ok">Working</span></td><td></td></tr>
+        <tr><td>Form building</td><td>The form builder in the editor (form elements are switched on in the CMS). The demo front end does not display forms.</td><td><span class="pill talk">Talk track</span></td><td>Keep it short.</td></tr>
+        <tr><td>Editorial calendar</td><td>Task lists and scheduled dates. A visual calendar is the optional Content Marketing Platform add-on.</td><td><span class="pill talk">Talk track</span></td><td>Position the calendar as optional. Don't imply it's included.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Topic 3: Multisite and multilingual management (10 min)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>ULI asked about</th><th>What they will see</th><th>Status</th><th>Talking point</th></tr></thead>
+      <tbody>
+        <tr><td>Multiple sites in one implementation; global and local together</td><td>ULI Global and ULI Atlanta side by side. Atlanta has its own address, pages and events, in the same template.</td><td><span class="pill ok">Working</span></td><td>Occasional editors dip in and out: make switching between sites look effortless.</td></tr>
+        <tr><td><span class="star">★</span> One item on two sites; what happens on each when the original is updated</td><td>The Chicago reception on both sites. Edit it once; both show the change in about 3 to 5 seconds.</td><td><span class="pill ok">Working</span></td><td>Repeated program text and event boilerplate across council sites collapse into shared items.</td></tr>
+        <tr><td>Localization and translation; regional variation</td><td>Spanish Home and Research pages. Untranslated pages fall back to English. Swedish is switched on but has no pages.</td><td><span class="pill ok">Working</span></td><td>Two languages shown. The "six languages" figure is ULI's own estimate and no list was given.</td></tr>
+        <tr><td>Staff sign-in with Microsoft Entra ID; scale and reliability</td><td>Slide: Opti ID with SAML or OIDC, user and group sync, 99.7% availability commitment (RFP 5.4, 5.9).</td><td><span class="pill talk">Talk track</span></td><td></td></tr>
+        <tr><td>Admin effort to run many sites and languages</td><td>One template with each site's own content, council champions, training by wave.</td><td><span class="pill talk">Talk track</span></td><td class="handoff"><b>Hand to Icreon.</b> Rollout and training plan.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Topic 4: Platform overview, technical part (7 min)</h3>
+    <div class="tablewrap"><table>
+      <thead><tr><th>ULI asked about</th><th>What they will see</th><th>Status</th><th>Talking point</th></tr></thead>
+      <tbody>
+        <tr><td><span class="star">★</span> One item linked to authors, a council and a sponsor, with public or members-only access, in the API response</td><td>A single query returns the US and Canada report with two authors, ULI Atlanta, PwC and "MemberOnly".</td><td><span class="pill ok">Working</span></td><td>See the members-only caveat in <a href="#straight">Straight answers</a>.</td></tr>
+        <tr><td><span class="star">★</span> Publish an item, then unpublish it, and show what the API returns each time</td><td>The API result before, after unpublish and after republish, about 1.5 to 3 seconds each way.</td><td><span class="pill ok">Working</span></td><td></td></tr>
+        <tr><td>Write through the API; draft preview link</td><td>A draft report created through the API, waiting for an editor. A signed, expiring link to one draft.</td><td><span class="pill ok">Working</span></td><td>Same mechanism migration scripts use to load content.</td></tr>
+        <tr><td>Webhook</td><td>Explained on the delivery slide, or shown on the CMS Webhooks page.</td><td><span class="pill gap">Gap</span></td><td>None is configured. See <a href="#straight">Straight answers</a>.</td></tr>
+        <tr><td>Hosting; where the CMS lives; who updates and backs it up</td><td>30-second answer.</td><td><span class="pill talk">Talk track</span></td><td>CMS and Graph in Optimizely's Azure; ULI's front end, search and chatbot in ULI's Azure.</td></tr>
+        <tr><td>NetForum, LMS, event platforms, marketing automation</td><td>Slide and talk track.</td><td><span class="pill talk">Talk track</span></td><td class="handoff"><b>Hand to Icreon.</b> NetForum, 1–2 min.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="straight">
+    <h2><span class="num">4</span>Straight answers</h2>
+    <p class="lede">Things the demo does not do, or that the RFP answered carefully. Open each for a suggested line.</p>
+    <div class="callout warn">
+      <p><b>Members-only content: the demo shows the idea, not real protection.</b> The page hides a members-only report behind a demo sign-in, but the public API key still returns the full text and the PDF link, and the PDF opens without signing in. ULI's lead engineer can see this by viewing the page source. Don't say the demo enforces access.</p>
+    </div>
+    <details open><summary>If asked how member-only content is protected in production</summary>
+      <p>The access level travels with the item in the API. In production, ULI's front end checks the visitor's session on the server and never sends member-only fields to anyone else. Optimizely Graph has a restricted access tier for exactly this, where the user's identity and roles are passed with the request (RFP 5.6.5), and the file itself sits in protected storage. ULI's front end owns the enforcement, as the RFP sets out.</p></details>
+    <details><summary>Tag merge: "show an admin merging two duplicate tags"</summary>
+      <p>The CMS has no one-click merge, and the RFP did not claim one (taxonomy is "configurable"). The honest answer, which can be shown: retire the duplicate (hide it and make it unselectable) and re-tag the content. AI agents can create and maintain categories on request, always with human approval (RFP 5.2.2). At migration scale this is a scripted clean-up during the audit.</p></details>
+    <details><summary>What can the council editor do, and see?</summary>
+      <p>The council editor holds the built-in Content Editors role (it opens the editor) plus a custom Council Editors role, and the CMS access rights for that role are set on the ULI branches. They can apply topics marked selectable, but can't create, edit or delete topics: that needs CMS administrator rights. Say they can <i>edit</i> only their branches. On this shared CMS they may still be able to <i>see</i> other sites' pages, so avoid saying they see only their own chapter.</p></details>
+    <details><summary>Bulk actions: "which actions can be performed in bulk?"</summary>
+      <p>The RFP rated bulk operations as custom (5.2.6): bulk tagging, metadata updates and publish or expire run through the REST API, the CMS MCP server and AI agents, always with human review, packaged as reusable scripts during implementation. The demo's bulk archive is exactly such a script. In the editor, selecting several pages and moving them to the trash is the manual version.</p></details>
+    <details><summary>Webhooks and "unpublished" events</summary>
+      <p>No webhook is set up on the demo instance, and the events this instance offers are created, updated, deleted, published, scheduled and locale-deleted, with no separate "unpublished" event. The RFP says webhooks fire when content is "published, updated, unpublished, deleted, or scheduled" (5.1.3). Avoid promising an unpublish event until it is confirmed.</p></details>
+    <details><summary>Speed of published changes</summary>
+      <p>A published change reaches the API in about 1.5 to 3 seconds and both sites in about 3 to 5 seconds, plus up to 10 seconds for the navigation menu. One Spanish page took minutes to appear this week. Say "seconds, usually", not "instant".</p></details>
+    <details><summary>Programs, the magazine, people profiles</summary>
+      <p>Events, people, organizations, topics and publications are modelled. Programs and the Urban Land magazine (articles, authors, sections) are not yet. They follow the same pattern, and shaping them with ULI is a discovery task. Whether 13,300 people profiles belong in the CMS is ULI's NetForum-versus-CMS decision.</p></details>
+    <details><summary>Accessibility of the editor, VPAT</summary>
+      <p>As the RFP states, Optimizely does not claim full WCAG 2.1 or 2.2 AA conformance for the editing interface and does not provide a VPAT. ULI's own front end can meet WCAG 2.2 AA, and accessibility agents help editors. Be upfront, as the RFP was.</p></details>
+    <details><summary>Where does the CMS live? Azure?</summary>
+      <p>The CMS and Graph run on Microsoft Azure in the region ULI chooses, in Optimizely's own account, not ULI's tenant. Optimizely keeps it patched, updated and backed up. The AI agents run on Google Cloud (US or EU) and work through the CMS APIs. ULI's front end, search and chatbot stay in ULI's Azure and pull content through Graph.</p></details>
+    <details><summary>About the demo content itself</summary>
+      <p>The authors are fictional and labelled [DEMO], the PDFs are placeholders, and PwC is the real co-publisher of the Emerging Trends reports. The ULI images are ULI's own, used for this ULI-audience demo only. The editor preview runs on the presenter's laptop, so that machine stays on for the whole demo.</p></details>
+  </section>
+
+  <section id="numbers">
+    <h2><span class="num">5</span>Numbers to have ready</h2>
+    <p class="lede">All from ULI's own November 10 estimates, as stated in the RFP response. None is confirmed.</p>
+    <div class="grid">
+      <div class="card"><b>About 40,400 pages and profiles</b><small>plus about 32,500 documents and media files</small></div>
+      <div class="card"><b>Sitecore library, about 20,000 items</b><small>7,100 content pages and 13,300 people profiles. Profiles in or out of the CMS: undecided.</small></div>
+      <div class="card"><b>WordPress</b><small>3 regional sites (about 3,000 pages), 85 council sites (about 200 pages each), about 12 other sites</small></div>
+      <div class="card"><b>Recordings stay in Azure</b><small>2,200 recordings, about 3 TB: linked, not migrated</small></div>
+    </div>
+  </section>
+
+  <section id="open">
+    <h2><span class="num">6</span>Still open before the demo</h2>
+    <p class="lede">As of Dec 8, early afternoon. The council-editor role and the topic tags are done; the approval sequence is the main CMS step left.</p>
+    <ul class="check">
+      <li><b>Add a two-step approval sequence</b> on Research, for the review workflow in Topic 2 and scene 5.</li>
+      <li><b>Test the council-editor sign-in again</b> shortly before 11:00, in a private window. It was denied at first and the cause wasn't identified.</li>
+      <li><b>Discard the junk drafts</b> on Home (v2332) and Research (v2358). Keep About draft v1881 for the version compare.</li>
+      <li><b>Webhook:</b> explain it on the delivery slide, or show the CMS Webhooks page.</li>
+      <li><b>Six languages:</b> name them, or keep them as a talk track. Two are shown live.</li>
+    </ul>
+    <div class="callout info">
+      <p><b>Done on Dec 8:</b> the Council Editors role is set up and the test user can sign in. The topic tags are verified: a council editor applies topics, and an admin retires the duplicate and re-tags.</p>
+    </div>
+  </section>
+
+  <section id="links">
+    <h2><span class="num">7</span>Links</h2>
+    <p class="lede">The public pages are live and open without a login.</p>
+    <div class="grid">
+      <div class="card"><b>ULI Global</b><a href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">uli.optimoey.com</a><br><small>Home, About, Events, Research, Spanish</small></div>
+      <div class="card"><b>Research library</b><a href="https://uli.optimoey.com/research" target="_blank" rel="noopener noreferrer">/research</a><br><small><a href="https://uli.optimoey.com/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US and Canada report (members only)</a> · <a href="https://uli.optimoey.com/research/emerging-trends-europe-2027" target="_blank" rel="noopener noreferrer">Europe report (public)</a></small></div>
+      <div class="card"><b>ULI Atlanta chapter</b><a href="https://atlanta.uli.optimoey.com/" target="_blank" rel="noopener noreferrer">atlanta.uli.optimoey.com</a><br><small><a href="https://atlanta.uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">Events</a> · <a href="https://atlanta.uli.optimoey.com/past-programs" target="_blank" rel="noopener noreferrer">Past Programs</a></small></div>
+      <div class="card"><b>Events on ULI Global</b><a href="https://uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">/events</a><br><small>The Chicago reception appears here and on the Atlanta events page</small></div>
+      <div class="card"><b>Spanish</b><a href="https://uli.optimoey.com/es" target="_blank" rel="noopener noreferrer">/es</a> · <a href="https://uli.optimoey.com/es/research" target="_blank" rel="noopener noreferrer">/es/research</a></div>
+      <div class="card"><b>Content model slides</b><a href="https://uli.optimoey.com/content-model.html.html" target="_blank" rel="noopener noreferrer">Open the slides</a><br><small>Press S for speaker notes</small></div>
+      <div class="card"><b>Every script item vs the instance</b><a href="https://mark.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dcbj6k29io6g00e21450&amp;spaceId=dcbj6k29io6g00e21440" target="_blank" rel="noopener noreferrer">Coverage matrix</a><br><small>The detailed version of section 3</small></div>
+      <div class="card"><b>Operator runbook</b><a href="https://mark.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dcc26ui9io6g00euee9g&amp;spaceId=dcbj6k29io6g00e21440" target="_blank" rel="noopener noreferrer">Run the demo</a><br><small>Commands and links, local or deployed</small></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Internal briefing for the Optimizely and Icreon team, not for ULI. Covers the product demo only; introductions, the close and next steps are run by Cat Ryan. Statuses reflect checks on the demo instance on Dec 8, 2026. Questions: Marvin Oey (Solutions Architect).
+  </div>
+</footer>
+
+<script src="/dev-quick-links.js"></script>
+</body>
+</html>
