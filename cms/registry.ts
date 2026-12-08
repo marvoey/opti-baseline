@@ -28,6 +28,7 @@ import UliOrganization, { UliOrganizationContentType } from './UliOrganization';
 import UliResearchReport, { UliResearchReportContentType } from './UliResearchReport';
 import UliReportList, { UliReportListBlockContentType } from './UliReportListBlock';
 import UliRedirect, { UliRedirectContentType } from './UliRedirect';
+import UliChildPageList, { UliChildPageListBlockContentType } from './UliChildPageListBlock';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -89,6 +90,8 @@ export const registeredContentTypes = [
   UliReportListBlockContentType,
   // Retired-page redirects (shared items read by proxy.ts)
   UliRedirectContentType,
+  // Lists the published child pages of the page it sits on (chapter Past Programs)
+  UliChildPageListBlockContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -120,5 +123,6 @@ initReactComponentRegistry({
     UliResearchReport,
     UliReportListBlock: UliReportList,
     UliRedirect,
+    UliChildPageListBlock: UliChildPageList,
   },
 });

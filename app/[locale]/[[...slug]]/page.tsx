@@ -1,7 +1,7 @@
 import { cache } from 'react';
 import type { Metadata } from 'next';
 import { getClient } from '@optimizely/cms-sdk';
-import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
+import { OptimizelyComponent, setContext, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { notFound } from 'next/navigation';
 import { DEFAULT_LOCALE, LOCALES } from '@/lib/locales';
 import { siteOrigin } from '@/lib/siteHost';
@@ -117,6 +117,8 @@ async function Page({ params }: Props) {
     notFound();
   }
 
+  // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
+  setContext({ currentContent: content });
   return <OptimizelyComponent content={content} />;
 }
 

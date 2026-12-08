@@ -168,6 +168,12 @@ async function main() {
       nodes: [
         banner('Past Programs Title Band', 'Past Programs', link('/events', 'See upcoming events')),
         mission('Programs from earlier years. Newer events are on our events calendar.'),
+        // Lists the published pages under Past Programs; archived ones drop off by themselves.
+        {
+          displayName: 'Program Recaps List',
+          contentType: 'UliChildPageListBlock',
+          properties: { Heading: 'Program recaps', EmptyText: 'There are no program recaps to show right now. See the events calendar for what is coming up.' },
+        },
       ],
     },
     ...LEGACY.map((l) => ({

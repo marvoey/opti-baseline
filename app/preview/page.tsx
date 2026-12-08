@@ -1,5 +1,5 @@
 import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
-import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
+import { OptimizelyComponent, setContext, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
 import Script from 'next/script';
 import { PreviewToolbarSlot } from './_components/PreviewToolbar';
@@ -32,6 +32,8 @@ async function Page({ searchParams }: Props) {
   const params = (await searchParams) as unknown as PreviewParams;
   const content = await getClient().getPreviewContent(params);
   const share = await buildShareState(params);
+  // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
+  setContext({ currentContent: content });
 
   const injectorSrc = new URL(
     '/util/javascript/communicationinjector.js',

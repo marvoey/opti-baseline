@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { getClient } from '@optimizely/cms-sdk';
-import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
+import { OptimizelyComponent, setContext, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { mintPreviewToken } from '@/lib/cms/previewToken';
 import { verifyShareToken } from '@/lib/shareLink';
 import ShareNotice from '../../_components/ShareNotice';
@@ -52,6 +52,8 @@ async function Page({ params }: Props) {
       return null;
     });
   if (!content) return <ShareNotice kind="unavailable" />;
+  // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
+  setContext({ currentContent: content });
 
   return (
     <>
