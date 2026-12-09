@@ -118,6 +118,12 @@
   .tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px;margin:8px 0}
   .tabs .tn{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--fir);color:var(--lf);font-size:12px;font-weight:800;text-align:center;line-height:22px;margin-right:8px}
   kbd{border:1px solid var(--n3);border-bottom-width:2px;border-radius:4px;padding:0 5px;font:12px ui-monospace,Menlo,Consolas,monospace;background:#fff}
+  .pg{border:1.5px dashed var(--go);border-radius:12px;padding:8px 14px 12px;margin:12px 0;background:#fbfef7}
+  .pg .lbl{margin-top:4px;color:#166E49}
+  .pg p{margin:.4em 0}
+  details.payload{margin:8px 0 0;padding:6px 12px;background:var(--n2)}
+  details.payload summary{font-size:13.5px}
+  details.payload pre{margin-top:8px;max-height:460px}
   @media print{.beat,.handbox{break-inside:avoid} a.btn{border:0;padding:0}}
 </style>
 </head>
@@ -185,10 +191,11 @@
     <div class="grid">
       <div class="card"><b>CMS editor</b><a href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms</a><br><small>Sign in with your Optimizely (Opti ID) account</small></div>
       <div class="card"><b>Code (GitHub)</b><a href="https://github.com/marvoey/opti-baseline/tree/urban-land-institute" target="_blank" rel="noopener noreferrer">marvoey/opti-baseline &middot; branch urban-land-institute</a></div>
-      <div class="card"><b>ULI Global</b><span class="only-local"><a href="http://localhost:3037/" target="_blank" rel="noopener noreferrer">localhost:3037</a></span><span class="only-dep"><a href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">uli.optimoey.com</a></span><br><small class="only-local">Served by your laptop: has all of your latest work</small><small class="only-dep">Served by the hosting service: no laptop needed</small></div>
+      <div class="card"><b>ULI Global</b><span class="only-local"><a href="https://localhost:3037/" target="_blank" rel="noopener noreferrer">localhost:3037</a></span><span class="only-dep"><a href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">uli.optimoey.com</a></span><br><small class="only-local">Served by your laptop: has all of your latest work</small><small class="only-dep">Served by the hosting service: no laptop needed</small></div>
       <div class="card"><b>ULI Atlanta chapter</b><span class="only-local"><a href="http://atlanta.localhost:3037/" target="_blank" rel="noopener noreferrer">atlanta.localhost:3037</a></span><span class="only-dep"><a href="https://atlanta.uli.optimoey.com/" target="_blank" rel="noopener noreferrer">atlanta.uli.optimoey.com</a></span><br><small class="only-local">Chrome or Edge only (they resolve *.localhost automatically)</small><small class="only-dep">A second site of the same CMS, on a subdomain</small></div>
-      <div class="card"><b>Content model slides</b><span class="only-local"><a href="http://localhost:3037/content-model.html" target="_blank" rel="noopener noreferrer">open the slides</a></span><span class="only-dep"><a href="https://uli.optimoey.com/content-model.html" target="_blank" rel="noopener noreferrer">open the slides</a></span> &middot; <a href="https://mark.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dcbk0gi9io6g00b707m0&amp;spaceId=dcbj6k29io6g00e21440" target="_blank" rel="noopener noreferrer">canvas copy</a><br><small>Press S for speaker notes</small></div>
+      <div class="card"><b>Content model slides</b><span class="only-local"><a href="https://localhost:3037/content-model.html" target="_blank" rel="noopener noreferrer">open the slides</a></span><span class="only-dep"><a href="https://uli.optimoey.com/content-model.html" target="_blank" rel="noopener noreferrer">open the slides</a></span> &middot; <a href="https://mark.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dcbk0gi9io6g00b707m0&amp;spaceId=dcbj6k29io6g00e21440" target="_blank" rel="noopener noreferrer">canvas copy</a><br><small>Press S for speaker notes</small></div>
       <div class="card"><b>Script coverage matrix</b><a href="https://mark.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dcbj6k29io6g00e21450&amp;spaceId=dcbj6k29io6g00e21440" target="_blank" rel="noopener noreferrer">Every script item vs the instance</a><br><small>Source: ULI's "Global CMS Demo Agenda"</small></div>
+      <div class="card"><b>GraphQL Playground</b>Run <code>yarn demo:api playground</code> and open the link it prints.<br><small>It uses the public key from <code>.env</code> (published content only, like the website). The key is deliberately not on this page, which is public. Don't use the GraphiQL item in the CMS menu: we haven't checked which rights it runs with, and it may show drafts and expired items.</small></div>
     </div>
   </section>
 
@@ -198,8 +205,8 @@
     <ol class="steps">
       <li class="only-local"><strong>Start the local site</strong> Keep this terminal open during the demo.
         <div class="cmd"><button class="copy" type="button">Copy</button><pre><code>yarn dev</code></pre></div>
-        <p>Open <a href="http://localhost:3037/" target="_blank" rel="noopener noreferrer">localhost:3037</a> (ULI Global) and <a href="http://atlanta.localhost:3037/" target="_blank" rel="noopener noreferrer">atlanta.localhost:3037</a> (ULI Atlanta). The first load of each page takes a few seconds while it compiles. Changed <code>.env</code> or switched branch? Stop <code>yarn dev</code> (Ctrl+C) and start it again: it reads <code>.env</code> only at start-up.</p>
-        <div class="callout info"><p><b>Visual Builder uses your laptop.</b> When you edit ULI pages, the CMS preview loads <code>http://localhost:3037/preview</code>, so the preview only works while <code>yarn dev</code> is running on the presenter's machine.</p></div>
+        <p>Open <a href="https://localhost:3037/" target="_blank" rel="noopener noreferrer">localhost:3037</a> (ULI Global) and <a href="http://atlanta.localhost:3037/" target="_blank" rel="noopener noreferrer">atlanta.localhost:3037</a> (ULI Atlanta). The first load of each page takes a few seconds while it compiles. Changed <code>.env</code> or switched branch? Stop <code>yarn dev</code> (Ctrl+C) and start it again: it reads <code>.env</code> only at start-up.</p>
+        <div class="callout info"><p><b>Visual Builder uses your laptop.</b> When you edit ULI pages, the CMS preview loads <code>https://localhost:3037/preview</code>, so the preview only works while <code>yarn dev</code> is running on the presenter's machine.</p></div>
       </li>
       <li class="only-dep"><strong>Open the deployed sites</strong> Nothing has to run on your laptop for the pages your audience sees.
         <p>Open <a href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">uli.optimoey.com</a> (ULI Global) and <a href="https://atlanta.uli.optimoey.com/" target="_blank" rel="noopener noreferrer">atlanta.uli.optimoey.com</a> (ULI Atlanta).</p>
@@ -220,8 +227,8 @@ yarn demo:api linked                                    <span class="c"># the li
       <li><strong>Open the tabs you'll need</strong>
         <ul>
           <li><b>CMS:</b> <a href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">editor</a>. In the page tree: <b>Urban Land Institute</b> (ULI Global) and <b>ULI Atlanta</b>. In assets, the <b>Urban Land Institute</b> folder: <i>ULI Events (demo)</i>, <i>ULI Research (demo)</i>, <i>ULI Atlanta (demo)</i>.</li>
-          <li><b>Sites:</b> <span class="only-local"><a href="http://localhost:3037/research" target="_blank" rel="noopener noreferrer">/research</a></span><span class="only-dep"><a href="https://uli.optimoey.com/research" target="_blank" rel="noopener noreferrer">/research</a></span>, <span class="only-local"><a href="http://localhost:3037/events" target="_blank" rel="noopener noreferrer">ULI Global /events</a></span><span class="only-dep"><a href="https://uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">ULI Global /events</a></span>, <span class="only-local"><a href="http://atlanta.localhost:3037/events" target="_blank" rel="noopener noreferrer">Atlanta /events</a></span><span class="only-dep"><a href="https://atlanta.uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">Atlanta /events</a></span>, <span class="only-local"><a href="http://localhost:3037/es" target="_blank" rel="noopener noreferrer">/es</a></span><span class="only-dep"><a href="https://uli.optimoey.com/es" target="_blank" rel="noopener noreferrer">/es</a></span>.</li>
-          <li><b>Slides:</b> <span class="only-local"><a href="http://localhost:3037/content-model.html" target="_blank" rel="noopener noreferrer">content model</a></span><span class="only-dep"><a href="https://uli.optimoey.com/content-model.html" target="_blank" rel="noopener noreferrer">content model</a></span>.</li>
+          <li><b>Sites:</b> <span class="only-local"><a href="https://localhost:3037/research" target="_blank" rel="noopener noreferrer">/research</a></span><span class="only-dep"><a href="https://uli.optimoey.com/research" target="_blank" rel="noopener noreferrer">/research</a></span>, <span class="only-local"><a href="https://localhost:3037/events" target="_blank" rel="noopener noreferrer">ULI Global /events</a></span><span class="only-dep"><a href="https://uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">ULI Global /events</a></span>, <span class="only-local"><a href="http://atlanta.localhost:3037/events" target="_blank" rel="noopener noreferrer">Atlanta /events</a></span><span class="only-dep"><a href="https://atlanta.uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">Atlanta /events</a></span>, <span class="only-local"><a href="https://localhost:3037/es" target="_blank" rel="noopener noreferrer">/es</a></span><span class="only-dep"><a href="https://uli.optimoey.com/es" target="_blank" rel="noopener noreferrer">/es</a></span>.</li>
+          <li><b>Slides:</b> <span class="only-local"><a href="https://localhost:3037/content-model.html" target="_blank" rel="noopener noreferrer">content model</a></span><span class="only-dep"><a href="https://uli.optimoey.com/content-model.html" target="_blank" rel="noopener noreferrer">content model</a></span>.</li>
           <li>A <b>second terminal</b> in the project folder for the <code>yarn demo:*</code> commands.</li>
         </ul>
       </li>
@@ -243,15 +250,17 @@ yarn demo:api linked                                    <span class="c"># the li
       <li><b>Sign in as the council editor</b> in a <b>private window</b> (email and password; see <a href="#b2-1">2.1</a>) and leave it open on the CMS.</li>
       <li><b>Open these tabs, in this order</b>, in your normal (admin) window. Each link opens a new tab:
         <div class="tabs">
-          <div><span class="tn">1</span><span class="only-local"><a class="btn" href="http://localhost:3037/content-model.html#/0" target="_blank" rel="noopener noreferrer">Content model slides &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/0" target="_blank" rel="noopener noreferrer">Content model slides &#8599;</a></span></div>
-          <div><span class="tn">2</span><span class="only-local"><a class="btn" href="http://localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span></div>
-          <div><span class="tn">3</span><span class="only-local"><a class="btn" href="http://localhost:3037/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span></div>
+          <div><span class="tn">1</span><span class="only-local"><a class="btn" href="https://localhost:3037/content-model.html#/0" target="_blank" rel="noopener noreferrer">Content model slides &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/0" target="_blank" rel="noopener noreferrer">Content model slides &#8599;</a></span></div>
+          <div><span class="tn">2</span><span class="only-local"><a class="btn" href="https://localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span></div>
+          <div><span class="tn">3</span><span class="only-local"><a class="btn" href="https://localhost:3037/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span></div>
           <div><span class="tn">4</span><span class="only-local"><a class="btn" href="http://atlanta.localhost:3037/past-programs" target="_blank" rel="noopener noreferrer">ULI Atlanta: Past Programs &#8599;</a></span><span class="only-dep"><a class="btn" href="https://atlanta.uli.optimoey.com/past-programs" target="_blank" rel="noopener noreferrer">ULI Atlanta: Past Programs &#8599;</a></span></div>
           <div><span class="tn">5</span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS as admin &#8599;</a></div>
           <div><span class="tn">6</span>Private window: CMS as council editor</div>
           <div><span class="tn">7</span>A terminal in the project folder, with a second terminal running <code>yarn dev</code></div>
+          <div><span class="tn">8</span>GraphQL Playground: run <code>yarn demo:api playground</code> and open the link it prints</div>
         </div></li>
       <li><b>Make the terminal readable:</b> large font, dark background, cleared screen. The API steps in Topics 1 and 4 run there.</li>
+      <li><b>Make the Playground readable</b> (tab 8): zoom in (<kbd>Ctrl</kbd>+<kbd>+</kbd>) and clear the editor. Run the 4.2 query once so the first run in front of the audience isn't the slow one.</li>
     </ol>
     <div class="callout note">
       <p><b>About the CMS links:</b> they open the CMS editor's home screen. The steps say exactly where to click from there. The site and slide links follow the <b>Locally / Deployed</b> switch at the top of the page. Every link opens in a new tab.</p>
@@ -262,7 +271,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat" id="b1-1">
 <div class="beat-h"><span class="bn">1.1</span><h4>The front end you will see</h4><span class="min">1 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
-<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-local"><a class="btn" href="http://localhost:3037/research" target="_blank" rel="noopener noreferrer">Research library &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/research" target="_blank" rel="noopener noreferrer">Research library &#8599;</a></span></div>
+<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="https://localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-local"><a class="btn" href="https://localhost:3037/research" target="_blank" rel="noopener noreferrer">Research library &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/research" target="_blank" rel="noopener noreferrer">Research library &#8599;</a></span></div>
 <div class="lbl">Do</div><ol class="do"><li>Switch to tab 2 (ULI Global Home). Scroll slowly past the hero, the mission statement and the stats.</li><li>Click <b>Research</b> in the main menu to show the research library.</li><li>Point at the language switcher in the header. Don't switch yet: that comes in Topic 3.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>This is a recreation of a few uli.org pages. We built it with AI agents so you can watch content move the way it would on your own site.</p><p>Your team is building its own front end, so think of this as a stand-in. What carries over is everything behind it: the content model, the editing experience, the governance and the API. That's what I'll focus on.</p></div>
 <div class="notes"><p><b>Don't:</b> present this front end as a proposed design for ULI.</p></div>
@@ -270,7 +279,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat" id="b1-2">
 <div class="beat-h"><span class="bn">1.2</span><h4>The content model, on two slides</h4><span class="min">2 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
-<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://localhost:3037/content-model.html#/1" target="_blank" rel="noopener noreferrer">Slide 2: the model &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/1" target="_blank" rel="noopener noreferrer">Slide 2: the model &#8599;</a></span><span class="only-local"><a class="btn" href="http://localhost:3037/content-model.html#/2" target="_blank" rel="noopener noreferrer">Slide 3: one report &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/2" target="_blank" rel="noopener noreferrer">Slide 3: one report &#8599;</a></span><span class="only-local"><a class="btn" href="http://localhost:3037/content-model.html#/3" target="_blank" rel="noopener noreferrer">Slide 4: pages and blocks (optional) &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/3" target="_blank" rel="noopener noreferrer">Slide 4: pages and blocks (optional) &#8599;</a></span></div>
+<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="https://localhost:3037/content-model.html#/1" target="_blank" rel="noopener noreferrer">Slide 2: the model &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/1" target="_blank" rel="noopener noreferrer">Slide 2: the model &#8599;</a></span><span class="only-local"><a class="btn" href="https://localhost:3037/content-model.html#/2" target="_blank" rel="noopener noreferrer">Slide 3: one report &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/2" target="_blank" rel="noopener noreferrer">Slide 3: one report &#8599;</a></span><span class="only-local"><a class="btn" href="https://localhost:3037/content-model.html#/3" target="_blank" rel="noopener noreferrer">Slide 4: pages and blocks (optional) &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/3" target="_blank" rel="noopener noreferrer">Slide 4: pages and blocks (optional) &#8599;</a></span></div>
 <div class="lbl">Do</div><ol class="do"><li>Switch to tab 1 and go to slide 2, &quot;One model covers every ULI experience&quot;.</li><li>Walk down the table: events, people, organizations, topics, publications, websites. Point out the two <i>Proposed</i> rows (Programs, Magazine).</li><li>Go to slide 3, &quot;How a research report connects&quot;.</li><li>Press <kbd>S</kbd> beforehand if you want the speaker notes in a second window.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>Your script asks whether we can accommodate events, people, organizations, topics and publications. Each of those is its own content type here. People, organizations and events are shared records: created once, linked from anywhere, never copied.</p><p>Two rows say <i>Proposed</i>: programs and the magazine. They follow the same pattern, and we'd shape them with you in discovery.</p><p>Here's one research report. The two authors, the council and the sponsor are links to shared records. Topics come from one governed list. The PDF and the cover image come from the media library. Six of the fourteen fields are required, so a report can't go out half-finished. I'll show you that next.</p></div>
 </div></div>
@@ -285,7 +294,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat" id="b1-4">
 <div class="beat-h"><span class="bn">1.4</span><h4>Related content and media</h4><span class="min">2 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
-<div class="lbl">Open</div><div class="opens"><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a><span class="only-local"><a class="btn" href="http://localhost:3037/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span></div>
+<div class="lbl">Open</div><div class="opens"><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a><span class="only-local"><a class="btn" href="https://localhost:3037/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/research/emerging-trends-us-canada-2027" target="_blank" rel="noopener noreferrer">US report page &#8599;</a></span></div>
 <div class="lbl">Do</div><ol class="do"><li>In the CMS, open <b>Research &gt; Emerging Trends &hellip; United States and Canada 2027</b>.</li><li>Switch to the all-properties (form) view and scroll through the fields: <b>Authors</b> (Jordan Ellis, Maya Okafor), <b>Council</b> (ULI Atlanta), <b>Sponsors</b> (PwC), <b>Cover image</b>, <b>Report file</b> (PDF), <b>Related events</b>, <b>Access level</b> (<i>MemberOnly</i>).</li><li>Switch to tab 3 (the US report page) and show the same links on the site, plus the <i>Members only</i> panel.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>This is a real report from the library. The authors, council and sponsor are linked records, not text. Change a profile once and every report that links to it picks up the change.</p><p>The PDF and cover image come from the media library, and related events link to the event records you'll see again in Topic 3.</p><p>This one is marked members-only. The access level travels with the report, and your front end decides what a visitor sees. I'll come back to that in the API.</p></div>
 <div class="notes"><p><b>If asked about people profiles:</b> ULI hasn't decided whether the roughly 13,300 profiles live in the CMS or stay in NetForum. Both work with this model.</p><p><b>Don't:</b> say members-only content is protected in this demo: see <a href="#limits">Known limitations</a>.</p></div>
@@ -363,7 +372,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat" id="b3-1">
 <div class="beat-h"><span class="bn">3.1</span><h4>Two sites in one implementation</h4><span class="min">3 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
-<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://atlanta.localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Atlanta: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://atlanta.uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Atlanta: Home &#8599;</a></span><span class="only-local"><a class="btn" href="http://localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
+<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://atlanta.localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Atlanta: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://atlanta.uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Atlanta: Home &#8599;</a></span><span class="only-local"><a class="btn" href="https://localhost:3037/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/" target="_blank" rel="noopener noreferrer">ULI Global: Home &#8599;</a></span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
 <div class="lbl">Do</div><ol class="do"><li>Open ULI Atlanta Home. Show the green strip under the menu and its <b>&larr; ULI Global</b> link.</li><li>In the CMS (admin), collapse the tree so <b>Urban Land Institute</b> and <b>ULI Atlanta</b> sit side by side.</li><li>Optionally open <b>Settings &gt; Applications</b> and show the two applications, each with its own address. <b>Look, don't change anything:</b> this is shared with other demo sites.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>Your hundred-plus WordPress sites become sites of one platform. This is ULI Atlanta: its own address, pages and menu, built from the same content model and the same blocks as the global site.</p><p>In the CMS they're two trees side by side. Each site has its own pages and editors, and they share people, organizations, events, research and media.</p></div>
 </div></div>
@@ -371,7 +380,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat-h"><span class="bn">3.2</span><h4><span class="star">&starf;</span> One item on two sites, updated once</h4><span class="min">3 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
 <p class="asked">ULI asked: &ldquo;How is content reused without duplication? Show one item across two sites, and what happens on each site when the original is updated.&rdquo;</p>
-<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://localhost:3037/events" target="_blank" rel="noopener noreferrer">ULI Global: Events &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">ULI Global: Events &#8599;</a></span><span class="only-local"><a class="btn" href="http://atlanta.localhost:3037/events" target="_blank" rel="noopener noreferrer">ULI Atlanta: Events &#8599;</a></span><span class="only-dep"><a class="btn" href="https://atlanta.uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">ULI Atlanta: Events &#8599;</a></span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
+<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="https://localhost:3037/events" target="_blank" rel="noopener noreferrer">ULI Global: Events &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">ULI Global: Events &#8599;</a></span><span class="only-local"><a class="btn" href="http://atlanta.localhost:3037/events" target="_blank" rel="noopener noreferrer">ULI Atlanta: Events &#8599;</a></span><span class="only-dep"><a class="btn" href="https://atlanta.uli.optimoey.com/events" target="_blank" rel="noopener noreferrer">ULI Atlanta: Events &#8599;</a></span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
 <div class="lbl">Do</div><ol class="do"><li>Open both events pages side by side and find <i>ULI Chicago: Mixed-Use Development Reception (Demo)</i> on each.</li><li>In the CMS (admin), search for <code>Chicago</code> and open <i>ULI Chicago: Mixed-Use Development Reception (Demo)</i>.</li><li>Add <code> &ndash; Updated</code> to the end of the <b>Title</b>, then <b>Publish</b>.</li><li>Refresh both events pages. Both show the new title within about 3 to 5 seconds.</li><li>Change the title back and publish again, or republish the previous version from Versions.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>Here's one event, created once, appearing on the global calendar and on the Atlanta chapter's events page.</p><p>I'll change it once, in one place, and publish.</p><p>Both sites show the change within seconds. There are no copies to chase, which is what turns repeated program text across 80 council sites into a single record.</p></div>
 <div class="notes"><p><b>If it hasn't changed after 10 s:</b> refresh again. Say &quot;seconds, usually&quot;, never &quot;instant&quot;.</p><p><b>Make sure:</b> the title is back to the original before you move on.</p></div>
@@ -379,7 +388,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat" id="b3-3">
 <div class="beat-h"><span class="bn">3.3</span><h4>Languages</h4><span class="min">3 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
-<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://localhost:3037/es" target="_blank" rel="noopener noreferrer">Spanish Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/es" target="_blank" rel="noopener noreferrer">Spanish Home &#8599;</a></span><span class="only-local"><a class="btn" href="http://localhost:3037/es/research" target="_blank" rel="noopener noreferrer">Spanish Research &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/es/research" target="_blank" rel="noopener noreferrer">Spanish Research &#8599;</a></span><span class="only-local"><a class="btn" href="http://localhost:3037/es/about-uli" target="_blank" rel="noopener noreferrer">About in Spanish (falls back) &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/es/about-uli" target="_blank" rel="noopener noreferrer">About in Spanish (falls back) &#8599;</a></span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
+<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="https://localhost:3037/es" target="_blank" rel="noopener noreferrer">Spanish Home &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/es" target="_blank" rel="noopener noreferrer">Spanish Home &#8599;</a></span><span class="only-local"><a class="btn" href="https://localhost:3037/es/research" target="_blank" rel="noopener noreferrer">Spanish Research &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/es/research" target="_blank" rel="noopener noreferrer">Spanish Research &#8599;</a></span><span class="only-local"><a class="btn" href="https://localhost:3037/es/about-uli" target="_blank" rel="noopener noreferrer">About in Spanish (falls back) &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/es/about-uli" target="_blank" rel="noopener noreferrer">About in Spanish (falls back) &#8599;</a></span><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
 <div class="lbl">Do</div><ol class="do"><li>On ULI Global, use the language switcher to choose Español, or open the Spanish home page directly.</li><li>Open the Spanish Research page.</li><li>Open a page that isn't translated yet, such as About in Spanish: it shows the English version, not an error.</li><li>In the CMS, open <b>Home</b> and switch the editing language to Spanish to show both versions side by side.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>The site runs in English and Spanish here. Translation is per field, so dates, choices and links to shared records stay the same in every language.</p><p>A page that isn't translated yet shows the English version, so visitors never hit a dead end while a translation is in progress.</p><p>An AI translation agent can draft a translation, and an editor approves it. You mentioned around six languages for the library; adding one is a setting, not a rebuild.</p></div>
 <div class="notes"><p><b>Swedish:</b> is enabled in the CMS and appears in the switcher, but has no translated pages. Avoid clicking it.</p><p><b>Rehearse:</b> the About fallback once before the demo.</p></div>
@@ -396,7 +405,7 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat" id="b4-1">
 <div class="beat-h"><span class="bn">4.1</span><h4>How content reaches every channel</h4><span class="min">1 min</span><span class="pill ok">Ready</span></div>
 <div class="beat-b">
-<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="http://localhost:3037/content-model.html#/4" target="_blank" rel="noopener noreferrer">Slide 5: delivery &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/4" target="_blank" rel="noopener noreferrer">Slide 5: delivery &#8599;</a></span></div>
+<div class="lbl">Open</div><div class="opens"><span class="only-local"><a class="btn" href="https://localhost:3037/content-model.html#/4" target="_blank" rel="noopener noreferrer">Slide 5: delivery &#8599;</a></span><span class="only-dep"><a class="btn" href="https://uli.optimoey.com/content-model.html#/4" target="_blank" rel="noopener noreferrer">Slide 5: delivery &#8599;</a></span></div>
 <div class="lbl">Do</div><ol class="do"><li>Switch to tab 1 and go to slide 5, &quot;From the CMS to every channel&quot;.</li></ol>
 <div class="lbl">Say</div><div class="say"><p>Everything you've seen is delivered through Optimizely Graph, a GraphQL API on a global CDN. Your front end, your Azure search and your chatbot all read the same content, with the same rules.</p><p>The REST API writes in: migration scripts and the NetForum sync. Webhooks tell your systems when content changes.</p></div>
 </div></div>
@@ -405,6 +414,75 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat-b">
 <p class="asked">ULI asked: &ldquo;Show one item linked to authors, a council and a sponsor, with a public or member-only access level, in the API response.&rdquo;</p>
 <div class="lbl">Do</div><ol class="do"><li>Switch to the terminal and run:<div class="cmd"><button class="copy" type="button">Copy</button><pre><code>yarn demo:api linked</code></pre></div></li><li>Scroll through the output. Point at the query first, then in the response at <code>Authors</code>, <code>Council</code>, <code>Sponsors</code>, <code>"AccessLevel": "MemberOnly"</code> and <code>categories</code> (the topics).</li></ol>
+<div class="pg">
+<div class="lbl">Or in the GraphQL Playground (looks better on screen)</div>
+<ol class="do"><li>Switch to tab 8 (the Playground). Paste this query and press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> (or the &#9654; button). The report key is already in the query, so there are no variables to fill in.<div class="cmd"><button class="copy" type="button">Copy</button><pre><code><span class="c"># One report with its linked authors, council and sponsor, and its access level</span>
+query LinkedReport {
+  UliResearchReport(where: { _metadata: { key: { eq: "e2965d897b05a487eb29dc9169b0145f" } } }) {
+    items {
+      Title
+      AccessLevel
+      ReportType
+      PublishedOn
+      Authors { ... on UliPerson { FullName JobTitle Company } }
+      Council { ... on UliOrganization { Name OrganizationType Region } }
+      Sponsors { ... on UliOrganization { Name OrganizationType } }
+      _itemMetadata { categories }
+      _metadata { key status published url { default } }
+    }
+  }
+}</code></pre></div></li><li>In the response, point at <code>Authors</code>, <code>Council</code>, <code>Sponsors</code> and <code>"AccessLevel": "MemberOnly"</code>. Use the <b>Docs</b> panel or autocomplete (<kbd>Ctrl</kbd>+<kbd>Space</kbd>) to show that the schema comes from the content model.</li><li>The topics arrive as references to the governed topic list. To show their names, run this second query:<div class="cmd"><button class="copy" type="button">Copy</button><pre><code><span class="c"># The report's two topics, looked up in the governed topic list</span>
+query TopicNames {
+  _TaxonomyTerm(
+    locale: en
+    where: { _metadata: { key: { in: ["kf5384756fff48d68402aab3fd32d515", "gbaa209687ba4b3eb74d38d953230967"] } } }
+  ) {
+    items { _metadata { key displayName } }
+  }
+}</code></pre></div></li></ol>
+<details class="payload"><summary>Expected response: the linked report</summary><pre><code>{
+  "data": {
+    "UliResearchReport": {
+      "items": [
+        {
+          "Title": "Emerging Trends in Real Estate® United States and Canada 2027",
+          "AccessLevel": "MemberOnly",
+          "ReportType": "ResearchReport",
+          "PublishedOn": "2026-10-27T12:00:00.000Z",
+          "Authors": [
+            { "FullName": "Jordan Ellis", "JobTitle": "Senior Fellow, Real Estate Economics", "Company": "Urban Land Institute" },
+            { "FullName": "Maya Okafor", "JobTitle": "Director, Research and Insights", "Company": "ULI Americas" }
+          ],
+          "Council": [ { "Name": "ULI Atlanta", "OrganizationType": "Council", "Region": "Americas" } ],
+          "Sponsors": [ { "Name": "PwC", "OrganizationType": "Sponsor" } ],
+          "_itemMetadata": {
+            "categories": [
+              "cms://taxonomy/categories/kf5384756fff48d68402aab3fd32d515",
+              "cms://taxonomy/categories/gbaa209687ba4b3eb74d38d953230967"
+            ]
+          },
+          "_metadata": {
+            "key": "e2965d897b05a487eb29dc9169b0145f",
+            "status": "Published",
+            "published": "2026-12-08T15:18:05.497Z",
+            "url": { "default": "/research/emerging-trends-us-canada-2027/" }
+          }
+        }
+      ]
+    }
+  }
+}</code></pre></details>
+<details class="payload"><summary>Expected response: the topic names</summary><pre><code>{
+  "data": {
+    "_TaxonomyTerm": {
+      "items": [
+        { "_metadata": { "key": "gbaa209687ba4b3eb74d38d953230967", "displayName": "Capital Markets" } },
+        { "_metadata": { "key": "kf5384756fff48d68402aab3fd32d515", "displayName": "Emerging Trends" } }
+      ]
+    }
+  }
+}</code></pre></details>
+</div>
 <div class="lbl">Say</div><div class="say"><p>This is the exact query a front end sends, and the exact response it gets. One call returns the US and Canada report with its two authors, the ULI Atlanta council, PwC as sponsor, its topics, and the access level: members-only.</p><p>Your front end uses that access level to decide what each visitor sees. In production it checks the member's session on the server and never sends members-only fields to anyone else. Graph has a restricted access tier for exactly that.</p></div>
 <div class="notes"><p><b>Be candid:</b> this demo's public key returns the full report, and the member sign-in on the page is a demo toggle. Don't claim the demo enforces access (<a href="#limits">Known limitations</a>).</p></div>
 </div></div>
@@ -413,6 +491,47 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat-b">
 <p class="asked">ULI asked: &ldquo;Publish an item, then unpublish it, and show what the API returns each time.&rdquo;</p>
 <div class="lbl">Do</div><ol class="do"><li>Run:<div class="cmd"><button class="copy" type="button">Copy</button><pre><code>yarn demo:api cycle</code></pre></div></li><li>Narrate the three blocks: <b>1. Graph now</b> (the Europe report is live), <b>2. Unpublish</b> (gone from the API, with the seconds it took), <b>3. Publish again</b> (back, with the seconds).</li><li><b>Alternative:</b> run <code>yarn demo:api watch</code> next to the CMS, and publish or expire the Europe report yourself in the editor. Stop it with Ctrl+C.</li></ol>
+<div class="pg">
+<div class="lbl">Or in the GraphQL Playground, next to the CMS</div>
+<p>The terminal measures the seconds for you. In the Playground, the audience watches the change happen. Put the Playground (tab 8) and the CMS side by side.</p>
+<ol class="do"><li>Paste and run this query. The Europe report is live: <code>"total": 1</code>.<div class="cmd"><button class="copy" type="button">Copy</button><pre><code><span class="c"># Is the Europe report live on the public API right now?</span>
+query ReportStatus {
+  UliResearchReport(where: { _metadata: { key: { eq: "e882c7da543cedd70667779dfc5a3714" } } }) {
+    total
+    items { Title AccessLevel _metadata { status published url { default } } }
+  }
+}</code></pre></div></li><li>In the CMS, expire the Europe report (as in the <code>watch</code> alternative). Run the query again: <code>"total": 0</code> and <code>"items": []</code>. If it's still there, wait a second and run it again.</li><li>Publish the report again in the CMS and run the query once more. It's back.</li></ol>
+<details class="payload"><summary>Expected responses: published, then unpublished</summary><pre><code># Published
+{
+  "data": {
+    "UliResearchReport": {
+      "total": 1,
+      "items": [
+        {
+          "Title": "Emerging Trends in Real Estate® Europe 2027",
+          "AccessLevel": "Public",
+          "_metadata": {
+            "status": "Published",
+            "published": "2026-12-07T23:04:29.675Z",
+            "url": { "default": "/research/emerging-trends-europe-2027/" }
+          }
+        }
+      ]
+    }
+  }
+}
+
+# Unpublished (expired)
+{
+  "data": {
+    "UliResearchReport": {
+      "total": 0,
+      "items": []
+    }
+  }
+}</code></pre></details>
+<p class="notes"><b>Make sure:</b> the Europe report ends published. The terminal command restores itself; the Playground route doesn't.</p>
+</div>
 <div class="lbl">Say</div><div class="say"><p>Now publish and unpublish, with what the API returns each time. This uses the public Europe report.</p><p>Unpublished: it's gone from the API in a couple of seconds. Published again: it's back just as fast. Your front end, search and chatbot see the same change at the same moment.</p></div>
 <div class="notes"><p><b>Timing:</b> usually 1.5 to 3 seconds each way. Say &quot;seconds&quot;, not &quot;instant&quot;.</p><p><b>It restores itself:</b> the report ends published again.</p></div>
 </div></div>
@@ -421,6 +540,39 @@ yarn demo:api linked                                    <span class="c"># the li
 <div class="beat-b">
 <div class="lbl">Open</div><div class="opens"><a class="btn" href="https://app-epsamoey0012f6ygp001.cms.optimizely.com/ui/cms" target="_blank" rel="noopener noreferrer">CMS editor (admin) &#8599;</a></div>
 <div class="lbl">Do</div><ol class="do"><li>Run:<div class="cmd"><button class="copy" type="button">Copy</button><pre><code>yarn demo:api write "Demo: Created by a migration script"</code></pre></div></li><li>In the CMS, open <b>Research</b>: the new report is there as a draft, not on the site.</li></ol>
+<div class="pg">
+<div class="lbl">Then prove it in the GraphQL Playground</div>
+<p>Run this query in tab 8. The new draft isn't in the public API (<code>"total": 0</code>), because nothing is public until an editor publishes it. Then change <code>Demo: Created</code> to <code>Emerging</code> and run it again: the same filter finds the two published reports.</p>
+<div class="cmd"><button class="copy" type="button">Copy</button><pre><code><span class="c"># The draft the write step created: not in the public API until an editor publishes it</span>
+query ApiDrafts {
+  UliResearchReport(where: { _metadata: { displayName: { startsWith: "Demo: Created" } } }) {
+    total
+    items { Title _metadata { displayName status } }
+  }
+}</code></pre></div>
+<details class="payload"><summary>Expected responses</summary><pre><code># As written (the draft is not public)
+{
+  "data": {
+    "UliResearchReport": {
+      "total": 0,
+      "items": []
+    }
+  }
+}
+
+# With "Emerging" instead of "Demo: Created" (the two published reports)
+{
+  "data": {
+    "UliResearchReport": {
+      "total": 2,
+      "items": [
+        { "Title": "Emerging Trends in Real Estate® United States and Canada 2027", "_metadata": { "displayName": "Emerging Trends in Real Estate® United States and Canada 2027", "status": "Published" } },
+        { "Title": "Emerging Trends in Real Estate® Europe 2027", "_metadata": { "displayName": "Emerging Trends in Real Estate® Europe 2027", "status": "Published" } }
+      ]
+    }
+  }
+}</code></pre></details>
+</div>
 <div class="lbl">Say</div><div class="say"><p>The same API writes content in. That's how migration scripts load your library, and how other systems can create drafts. Nothing goes live until an editor publishes it.</p></div>
 <div class="notes"><p><b>Afterwards:</b> move the draft to the trash (<a href="#reset">Reset</a>).</p></div>
 </div></div>
@@ -516,7 +668,7 @@ yarn demo:bulk status --target deployed   <span class="c"># expect: published &m
 
 <footer>
   <div class="wrap">
-    Commands at a glance: <code>yarn dev</code> &middot; <code>yarn demo:check [--target local|deployed]</code> &middot; <code>yarn cms:e2e --wait 60 (--local | --base &lt;url&gt;)</code> &middot; <code>yarn demo:api linked | cycle | watch | write "title"</code> &middot; <code>yarn demo:bulk status | archive | restore [--target local|deployed]</code> &middot; rebuild content: <code>yarn seed:uli-research</code>, <code>yarn seed:uli-chapter</code> (add <code>--dry</code> first).<br>
+    Commands at a glance: <code>yarn dev</code> &middot; <code>yarn demo:check [--target local|deployed]</code> &middot; <code>yarn cms:e2e --wait 60 (--local | --base &lt;url&gt;)</code> &middot; <code>yarn demo:api linked | cycle | watch | write "title" | playground</code> &middot; <code>yarn demo:bulk status | archive | restore [--target local|deployed]</code> &middot; rebuild content: <code>yarn seed:uli-research</code>, <code>yarn seed:uli-chapter</code> (add <code>--dry</code> first).<br>
     Questions: Marvin Oey (Solutions Architect).
   </div>
 </footer>

@@ -10,6 +10,9 @@
  *                                     CMS and publish / expire the item in the editor.
  *   yarn demo:api write "<title>"     Create a DRAFT report through the REST API (write API). It is
  *                                     not public until an editor publishes it. --publish to publish.
+ *   yarn demo:api playground          Print the GraphiQL playground link for the public single key in
+ *                                     .env (published content only, like the website), for pasting the
+ *                                     runbook's Topic 4 queries. The key stays out of the runbook HTML.
  *
  * Default item: the public Europe report (safe to cycle). The members-only US report is
  * e2965d897b05a487eb29dc9169b0145f. Unpublishing is done the way the CMS supports it: a new
@@ -168,9 +171,19 @@ async function write(title = '[API] Draft created through the REST API') {
   console.log(dim(`\nRemove it later: CMS > Research > "${title}" > Move to Trash (key ${key}).`));
 }
 
-const commands = { linked, cycle, watch, write };
+async function playground() {
+  const key = process.env.OPTIMIZELY_GRAPH_SINGLE_KEY?.trim();
+  if (!key) throw new Error('OPTIMIZELY_GRAPH_SINGLE_KEY is not set in .env');
+  const gateway = process.env.OPTIMIZELY_GRAPH_GATEWAY || 'https://cg.optimizely.com/content/v2';
+  const url = `${new URL(gateway).origin}/app/graphiql?auth=${encodeURIComponent(key)}`;
+  console.log(bold('\nGraphQL playground (GraphiQL)') + dim(' public single key: published content only, like the website'));
+  console.log(url);
+  console.log(dim('Open it in Chrome or Edge and paste the queries from the runbook (Topic 4). Don\'t share it in chat or on slides.'));
+}
+
+const commands = { linked, cycle, watch, write, playground };
 if (!commands[cmd]) {
-  console.log('Usage: yarn demo:api linked|cycle|watch|write [arg]');
+  console.log('Usage: yarn demo:api linked|cycle|watch|write|playground [arg]');
   process.exit(1);
 }
 commands[cmd](arg).catch((err) => {

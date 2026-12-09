@@ -28,7 +28,7 @@ const CHECKS = [
   ['global', '/research/emerging-trends-us-canada-2027', ['Jordan Ellis', 'PwC', 'Members only'], []],
   ['global', '/events', ['ULI Events', 'ULI Chicago: Mixed-Use'], []],
   ['global', '/es', ['La red mundial'], []],
-  ['global', '/content-model.html.html', ['content model'], []],
+  ['global', '/content-model.html', ['content model'], []],
   ['chapter', '/', ['ULI Atlanta', 'a local network of the Urban Land Institute', 'ULI Global'], []],
   ['chapter', '/events', ['ULI Atlanta Events', 'Young Leaders Group Social', 'ULI Chicago: Mixed-Use'], []],
   ['chapter', '/past-programs', ['Past Programs'], []],
