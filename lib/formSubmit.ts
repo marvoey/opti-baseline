@@ -62,3 +62,23 @@ export function resolveSubmitTarget(
   }
   return { ok: true, url };
 }
+
+/**
+ * The webhook.site page where an editor watches a form's submissions arrive, built from the form's
+ * Submit URL (https://webhook.site/{id} -> https://webhook.site/#!/view/{id}). Null for any other
+ * destination, so the preview only offers the link when there is a viewer to open.
+ */
+export function webhookViewerUrl(submitUrl: unknown): string | null {
+  if (typeof submitUrl !== 'string') return null;
+  let url: URL;
+  try {
+    url = new URL(submitUrl.trim());
+  } catch {
+    return null;
+  }
+  const host = url.hostname.toLowerCase();
+  if (host !== 'webhook.site' && !host.endsWith('.webhook.site')) return null;
+  const id = url.pathname.split('/').filter(Boolean)[0];
+  if (!id || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return null;
+  return `https://webhook.site/#!/view/${id.toLowerCase()}`;
+}

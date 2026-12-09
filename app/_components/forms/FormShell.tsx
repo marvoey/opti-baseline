@@ -29,6 +29,8 @@ type Props = {
   confirmationMessage?: string | null;
   /** Show the confirmation instead of the form once it has been submitted. */
   showSummary?: boolean | null;
+  /** Editor-only note shown above the title (the webhook viewer link in preview). */
+  notice?: ReactNode;
   children: ReactNode;
 };
 
@@ -101,11 +103,13 @@ export default function FormShell({
   description,
   titleAttrs,
   descriptionAttrs,
+  notice,
   ...rest
 }: Props) {
   return (
     <FormSubmissionProvider>
       <div id="form-alert" className="mx-auto w-full max-w-2xl space-y-5 px-6 py-10">
+        {notice}
         {title ? (
           <h2 {...titleAttrs} className="uli-type-md text-uli-charcoal">
             {title}
