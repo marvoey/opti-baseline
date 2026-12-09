@@ -5,8 +5,9 @@ import {
   BlankExperienceContentType,
   BlankSectionContentType,
 } from '@optimizely/cms-sdk';
-import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
+import { initForms, initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
 import { requireEnv } from '@/lib/env';
+import { uliFormHandlers } from '@/app/_components/forms';
 
 import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
@@ -126,3 +127,9 @@ initReactComponentRegistry({
     UliChildPageListBlock: UliChildPageList,
   },
 });
+
+
+// Optimizely Forms: editors build a form in the CMS (a Form Container shared block placed in an
+// experience as a section); these handlers render every form, so there is no code per form. This
+// also registers the OptiForms content types with the SDK so the form fragments are queried.
+initForms(uliFormHandlers);
