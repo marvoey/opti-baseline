@@ -71,7 +71,7 @@ async function Page({ searchParams }: Props) {
       <NextPreviewComponent cmsUrl={process.env.OPTIMIZELY_CMS_URL} />
       <PreviewToolbarSlot
         share={share}
-        localhostHref={relativePath ? `http://localhost:${port}${relativePath}` : undefined}
+        localhostHref={relativePath ? `https://localhost:${port}${relativePath}` : undefined}
         localhostLabel={`Open on localhost:${port}`}
         sharedDrafts={sharedDrafts}
       />
