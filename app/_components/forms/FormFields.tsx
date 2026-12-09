@@ -9,6 +9,7 @@ import {
   toValidators,
   useFormButton,
   useFormField,
+  type Validator,
 } from '@optimizely/cms-sdk/forms/react';
 
 /**
@@ -59,6 +60,27 @@ function nativeProps<T extends { required: boolean }>(fieldProps: T) {
   return { ...rest, 'aria-required': required || undefined };
 }
 
+/**
+ * Reads a `Validators` property. Graph delivers a JSON property as a string (this is what the page
+ * payload carries), and the SDK's own `toValidators` only accepts an array, so it would silently drop
+ * every validator: no required marker, no required/email check. `Options` is read by the SDK with a
+ * string fallback, `Validators` is not, so it is parsed here and handed to `useFormField` explicitly.
+ */
+function readValidators(value: unknown): Validator[] {
+  if (typeof value === 'string') {
+    try {
+      return toValidators(JSON.parse(value));
+    } catch {
+      return [];
+    }
+  }
+  return toValidators(value);
+}
+
+/** `useFormField` with the validators read by `readValidators`. */
+function useField<TElement extends HTMLElement>(options: { content: FieldContent; defaultValue?: string }) {
+  return useFormField<TElement>({ ...options, validators: readValidators(options.content.Validators) });
+}
 function Required({ show }: { show: boolean }) {
   return show ? (
     <span aria-hidden="true" className="ml-0.5 text-red-600">
@@ -93,10 +115,10 @@ function Tooltip({ text }: { text?: string | null }) {
 /* ---------------------------------------------------------------- text-like inputs */
 
 function InputField({ content, kind }: Props & { kind: 'text' | 'number' | 'url' }) {
-  const { fieldProps, errorProps, errors, showErrors, isRequired } = useFormField<HTMLInputElement>({ content });
+  const { fieldProps, errorProps, errors, showErrors, isRequired } = useField<HTMLInputElement>({ content });
   const pa = previewAttrs(content);
   // An Email validator on a Textbox is checked by the SDK; the input only gets the email keyboard.
-  const attrs = getHtmlValidationAttributes(toValidators(content.Validators));
+  const attrs = getHtmlValidationAttributes(readValidators(content.Validators));
   const isEmail = attrs.type === 'email';
   const inputMode = kind === 'url' ? 'url' : isEmail ? 'email' : undefined;
   const type = kind === 'number' ? 'number' : 'text';
@@ -129,7 +151,7 @@ export const FormNumber = ({ content }: Props) => <InputField content={content} 
 export const FormUrl = ({ content }: Props) => <InputField content={content} kind="url" />;
 
 export function FormTextarea({ content }: Props) {
-  const { fieldProps, errorProps, errors, showErrors, isRequired } = useFormField<HTMLTextAreaElement>({ content });
+  const { fieldProps, errorProps, errors, showErrors, isRequired } = useField<HTMLTextAreaElement>({ content });
   const pa = previewAttrs(content);
 
   return (
@@ -160,7 +182,7 @@ export function FormRange({ content }: Props) {
   const min = content.Min ?? 0;
   const max = content.Max ?? 100;
   const step = content.Increment ?? 1;
-  const { fieldProps, errorProps, errors, showErrors, isRequired } = useFormField<HTMLInputElement>({
+  const { fieldProps, errorProps, errors, showErrors, isRequired } = useField<HTMLInputElement>({
     content,
     defaultValue: content.PredefinedValue || String(min),
   });
@@ -198,7 +220,7 @@ export function FormChoice({ content }: Props) {
   const options = getSelectionOptions(content);
   const multiple = content.AllowMultiSelect === true;
   const { fieldProps, errorProps, errors, showErrors, isRequired, value, setValue, inputRef, onBlur, errorId } =
-    useFormField<HTMLFieldSetElement>({
+    useField<HTMLFieldSetElement>({
       content,
       defaultValue: options
         .filter((option) => option.selected)
@@ -264,7 +286,7 @@ export function FormSelection({ content }: Props) {
   const options = getSelectionOptions(content);
   const multiple = content.AllowMultiSelect === true;
   const { fieldProps, errorProps, errors, showErrors, isRequired, value, setValue } =
-    useFormField<HTMLSelectElement>({
+    useField<HTMLSelectElement>({
       content,
       defaultValue: options
         .filter((option) => option.selected)
