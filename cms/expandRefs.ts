@@ -1,4 +1,6 @@
 import { getClient } from '@optimizely/cms-sdk';
+import { fetchSharedVersion, latestVersions } from '../lib/cms/sharedDrafts';
+import { SHARED_DRAFT_FIELD, type SharedDraftInfo } from '../lib/cms/sharedDraftInfo';
 
 /** A content reference as delivered by Graph: `{ key, url }` (no item props). */
 type ContentRef = { key?: string | null } | null | undefined;
@@ -36,8 +38,10 @@ export function previewContextOf(content: unknown): ExpandContext {
  * key. `getClient().getContent(...)` returns the item with its properties
  * de-aliased (removeTypePrefix), so the result is renderable as `content`.
  *
- * In preview/edit mode, fetches the latest DRAFT in the current locale using the
- * preview token — so unpublished references still render in Visual Builder.
+ * With a preview token (the CMS preview, in edit or preview mode), fetches the NEWEST
+ * version in the parent's locale: Graph is asked which version that is first (a key
+ * alone matches every version, in no useful order), and an unpublished one is marked
+ * with `__sharedDraft` so the block can label it (lib/cms/sharedDraftInfo.ts).
  * Otherwise fetches the latest PUBLISHED version. Unresolvable refs are dropped;
  * order is preserved.
  *
@@ -52,20 +56,47 @@ export async function expandReferences<T = unknown>(
   if (keys.length === 0) return [];
   const client = getClient();
   const locale = ctx?.locale;
-  // In preview/edit mode, fetch the latest DRAFT (with the preview token) in the
-  // parent's locale. On the published site, `{ key, locale }` filters published
-  // content to that locale branch so translated blocks render on a localized page;
-  // `{ key }` alone is NOT locale-filtered (SDK priority rules).
-  const usePreview = !!(ctx?.edit && ctx.previewToken);
-  const options = usePreview ? { previewToken: ctx!.previewToken } : undefined;
+  const previewToken = ctx?.previewToken;
 
+  if (previewToken) {
+    // Newest version per key, in the parent's locale first, then any locale (a block not
+    // translated yet still renders on a partially translated page).
+    const latest = locale ? await latestVersions(keys, locale, previewToken) : new Map();
+    const missing = keys.filter((k) => !latest.has(k));
+    if (missing.length) for (const [k, v] of await latestVersions(missing, null, previewToken)) latest.set(k, v);
+
+    const items = await Promise.all(
+      keys.map(async (key) => {
+        const l = latest.get(key);
+        if (!l) return null;
+        const item = await fetchSharedVersion(key, l.version, previewToken);
+        if (item && l.status !== 'Published') {
+          const info: SharedDraftInfo = {
+            key,
+            version: l.version,
+            status: l.status,
+            publishedVersion: null,
+            name: (item._metadata as { displayName?: string } | undefined)?.displayName ?? null,
+            type: (item.__typename as string | undefined) ?? null,
+          };
+          item[SHARED_DRAFT_FIELD] = info;
+        }
+        return item;
+      }),
+    );
+    return items.filter(Boolean) as T[];
+  }
+
+  // Published site: `{ key, locale }` filters published content to that locale branch so
+  // translated blocks render on a localized page; `{ key }` alone is NOT locale-filtered
+  // (SDK priority rules).
   const fetchOne = async (key: string) => {
-    const item = await client.getContent({ key, locale }, options).catch(() => null);
+    const item = await client.getContent({ key, locale }).catch(() => null);
     // Fall back to the default-locale (or any published) branch when this block
     // hasn't been translated yet — so a partially translated page still renders
     // every block instead of dropping the untranslated ones.
     if (!item && locale) {
-      return client.getContent({ key }, options).catch(() => null);
+      return client.getContent({ key }).catch(() => null);
     }
     return item;
   };

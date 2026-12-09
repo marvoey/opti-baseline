@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState, type ReactNode } from 'react';
+import { DraftBadge } from './DraftBadge';
 import { ChevronIcon, ClockIcon, PinIcon } from './UliIcons';
 import UliImage from './UliImage';
 import {
@@ -109,6 +110,7 @@ function EventCard({ event, tz }: { event: UliEventData; tz: string }) {
                 {event.exclusiveTag}
               </span>
             ) : null}
+            {event.draft ? <DraftBadge draft={event.draft} /> : null}
             {event.featured ? (
               <span className="border border-blue-800 px-2 py-1 text-xs font-bold uppercase tracking-wider text-blue-800">
                 Featured

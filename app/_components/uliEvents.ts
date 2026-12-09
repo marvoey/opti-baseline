@@ -1,3 +1,4 @@
+import type { DraftBadgeData } from '@/lib/cms/sharedDraftInfo';
 /**
  * Pure helpers for the ULI events explorer: event shape, time-zone formatting,
  * month grid and filtering. No React, no next/*, so the server block
@@ -26,6 +27,8 @@ export type UliEventData = {
   href: string;
   target?: string;
   rel?: string;
+  /** Set only in the CMS preview, when the event is shown in an unpublished version. */
+  draft?: DraftBadgeData | null;
 };
 
 export const REGION_FILTERS = ['Global', 'Americas', 'Asia Pacific', 'Europe'] as const;

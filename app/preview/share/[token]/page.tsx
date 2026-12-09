@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { getClient } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, setContext, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { mintPreviewToken } from '@/lib/cms/previewToken';
+import { applySharedDrafts } from '@/lib/cms/sharedDrafts';
 import { verifyShareToken } from '@/lib/shareLink';
 import ShareNotice from '../../_components/ShareNotice';
 
@@ -52,6 +53,8 @@ async function Page({ params }: Props) {
       return null;
     });
   if (!content) return <ShareNotice kind="unavailable" />;
+  // Show shared blocks in their newest draft too (marked Draft), as the editor saw them.
+  await applySharedDrafts(content, minted.previewToken);
   // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
   setContext({ currentContent: content });
 

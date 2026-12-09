@@ -1,6 +1,7 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { expandReferences, previewContextOf, type ExpandContext } from './expandRefs';
+import { draftBadgeOf } from '../lib/cms/sharedDraftInfo';
 import type { OptiLink } from './shared';
 import { linkAttrs, resolveImage, type MediaRef, type UrlValue } from './uliHelpers';
 import UliEventsExplorer from '../app/_components/UliEventsExplorer';
@@ -191,6 +192,7 @@ function toEventData(o: Raw, fallbackId: string): UliEventData | null {
     href: attrs.href,
     target: attrs.target,
     rel: attrs.rel,
+    draft: draftBadgeOf(o),
   };
 }
 

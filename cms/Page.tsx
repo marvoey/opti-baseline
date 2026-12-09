@@ -2,6 +2,8 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 
 import { RichTextContentType } from './RichText';
+import { draftBadgeOf } from '../lib/cms/sharedDraftInfo';
+import { DraftFrame } from '../app/_components/DraftBadge';
 
 /**
  * Page — a fixed-layout Page (`_page`). The body is a `Content` area: an ordered
@@ -130,7 +132,10 @@ export default function Page({ content }: Props) {
   return (
     <main {...pa('Content')} className="w-full">
       {items.map((item, i) => (
-        <OptimizelyComponent key={i} content={item} />
+        // A shared block shown in its unpublished version (preview only) gets a Draft frame.
+        <DraftFrame key={i} draft={draftBadgeOf(item)}>
+          <OptimizelyComponent content={item} />
+        </DraftFrame>
       ))}
     </main>
   );

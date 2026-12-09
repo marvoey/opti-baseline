@@ -3,6 +3,7 @@
 import { expandReferences, type ExpandContext } from './expandRefs';
 import { linkAttrs, mediaOf, resolveImage, type MediaRef, type UliImageSource } from './uliHelpers';
 import type { OptiLink } from './shared';
+import { draftBadgeOf, type DraftBadgeData } from '../lib/cms/sharedDraftInfo';
 
 type Raw = Record<string, unknown>;
 const str = (o: Raw, k: string): string | null => (typeof o[k] === 'string' && o[k] ? (o[k] as string) : null);
@@ -29,8 +30,9 @@ export async function resolveShared(refs: unknown, probe: string, ctx: ExpandCon
   return out.filter((x): x is Raw => x !== null);
 }
 
-export type PersonData = { key: string; name: string; title: string; company: string; photo: UliImageSource | null };
-export type OrgData = { key: string; name: string; type: string; href: string | null };
+// `draft` is set only in the CMS preview, when the shared item is shown in an unpublished version.
+export type PersonData = { key: string; name: string; title: string; company: string; photo: UliImageSource | null; draft: DraftBadgeData | null };
+export type OrgData = { key: string; name: string; type: string; href: string | null; draft: DraftBadgeData | null };
 
 export function toPerson(o: Raw, i: number): PersonData | null {
   const name = str(o, 'FullName');
@@ -41,6 +43,7 @@ export function toPerson(o: Raw, i: number): PersonData | null {
     title: str(o, 'JobTitle') ?? '',
     company: str(o, 'Company') ?? '',
     photo: resolveImage(o.Photo as MediaRef),
+    draft: draftBadgeOf(o),
   };
 }
 
@@ -48,7 +51,13 @@ export function toOrg(o: Raw, i: number): OrgData | null {
   const name = str(o, 'Name');
   if (!name) return null;
   const attrs = linkAttrs(o.Website as OptiLink);
-  return { key: keyOf(o) ?? `org-${i}`, name, type: str(o, 'OrganizationType') ?? '', href: attrs.href !== '#' ? attrs.href : null };
+  return {
+    key: keyOf(o) ?? `org-${i}`,
+    name,
+    type: str(o, 'OrganizationType') ?? '',
+    href: attrs.href !== '#' ? attrs.href : null,
+    draft: draftBadgeOf(o),
+  };
 }
 
 /** URL of a referenced file (PDF etc.), or null when empty or unresolved. */

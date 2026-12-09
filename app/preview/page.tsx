@@ -6,6 +6,7 @@ import { PreviewToolbarSlot } from './_components/PreviewToolbar';
 import { buildShareState } from './_lib/shareState';
 import { loadPreview } from './_lib/loadPreview';
 import MediaPreview from './_components/MediaPreview';
+import { sharedDraftLabel } from '@/lib/cms/sharedDraftInfo';
 
 // Preview is always per-request (preview tokens, draft versions) — never cached.
 export const dynamic = 'force-dynamic';
@@ -49,6 +50,14 @@ async function Page({ searchParams }: Props) {
     );
   }
   const content = loaded.content;
+  // Shared blocks shown in their newest unpublished version (lib/cms/sharedDrafts.ts), for the toolbar.
+  const sharedDrafts = loaded.sharedDrafts.map((d) => ({
+    key: d.key,
+    name: d.name ?? d.type ?? d.key,
+    version: d.version,
+    label: sharedDraftLabel(d),
+    publishedVersion: d.publishedVersion,
+  }));
   const share = await buildShareState(params);
   // Blocks that depend on the page they sit on (UliChildPageListBlock) read it from here.
   setContext({ currentContent: content });
@@ -64,6 +73,7 @@ async function Page({ searchParams }: Props) {
         share={share}
         localhostHref={relativePath ? `http://localhost:${port}${relativePath}` : undefined}
         localhostLabel={`Open on localhost:${port}`}
+        sharedDrafts={sharedDrafts}
       />
       <OptimizelyComponent content={content} />
     </>

@@ -2,6 +2,8 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 import { RichText as RichTextRenderer } from '@optimizely/cms-sdk/react/richText';
 import { previewContextOf } from './expandRefs';
+import { draftBadgeOf } from '../lib/cms/sharedDraftInfo';
+import { DraftBadge } from '../app/_components/DraftBadge';
 import { UliPersonContentType } from './UliPerson';
 import { UliOrganizationContentType } from './UliOrganization';
 import { UliEventContentType } from './UliEventsExplorerBlock';
@@ -165,6 +167,7 @@ export default async function UliResearchReport({ content }: Props) {
     .map((e: Raw) => ({
       title: typeof e.Title === 'string' ? e.Title : '',
       start: typeof e.StartDateTime === 'string' ? e.StartDateTime : null,
+      draft: draftBadgeOf(e),
       ...linkAttrs(e.Link as OptiLink),
     }))
     .filter((e) => e.title);
@@ -261,7 +264,10 @@ export default async function UliResearchReport({ content }: Props) {
                         {a.photo ? <UliImage image={a.photo} alt="" sizes="48px" className="object-cover" /> : null}
                       </div>
                       <div>
-                        <p className="font-normal text-uli-charcoal">{a.name}</p>
+                        <p className="font-normal text-uli-charcoal">
+                          {a.name}
+                          {a.draft ? <DraftBadge draft={a.draft} className="ml-2 align-middle" /> : null}
+                        </p>
                         <p className="text-sm text-uli-slate">{[a.title, a.company].filter(Boolean).join(', ')}</p>
                       </div>
                     </li>
@@ -275,6 +281,7 @@ export default async function UliResearchReport({ content }: Props) {
                 <h2 className="text-sm font-bold uppercase tracking-[0.7px] text-blue-800">Council</h2>
                 <p className="mt-3 text-uli-charcoal">
                   {council.href ? <a href={council.href} className="underline underline-offset-2">{council.name}</a> : council.name}
+                  {council.draft ? <DraftBadge draft={council.draft} className="ml-2 align-middle" /> : null}
                 </p>
               </div>
             ) : null}
@@ -284,7 +291,10 @@ export default async function UliResearchReport({ content }: Props) {
                 <h2 className="text-sm font-bold uppercase tracking-[0.7px] text-blue-800">In partnership with</h2>
                 <ul className="mt-3 space-y-1 text-uli-charcoal">
                   {sponsors.map((s) => (
-                    <li key={s.key}>{s.href ? <a href={s.href} className="underline underline-offset-2">{s.name}</a> : s.name}</li>
+                    <li key={s.key}>
+                      {s.href ? <a href={s.href} className="underline underline-offset-2">{s.name}</a> : s.name}
+                      {s.draft ? <DraftBadge draft={s.draft} className="ml-2 align-middle" /> : null}
+                    </li>
                   ))}
                 </ul>
               </div>
@@ -299,6 +309,7 @@ export default async function UliResearchReport({ content }: Props) {
                       <a href={e.href} target={e.target} rel={e.rel} className="font-normal text-uli-charcoal underline-offset-2 hover:underline">
                         {e.title}
                       </a>
+                      {e.draft ? <DraftBadge draft={e.draft} className="ml-2 align-middle" /> : null}
                       {e.start ? <p className="text-sm text-uli-slate">{longDate(e.start)}</p> : null}
                     </li>
                   ))}
