@@ -43,3 +43,5 @@ next-env.d.ts
 
 # Mark tools backups
 /.mark-tools/
+
+certificates

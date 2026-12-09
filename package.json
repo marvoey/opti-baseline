@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "node scripts/run-next.mjs dev --webpack",
     "predev": "npm run gen:locales",
+    "dev:https": "npm run gen:locales && node scripts/run-next.mjs dev --webpack --experimental-https",
     "build": "next build",
     "prebuild": "npm run gen:locales",
     "start": "node scripts/run-next.mjs start",
