@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ULI code tour: from the CMS to the page</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/monokai.css">
+<style>
+  :root{--fir:#08251A;--mid:#0D3A29;--lf:#ABFF44;--go:#3AB533;--n1:#ffffff;--n2:#EFF6E9;--n3:#E4F0DA;--blue:#91DBDA;--pink:#FF99B6;--muted:#3d5a4d;--r:16px;
+        --body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  html,body{background:var(--n1)}
+  .reveal{font-family:var(--body);color:var(--fir);font-size:24px}
+  .reveal .slides{text-align:left}
+  .reveal .slides section{box-sizing:border-box;height:720px;padding:46px 64px 60px!important}
+  .reveal .slides section.dark{color:var(--n2)}
+  .reveal h1,.reveal h2,.reveal h3{font-family:var(--body);text-transform:none;letter-spacing:-.01em;color:inherit;margin:0 0 14px}
+  .reveal h1{font-size:62px;line-height:1.04;font-weight:800}
+  .reveal h2{font-size:40px;line-height:1.1;font-weight:800}
+  .reveal h3{font-size:24px;font-weight:700}
+  .reveal p,.reveal li{line-height:1.38}
+  .reveal ul{margin:0 0 0 1.1em}
+  .eyebrow{display:inline-block;font:700 15px/1 var(--body);background:var(--lf);color:var(--fir);padding:7px 14px;border-radius:32px;margin-bottom:16px}
+  .dark .eyebrow{background:var(--lf)}
+  .file{display:inline-block;font:600 14px/1 var(--mono);background:var(--n3);color:var(--fir);padding:6px 10px;border-radius:8px;margin:0 6px 8px 0}
+  .dark .file{background:var(--mid);color:var(--lf)}
+  .lede{font-size:26px;max-width:980px;color:var(--muted)}
+  .dark .lede{color:#bcd6c6}
+  .muted{color:var(--muted)}
+  .small{font-size:18px}
+  .tiny{font-size:15px}
+  .grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+  .grid2e{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .card{background:var(--n2);border-radius:var(--r);padding:16px 20px;margin-bottom:12px}
+  .card h3{font-size:20px;margin:0 0 4px}
+  .card p{margin:0;font-size:18px;color:var(--muted)}
+  .dark .card{background:var(--mid)}
+  .dark .card p{color:#bcd6c6}
+  .callout{border-left:5px solid var(--go);background:var(--n2);padding:12px 18px;border-radius:0 12px 12px 0;font-size:19px;margin-top:12px}
+  .callout b{color:var(--fir)}
+  .warn{border-left-color:var(--pink)}
+  /* code */
+  .reveal pre{width:100%;margin:6px 0 0;box-shadow:none;font-size:15.5px;line-height:1.5}
+  .reveal pre code{background:var(--fir);border-radius:14px;padding:16px 18px;max-height:520px}
+  .reveal pre code.short{max-height:300px}
+  .reveal .hljs-ln-numbers{color:#5b7a6c}
+  .reveal code.inline,.reveal p code,.reveal li code,.reveal td code{font:0.86em var(--mono);background:var(--n3);padding:2px 7px;border-radius:6px;color:var(--fir)}
+  .dark p code,.dark li code{background:var(--mid);color:var(--lf)}
+  /* journey bar (auto-animated between the request slides) */
+  .journey{display:flex;gap:10px;margin:0 0 18px}
+  .journey .step{font:600 15px/1 var(--mono);padding:9px 14px;border-radius:32px;background:var(--n3);color:var(--muted);white-space:nowrap}
+  .journey .step.on{background:var(--fir);color:var(--lf);transform:scale(1.06)}
+  .journey .step.done{background:var(--go);color:var(--n1)}
+  /* flow diagram */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+  .node{border-radius:var(--r);padding:18px;min-height:190px;background:var(--mid);color:var(--n2)}
+  .node h3{color:var(--lf);font-size:22px;margin:0 0 8px}
+  .node p{font-size:17px;margin:0;color:#cfe5d6}
+  .node .tag{display:inline-block;margin-top:10px;font:600 12px/1 var(--mono);background:var(--fir);color:var(--blue);padding:5px 9px;border-radius:20px}
+  .arrow{font:700 15px var(--mono);color:var(--lf);margin-top:12px}
+  table.map{border-collapse:collapse;width:100%;font-size:17px}
+  table.map th{background:var(--n3);text-align:left;font-size:13px;text-transform:uppercase;letter-spacing:.05em;padding:8px 12px}
+  table.map td{border-bottom:1px solid var(--n3);padding:8px 12px;vertical-align:top}
+  table.map td:first-child{font:600 15px var(--mono);white-space:nowrap}
+  .pill{display:inline-block;border-radius:20px;padding:3px 10px;font:700 13px/1.2 var(--body);background:var(--lf);color:var(--fir)}
+  .pill.blue{background:var(--blue)}
+  .pill.pink{background:var(--pink)}
+  .num{font:800 64px/1 var(--body);color:var(--lf)}
+  /* slide number bottom left, like demo-deck.html */
+  .reveal .slide-number{font:400 12px/1 var(--mono);background:transparent;color:var(--go);right:auto;left:18px;bottom:14px}
+  .reveal .controls{color:var(--go)}
+  .reveal .progress{color:var(--go)}
+  .reveal .fragment.highlight-current-green.current-fragment{color:var(--go)}
+</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- 1 TITLE -->
+<section class="dark" data-background-gradient="linear-gradient(135deg,#08251A 0%,#0D3A29 60%,#14563c 100%)">
+  <span class="eyebrow">Topic 4 · Platform overview · code tour</span>
+  <h1 style="color:var(--lf);margin-top:40px">From the CMS to the page</h1>
+  <p class="lede" style="margin-top:18px">How the ULI front end is set up, how it calls Optimizely Graph, how a page gets its data and how one component renders it, both live and in the editor preview.</p>
+  <p style="margin-top:70px" class="small">
+    <span class="file">Next.js 16 (App Router)</span><span class="file">@optimizely/cms-sdk 3.1</span><span class="file">Optimizely Graph</span><span class="file">CMS (SaaS) REST API</span>
+  </p>
+  <aside class="notes">Keep this open in a tab next to the runbook. Each slide names the real file in the repo, so you can switch to the editor if someone asks to see more.</aside>
+</section>
+
+<!-- 2 BIG PICTURE -->
+<section>
+  <span class="eyebrow">The big picture</span>
+  <h2>One content source, read by every channel</h2>
+  <div class="flow">
+    <div class="node fragment fade-up" data-fragment-index="1"><h3>CMS (SaaS)</h3><p>Editors write, review and publish. The content model is defined in code and pushed here.</p><span class="tag">app-…cms.optimizely.com</span></div>
+    <div class="node fragment fade-up" data-fragment-index="2"><h3>Optimizely Graph</h3><p>Every publish is indexed into a GraphQL API on a global CDN, in a second or two.</p><span class="tag">cg.optimizely.com/content/v2</span></div>
+    <div class="node fragment fade-up" data-fragment-index="3"><h3>Next.js server</h3><p>Server components query Graph per request. The Graph key never reaches the browser.</p><span class="tag">uli.optimoey.com · atlanta.…</span></div>
+    <div class="node fragment fade-up" data-fragment-index="4"><h3>Browser</h3><p>Receives finished HTML. Only interactive bits (forms, carousels) ship JavaScript.</p><span class="tag">React Server Components</span></div>
+  </div>
+  <div class="grid2e" style="margin-top:22px">
+    <div class="callout fragment fade-up" data-fragment-index="5"><b>Reads</b> go through Graph: the site, Azure search, the chatbot. Same content, same rules.</div>
+    <div class="callout fragment fade-up" data-fragment-index="6"><b>Writes</b> go through the REST API (OAuth): migration scripts, the NetForum sync. Webhooks announce changes.</div>
+  </div>
+  <aside class="notes">This mirrors runbook step 4.1. Click through the four boxes, then the two callouts.</aside>
+</section>
+
+<!-- 3 ENV -->
+<section>
+  <span class="eyebrow">Configuration</span>
+  <h2>The <code class="inline">.env</code> file: three kinds of keys</h2>
+  <div class="grid2">
+    <pre><code class="language-bash" data-trim data-line-numbers="1-4|6-10|12-14|16-17"><script type="text/template">
+# Runtime: READ content (server only)
+OPTIMIZELY_GRAPH_SINGLE_KEY=…          # read-only, published content
+OPTIMIZELY_GRAPH_GATEWAY=https://cg.optimizely.com/content/v2
+DEPLOYED_URL=https://uli.optimoey.com  # which site to scope to locally
+
+# Scripts + build: WRITE content, push the model
+OPTIMIZELY_CMS_URL=https://app-<instance>.cms.optimizely.com
+OPTIMIZELY_CMS_CLIENT_ID=…
+OPTIMIZELY_CMS_CLIENT_SECRET=…         # OAuth client credentials
+# OPTIMIZELY_CMS_API_URL defaults to https://api.cms.optimizely.com
+
+# Site behaviour
+OPTIMIZELY_DEFAULT_LOCALE=en           # clean URLs for English
+PORT=3037
+
+# Forms: where submissions may be forwarded
+FORMS_SUBMIT_ALLOWED_HOSTS=webhook.site,*.webhook.site,*.optimoey.com
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Graph single key</h3><p>Only reads published content. Used by the server on every page request.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Client ID + secret</h3><p>An API client from Settings › API Clients. Scripts swap it for a short-lived OAuth token to write content and push content types.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>No <code class="inline">NEXT_PUBLIC_</code> prefix</h3><p>Next.js only ships <code class="inline">NEXT_PUBLIC_*</code> variables to the browser. None of these do.</p></div>
+      <div class="card fragment" data-fragment-index="4"><h3>Fail fast</h3><p><code class="inline">lib/env.ts</code> throws at startup with a named error if the Graph key is missing.</p></div>
+    </div>
+  </div>
+  <p class="tiny muted" style="margin-top:8px">Real values live in <code class="inline">.env</code> (git-ignored) locally and in the hosting app settings when deployed. Template: <code class="inline">.env.example</code>.</p>
+  <aside class="notes">Point out that secrets never sit in the repo and never reach the browser. In production, member-only content would use Graph's restricted tier instead of the single key.</aside>
+</section>
+
+<!-- 4 CLIENT INIT -->
+<section>
+  <span class="eyebrow">Client initialization</span>
+  <h2>One file configures the SDK, once</h2>
+  <span class="file">cms/registry.ts</span><span class="file">app/layout.tsx</span><span class="file">lib/env.ts</span>
+  <div class="grid2">
+    <pre><code class="language-typescript" data-trim data-line-numbers="1-3|5|7-10|12"><script type="text/template">
+import { config } from '@optimizely/cms-sdk';
+import { initForms, initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
+import { requireEnv } from '@/lib/env';
+
+const env = requireEnv();        // throws if the Graph key is missing
+
+config({
+  apiKey: env.OPTIMIZELY_GRAPH_SINGLE_KEY,
+  graphUrl: env.OPTIMIZELY_GRAPH_GATEWAY,
+});
+
+// app/layout.tsx:  import '@/cms/registry';   ← runs once, for every route
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Imports</h3><p>The core SDK, plus the React server bindings for rendering.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Validate first</h3><p>A missing key fails the build or the boot with a clear message, not a vague Graph 401 later.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3><code class="inline">config()</code></h3><p>Every <code class="inline">getClient()</code> call in the app reuses this key and gateway. No component holds credentials.</p></div>
+      <div class="card fragment" data-fragment-index="4"><h3>Loaded by the root layout</h3><p>A side-effect import, so it runs before any page renders.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 REGISTRY -->
+<section>
+  <span class="eyebrow">Client initialization · registries</span>
+  <h2>Content type key → React component</h2>
+  <span class="file">cms/registry.ts</span>
+  <div class="grid2">
+    <pre><code class="language-typescript" data-trim data-line-numbers="1-6|8-19|21"><script type="text/template">
+// What the SDK may query, and which fields each type has
+initContentTypeRegistry([
+  BlankExperienceContentType, PageContentType,
+  UliHeroBlockContentType, UliResearchReportContentType,
+  UliPersonContentType, UliOrganizationContentType, /* … */
+]);
+
+// Which component renders which content type
+initReactComponentRegistry({
+  resolver: {
+    BlankExperience,
+    UliHeroBlock: UliHero,
+    UliResearchReport,
+    UliEventsExplorerBlock,
+    UliPerson,
+    UliChildPageListBlock: UliChildPageList,
+    // … one entry per content type key
+  },
+});
+
+initForms(uliFormHandlers);   // Optimizely Forms: container + 9 field types
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Content type registry</h3><p>The SDK turns each definition into the GraphQL fields it asks for. No hand-written queries per page.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Component resolver</h3><p>Graph returns <code class="inline">__typename: "UliHeroBlock"</code>. The resolver looks that up and renders <code class="inline">UliHero</code>.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>Forms</h3><p>Editors build forms in the CMS. These handlers render all of them, with no code per form.</p></div>
+      <div class="callout fragment" data-fragment-index="4"><b>Adding a block</b> = one file in <code class="inline">cms/</code>, one line here, then <code class="inline">yarn config:push</code>.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 CONTENT MODEL AS CODE -->
+<section>
+  <span class="eyebrow">Content model as code</span>
+  <h2>A content type is a TypeScript definition</h2>
+  <span class="file">cms/UliResearchReport.tsx</span><span class="file">optimizely.config.mjs</span>
+  <div class="grid2">
+    <pre><code class="language-typescript" data-trim data-line-numbers="1-4|5-6|7-12|13-17|18-22"><script type="text/template">
+export const UliResearchReportContentType = contentType({
+  key: 'UliResearchReport',
+  baseType: '_page',
+  displayName: '[ULI] Research Report',
+  properties: {
+    Title:   { type: 'string', isRequired: true, isLocalized: true },
+    AccessLevel: {
+      type: 'string',
+      isRequired: true,
+      enum: ACCESS_LEVELS,          // Public | MemberOnly
+      indexingType: 'queryable',    // filterable in Graph
+    },
+    Authors: {
+      type: 'array', isRequired: true, minItems: 1,
+      items: { type: 'content', allowedTypes: [UliPersonContentType] },
+    },
+    Council: { type: 'array', maxItems: 1, items: { type: 'content', allowedTypes: [UliOrganizationContentType] } },
+    ReportFile: { type: 'contentReference', allowedTypes: ['_media'] },
+    // … Summary, ReportType, PublishedOn, Sponsors, CoverImage, Body
+  },
+});
+// yarn config:push  →  optimizely.config.mjs: components: ['./cms/**/*.tsx']
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Identity</h3><p>The key is what Graph and the resolver use. The display name is what editors see.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Governance in the model</h3><p><code class="inline">isRequired</code> blocks publishing without a title. Editors can't skip it.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>Access level</h3><p>A fixed list, indexed so search and the API can filter on it.</p></div>
+      <div class="card fragment" data-fragment-index="4"><h3>Shared references</h3><p>Authors and councils are shared items, linked, not copied. Edit a person once, every report updates.</p></div>
+      <div class="card fragment" data-fragment-index="5"><h3>Versioned in git</h3><p>The CLI pushes the definitions to the CMS. Reviewed like any other code change.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 JOURNEY: PROXY -->
+<section data-auto-animate>
+  <div class="journey">
+    <span class="step on" data-id="j1">1 · proxy.ts</span><span class="step" data-id="j2">2 · page.tsx</span><span class="step" data-id="j3">3 · Graph</span><span class="step" data-id="j4">4 · render</span>
+  </div>
+  <h2 data-id="jt">A request arrives: <code class="inline">/research/emerging-trends-…</code></h2>
+  <span class="file">proxy.ts</span><span class="file">lib/redirectMap.ts</span>
+  <div class="grid2">
+    <pre><code class="language-typescript" data-trim data-line-numbers="1-2|4-8|10-12|14-16"><script type="text/template">
+export async function proxy(request: NextRequest) {
+  const { pathname, search } = request.nextUrl;
+
+  // Retired pages: a published [ULI] Redirect item → real 301/302
+  const hit = await lookupRedirect(cleanPath);       // map cached 5 s
+  if (hit) {
+    return NextResponse.redirect(new URL(hit.to + search, request.url), hit.status);
+  }
+
+  // /en/x → /x  (one canonical URL for English)
+  if (seg === DEFAULT_LOCALE)
+    return NextResponse.redirect(new URL(stripped + search, request.url));
+
+  // /x → /en/x internally, so the page knows its locale
+  const rewritten = `/${DEFAULT_LOCALE}${pathname}`;
+  return NextResponse.rewrite(new URL(rewritten + search, request.url));
+}
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Runs before every page</h3><p>Next.js 16 "proxy" (formerly middleware). Routing only, no page data.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Redirects from content</h3><p>The bulk archive demo publishes redirect items. This answers them with a real 301 before any page lookup.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>Clean URLs</h3><p>English has no <code class="inline">/en/</code>. Other languages keep their prefix, such as <code class="inline">/fr/</code>.</p></div>
+      <div class="card fragment" data-fragment-index="4"><h3>Hand-off</h3><p>The rewrite lands on <code class="inline">app/[locale]/[[...slug]]/page.tsx</code>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 JOURNEY: PAGE -->
+<section data-auto-animate>
+  <div class="journey">
+    <span class="step done" data-id="j1">1 · proxy.ts</span><span class="step on" data-id="j2">2 · page.tsx</span><span class="step" data-id="j3">3 · Graph</span><span class="step" data-id="j4">4 · render</span>
+  </div>
+  <h2 data-id="jt">One catch-all route renders every CMS page</h2>
+  <span class="file">app/[locale]/[[...slug]]/page.tsx</span>
+  <div class="grid2">
+    <pre><code class="language-tsx" data-trim data-line-numbers="1-2|3-4|5|6-7|11-18"><script type="text/template">
+const loadContent = cache(async (locale: string, slug: string[]) => {
+  const path = slug.length ? `/${slug.join('/')}/` : '/';
+  const client = getClient();                 // configured in cms/registry.ts
+  const host = await siteOrigin();            // Global or Atlanta?
+  const content = await client.getContentByPath(path, { host, resolveTaxonomy: true });
+  return content?.[0];
+});
+// generateMetadata() calls loadContent too: React cache = ONE Graph call
+
+async function Page({ params }: Props) {
+  const { locale, slug = [] } = await params;
+  const content = await loadContent(locale, slug);
+  if (!content) notFound();
+
+  setContext({ currentContent: content });    // blocks can read their page
+  return <OptimizelyComponent content={content} />;
+}
+export default withAppContext(Page);
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>No route per page</h3><p>The URL path is the lookup key. Editors create pages; developers don't add routes.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>The shared client</h3><p><code class="inline">getClient()</code> uses the key set by <code class="inline">config()</code>.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>One call</h3><p>Fetch by URL, scoped to this site's host, with topic names resolved.</p></div>
+      <div class="card fragment" data-fragment-index="4"><h3>Cached per request</h3><p>SEO tags and the page body share the result.</p></div>
+      <div class="card fragment" data-fragment-index="5"><h3>Hand to the renderer</h3><p>Nothing here knows what a research report looks like.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 MULTISITE -->
+<section data-auto-animate>
+  <div class="journey">
+    <span class="step done" data-id="j1">1 · proxy.ts</span><span class="step on" data-id="j2">2 · page.tsx</span><span class="step" data-id="j3">3 · Graph</span><span class="step" data-id="j4">4 · render</span>
+  </div>
+  <h2 data-id="jt">Multisite: the host decides the site</h2>
+  <span class="file">lib/siteHost.ts</span>
+  <div class="grid2">
+    <pre><code class="language-typescript" data-trim data-line-numbers="1-3|5-9|11-12"><script type="text/template">
+export async function siteOrigin() {
+  const host = (await headers()).get('host');   // uli.optimoey.com
+                                                 // atlanta.uli.optimoey.com
+  // Local dev: localhost and atlanta.localhost map to the real domains,
+  // because Graph indexes each page under its site's real address.
+  const sub = LOCAL_SUBDOMAIN.exec(host);        // "atlanta.localhost:3037"
+  if (sub) return `https://${sub[1]}.${new URL(process.env.DEPLOYED_URL).host}`;
+  if (LOCALHOST_HOST.test(host)) return process.env.DEPLOYED_URL;
+
+  const proto = h.get('x-forwarded-proto') ?? 'https';
+  return `${proto}://${host}`;
+}
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Same code, two sites</h3><p>ULI Global and ULI Atlanta are two CMS applications served by this one front end.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Same path, different page</h3><p>Both sites have <code class="inline">/events</code>. Passing the host to Graph picks the right one.</p></div>
+      <div class="callout fragment" data-fragment-index="3"><b>Adding a chapter</b> = a new CMS application and a hostname. No new deployment.</div>
+    </div>
+  </div>
+  <aside class="notes">Ties back to Topic 3 (multisite). The chapter shares the content model, the shared items and the media library with Global.</aside>
+</section>
+
+<!-- 10 JOURNEY: GRAPH -->
+<section data-auto-animate>
+  <div class="journey">
+    <span class="step done" data-id="j1">1 · proxy.ts</span><span class="step done" data-id="j2">2 · page.tsx</span><span class="step on" data-id="j3">3 · Graph</span><span class="step" data-id="j4">4 · render</span>
+  </div>
+  <h2 data-id="jt">What actually goes over the wire</h2>
+  <div class="grid2e">
+    <div>
+      <pre><code class="language-graphql short" data-trim data-line-numbers="1-2|3-6|7-10"><script type="text/template">
+# POST https://cg.optimizely.com/content/v2?auth=<single key>
+query LinkedReport {
+  UliResearchReport(where: { _metadata: { key: { eq: "e2965d89…" } } }) {
+    items {
+      Title  AccessLevel  ReportType  PublishedOn
+      Authors  { ... on UliPerson       { FullName JobTitle Company } }
+      Council  { ... on UliOrganization { Name OrganizationType Region } }
+      Sponsors { ... on UliOrganization { Name } }
+      _metadata { key status url { default } }
+    }
+  }
+}
+</script></code></pre>
+      <p class="tiny muted">The same query is in runbook step 4.2 for the GraphQL Playground.</p>
+    </div>
+    <div>
+      <pre><code class="language-json short" data-trim data-line-numbers="3-4|5-6|7-8"><script type="text/template">
+{ "data": { "UliResearchReport": { "items": [ {
+  "Title": "Emerging Trends in Real Estate® United States and Canada 2027",
+  "AccessLevel": "MemberOnly",
+  "ReportType": "ResearchReport",
+  "Authors": [ { "FullName": "Jordan Ellis" }, { "FullName": "Maya Okafor" } ],
+  "Council": [ { "Name": "ULI Atlanta", "OrganizationType": "Council" } ],
+  "Sponsors": [ { "Name": "PwC" } ],
+  "_metadata": { "status": "Published", "url": { "default": "/research/emerging-trends-us-canada-2027/" } }
+} ] } } }
+</script></code></pre>
+      <div class="callout fragment small">The SDK builds this for you: it asks which type lives at the URL, then requests the fields that type declares.</div>
+    </div>
+  </div>
+  <aside class="notes">Read the request on the left, then step through the response on the right. The schema comes from the content model on slide 6.</aside>
+</section>
+
+<!-- 11 JOURNEY: RENDER -->
+<section data-auto-animate>
+  <div class="journey">
+    <span class="step done" data-id="j1">1 · proxy.ts</span><span class="step done" data-id="j2">2 · page.tsx</span><span class="step done" data-id="j3">3 · Graph</span><span class="step on" data-id="j4">4 · render</span>
+  </div>
+  <h2 data-id="jt">How a component works</h2>
+  <span class="file">cms/UliJoinCtaBlock.tsx</span>
+  <div class="grid2">
+    <pre><code class="language-tsx" data-trim data-line-numbers="1-6|8-10|12-18"><script type="text/template">
+export const UliJoinCtaBlockContentType = contentType({
+  key: 'UliJoinCtaBlock',
+  baseType: '_component',
+  compositionBehaviors: ['elementEnabled', 'sectionEnabled'],  // usable in Visual Builder
+  properties: { Variant: { type: 'string', enum: [/* button | banner */] }, Heading: { … }, Cta: { type: 'link' } },
+});
+
+export default function UliJoinCta({ content }: Props) {   // typed from the definition
+  const { pa } = getPreviewUtils(content);
+  const cta = linkAttrs(content.Cta);
+
+  return (
+    <section className="bg-blue-950 text-white">
+      <h2 {...pa('Heading')}>{content.Heading}</h2>
+      <a href={cta.href} className="uli-btn">{linkText(content.Cta, 'Join ULI')}</a>
+    </section>
+  );
+}
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Definition + view in one file</h3><p>The fields and the markup that renders them sit together, so they can't drift apart.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Typed props</h3><p><code class="inline">content.Heading</code> is typed from the definition. A renamed field fails the build.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3><code class="inline">pa('Heading')</code></h3><p>Adds <code class="inline">data-epi-edit</code> only in the editor, so a click on the heading opens that field. Visitors get clean HTML.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 COMPONENT THAT FETCHES -->
+<section>
+  <span class="eyebrow">How a page gets ALL its data</span>
+  <h2>A component can fetch what it references</h2>
+  <span class="file">cms/UliResearchReport.tsx</span><span class="file">cms/expandRefs.ts</span>
+  <div class="grid2">
+    <pre><code class="language-tsx" data-trim data-line-numbers="1-3|5-10|12-15|17-19"><script type="text/template">
+export default async function UliResearchReport({ content }: Props) {
+  const { pa } = getPreviewUtils(content);
+  const ctx = previewContextOf(content);       // draft or published? which locale?
+
+  // References arrive as keys. Fetch the shared items in parallel.
+  const [authors, council, sponsors, events] = await Promise.all([
+    resolveShared(content.Authors, 'FullName', ctx),
+    resolveShared(content.Council, 'Name', ctx),
+    resolveShared(content.Sponsors, 'Name', ctx),
+    resolveShared(content.RelatedEvents, 'Title', ctx),
+  ]);
+
+  // Topics: resolveTaxonomy: true gave us names, not GUIDs
+  const topics = content._metadata?.resolvedCategories
+    ?.map((t) => ({ key: t.key, label: t.displayName ?? t.key }));
+
+  const memberOnly = content.AccessLevel === 'MemberOnly';
+  return <UliMemberGate locked={memberOnly}> … </UliMemberGate>;
+}
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>An async server component</h3><p>It runs on the server and can await data itself.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Parallel lookups</h3><p>Four reference lists, fetched at once by key through the same client.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>Governed topics</h3><p>Tags come from the CMS taxonomy, resolved to display names in the same request.</p></div>
+      <div class="card fragment warn" data-fragment-index="4"><h3>Access level</h3><p>Drives what's shown. In production, check the member session on the server and use Graph's restricted tier. The demo uses a toggle.</p></div>
+    </div>
+  </div>
+  <aside class="notes">Be candid here, as the runbook says: the demo's public key returns the full report, and the member sign-in is a demo toggle.</aside>
+</section>
+
+<!-- 13 PREVIEW -->
+<section>
+  <span class="eyebrow">Editor preview</span>
+  <h2>Same components, draft content</h2>
+  <span class="file">app/preview/page.tsx</span><span class="file">app/preview/_lib/loadPreview.ts</span>
+  <div class="grid2">
+    <pre><code class="language-tsx" data-trim data-line-numbers="1-2|4-6|9|10|11"><script type="text/template">
+// The CMS opens: {host}/preview?key=…&ver=…&loc=en&ctx=edit&preview_token=…
+export const dynamic = 'force-dynamic';            // never cached
+
+async function Page({ searchParams }: Props) {
+  const params = await searchParams;
+  const loaded = await loadPreview(params);        // client.getPreviewContent(params)
+  return (
+    <>
+      <Script src={`${CMS_URL}/util/javascript/communicationinjector.js`} />
+      <NextPreviewComponent cmsUrl={process.env.OPTIMIZELY_CMS_URL} />
+      <OptimizelyComponent content={loaded.content} />
+    </>
+  );
+}
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>A short-lived token</h3><p>The CMS sends a preview token that lasts about five minutes and unlocks that one draft version.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Draft fetch</h3><p>Same client, called with the token instead of the public key.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>The bridge</h3><p>The CMS script lets the editor iframe talk to the page: overlays, field clicks.</p></div>
+      <div class="card fragment" data-fragment-index="4"><h3>Live refresh</h3><p>On save, the page refreshes in place with the new version.</p></div>
+      <div class="card fragment" data-fragment-index="5"><h3>Same renderer</h3><p>What editors preview is exactly what visitors will get.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 REST WRITE -->
+<section>
+  <span class="eyebrow">Writing content in</span>
+  <h2>The REST API: how migrations and integrations write</h2>
+  <span class="file">scripts/lib/cms-api.mjs</span><span class="file">scripts/demo-api.mjs</span>
+  <div class="grid2">
+    <pre><code class="language-javascript" data-trim data-line-numbers="1-4|6-18|20-21"><script type="text/template">
+// 1. Swap the API client for a short-lived token (≈5 min)
+POST https://api.cms.optimizely.com/oauth/token
+{ "grant_type": "client_credentials",
+  "client_id": OPTIMIZELY_CMS_CLIENT_ID, "client_secret": OPTIMIZELY_CMS_CLIENT_SECRET }
+
+// 2. Create a research report as a DRAFT
+POST https://api.cms.optimizely.com/v1/content
+Authorization: Bearer <token>
+{ "contentType": "UliResearchReport",
+  "container": "<Research folder key>",
+  "initialVersion": {
+    "displayName": "Demo: Created by a migration script", "locale": "en",
+    "properties": {
+      "Title":       { "value": "Demo: Created by a migration script" },
+      "AccessLevel": { "value": "Public" },
+      "Authors":     { "value": [ { "reference": "cms://content/<person key>" } ] }
+    } } }
+
+// 3. Only when someone decides it is ready
+POST /v1/content/{key}/versions/{version}:publish
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Machine credentials</h3><p>An API client with its own role, not a person's login. Revoke it without touching anyone.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>Same rules as editors</h3><p>Required fields and allowed types are enforced. A bad payload is rejected with a 400.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>Drafts by default</h3><p>Nothing is live until it's published, by a person or a workflow.</p></div>
+      <div class="callout fragment" data-fragment-index="4">Live: <code class="inline">yarn demo:api write "Demo: Created by a migration script"</code> (runbook 4.4)</div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 PLAIN FETCH -->
+<section>
+  <span class="eyebrow">Any system can read Graph</span>
+  <h2>No SDK needed: a plain <code class="inline">fetch</code></h2>
+  <span class="file">lib/redirectMap.ts</span>
+  <div class="grid2">
+    <pre><code class="language-typescript" data-trim data-line-numbers="1-5|7-8|10-16"><script type="text/template">
+const QUERY = /* GraphQL */ `
+  query UliRedirects($limit: Int, $skip: Int) {
+    UliRedirect(limit: $limit, skip: $skip) { items { FromPath ToPath StatusCode } }
+  }
+`;
+
+const key = process.env.OPTIMIZELY_GRAPH_SINGLE_KEY;
+const url = `${gateway}?auth=${encodeURIComponent(key)}`;
+
+const res = await fetch(url, {
+  method: 'POST',
+  headers: { 'content-type': 'application/json' },
+  body: JSON.stringify({ query: QUERY, variables: { limit: 100, skip: 0 } }),
+  signal: AbortSignal.timeout(2_000),     // fail open: keep the last known map
+  cache: 'no-store',
+});
+</script></code></pre>
+    <div>
+      <div class="card fragment" data-fragment-index="1"><h3>Standard GraphQL</h3><p>A query string and variables. Azure search indexers, the chatbot or Power BI can call it the same way.</p></div>
+      <div class="card fragment" data-fragment-index="2"><h3>One key</h3><p>The same read-only key as the site.</p></div>
+      <div class="card fragment" data-fragment-index="3"><h3>Built to stay up</h3><p>A 2-second timeout and a 5-second in-memory cache. If Graph is slow, pages keep serving.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 16 FORMS -->
+<section>
+  <span class="eyebrow">Forms</span>
+  <h2>Editors build the form. The site renders and forwards it.</h2>
+  <span class="file">app/_components/forms/</span><span class="file">app/api/forms/submit/route.ts</span><span class="file">lib/formSubmit.ts</span>
+  <div class="flow" style="grid-template-columns:repeat(4,1fr)">
+    <div class="node fragment fade-up"><h3>Form Container</h3><p>A shared block built in Visual Builder: steps, rows, fields, validators, Submit URL.</p><span class="tag">OptiFormsContainerData</span></div>
+    <div class="node fragment fade-up"><h3>FormContainer</h3><p>Server component: lays out the steps. Fields validate in the browser with the CMS messages.</p><span class="tag">initForms(uliFormHandlers)</span></div>
+    <div class="node fragment fade-up"><h3>/api/forms/submit</h3><p>Same-origin POST. The server forwards to the Submit URL, only to allowlisted https hosts.</p><span class="tag">FORMS_SUBMIT_ALLOWED_HOSTS</span></div>
+    <div class="node fragment fade-up"><h3>Destination</h3><p>A webhook, a marketing platform, a CRM. The CMS doesn't store submissions.</p><span class="tag">webhook.site (demo)</span></div>
+  </div>
+  <div class="callout fragment" style="margin-top:20px">In the editor preview, the form shows an <b>Open webhook viewer</b> link, so you can show a submission arriving.</div>
+</section>
+
+<!-- 17 FILE MAP -->
+<section>
+  <span class="eyebrow">Cheat sheet</span>
+  <h2>Where to look when someone asks</h2>
+  <table class="map">
+    <thead><tr><th>File</th><th>Answers the question</th></tr></thead>
+    <tbody>
+      <tr class="fragment fade-up"><td>.env / lib/env.ts</td><td>Which keys does the site need, and which ones are secret?</td></tr>
+      <tr class="fragment fade-up"><td>cms/registry.ts</td><td>How is the SDK initialized? Which component renders which type?</td></tr>
+      <tr class="fragment fade-up"><td>cms/*.tsx</td><td>What does a content type contain, and how is it rendered?</td></tr>
+      <tr class="fragment fade-up"><td>proxy.ts</td><td>How are redirects and language URLs handled?</td></tr>
+      <tr class="fragment fade-up"><td>app/[locale]/[[...slug]]/page.tsx</td><td>How does a URL become a page? (one Graph call)</td></tr>
+      <tr class="fragment fade-up"><td>lib/siteHost.ts</td><td>How does one front end serve Global and Atlanta?</td></tr>
+      <tr class="fragment fade-up"><td>app/preview/page.tsx</td><td>How does the editor preview drafts and on-page editing?</td></tr>
+      <tr class="fragment fade-up"><td>scripts/demo-api.mjs</td><td>How do other systems write content in? (REST + OAuth)</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 18 CLOSE -->
+<section class="dark" data-background-gradient="linear-gradient(135deg,#08251A 0%,#0D3A29 60%,#14563c 100%)">
+  <span class="eyebrow">Recap</span>
+  <h2 style="color:var(--lf);font-size:48px;margin-top:30px">Four ideas to leave them with</h2>
+  <div class="grid2e" style="margin-top:30px">
+    <div class="card fragment fade-up"><h3 style="color:var(--lf)">The model is code</h3><p>Content types live in git, are reviewed, and are pushed to the CMS.</p></div>
+    <div class="card fragment fade-up"><h3 style="color:var(--lf)">One read API</h3><p>Graph serves the site, search and the chatbot with the same content.</p></div>
+    <div class="card fragment fade-up"><h3 style="color:var(--lf)">Components map to types</h3><p>New block = one file and one registry line. Editors do the rest.</p></div>
+    <div class="card fragment fade-up"><h3 style="color:var(--lf)">Writes are governed</h3><p>The REST API enforces the same rules and creates drafts.</p></div>
+  </div>
+  <p class="small" style="margin-top:34px;color:#bcd6c6">Hand to Icreon for NetForum, then back to Cat.</p>
+</section>
+
+</div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+<script>
+Reveal.initialize({
+  width: 1280, height: 720, margin: 0.04, center: false, hash: false,
+  controls: true, progress: true, slideNumber: 'c/t',
+  transition: 'slide', backgroundTransition: 'fade',
+  autoAnimateDuration: 0.6,
+  highlight: { highlightOnLoad: true },
+  plugins: [RevealHighlight, RevealNotes]
+});
+</script>
+
+<!-- Quick links widget: a copy of public/dev-quick-links.js. Served by the app, it reads /api/dev-quick-links;
+     anywhere else (this canvas) it falls back to the deployed site's pages, opened in a new tab. -->
+<script>
+(function () {
+  var left = 84;
+  var SITE = 'https://uli.optimoey.com';
+  var sameApp = /(^|\.)optimoey\.com$|^localhost$|\.localhost$/.test(location.hostname);
+  var FALLBACK = [
+    { label: 'Home', href: '/' },
+    { label: 'Admin', href: '/admin' },
+    { label: 'Content Model', href: '/content-model.html' },
+    { label: 'Demo At A Glance', href: '/demo-at-a-glance.html' },
+    { label: 'Demo Deck', href: '/demo-deck.html' },
+    { label: 'Demo Runbook', href: '/demo-runbook.html' },
+    { label: 'Research', href: '/research' },
+    { label: 'Atlanta chapter', href: 'https://atlanta.uli.optimoey.com/' }
+  ];
+
+  var root = document.createElement('div');
+  root.style.cssText = 'position:fixed;bottom:12px;left:' + left + 'px;z-index:9998;display:flex;flex-direction:column;align-items:flex-start;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+  var menu = document.createElement('div');
+  menu.style.cssText = 'margin-bottom:8px;flex-direction:column;gap:2px;padding:6px;min-width:148px;max-height:70vh;overflow:auto;background:#fff;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1)';
+  var button = document.createElement('button');
+  button.type = 'button';
+  button.title = 'Quick links';
+  button.setAttribute('aria-haspopup', 'true');
+  button.setAttribute('aria-expanded', 'false');
+  button.style.cssText = 'width:28px;height:28px;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:#fff;box-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);transition:transform .15s';
+  button.addEventListener('mouseenter', function () { button.style.transform = 'scale(1.1)'; });
+  button.addEventListener('mouseleave', function () { button.style.transform = ''; });
+  var img = document.createElement('img');
+  img.src = 'https://media.ffycdn.net/eu/episerver/YKPBoHJ87Gba79trvfkP.png?width=28';
+  img.alt = 'Optimizely quick links';
+  img.width = 28; img.height = 28;
+  img.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block';
+  button.appendChild(img);
+
+  function setOpen(open) {
+    menu.style.display = open ? 'flex' : 'none';
+    button.setAttribute('aria-expanded', String(open));
+  }
+
+  function render(links) {
+    menu.textContent = '';
+    links.forEach(function (link) {
+      if (typeof link.href !== 'string') return;
+      var internal = link.href.charAt(0) === '/' && link.href.charAt(1) !== '/';
+      var external = /^https:\/\/([a-z0-9-]+\.)*optimoey\.com\//.test(link.href);
+      if (!internal && !external) return;
+      var a = document.createElement('a');
+      a.href = internal && !sameApp ? SITE + link.href : link.href;
+      if (!sameApp || external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      a.textContent = String(link.label);
+      a.style.cssText = 'display:block;padding:6px 12px;border-radius:6px;font-size:12px;font-weight:500;color:#374151;text-decoration:none;white-space:nowrap';
+      a.addEventListener('mouseenter', function () { a.style.background = '#f3f4f6'; });
+      a.addEventListener('mouseleave', function () { a.style.background = ''; });
+      a.addEventListener('click', function () { setOpen(false); });
+      menu.appendChild(a);
+    });
+  }
+
+  render(FALLBACK);
+  if (sameApp) {
+    fetch('/api/dev-quick-links')
+      .then(function (res) { return res.ok ? res.json() : Promise.reject(new Error(String(res.status))); })
+      .then(function (links) { if (Array.isArray(links) && links.length) render(links); })
+      .catch(function () { /* keep the fallback */ });
+  }
+
+  button.addEventListener('click', function (e) { e.stopPropagation(); setOpen(menu.style.display === 'none'); });
+  document.addEventListener('click', function (e) { if (!root.contains(e.target)) setOpen(false); });
+  // Capture phase: reveal.js also listens for Escape (overview), so close the menu first.
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.style.display !== 'none') setOpen(false); }, true);
+
+  setOpen(false);
+  root.appendChild(menu);
+  root.appendChild(button);
+  document.body.appendChild(root);
+})();
+</script>
+</body>
+</html>
