@@ -1,7 +1,7 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { OptimizelyComponent } from '@optimizely/cms-sdk/react/server';
 import { RichText as RichTextRenderer } from '@optimizely/cms-sdk/react/richText';
-import { expandReferences, previewContextOf } from './expandRefs';
+import { expandReferences, previewContextOf, withLatestDrafts } from './expandRefs';
 import { RichTextContentType } from './RichText';
 import { NbcStepGroupBlockContentType } from './NbcStepGroupBlock';
 import { NbcPartnerCardGridBlockContentType } from './NbcPartnerCardGridBlock';
@@ -186,20 +186,36 @@ function ThumbIcon({ up, className }: { up?: boolean; className?: string }) {
  * page) can instead pass an already-expanded object (carrying its own
  * `__typename`) directly, which is used as-is without an expansion fetch.
  *
+ * `mainContent`/`faqContent` items can themselves be genuinely shared/reused
+ * blocks (stored in the CMS as a `{ reference: "cms://content/{key}" }`
+ * pointer, confirmed via the Management API — not every item is owned
+ * exclusively by this article), and Graph resolves those exactly like a
+ * `contentReference`: whatever's linked to the parent's current version, with
+ * no draft-awareness of its own. So each expanded item is run through
+ * `withLatestDrafts()` (cms/expandRefs.ts) too, which swaps in that item's
+ * current draft in edit-mode preview when one exists.
+ *
  * The related-articles list is a static placeholder (no content type/data
  * source exists yet) kept brand-neutral since this one component renders
  * both Peacock and NOW TV articles.
  */
 export default async function NbcHelpArticle({ content }: Props) {
-  const mainContentBlocks = (content.mainContent ?? []).filter((block) => !!block?.__typename);
-  const faqBlocks = (content.faqContent ?? []).filter((block) => !!block?.__typename);
+  const ctx = previewContextOf(content);
+  const mainContentBlocks = await withLatestDrafts(
+    (content.mainContent ?? []).filter((block) => !!block?.__typename),
+    ctx,
+  );
+  const faqBlocks = await withLatestDrafts(
+    (content.faqContent ?? []).filter((block) => !!block?.__typename),
+    ctx,
+  );
   const rawNoticeRef = content.sharedNoticeRef as { __typename?: string } | null;
   const notice = rawNoticeRef?.__typename
     ? (rawNoticeRef as unknown as ContentProps<typeof NbcSharedNoticeBlockContentType>)
     : (
         await expandReferences<ContentProps<typeof NbcSharedNoticeBlockContentType>>(
           [content.sharedNoticeRef],
-          previewContextOf(content),
+          ctx,
         )
       )[0];
 

@@ -11,8 +11,10 @@ import { requireEnv } from '@/lib/env';
 import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
 import RichText, { RichTextContentType } from './RichText';
+import DemoContentType, { DemoContentTypeContentType } from './DemoContentType';
 import NbcSharedNoticeBlock, { NbcSharedNoticeBlockContentType } from './NbcSharedNoticeBlock';
 import NbcStepGroupBlock, { NbcStepGroupBlockContentType } from './NbcStepGroupBlock';
+import NbcInstructionStep, { NbcInstructionStepContentType } from './NbcInstructionStep';
 import { NbcPartnerCardGridBlockContentType } from './NbcPartnerCardGridBlock';
 import NbcFaqAccordionBlock, { NbcFaqAccordionBlockContentType } from './NbcFaqAccordionBlock';
 import { NbcImageBlockContentType } from './NbcImageBlock';
@@ -68,10 +70,12 @@ export const registeredContentTypes = [
   BlankSectionContentType,
   // Blocks
   RichTextContentType,
+  DemoContentTypeContentType,
   // NBC Help Center content types (NbcSharedNoticeBlock, NbcStepGroupBlock and
   // NbcHelpArticle have renderers below; the rest remain schema only)
   NbcSharedNoticeBlockContentType,
   NbcStepGroupBlockContentType,
+  NbcInstructionStepContentType,
   NbcPartnerCardGridBlockContentType,
   NbcFaqAccordionBlockContentType,
   NbcImageBlockContentType,
@@ -105,10 +109,12 @@ initReactComponentRegistry({
     BlankSection,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    DemoContentType: DemoContentType,
     // NBC Help Center content types with renderers (NbcPartnerCardGridBlock
     // and NbcImageBlock remain schema only for now).
     NbcSharedNoticeBlock,
     NbcStepGroupBlock,
+    NbcInstructionStep,
     NbcFaqAccordionBlock,
     NbcHelpArticle,
     // Peacock mock homepage sections
