@@ -51,9 +51,9 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Run on everything EXCEPT API, Next internals, the preview/admin/styleguide
+  // Run on everything EXCEPT API, Next internals, the preview/admin/cms/styleguide
   // routes, and any path containing a dot (static assets like /logo.svg). The
-  // preview, admin and styleguide routes live outside [locale] and must not be
-  // rewritten into a locale.
-  matcher: ['/((?!api|_next/static|_next/image|preview|admin|prototype|styleguide|applications|favicon.ico|.*\\..*).*)'],
+  // preview, admin, cms and styleguide routes live outside [locale] and must
+  // not be rewritten into a locale.
+  matcher: ['/((?!api|_next/static|_next/image|preview|admin|cms|prototype|styleguide|applications|favicon.ico|.*\\..*).*)'],
 };

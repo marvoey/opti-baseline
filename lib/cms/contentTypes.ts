@@ -52,12 +52,14 @@ export type FetchContentTypeResult =
       message: string;
     };
 
-const MISSING_CREDENTIALS_MESSAGE =
+// Exported so lib/cms/content.ts (content *items*, as opposed to types here)
+// can reuse the exact same client-credentials flow instead of duplicating it.
+export const MISSING_CREDENTIALS_MESSAGE =
   'Set OPTIMIZELY_CMS_CLIENT_ID and OPTIMIZELY_CMS_CLIENT_SECRET in .env to ' +
   'read content types from the CMS (create an API Client in CMS admin → ' +
   'Settings → API Clients).';
 
-function readCredentials():
+export function readCredentials():
   | { clientId: string; clientSecret: string }
   | undefined {
   const clientId = process.env.OPTIMIZELY_CMS_CLIENT_ID?.trim();
@@ -66,11 +68,11 @@ function readCredentials():
   return { clientId, clientSecret };
 }
 
-function apiBase(): string {
+export function apiBase(): string {
   return (process.env.OPTIMIZELY_CMS_API_URL || DEFAULT_GATEWAY).replace(/\/$/, '');
 }
 
-async function getAccessToken(
+export async function getAccessToken(
   base: string,
   clientId: string,
   clientSecret: string,

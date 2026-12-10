@@ -47,11 +47,15 @@ export default function PDPView({ content }: Props) {
             />
           </div>
           <div className="grid grid-cols-3 gap-3">
-            {['_room_01', '_room_02', '_detail_01'].map((suffix) => (
-              <div key={suffix} className="aspect-square rounded-lg overflow-hidden bg-ls-light-gray border border-ls-border">
+            {[
+              { src: '/2606_summer_office.webp', alt: 'Desk in office setting' },
+              { src: '/2501006_nj_hero_d.webp', alt: 'Living room lifestyle' },
+              { src: '/260811_summer_hero_04_d.webp', alt: 'Desk detail view' },
+            ].map((img) => (
+              <div key={img.src} className="aspect-square rounded-lg overflow-hidden bg-ls-light-gray border border-ls-border">
                 <img
-                  src={`${VOYAGE_BASE}${suffix}.jpg`}
-                  alt="Voyage desk view"
+                  src={img.src}
+                  alt={img.alt}
                   className="w-full h-full object-cover"
                 />
               </div>
