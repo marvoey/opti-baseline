@@ -51,11 +51,11 @@ export const LAYERS: Layer[] = [
   {
     n: 1,
     path: STEPS[1],
-    tag: 'Optimizely Cloud',
+    tag: 'Optimizely CMS',
     title: 'Content & Experience Governance',
-    summary: 'Clinical copy, guardrails and employer co-branding — owned by Dr. Kay and Dawn, no dev tickets.',
+    summary: 'Clinical copy, guardrails and employer co-branding — owned by the clinical and experience teams, no dev tickets.',
     icon: Layers,
-    owner: { icon: Users, text: 'Dr. Kay (CMAIO) & Dawn (CXO)', color: 'text-teal-400' },
+    owner: { icon: Users, text: 'Authors & IT', color: 'text-teal-400' },
     accent: {
       label: 'text-teal-400',
       border: 'border-teal-500 shadow-2xl shadow-teal-500/10 ring-1 ring-teal-500/30',
@@ -73,7 +73,7 @@ export const LAYERS: Layer[] = [
         title: 'Clinical MI Copy & Guardrails',
         body: () => (
           <>
-            Owned directly by <strong>Dr. Kay Jewell, MD</strong>. Regulated motivational interviewing prompts,
+            Owned directly by the <strong>Chief Medical Officer</strong>. Regulated motivational interviewing prompts,
             safety guidance, self-care resource libraries, and clinical tone rules.
           </>
         ),
@@ -85,7 +85,7 @@ export const LAYERS: Layer[] = [
         title: 'Multi-Tenant Employer Templates',
         body: (employer) => (
           <>
-            Managed by <strong>Dawn Whitelaw</strong>. Spin up {employer} in minutes with bespoke logo, brand
+            Managed by the <strong>Chief Experience Officer</strong>. Spin up {employer} in minutes with bespoke logo, brand
             styling, benefit highlights, and targeted male/female variant journeys.
           </>
         ),
@@ -93,12 +93,12 @@ export const LAYERS: Layer[] = [
       },
     ],
     talk: {
-      focus: "Focus: Protecting Dr. Kay & Dawn's Time",
+      focus: "Focus: Protecting the Clinical & Experience Teams' Time",
       paras: [
-        '"If your agency hardcodes these landing pages in React, Dr. Kay has to submit engineering tickets just to adjust a motivational prompt or update clinical resources.',
-        'Layer 1 gives the clinical team visual governance. Dawn creates the Acme Health template; Dr. Kay edits copy; and it’s live across your pilots in seconds."',
+        '"If your agency hardcodes these landing pages in React, your clinical lead has to submit engineering tickets just to adjust a motivational prompt or update clinical resources.',
+        'Layer 1 gives the clinical team visual governance. The CXO creates the Acme Health template; the CMO edits copy; and it’s live across your pilots in seconds."',
       ],
-      probeLabel: 'Diagnostic Probe to George & Dawn:',
+      probeLabel: 'Diagnostic Probe to the CEO & CXO:',
       probe:
         '"When your broker signs Employer #2 next month, will your agency have to manually clone and maintain a separate codebase, or do you have a centralized model where you launch in 15 minutes?"',
     },
@@ -200,7 +200,7 @@ export const LAYERS: Layer[] = [
         '"Traditional EAPs die at 3% engagement. To hit 40–60%, the landing page cannot be generic.',
         'Layer 1 feeds high-intent, cohort-tailored traffic directly into Hygia, while front-of-funnel drop-off analytics stream straight into your Employer Dashboard to prove ROI to brokers."',
       ],
-      probeLabel: 'Diagnostic Probe to George (CEO/HEOR):',
+      probeLabel: 'Diagnostic Probe to the CEO/HEOR Lead:',
       probe:
         '"What happens to your broker renewals if you can\'t prove where employees drop off between the outreach email and completing their first session in Hygia?"',
     },
@@ -236,7 +236,7 @@ export const OVERVIEW_TALK = {
 export const VALUE_POINTS = [
   ['No Agency Re-write:', 'Code written for the 2–3 pilot employers scales to 50 without technical refactoring.'],
   ['$50k Floor Protection:', 'Justified against the cost of 2 dedicated agency backend developers ($80k+ burn).'],
-  ['Founder Independence:', 'Dr. Kay and Dawn maintain full editorial agility over clinical messaging.'],
+  ['Founder Independence:', 'The clinical and experience leads maintain full editorial agility over clinical messaging.'],
 ] as const;
 
 export const HANDOFF = {

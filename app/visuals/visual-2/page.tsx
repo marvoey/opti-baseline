@@ -52,6 +52,39 @@ type VariationContent = {
   targetAudience: string;
 };
 
+type BrandKey = 'acme' | 'northwind' | 'summit';
+
+type Brand = {
+  name: string;
+  slug: string;
+  block: string;
+  partner: string;
+  badge: string;
+  bg: string;
+  hover: string;
+  accent: string;
+  muted: string;
+  pill: string;
+};
+
+const BRANDS: Record<BrandKey, Brand> = {
+  acme: {
+    name: 'Acme Health', slug: 'acme-health', block: 'AcmeHealthLogoBlock',
+    partner: 'Center for Care Optimization', badge: 'Pilot Cohort',
+    bg: '#003822', hover: '#004d2e', accent: '#A6E22E', muted: '#d1fae5', pill: 'rgba(6,78,59,0.6)',
+  },
+  northwind: {
+    name: 'Northwind Logistics', slug: 'northwind-logistics', block: 'NorthwindLogoBlock',
+    partner: 'Workforce Wellbeing Office', badge: 'Wave 1',
+    bg: '#0B2545', hover: '#13315c', accent: '#FFB703', muted: '#dbeafe', pill: 'rgba(30,64,175,0.5)',
+  },
+  summit: {
+    name: 'Summit Financial', slug: 'summit-financial', block: 'SummitFinancialLogoBlock',
+    partner: 'People & Culture Team', badge: 'Early Access',
+    bg: '#3B0A45', hover: '#511260', accent: '#FF8FAB', muted: '#fae8ff', pill: 'rgba(112,26,117,0.5)',
+  },
+};
+
 export default function VisualBuilderMock() {
   const [activeVariation, setActiveVariation] = useState<VariationKey>('Original');
   const [variationDropdownOpen, setVariationDropdownOpen] = useState(false);
@@ -59,6 +92,8 @@ export default function VisualBuilderMock() {
   const [isEditing, setIsEditing] = useState(false);
   const [published, setPublished] = useState(false);
   const [showPresenterNotes, setShowPresenterNotes] = useState(true);
+  const [brandKey, setBrandKey] = useState<BrandKey>('acme');
+  const brand = BRANDS[brandKey];
 
   // Editable Content States per Variation
   const [content, setContent] = useState<Record<VariationKey, VariationContent>>({
@@ -360,7 +395,7 @@ export default function VisualBuilderMock() {
               </div>
               <div className="ml-4 mt-1 pl-2 border-l border-slate-200 space-y-1 text-slate-600">
                 <div className="text-slate-500">↳ Row (1 Column)</div>
-                <div className="text-teal-700 font-medium font-sans">↳ AcmeHealthLogoBlock</div>
+                <div className="text-teal-700 font-medium font-sans">↳ {brand.block}</div>
               </div>
             </div>
 
@@ -396,7 +431,7 @@ export default function VisualBuilderMock() {
           </div>
 
           <div className="p-3 border-t border-slate-200 bg-slate-50 text-[11px] text-slate-500">
-            <div>Tenant: <strong className="text-slate-700">acme-health</strong></div>
+            <div>Tenant: <strong className="text-slate-700">{brand.slug}</strong></div>
             <div>Cohort: <strong className="text-slate-700">{current.targetAudience}</strong></div>
           </div>
         </aside>
@@ -408,11 +443,30 @@ export default function VisualBuilderMock() {
           
           {/* Top Host indicator (Matches screenshot 'Open on localhost:3024') */}
           <div className="w-full max-w-4xl flex items-center justify-between mb-2 text-xs text-slate-400">
-            <span className="font-mono text-[11px]">URL Path: /pilot/acme-health/?variant={activeVariation.toLowerCase()}</span>
+            <span className="font-mono text-[11px]">URL Path: /pilot/{brand.slug}/?variant={activeVariation.toLowerCase()}</span>
             <div className="flex items-center gap-1 text-slate-500 hover:text-slate-800 cursor-pointer font-sans">
               <span>Open on localhost:3024</span>
               <ExternalLink className="w-3 h-3" />
             </div>
+          </div>
+
+          {/* Co-Brand Switcher */}
+          <div className="w-full max-w-4xl flex items-center gap-2 mb-3 text-xs">
+            <span className="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Co-brand header:</span>
+            {(Object.keys(BRANDS) as BrandKey[]).map((key) => (
+              <button
+                key={key}
+                onClick={() => setBrandKey(key)}
+                className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full border font-semibold transition-colors ${
+                  brandKey === key
+                    ? 'bg-white border-teal-500 text-slate-900 ring-2 ring-teal-500/20'
+                    : 'bg-white/60 border-slate-300 text-slate-500 hover:border-slate-400 hover:text-slate-700'
+                }`}
+              >
+                <span className="w-2.5 h-2.5 rounded-full border border-black/10" style={{ background: BRANDS[key].bg }} />
+                {BRANDS[key].name}
+              </button>
+            ))}
           </div>
 
           {/* Device Frame */}
@@ -421,15 +475,15 @@ export default function VisualBuilderMock() {
           }`}>
             
             {/* Live Co-Branded Header Bar */}
-            <div className="bg-[#003822] text-white px-6 py-4 flex items-center justify-between">
+            <div className="text-white px-6 py-4 flex items-center justify-between transition-colors duration-300" style={{ backgroundColor: brand.bg }}>
               <div className="flex items-center gap-3">
-                <span className="text-xl font-bold tracking-tight text-[#A6E22E]">Acme Health</span>
-                <span className="text-emerald-400 font-light text-sm">×</span>
-                <span className="text-sm font-semibold text-slate-200 tracking-wide">Center for Care Optimization</span>
+                <span className="text-xl font-bold tracking-tight" style={{ color: brand.accent }}>{brand.name}</span>
+                <span className="font-light text-sm" style={{ color: brand.accent }}>×</span>
+                <span className="text-sm font-semibold text-slate-200 tracking-wide">{brand.partner}</span>
               </div>
-              <div className="hidden sm:flex items-center gap-4 text-xs text-emerald-100">
-                <span className="flex items-center gap-1"><Lock className="w-3 h-3 text-emerald-400" /> 100% Confidential</span>
-                <span className="px-2.5 py-1 rounded-full bg-emerald-800/60 font-semibold text-[#A6E22E]">Pilot Cohort</span>
+              <div className="hidden sm:flex items-center gap-4 text-xs" style={{ color: brand.muted }}>
+                <span className="flex items-center gap-1"><Lock className="w-3 h-3" style={{ color: brand.accent }} /> 100% Confidential</span>
+                <span className="px-2.5 py-1 rounded-full font-semibold" style={{ backgroundColor: brand.pill, color: brand.accent }}>{brand.badge}</span>
               </div>
             </div>
 
@@ -512,9 +566,10 @@ export default function VisualBuilderMock() {
 
                     {/* CTA Button */}
                     <div className="pt-2">
-                      <button className="px-6 py-3 rounded-lg font-bold text-sm text-white shadow-md hover:shadow-lg transition-all flex items-center gap-2 bg-[#003822] hover:bg-[#004d2e]">
+                      <button className="px-6 py-3 rounded-lg font-bold text-sm text-white shadow-md hover:shadow-lg transition-all flex items-center gap-2"
+                        style={{ backgroundColor: brand.bg }}>
                         <span>{current.cta}</span>
-                        <ArrowRight className="w-4 h-4 text-[#A6E22E]" />
+                        <ArrowRight className="w-4 h-4" style={{ color: brand.accent }} />
                       </button>
                     </div>
 
