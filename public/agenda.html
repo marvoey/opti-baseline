@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shutterfly × Optimizely: Mark for Figma-to-Publish</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;800;900&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          lf: '#ABFF44', grass: '#7DDD3D', go: '#3AB533',
+          fir: '#08251A', midfir: '#0D3A29', lightfir: '#197050',
+          n2: '#EFF6E9', n3: '#E4F0DA', n4: '#D8E4CB', n6: '#A1AC8D',
+          lblue: '#91DBDA', pink: '#FF99B6'
+        },
+        fontFamily: {
+          head: ['"Roboto Condensed"', 'sans-serif'],
+          body: ['Roboto', 'sans-serif'],
+          mono: ['"Roboto Mono"', 'monospace']
+        },
+        borderRadius: { xl2: '24px', xl3: '32px' }
+      }
+    }
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: Roboto, sans-serif; color: #08251A; background: #FFFFFF; line-height: 1.55; }
+  h1, h2, h3 { font-family: "Roboto Condensed", sans-serif; letter-spacing: -0.02em; line-height: 1.04; }
+  .caption { font-family: "Roboto Mono", monospace; letter-spacing: 0.03em; }
+  table { border-collapse: separate; border-spacing: 0; }
+  th, td { vertical-align: top; }
+  blockquote em { font-style: italic; }
+  section { scroll-margin-top: 72px; }
+  @media print {
+    nav, .no-print { display: none !important; }
+    body { font-size: 11px; }
+    section, article, table, blockquote { break-inside: avoid; }
+    header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- ===================== HEADER ===================== -->
+<header class="bg-fir text-white">
+  <div class="max-w-5xl mx-auto px-6 py-10">
+    <p class="caption text-lf text-sm mb-3">INTERNAL PREP · NOT FOR SHUTTERFLY</p>
+    <h1 class="text-4xl md:text-5xl font-black mb-4">Shutterfly × Optimizely: Mark for Figma-to-Publish</h1>
+    <p class="text-lg text-n3">Tue, Nov 3 · 2:00–3:00 PM ET · 60 min · Structured on the Sandler Submarine</p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="caption text-xs bg-lf text-fir rounded-full px-3 py-1">CMS 12 · headless</span>
+      <span class="caption text-xs bg-lf text-fir rounded-full px-3 py-1">NextJS front end</span>
+      <span class="caption text-xs bg-lf text-fir rounded-full px-3 py-1">No CMS 13</span>
+      <span class="caption text-xs bg-n3 text-fir rounded-full px-3 py-1">Example page: shutterfly.com/cards-stationery</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== NAV ===================== -->
+<nav class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-n4">
+  <div class="max-w-5xl mx-auto px-6 py-3 flex flex-wrap gap-2 text-sm font-medium">
+    <a href="#overview" class="px-3 py-1 rounded-full hover:bg-n3">Overview</a>
+    <a href="#glance" class="px-3 py-1 rounded-full hover:bg-n3">At a glance</a>
+    <a href="#rules" class="px-3 py-1 rounded-full hover:bg-n3">Sandler rules</a>
+    <a href="#s1" class="px-3 py-1 rounded-full hover:bg-n3">1 · Contract</a>
+    <a href="#s2" class="px-3 py-1 rounded-full hover:bg-n3">2 · Pain</a>
+    <a href="#s3" class="px-3 py-1 rounded-full hover:bg-n3">3 · Budget</a>
+    <a href="#s4" class="px-3 py-1 rounded-full hover:bg-n3">4 · Decision</a>
+    <a href="#s5" class="px-3 py-1 rounded-full hover:bg-n3">5 · Fulfillment</a>
+    <a href="#s6" class="px-3 py-1 rounded-full hover:bg-n3">6 · Next steps</a>
+    <a href="#prep" class="px-3 py-1 rounded-full hover:bg-n3">Prep</a>
+    <a href="#avoid" class="px-3 py-1 rounded-full hover:bg-n3">Avoid</a>
+  </div>
+</nav>
+
+<main class="max-w-5xl mx-auto px-6 py-10 space-y-14">
+
+<!-- ===================== INTERNAL BANNER ===================== -->
+<div class="rounded-xl2 bg-pink/30 border border-pink p-4 text-sm">
+  <strong>Internal only.</strong> This page has "don't say aloud" notes and our hypotheses about Shutterfly's team. Don't forward it to Shutterfly.
+</div>
+
+<!-- ===================== OVERVIEW ===================== -->
+<section id="overview">
+  <div class="grid md:grid-cols-2 gap-5">
+    <div class="rounded-xl3 bg-n2 p-6">
+      <p class="caption text-xs text-lightfir mb-2">SHUTTERFLY</p>
+      <ul class="space-y-1">
+        <li><strong>Liana Thompson</strong>, VP E-Commerce</li>
+        <li><strong>Diana Marks</strong></li>
+        <li><strong>Shawna Armstrong</strong>, Mgr, eCommerce Site Ops</li>
+      </ul>
+      <p class="text-sm text-midfir mt-3">Waruna Perera and Raghavan Sethuraman were also invited but haven't responded.</p>
+    </div>
+    <div class="rounded-xl3 bg-n2 p-6">
+      <p class="caption text-xs text-lightfir mb-2">OPTIMIZELY</p>
+      <ul class="space-y-1">
+        <li><strong>Kelsey McCarthy</strong>, AE</li>
+        <li><strong>Kate Khajvandi</strong>, CSM</li>
+        <li><strong>Marvin Oey</strong>, SA</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="rounded-xl3 border-2 border-fir p-6 mt-5">
+    <p class="caption text-xs text-lightfir mb-2">SCOPE</p>
+    <p>CMS 12, headless, NextJS front end. Everything shown works with that setup as it is today. <strong>No CMS 13.</strong></p>
+  </div>
+
+  <div class="rounded-xl3 bg-fir text-n2 p-6 mt-5">
+    <p class="caption text-xs text-lf mb-2">OUR GOAL FOR THE CALL (INTERNAL, DON'T SAY ALOUD)</p>
+    <p class="mb-3">Leave with three things:</p>
+    <ol class="space-y-2 list-decimal pl-5">
+      <li><strong class="text-white">Liana's own words</strong> on the problem and what it costs.</li>
+      <li><strong class="text-white">A clear view of how this gets funded and decided.</strong></li>
+      <li><strong class="text-white">A dated next step</strong>: a Q1 pilot, or an honest "no." Not "let us think about it."</li>
+    </ol>
+    <p class="mt-5 text-n3"><strong class="text-white">Why the order changed:</strong> In Sandler the buyer says the pain, not us, and we show only what ties to pain they confirmed. We have one number from Shutterfly (4–6 hours per page build, from the Oct 1 call) and a lot of our own hypotheses. This hour is where we find out which hypotheses are real. Liana hasn't spoken to us directly yet.</p>
+  </div>
+
+  <h3 class="text-2xl font-extrabold mt-8 mb-3">Who leads what</h3>
+  <div class="overflow-x-auto rounded-xl2 border border-fir">
+    <table class="w-full text-sm">
+      <thead class="bg-n3"><tr><th class="text-left p-3 w-32">Who</th><th class="text-left p-3">Owns</th></tr></thead>
+      <tbody>
+        <tr class="border-t border-n4"><td class="p-3 font-bold">Kelsey</td><td class="p-3">Up-front contract, pain questions (with Marvin), budget, decision, next steps</td></tr>
+        <tr class="bg-n2"><td class="p-3 font-bold">Marvin</td><td class="p-3">Pain questions (with Kelsey) on the workflow and on staying current, then the demo</td></tr>
+        <tr><td class="p-3 font-bold">Kate</td><td class="p-3">Verbatim notes of their words and numbers, .NET version, credit estimate</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== AT A GLANCE ===================== -->
+<section id="glance">
+  <h2 class="text-3xl font-black mb-5">Agenda at a glance</h2>
+
+  <!-- proportional timeline -->
+  <div class="flex rounded-xl2 overflow-hidden border border-fir mb-2" aria-label="Agenda timeline, 60 minutes">
+    <div style="flex:4" class="bg-n3 p-2 text-center border-r border-white"><p class="font-head font-extrabold">4</p><p class="caption text-[10px] hidden md:block leading-tight">Contract</p></div>
+    <div style="flex:16" class="bg-lf p-2 text-center border-r border-white"><p class="font-head font-extrabold">16</p><p class="caption text-[10px] hidden md:block leading-tight">Pain</p></div>
+    <div style="flex:6" class="bg-n3 p-2 text-center border-r border-white"><p class="font-head font-extrabold">6</p><p class="caption text-[10px] hidden md:block leading-tight">Budget</p></div>
+    <div style="flex:6" class="bg-n3 p-2 text-center border-r border-white"><p class="font-head font-extrabold">6</p><p class="caption text-[10px] hidden md:block leading-tight">Decision</p></div>
+    <div style="flex:22" class="bg-fir text-white p-2 text-center border-r border-white"><p class="font-head font-extrabold">22</p><p class="caption text-[10px] hidden md:block leading-tight">Fulfillment</p></div>
+    <div style="flex:6" class="bg-n3 p-2 text-center"><p class="font-head font-extrabold">6</p><p class="caption text-[10px] hidden md:block leading-tight">Next steps</p></div>
+  </div>
+  <p class="caption text-xs text-midfir mb-6">Minutes per stage. Kelsey leads the lighter blocks; Kelsey and Marvin lead Pain; Marvin leads Fulfillment.</p>
+
+  <div class="overflow-x-auto rounded-xl2 border border-fir">
+    <table class="w-full text-sm">
+      <thead class="bg-n3">
+        <tr><th class="text-left p-3">Time</th><th class="text-left p-3">Sandler stage</th><th class="text-left p-3">Lead</th><th class="text-left p-3">Outcome</th></tr>
+      </thead>
+      <tbody>
+        <tr class="border-t border-n4"><td class="p-3 caption whitespace-nowrap">0:00–0:04</td><td class="p-3 font-bold">Bonding and up-front contract</td><td class="p-3">Kelsey</td><td class="p-3">Everyone agrees on purpose, time, agenda, and that "no" is an OK answer</td></tr>
+        <tr class="bg-n2"><td class="p-3 caption whitespace-nowrap">0:04–0:20</td><td class="p-3 font-bold">Pain</td><td class="p-3">Kelsey and Marvin</td><td class="p-3">The problem and its cost, in their words and numbers</td></tr>
+        <tr><td class="p-3 caption whitespace-nowrap">0:20–0:26</td><td class="p-3 font-bold">Budget</td><td class="p-3">Kelsey</td><td class="p-3">How the cost of the problem compares to an investment, and where funding would come from</td></tr>
+        <tr class="bg-n2"><td class="p-3 caption whitespace-nowrap">0:26–0:32</td><td class="p-3 font-bold">Decision</td><td class="p-3">Kelsey</td><td class="p-3">Who else weighs in, and how the decision gets made</td></tr>
+        <tr><td class="p-3 caption whitespace-nowrap">0:32–0:54</td><td class="p-3 font-bold">Fulfillment</td><td class="p-3">Marvin</td><td class="p-3">Only what ties to confirmed pain; their reaction after each piece</td></tr>
+        <tr class="bg-n2"><td class="p-3 caption whitespace-nowrap">0:54–1:00</td><td class="p-3 font-bold">Post-sell and next steps</td><td class="p-3">Kelsey</td><td class="p-3">Recap, their position, a dated next step</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== RULES ===================== -->
+<section id="rules">
+  <h2 class="text-3xl font-black mb-5">Sandler rules for this call</h2>
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="rounded-xl2 bg-lf p-5"><p class="font-bold mb-1">They talk most of the time.</p><p class="text-sm">In the first 30 minutes our job is mostly questions.</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">Don't tell them their problem. Ask.</p><p class="text-sm">Treat anything we haven't heard from them as a hypothesis.</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">Answer an early question with a question.</p><p class="text-sm italic">"Good question. What's behind it for you?"</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">No free consulting.</p><p class="text-sm">Don't hand over upgrade or roadmap guidance until they've told us it matters.</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">"No" is a fine answer.</p><p class="text-sm">Say so out loud, and mean it.</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">Never end without a dated next step.</p></div>
+  </div>
+</section>
+
+<hr class="border-n4" />
+
+<!-- ===================== 1. CONTRACT ===================== -->
+<section id="s1">
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+      <h2 class="text-2xl md:text-3xl font-black">1. Bonding and up-front contract</h2>
+      <div class="flex gap-2"><span class="caption text-xs bg-n3 rounded-full px-3 py-1">4 min</span><span class="caption text-xs bg-lf rounded-full px-3 py-1">Kelsey</span></div>
+    </div>
+    <p class="mb-3">Thirty seconds of rapport, then set the contract:</p>
+    <blockquote class="border-l-4 border-lf pl-4 mb-5 italic">"Thanks for the time. Here's what we'd suggest for the hour. Tell us if it works. Diana and Shawna sent two questions: what business and operations problems Mark solves for you, especially figma-to-publish, and what getting current and staying current looks like with your headless setup. We'd like to start by asking you some questions so that what we show is relevant to you and isn't a generic tour. Then a few minutes on how a decision like this gets funded and made, so we don't waste your time. Then we'll show only what ties to what you told us. At the end, 'yes,' 'no,' or 'not now' are all fine answers. If it isn't a fit, we'll tell you. Does that work? Is there anything you'd add, and do you need to leave at 3:00?"</blockquote>
+    <div class="rounded-xl2 bg-n2 p-4 mb-4">
+      <p class="caption text-xs text-lightfir mb-1">CHECK</p>
+      <p>Purpose · time · agenda · their outcome (<em>"What would you like to walk away with?"</em>) · our outcome · end-of-meeting decision.</p>
+    </div>
+    <div class="rounded-xl2 border border-fir p-4">
+      <p class="font-bold mb-1">If Liana says "just show us the demo":</p>
+      <p class="italic">"Happy to. So I show the right thing, which matters more to you today: getting a design built, or knowing a page is right before it goes live?"</p>
+      <p class="text-sm mt-2">Show that one piece for 5 minutes, then return to questions.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== 2. PAIN ===================== -->
+<section id="s2">
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+      <h2 class="text-2xl md:text-3xl font-black">2. Pain</h2>
+      <div class="flex gap-2"><span class="caption text-xs bg-n3 rounded-full px-3 py-1">16 min</span><span class="caption text-xs bg-lf rounded-full px-3 py-1">Kelsey and Marvin</span></div>
+    </div>
+    <p class="mb-3">No slides. Ask them to walk through the flow, sketch it as they talk, and let them correct it:</p>
+    <div class="flex flex-wrap items-center gap-2 mb-8 text-sm font-bold">
+      <span class="bg-n3 rounded-full px-3 py-1">Merchandising</span><span aria-hidden="true">→</span>
+      <span class="bg-n3 rounded-full px-3 py-1">Creative (Figma)</span><span aria-hidden="true">→</span>
+      <span class="bg-n3 rounded-full px-3 py-1">SiteOps</span><span aria-hidden="true">→</span>
+      <span class="bg-n3 rounded-full px-3 py-1">CMS team builds and QAs</span><span aria-hidden="true">→</span>
+      <span class="bg-lf rounded-full px-3 py-1">Live</span>
+    </div>
+
+    <h3 class="text-xl font-extrabold mb-1">Pain funnel</h3>
+    <p class="text-sm text-midfir mb-3">Adapt the wording. Don't skip steps.</p>
+    <div class="overflow-x-auto rounded-xl2 border border-fir mb-8">
+      <table class="w-full text-sm">
+        <thead class="bg-n3"><tr><th class="text-left p-3">Step</th><th class="text-left p-3">Ask</th><th class="text-left p-3">Purpose</th></tr></thead>
+        <tbody>
+          <tr class="border-t border-n4"><td class="p-3 font-bold whitespace-nowrap">1. Surface</td><td class="p-3 italic">"Shawna mentioned a full page build takes 4–6 hours. Tell me more about that."</td><td class="p-3">Start with the one fact we have</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold whitespace-nowrap">2. Specifics</td><td class="p-3 italic">"Can you give me an example of a recent page?"</td><td class="p-3">Replace generalities with a real case</td></tr>
+          <tr><td class="p-3 font-bold whitespace-nowrap">3. Duration</td><td class="p-3 italic">"How long has that been the case?"</td><td class="p-3">Is it getting worse or accepted?</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold whitespace-nowrap">4. Attempts</td><td class="p-3 italic">"What have you tried? How did that work out?"</td><td class="p-3">Shows whether they've invested in fixing it</td></tr>
+          <tr><td class="p-3 font-bold whitespace-nowrap">5. Cost</td><td class="p-3 italic">"What does that cost you, in time, launches, or people? If you had to put a number on it?"</td><td class="p-3">Gets the business case from them</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold whitespace-nowrap">6. Feeling</td><td class="p-3 italic">"How do you feel about that?"</td><td class="p-3">Where the problem lands for them personally</td></tr>
+          <tr><td class="p-3 font-bold whitespace-nowrap">7. Giving up</td><td class="p-3 italic">"Have you given up on fixing it?"</td><td class="p-3">Tests urgency</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5 mb-8">
+      <div class="rounded-xl2 bg-n2 p-5">
+        <h3 class="text-lg font-extrabold mb-1">Topic A: Figma to publish</h3>
+        <p class="caption text-xs text-lightfir mb-3">ABOUT 10 MIN</p>
+        <ul class="space-y-2 list-disc pl-5 italic">
+          <li>"Walk me through the last page that went from design to live."</li>
+          <li>"When the built page doesn't match the design, what happens? How often? Who gets pulled in?"</li>
+          <li>"When something looks wrong in preview, how do you find out why? Who do you ask?"</li>
+          <li>"How do you check a page before it goes live today? What does that miss?"</li>
+          <li>"About how many pages or major updates a month? Which are most time-sensitive?"</li>
+        </ul>
+      </div>
+      <div class="rounded-xl2 bg-n2 p-5">
+        <h3 class="text-lg font-extrabold mb-1">Topic B: Getting current and staying current</h3>
+        <p class="caption text-xs text-lightfir mb-1">ABOUT 6 MIN</p>
+        <p class="text-sm text-midfir mb-3">These are Liana's words, so let her define them.</p>
+        <ul class="space-y-2 list-disc pl-5 italic">
+          <li>"What has staying current on the platform been like for your team so far?"</li>
+          <li>"The last time something was updated, what did it take, and what got pushed back?"</li>
+          <li>"What worries you most about falling behind? What does 'staying upgraded' need to mean for you?"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rounded-xl2 bg-lf p-4 mb-8">
+      <p class="caption text-xs mb-1">NEGATIVE REVERSE (USE AT LEAST ONCE)</p>
+      <p class="font-bold italic">"It's possible this isn't a big enough problem to be worth fixing. Is that the case?"</p>
+    </div>
+
+    <h3 class="text-xl font-extrabold mb-1">Hypotheses: confirm, don't assert</h3>
+    <div class="overflow-x-auto rounded-xl2 border border-fir mb-8">
+      <table class="w-full text-sm">
+        <thead class="bg-n3"><tr><th class="text-left p-3">What we think</th><th class="text-left p-3">Status</th><th class="text-left p-3">Don't say it. Find out by asking</th></tr></thead>
+        <tbody>
+          <tr class="border-t border-n4"><td class="p-3">Page builds take 4–6 hours</td><td class="p-3"><span class="caption text-xs bg-lf rounded-full px-2 py-1">Said by Shutterfly, Oct 1</span></td><td class="p-3">How many per month? Who does them?</td></tr>
+          <tr class="bg-n2"><td class="p-3">A rework loop follows the build</td><td class="p-3"><span class="caption text-xs bg-pink/60 rounded-full px-2 py-1">Our hypothesis</span></td><td class="p-3">How often does a page come back? How long does that take?</td></tr>
+          <tr><td class="p-3">Hidden or conflicting settings slow that loop and pull in engineering</td><td class="p-3"><span class="caption text-xs bg-lblue rounded-full px-2 py-1">Heard from engineering; SiteOps view unknown</span></td><td class="p-3">When a page looks wrong, who figures out why?</td></tr>
+          <tr class="bg-n2"><td class="p-3">QA is a separate step with its own tool</td><td class="p-3"><span class="caption text-xs bg-lf rounded-full px-2 py-1">Said by Shutterfly, Oct 1</span></td><td class="p-3">What does it cost or miss?</td></tr>
+          <tr><td class="p-3">Upgrades are a pain point</td><td class="p-3"><span class="caption text-xs bg-n4 rounded-full px-2 py-1">No information</span></td><td class="p-3">Open questions in Topic B</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rounded-xl2 border border-fir p-4">
+      <p class="font-bold mb-1">Close the section:</p>
+      <p class="italic mb-2">"Let me make sure I have this right…"</p>
+      <p>Play back their words and numbers. Ask: <em>"Did I get that right? What did I miss?"</em> If they confirmed no pain on a topic, don't demo it later.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== 3. BUDGET ===================== -->
+<section id="s3">
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+      <h2 class="text-2xl md:text-3xl font-black">3. Budget</h2>
+      <div class="flex gap-2"><span class="caption text-xs bg-n3 rounded-full px-3 py-1">6 min</span><span class="caption text-xs bg-lf rounded-full px-3 py-1">Kelsey</span></div>
+    </div>
+    <p class="mb-3">Money comes before the demo. No surprises later.</p>
+    <ul class="space-y-2 list-disc pl-5 italic mb-5">
+      <li>"Based on what you described, what do you think this costs you today?"</li>
+      <li>"If something fixed most of that, what would be a reasonable investment?"</li>
+      <li>"Is there budget set aside, or would this come through the March renewal?"</li>
+      <li>"What else is competing for money and engineering time during Q4 and the code freeze?"</li>
+    </ul>
+    <div class="rounded-xl2 bg-n2 p-4">
+      <p class="font-bold mb-1">Be upfront on usage: Mark is credit-based.</p>
+      <p class="italic">"On our first call we showed about 12 credits for a simple task and about 156 for a six-step workflow. We'll tie an estimate to your page volume."</p>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== 4. DECISION ===================== -->
+<section id="s4">
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+      <h2 class="text-2xl md:text-3xl font-black">4. Decision</h2>
+      <div class="flex gap-2"><span class="caption text-xs bg-n3 rounded-full px-3 py-1">6 min</span><span class="caption text-xs bg-lf rounded-full px-3 py-1">Kelsey</span></div>
+    </div>
+    <ul class="space-y-2 list-disc pl-5 italic">
+      <li>"Besides you, who else needs to be comfortable with this?"</li>
+      <li>"Diana mentioned looking forward to Shawna's and Waruna's recommendation. What does that look like?"</li>
+      <li>"How have you made decisions like this before? Walk me through it start to finish."</li>
+      <li>"What would engineering need to see? Is there a security, legal or procurement review?"</li>
+      <li>"If this makes sense, what happens next on your side, and when could a decision happen relative to the March renewal?"</li>
+      <li>"What could get in the way?"</li>
+      <li>"Is there anyone we haven't met who should see this next time?"</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ===================== 5. FULFILLMENT ===================== -->
+<section id="s5">
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+      <h2 class="text-2xl md:text-3xl font-black">5. Fulfillment: show only what ties to confirmed pain</h2>
+      <div class="flex gap-2"><span class="caption text-xs bg-n3 rounded-full px-3 py-1">22 min</span><span class="caption text-xs bg-lf rounded-full px-3 py-1">Marvin</span></div>
+    </div>
+    <p class="mt-4 mb-3"><strong>Open with:</strong> <em>"Based on what you told us, I'm going to show X and Y. Tell me if I'm off."</em> Use <strong>shutterfly.com/cards-stationery</strong>, the example Shawna gave.</p>
+    <div class="rounded-xl2 bg-lf p-4 mb-6">
+      <p class="caption text-xs mb-1">AFTER EACH PIECE ASK</p>
+      <p class="font-bold">"Is this what you had in mind? How would this change what you described?"</p>
+    </div>
+
+    <div class="overflow-x-auto rounded-xl2 border border-fir mb-6">
+      <table class="w-full text-sm">
+        <thead class="bg-n3"><tr><th class="text-left p-3">Piece</th><th class="text-left p-3">Show it only if…</th><th class="text-left p-3">What Mark does</th><th class="text-left p-3">Time</th></tr></thead>
+        <tbody>
+          <tr class="border-t border-n4"><td class="p-3 font-bold">A. Design to build sheet</td><td class="p-3">Build time was confirmed as pain</td><td class="p-3">Reads the design, breaks it into sections, lists fonts, colors, spacing, images and the block and settings to use</td><td class="p-3 whitespace-nowrap">5 min</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold">B. Pre-publish QA</td><td class="p-3">Mismatches or QA were confirmed as pain</td><td class="p-3">Reviews the preview against the design. Checks links, CTAs, spelling, desktop, tablet and mobile. Plain-English report</td><td class="p-3 whitespace-nowrap">5 min</td></tr>
+          <tr><td class="p-3 font-bold">C. Why doesn't it match?</td><td class="p-3">Hunting for causes or escalations was confirmed</td><td class="p-3">Reads the page's content data and finds a conflicting or hidden setting (e.g., a mobile-only override) in plain English</td><td class="p-3 whitespace-nowrap">4 min</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold">D. Human approval</td><td class="p-3">Always, briefly</td><td class="p-3">Shows A → B → C as one workflow with an approval step before publishing</td><td class="p-3 whitespace-nowrap">3 min</td></tr>
+          <tr><td class="p-3 font-bold">E. Staying current</td><td class="p-3">Upgrade pain came up in Topic B</td><td class="p-3">See the three points below</td><td class="p-3 whitespace-nowrap">5 min</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rounded-xl2 bg-n2 p-5 mb-6">
+      <p class="font-bold mb-1">Framing "automation" honestly</p>
+      <p>Mark speeds up and checks every step before publishing. Your team still approves and publishes. If they ask about Mark building the page in CMS 12 itself, the answer is that it's possible with a one-time connection set up by engineering, and it's something to scope in a pilot.</p>
+    </div>
+
+    <h3 class="text-xl font-extrabold mb-3">E. Staying current, all on CMS 12</h3>
+    <ol class="space-y-3 mb-5">
+      <li class="rounded-xl2 bg-n2 p-4"><p class="font-bold mb-1">1 · Mark stays current on its own.</p><p>New agents arrive without an upgrade project on your side. It connects through the CMS 12 APIs and doesn't touch your NextJS front end.</p></li>
+      <li class="rounded-xl2 bg-n2 p-4"><p class="font-bold mb-1">2 · Staying current on CMS 12 is a routine update, not a replatform.</p><p>CMS 12 supports <strong>.NET 10</strong>, which Microsoft supports through Nov 2028. <strong>.NET 8 support ends Nov 10, 2026.</strong></p><p class="text-sm mt-2 italic">Confirm their current .NET version with Kate before the call. If they're already on .NET 10, credit them and move on.</p></li>
+      <li class="rounded-xl2 bg-n2 p-4"><p class="font-bold mb-1">3 · The closer the build stays to the platform's built-in features, the cheaper every update gets.</p><p>Step C shows where content and code have drifted apart.</p></li>
+    </ol>
+
+    <div class="rounded-xl2 bg-n3 p-4">
+      <p class="caption text-xs mb-1">IF CMS 13 COMES UP</p>
+      <p class="italic">"It's a separate conversation for another time. Nothing we showed today depends on it."</p>
+    </div>
+  </article>
+</section>
+
+<!-- ===================== 6. NEXT STEPS ===================== -->
+<section id="s6">
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+      <h2 class="text-2xl md:text-3xl font-black">6. Post-sell and next steps</h2>
+      <div class="flex gap-2"><span class="caption text-xs bg-n3 rounded-full px-3 py-1">6 min</span><span class="caption text-xs bg-lf rounded-full px-3 py-1">Kelsey</span></div>
+    </div>
+    <ul class="space-y-4">
+      <li><strong>Recap in their words:</strong> the problem, what it costs, what they liked. <em>"Did I get that right?"</em></li>
+      <li><strong>Ask for their position:</strong> <em>"Based on today, would a Q1 pilot on 2–3 real pages be worth doing, or is this not a fit?"</em> Any answer is fine. Don't chase.</li>
+      <li><strong>Anticipate second thoughts:</strong> <em>"What might make you or your team second-guess this later? What would you need to hear to feel good taking it forward?"</em></li>
+      <li><strong>Pilot, if yes:</strong> measured on build time and first-pass match to design. Engineering connection set up after the code freeze. It feeds into the March renewal.</li>
+      <li>
+        <strong>Lock who does what by when:</strong>
+        <ul class="list-disc pl-5 mt-2 space-y-1">
+          <li>Recap and credit estimate to Liana, Diana and Shawna within 24 hours</li>
+          <li>Next touchpoint: QBR on <strong>Fri, Nov 6, 1:30 PM ET</strong></li>
+          <li>Set the agenda for the next meeting together</li>
+        </ul>
+      </li>
+    </ul>
+  </article>
+</section>
+
+<hr class="border-n4" />
+
+<!-- ===================== PREP ===================== -->
+<section id="prep">
+  <h2 class="text-3xl font-black mb-5">Prep checklist (tonight)</h2>
+  <div class="rounded-xl3 bg-n2 p-6">
+    <ul class="space-y-3">
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span><strong>Align with Kelsey</strong> on the up-front contract wording and who asks the budget and decision questions</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span>Assign Kate as note-taker. Capture their exact words and numbers.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span>Dry-run A → B → C on cards-stationery and <strong>write down the credits used</strong></span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span>Have a simple payload example ready for C, like a mobile-only override</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span>Ask Kate which .NET version Shutterfly runs</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span>Open a blank whiteboard or notes page to sketch their workflow live. No other slides.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="mt-1 accent-[#3AB533]" /><span>Have a backup recording of A, B and C in case of live issues</span></label></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== AVOID ===================== -->
+<section id="avoid">
+  <h2 class="text-3xl font-black mb-5">Things to avoid</h2>
+  <div class="rounded-xl3 bg-n3 p-6">
+    <ul class="space-y-3 list-disc pl-5">
+      <li><strong>Don't demo before pain is confirmed.</strong> If Liana confirms nothing, go back to the questions.</li>
+      <li><strong>Don't tell them the 4–6 hours is the whole problem.</strong> Ask about what happens after.</li>
+      <li><strong>Don't let a question about upgrades turn into free consulting.</strong> Ask what matters to them first.</li>
+      <li>Don't promise Razor code. Their front end is NextJS.</li>
+      <li>Don't show or mention the in-editor Mark button (CMS 13 only).</li>
+      <li>Don't promise fully automatic publishing into CMS 12 today.</li>
+      <li>Talk about "conflicting settings," not "the CMS is broken." Engineering may be in the room.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-fir text-n4 mt-16">
+  <div class="max-w-5xl mx-auto px-6 py-8 text-sm">
+    <p>Internal prep for the Nov 3 Shutterfly call. Based on Kelsey's Oct 1 discovery notes, Diana and Shawna's Oct 27 email, and the Nov 2 engineering call. Not for forwarding to Shutterfly.</p>
+  </div>
+</footer>
+
+</body>
+</html>

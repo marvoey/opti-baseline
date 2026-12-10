@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shutterfly × Optimizely · From approved design to published page</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ignite: '#F05323', ink: '#241F16', charcoal: '#2F3237', warm: '#F4F2EE',
+          pale: '#F9F8F6', cream: '#FFFDFA', slate: '#44474A', stone: '#787672',
+          cranberry: '#921A26', pine: '#355C43', deeppine: '#153F28', burgundy: '#68181A'
+        }
+      }
+    },
+    corePlugins: { preflight: false }
+  };
+</script>
+<style>
+  :root {
+    --serif: "Ivar Headline", Georgia, "Times New Roman", serif;
+    --sans: "Sohne", "Söhne", "Helvetica Neue", Arial, sans-serif;
+  }
+  .reveal { font-family: var(--sans); color: #2F3237; font-size: 30px; }
+  .reveal .slides { text-align: left; }
+  .reveal .slides section { height: 100%; box-sizing: border-box; padding: 56px 72px; }
+  .reveal h1, .reveal h2, .reveal h3 { font-family: var(--serif); font-weight: 300; color: #241F16; letter-spacing: -0.01em; line-height: 1.08; margin: 0; text-transform: none; }
+  .reveal h1 { font-size: 2.35em; }
+  .reveal h2 { font-size: 1.75em; }
+  .reveal h3 { font-size: 1.05em; font-family: var(--sans); font-weight: 700; }
+  .reveal p, .reveal li { line-height: 1.4; }
+  .eyebrow { font-family: var(--sans); font-weight: 500; font-size: 0.5em; letter-spacing: 0.18em; text-transform: uppercase; color: #2F3237; margin-bottom: 0.9em; }
+  .on-dark, .on-dark h1, .on-dark h2, .on-dark h3, .on-dark .eyebrow { color: #FFFFFF; }
+  .pill { display: inline-block; border-radius: 9999px; padding: 0.35em 1.1em; font-weight: 700; font-size: 0.55em; letter-spacing: 0.02em; }
+  .card { background: #FFFFFF; border-radius: 16px; padding: 28px 30px; box-shadow: 0 2px 10px rgba(36,31,22,0.07); }
+  .doodle { width: 64px; height: 64px; object-fit: contain; }
+  .step-num { font-family: var(--serif); font-size: 1.6em; line-height: 1; color: #241F16; }
+  .divider-v { border-left: 1px solid #D9D5CC; }
+  .reveal .slide-number { background: transparent; color: #787672; font-family: var(--sans); font-size: 14px; right: 24px; bottom: 18px; }
+  .reveal .progress { color: #F05323; height: 4px; }
+  .reveal .controls { color: #241F16; }
+  .wordmark { height: 46px; width: auto; }
+  .muted { color: #787672; }
+  .reveal ul.clean { list-style: none; margin: 0; padding: 0; }
+  .reveal ul.clean li { margin: 0 0 0.55em 0; padding-left: 1.1em; position: relative; }
+  .reveal ul.clean li::before { content: ""; position: absolute; left: 0; top: 0.58em; width: 8px; height: 8px; border-radius: 9999px; background: #F05323; }
+  .shot { border-radius: 14px; box-shadow: 0 6px 22px rgba(36,31,22,0.12); object-fit: cover; object-position: top; }
+  .flow-arrow { font-family: var(--serif); font-size: 1.2em; color: #787672; align-self: center; }
+  .scale span { display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 9999px; border: 1px solid #D9D5CC; font-weight: 700; font-size: 0.7em; color: #241F16; background: #FFFFFF; }
+  .scale span.hi { background: #241F16; color: #FFFFFF; border-color: #241F16; }
+</style>
+</head>
+<body>
+<div class="reveal">
+<div class="slides">
+
+<!-- 1. TITLE -->
+<section data-background-color="#FFFFFF">
+  <div class="h-full flex flex-col justify-between">
+    <div class="flex items-center justify-between">
+      <img class="wordmark" src="https://files.mark.optimizely.com/v1/file/74bee90b-3204-42ea-b200-98583a1f8261" alt="Shutterfly" />
+      <span class="eyebrow" style="margin:0">× Optimizely</span>
+    </div>
+    <div class="grid grid-cols-12 gap-10 items-center">
+      <div class="col-span-7">
+        <p class="eyebrow">Design to publish</p>
+        <h1>From approved design to published page.</h1>
+        <p class="mt-6 text-[0.7em] text-charcoal">A complete hand-off, a preview everyone can sign off on, and a check before anything goes live.</p>
+      </div>
+      <div class="col-span-5">
+        <img class="shot w-full" style="height:340px" src="https://files.mark.optimizely.com/v1/file/ad9a05f5-aaad-42b4-8cc5-e904a097161b" alt="Cards and Stationery hero banner" />
+      </div>
+    </div>
+    <p class="text-[0.45em] muted">Nov 3 · Liana Thompson, Diana Marks, Shawna Armstrong</p>
+  </div>
+  <aside class="notes">
+    2:32. OPEN (1 min). Share the browser tab with this deck only.
+    SAY: "Based on what you told us, that [their words], I'm going to show you how a design could become a brief and a clickable preview everyone signs off on before the CMS team builds, and how the finished page gets checked before anyone approves it. About 20 minutes, then we talk. Tell me if I'm off."
+    FRAME: "Your team still decides what's approved and what goes live. Mark reads the design, writes the hand-off, builds a preview for review, and checks the finished page."
+  </aside>
+</section>
+
+<!-- 2. WHAT WE HEARD -->
+<section data-background-color="#F4F2EE">
+  <p class="eyebrow">What we heard</p>
+  <h2>Getting a page from design to live takes too long.</h2>
+  <div class="grid grid-cols-3 gap-6 mt-10">
+    <div class="card fragment fade-up">
+      <img class="doodle mb-4" src="https://files.mark.optimizely.com/v1/file/8a715336-77dc-4a8c-b6e0-da749aac06ad" alt="" />
+      <h3>Building by hand</h3>
+      <p class="text-[0.62em] mt-2">A full page takes about 4–6 hours: fonts, colors, spacing and images read off the design one by one.</p>
+    </div>
+    <div class="card fragment fade-up">
+      <img class="doodle mb-4" src="https://files.mark.optimizely.com/v1/file/33c4cc13-8e0f-42d8-9da5-7e37353d1b22" alt="" />
+      <h3>Questions after the hand-off</h3>
+      <p class="text-[0.62em] mt-2">The design arrives, then the back-and-forth starts.</p>
+    </div>
+    <div class="card fragment fade-up">
+      <img class="doodle mb-4" src="https://files.mark.optimizely.com/v1/file/3d6e074b-f0d4-4018-afa2-16763d0c0a65" alt="" />
+      <h3>Checking before it goes live</h3>
+      <p class="text-[0.62em] mt-2">Does it match the design? Do the links work? Does it hold up on every device?</p>
+    </div>
+  </div>
+  <aside class="notes">
+    Only use this slide if it matches what they said in the Pain section. If their words differ, say theirs and skip ahead.
+    "4–6 hours" came from the Oct 1 call; who said it isn't confirmed.
+    CHECK: "Did I get that right? Anything I missed?"
+  </aside>
+</section>
+
+<!-- 3. THE FLOW -->
+<section data-background-color="#FFFFFF">
+  <p class="eyebrow">What I'll show</p>
+  <h2>One page, start to finish.</h2>
+  <div class="flex gap-3 mt-12 items-stretch">
+    <div class="card flex-1 fragment fade-up" style="background:#F9F8F6">
+      <p class="step-num">1</p><h3 class="mt-3">Hand-off brief</h3><p class="text-[0.55em] mt-2">The design, written up so the CMS team can build without questions.</p>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1 fragment fade-up" style="background:#F9F8F6">
+      <p class="step-num">2</p><h3 class="mt-3">Clickable preview</h3><p class="text-[0.55em] mt-2">Something Creative and stakeholders can sign off on before the build.</p>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1 fragment fade-up" style="background:#F9F8F6">
+      <p class="step-num">3</p><h3 class="mt-3">Check the built page</h3><p class="text-[0.55em] mt-2">Design match, links, spelling, images and devices, in one report.</p>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1 fragment fade-up" style="background:#F9F8F6">
+      <p class="step-num">4</p><h3 class="mt-3">Fix list</h3><p class="text-[0.55em] mt-2">What's wrong and what right looks like, sent back to the builder.</p>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1 fragment fade-up" style="background:#241F16">
+      <p class="step-num" style="color:#FFFFFF">5</p><h3 class="mt-3" style="color:#FFFFFF">You approve</h3><p class="text-[0.55em] mt-2" style="color:#FFFFFF">Your team decides what goes live.</p>
+    </div>
+  </div>
+  <p class="mt-10 text-[0.55em] muted fragment">Works with your site as it is today. Your CMS team still builds the real page.</p>
+  <aside class="notes">
+    Skip any step whose pain wasn't confirmed. Say which ones you'll show.
+    Example page: shutterfly.com/cards-stationery, the page Shawna suggested.
+  </aside>
+</section>
+
+<!-- 4. ABOUT TODAY -->
+<section data-background-color="#F9F8F6">
+  <p class="eyebrow">About today's demo</p>
+  <h2>What's real and what's standing in.</h2>
+  <div class="grid grid-cols-12 gap-10 mt-10 items-start">
+    <ul class="clean col-span-7 text-[0.7em]">
+      <li class="fragment">Your Cards &amp; Stationery page plays both parts: the approved design and the built page.</li>
+      <li class="fragment">The preview is a review copy, not a page in your CMS.</li>
+      <li class="fragment">Measurements read from screenshots are estimates. Richer design exports make them exact.</li>
+      <li class="fragment">Colors and type come from your brand.</li>
+    </ul>
+    <div class="col-span-5">
+      <img class="shot w-full" style="height:380px" src="https://files.mark.optimizely.com/v1/file/4b451a00-0281-426c-a702-5f07cd0d8389" alt="Cards and Stationery page" />
+    </div>
+  </div>
+  <aside class="notes">
+    30 seconds. Saying this up front builds trust. Then switch to the LIVE Mark tab.
+  </aside>
+</section>
+
+<!-- 5. STEP 1 -->
+<section data-background-color="#FFFFFF">
+  <div class="grid grid-cols-12 gap-10 h-full items-center">
+    <div class="col-span-7">
+      <p class="eyebrow">Step 1 · 2:33</p>
+      <h2>The hand-off brief.</h2>
+      <p class="mt-6 text-[0.7em]">Mark reads the approved design and writes a brief the CMS team can build from.</p>
+      <ul class="clean mt-8 text-[0.6em]">
+        <li>Section by section, top to bottom</li>
+        <li>Exact copy, colors matched to your brand</li>
+        <li>Images described so they're easy to find</li>
+        <li>Questions to settle with Creative before building</li>
+      </ul>
+    </div>
+    <div class="col-span-5 flex justify-center">
+      <img src="https://files.mark.optimizely.com/v1/file/8a715336-77dc-4a8c-b6e0-da749aac06ad" alt="" style="width:200px;height:200px;object-fit:contain" />
+    </div>
+  </div>
+  <aside class="notes">
+    STEP A · 2:33–2:37 (4 min). Only if build time or back-and-forth was confirmed.
+    DO: switch to LIVE tab. Drag 01-top, 02-middle, 03-bottom. Paste P-A1. Send.
+    SAY while it runs: "It's reading the design the way your builder would, section by section."
+    POINT OUT: page order, brand-pack colors, ASSUMPTION flags, "Questions to settle with Creative."
+    CAVEAT: "From a screenshot, measurements are estimates. A richer export would make them exact."
+    FOR LIANA: "The hand-off is complete before the CMS team starts."
+    CHECK IN: "Is this what you had in mind? How would this change the 4–6 hours?"
+  </aside>
+</section>
+
+<!-- 6. STEP 2 -->
+<section data-background-color="#F4F2EE">
+  <div class="grid grid-cols-12 gap-10 h-full items-center">
+    <div class="col-span-7">
+      <p class="eyebrow">Step 2 · 2:37</p>
+      <h2>A clickable preview to sign off on.</h2>
+      <p class="mt-6 text-[0.7em]">The same design, turned into something Creative and stakeholders can click through before anyone builds.</p>
+      <ul class="clean mt-8 text-[0.6em]">
+        <li>Same sections, same order, your brand</li>
+        <li>Carousels, buttons and hover states that work</li>
+        <li>Build notes for the CMS team, tucked behind a toggle</li>
+      </ul>
+    </div>
+    <div class="col-span-5 flex justify-center">
+      <img src="https://files.mark.optimizely.com/v1/file/d9c5bbb0-af74-4967-85cd-34f838d2d466" alt="" style="width:200px;height:200px;object-fit:contain" />
+    </div>
+  </div>
+  <aside class="notes">
+    STEP A2 · 2:37–2:42 (5 min). Build time from dry run: [__ min].
+    DO: same thread, 01/02/03 attached in order (no phone shots, no staged comp). Paste P-A2. Send.
+    WHILE IT BUILDS, ASK: "Who signs off on a design before the CMS team builds it today, and how do they see it?" / "What happens when someone sees the finished page and says 'that's not what I pictured'?"
+    WALK IT: scroll vs screenshots; click an arrow and a dot; hover, then Tab for focus; open "Show build notes", read one Creative question.
+    DON'T click the page's links (best-guess URLs).
+    SAY: "This is a preview to review. Your CMS team still builds the real page."
+    CLOCK: not done by 2:40, keep asking. At 2:42 switch to BACKUP preview: "Here's the one I built this morning."
+    FOR LIANA: "'That's not what I pictured' comes up before the build, not after."
+  </aside>
+</section>
+
+<!-- 7. STEP 3 -->
+<section data-background-color="#FFFFFF">
+  <div class="grid grid-cols-12 gap-10 h-full items-center">
+    <div class="col-span-7">
+      <p class="eyebrow">Step 3 · 2:42</p>
+      <h2>Check the built page before approval.</h2>
+      <p class="mt-6 text-[0.7em]">When the CMS team says it's done, Mark checks it against the design and the brief.</p>
+      <div class="grid grid-cols-2 gap-x-8 gap-y-3 mt-8 text-[0.6em]">
+        <p>✓ Matches the design</p><p>✓ Links and buttons work</p>
+        <p>✓ Spelling and grammar</p><p>✓ Images load cleanly</p>
+        <p>✓ Desktop, tablet, phone</p><p>✓ Ready to approve, or not</p>
+      </div>
+    </div>
+    <div class="col-span-5 flex justify-center">
+      <img src="https://files.mark.optimizely.com/v1/file/3d6e074b-f0d4-4018-afa2-16763d0c0a65" alt="" style="width:200px;height:200px;object-fit:contain" />
+    </div>
+  </div>
+  <aside class="notes">
+    STEP B · 2:42–2:46 (4 min). Only if mismatches or QA were confirmed.
+    SAY: "Your preview is internal, so the live page stands in for the built page."
+    DO: attach design-comp-STAGED.png: "I changed one thing in this comp so you can see what a catch looks like." Paste P-B1 (or the Website QA Reviewer agent). Fallback P-B2 with screenshots.
+    POINT OUT: one-line verdict first; severity; "what right looks like."
+    Don't claim it replaces their QA tool.
+    FOR LIANA: "Every page gets the same check, and approving becomes a decision, not a hunt."
+    CHECK IN: "How does that compare to how you check pages today? What does it miss?"
+  </aside>
+</section>
+
+<!-- 8. STEP 4 -->
+<section data-background-color="#F9F8F6">
+  <div class="grid grid-cols-12 gap-10 h-full items-center">
+    <div class="col-span-7">
+      <p class="eyebrow">Step 4 · 2:46</p>
+      <h2>A fix list the CMS team can act on.</h2>
+      <p class="mt-6 text-[0.7em]">The report becomes a short, specific note: must-fix items first, what's wrong and what right looks like.</p>
+      <p class="mt-6 text-[0.6em] muted">Your team edits and sends it. When it's fixed, the same check runs again.</p>
+    </div>
+    <div class="col-span-5 flex justify-center">
+      <img src="https://files.mark.optimizely.com/v1/file/33c4cc13-8e0f-42d8-9da5-7e37353d1b22" alt="" style="width:200px;height:200px;object-fit:contain" />
+    </div>
+  </div>
+  <aside class="notes">
+    STEP C · 2:46–2:48 (2 min). Only if rework or back-and-forth was confirmed. Otherwise skip.
+    SAY: "This is the message that normally takes twenty minutes to write."
+    DO: paste P-C1. Don't run the re-check live (page hasn't changed).
+    FOR LIANA: "Fewer rounds, because the first message already says what right looks like."
+    CHECK IN: "How many rounds does a page usually go back and forth? Who chases it?"
+  </aside>
+</section>
+
+<!-- 9. STEP 5 -->
+<section data-background-color="#FFFFFF">
+  <p class="eyebrow">Step 5 · 2:48</p>
+  <h2>Your team stays in charge.</h2>
+  <div class="flex gap-3 mt-12 items-stretch text-center">
+    <div class="card flex-1" style="background:#F4F2EE"><p class="eyebrow" style="margin-bottom:0.4em">Creative</p><p class="text-[0.6em] font-bold text-ink">Finishes the design</p></div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1" style="background:#F4F2EE"><p class="eyebrow" style="margin-bottom:0.4em">SiteOps + Mark</p><p class="text-[0.6em] font-bold text-ink">Brief and preview, signed off</p></div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1" style="background:#F4F2EE"><p class="eyebrow" style="margin-bottom:0.4em">CMS team</p><p class="text-[0.6em] font-bold text-ink">Builds the page</p></div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1" style="background:#F4F2EE"><p class="eyebrow" style="margin-bottom:0.4em">Mark</p><p class="text-[0.6em] font-bold text-ink">Checks it, writes the fix list</p></div>
+    <div class="flow-arrow">›</div>
+    <div class="card flex-1" style="background:#241F16"><p class="eyebrow on-dark" style="margin-bottom:0.4em">SiteOps</p><p class="text-[0.6em] font-bold" style="color:#FFFFFF">Approves, then publish</p></div>
+  </div>
+  <p class="mt-10 text-[0.6em]">If the check finds a problem, the fix list goes back to the CMS team and the check runs again before approval.</p>
+  <aside class="notes">
+    STEP D · 2:48–2:50 (2 min). This is how a pilot would be set up; today ran by hand. Say so.
+    FOR LIANA: "Designs reach the CMS team ready to build, and pages reach approval ready to approve."
+    CHECK IN: "Where would you want approval to sit: Shawna's team, Waruna's, or both?"
+  </aside>
+</section>
+
+<!-- 10. STAYING CURRENT (optional) -->
+<section data-background-color="#F4F2EE">
+  <p class="eyebrow">Staying current</p>
+  <h2>Nothing you saw waits on an upgrade.</h2>
+  <div class="grid grid-cols-3 gap-6 mt-10">
+    <div class="card fragment fade-up"><h3>Works with your site today</h3><p class="text-[0.58em] mt-2">No change to your site or how your front end is built.</p></div>
+    <div class="card fragment fade-up"><h3>Mark keeps improving</h3><p class="text-[0.58em] mt-2">New abilities arrive without an upgrade project on your side.</p></div>
+    <div class="card fragment fade-up"><h3>Staying current is routine</h3><p class="text-[0.58em] mt-2">Your engineers schedule it like any other update. It doesn't mean starting over.</p></div>
+  </div>
+  <aside class="notes">
+    STEP E · 2:50–2:53 (up to 3 min). Only if upgrade pain came up. Otherwise: "Happy to cover getting current on CMS 12 another time," and skip to Close.
+    IF ENGINEERING ASKS: Microsoft ends .NET 8 support Nov 10. CMS 12 supports .NET 10 (supported through Nov 2028). A framework update on CMS 12, not a new CMS version. Confirm their version with Kate first.
+    IF CMS 13 COMES UP: "A separate conversation for another time. Nothing today depends on it."
+    CHECK IN: "What would 'staying upgraded' need to look like for you to feel good about it?"
+  </aside>
+</section>
+
+<!-- 11. CLOSE -->
+<section data-background-color="#FFFFFF">
+  <div class="h-full flex flex-col justify-center">
+    <p class="eyebrow">Your turn</p>
+    <h1>How close is this to what you described?</h1>
+    <div class="scale flex gap-3 mt-12">
+      <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span class="hi">10</span>
+    </div>
+    <p class="mt-10 text-[0.7em]">And what would make it a 10?</p>
+  </div>
+  <aside class="notes">
+    CLOSE · 2:53–2:54. Write down the number and their answer. Don't defend. Under 7: "What's missing?" and stop.
+    "Kelsey, over to you." Stop sharing.
+  </aside>
+</section>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.js"></script>
+<script>
+  Reveal.initialize({
+    width: 1280,
+    height: 720,
+    margin: 0.04,
+    minScale: 0.2,
+    maxScale: 2.0,
+    center: false,
+    hash: true,
+    slideNumber: 'c/t',
+    transition: 'fade',
+    backgroundTransition: 'fade',
+    plugins: [ RevealNotes ]
+  });
+</script>
+</body>
+</html>

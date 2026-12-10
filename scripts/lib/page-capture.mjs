@@ -30,8 +30,8 @@ export function parseHttpsUrl(raw) {
 }
 
 /** Open `url` in a fresh page, wait for it to settle, and return the page. */
-export async function loadPage(browser, { url, width, height, scale, waitMs }) {
-  const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: scale });
+export async function loadPage(browser, { url, width, height, scale, waitMs, contextOptions = {} }) {
+  const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: scale, ...contextOptions });
   const page = await context.newPage();
   const response = await page.goto(url.href, { waitUntil: "domcontentloaded", timeout: 60_000 });
   if (response && !response.ok()) fail(`Page responded with HTTP ${response.status()}.`);

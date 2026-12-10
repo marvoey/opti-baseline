@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shutterfly · Marvin's Fulfillment Script, SiteOps edition (Nov 3, 2:32–2:54 PM ET)</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          lf: '#ABFF44', grass: '#7DDD3D', go: '#3AB533',
+          fir: '#08251A', midfir: '#0D3A29', lightfir: '#197050',
+          n2: '#EFF6E9', n3: '#E4F0DA', n4: '#D8E4CB', n6: '#A1AC8D',
+          lblue: '#91DBDA', pink: '#FF99B6'
+        },
+        fontFamily: {
+          head: ['"Roboto Condensed"', 'sans-serif'],
+          body: ['Roboto', 'sans-serif']
+        },
+        borderRadius: { xl2: '24px', xl3: '32px' }
+      }
+    }
+  };
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: Roboto, sans-serif; color: #08251A; background: #FFFFFF; line-height: 1.5; }
+  h1, h2, h3 { font-family: "Roboto Condensed", sans-serif; letter-spacing: -0.02em; line-height: 1.04; }
+  .caption { font-family: Roboto, sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
+  .prompt { white-space: pre-wrap; word-break: break-word; font-family: Roboto, sans-serif; font-size: 0.92rem; line-height: 1.55; }
+  details > summary { cursor: pointer; list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+  .chk:checked + span { text-decoration: line-through; opacity: .55; }
+  table { border-collapse: separate; border-spacing: 0; }
+  th, td { vertical-align: top; }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- ===================== HEADER ===================== -->
+<header class="bg-fir text-white">
+  <div class="max-w-6xl mx-auto px-6 py-10">
+    <p class="caption text-lf text-sm mb-3">Internal · do not share on screen</p>
+    <h1 class="text-4xl md:text-5xl font-black mb-4">Fulfillment script: Marvin</h1>
+    <p class="text-xl text-lf font-bold mb-3">SiteOps edition: hand a design to the CMS team, get it built fast and built right</p>
+    <p class="text-lg text-n3 max-w-3xl">Shutterfly × Optimizely · Tue, Nov 3 · Agenda slot <strong class="text-white">0:32–0:54</strong> (2:32–2:54 PM ET, 22 min). Show only what ties to pain Liana's team confirmed earlier in the call.</p>
+    <div class="flex flex-wrap gap-2 mt-6">
+      <span class="caption text-xs bg-lf text-fir rounded-full px-3 py-1">Plain English only</span>
+      <span class="caption text-xs bg-lf text-fir rounded-full px-3 py-1">Nothing technical on screen</span>
+      <span class="caption text-xs bg-n3 text-fir rounded-full px-3 py-1">CMS 12 · headless · NextJS</span>
+      <span class="caption text-xs bg-n3 text-fir rounded-full px-3 py-1">No CMS 13</span>
+      <span class="caption text-xs bg-n3 text-fir rounded-full px-3 py-1">Example page: shutterfly.com/cards-stationery</span>
+    </div>
+    <p class="text-sm text-n4 mt-6">Full agenda: <a class="underline text-lf" href="https://opal.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dbkfrda9io6g008b75q0&spaceId=dbkfrda9io6g009ea230" target="_blank" rel="noopener noreferrer">Shutterfly – Mark Demo Agenda</a></p>
+  </div>
+</header>
+
+<!-- ===================== NAV ===================== -->
+<nav class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-n4">
+  <div class="max-w-6xl mx-auto px-6 py-3 flex flex-wrap gap-2 text-sm font-medium">
+    <a href="#glance" class="px-3 py-1 rounded-full hover:bg-n3">At a glance</a>
+    <a href="#prep" class="px-3 py-1 rounded-full hover:bg-n3">Prep</a>
+    <a href="#files" class="px-3 py-1 rounded-full hover:bg-n3">Where things are</a>
+    <a href="#script" class="px-3 py-1 rounded-full hover:bg-n3">Script</a>
+    <a href="#prompts" class="px-3 py-1 rounded-full hover:bg-n3">All prompts</a>
+    <a href="#contingency" class="px-3 py-1 rounded-full hover:bg-n3">If it goes sideways</a>
+    <a href="#parked" class="px-3 py-1 rounded-full hover:bg-n3">Parked</a>
+    <a href="#avoid" class="px-3 py-1 rounded-full hover:bg-n3">Avoid</a>
+  </div>
+</nav>
+
+<main class="max-w-6xl mx-auto px-6 py-10 space-y-16">
+
+<!-- ===================== AT A GLANCE ===================== -->
+<section id="glance">
+  <h2 class="text-3xl font-black mb-2">At a glance</h2>
+  <p class="text-midfir mb-6">The story in one line: <strong>SiteOps hands off a design with a complete brief, the CMS team builds it, and Mark checks the build before anyone approves.</strong> Skip any piece whose pain wasn't confirmed.</p>
+
+  <div class="overflow-x-auto rounded-xl2 border border-fir">
+    <table class="w-full text-sm">
+      <thead class="bg-n3">
+        <tr>
+          <th class="text-left p-3">Clock (ET)</th><th class="text-left p-3">Piece</th><th class="text-left p-3">Show it only if…</th><th class="text-left p-3">Prompts</th><th class="text-left p-3">On screen</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-t border-n4"><td class="p-3 font-bold">2:32</td><td class="p-3 font-bold">Open</td><td class="p-3">Always</td><td class="p-3">None</td><td class="p-3">Mark, new thread</td></tr>
+        <tr class="bg-n2"><td class="p-3 font-bold">2:33–2:37</td><td class="p-3 font-bold">A. The hand-off: design → build brief</td><td class="p-3">Build time or back-and-forth confirmed as pain</td><td class="p-3 font-bold">P-A1</td><td class="p-3">Design screenshots + brand pack</td></tr>
+        <tr><td class="p-3 font-bold">2:37–2:42</td><td class="p-3 font-bold">A2. Build the clickable preview</td><td class="p-3">Build time, rework or sign-off before the build confirmed as pain</td><td class="p-3 font-bold">P-A2</td><td class="p-3">The finished preview (backup tab ready)</td></tr>
+        <tr class="bg-n2"><td class="p-3 font-bold">2:42–2:46</td><td class="p-3 font-bold">B. Check the built page before approval</td><td class="p-3">Mismatches or QA confirmed</td><td class="p-3 font-bold">P-B1 (fallback P-B2)</td><td class="p-3">The cards-stationery page</td></tr>
+        <tr><td class="p-3 font-bold">2:46–2:48</td><td class="p-3 font-bold">C. Fix list back to the CMS team</td><td class="p-3">Rework or back-and-forth confirmed</td><td class="p-3 font-bold">P-C1</td><td class="p-3">Same thread</td></tr>
+        <tr class="bg-n2"><td class="p-3 font-bold">2:48–2:50</td><td class="p-3 font-bold">D. Where people approve</td><td class="p-3">Always, briefly</td><td class="p-3 font-bold">P-D1 (optional)</td><td class="p-3">Step diagram below, or Mark</td></tr>
+        <tr><td class="p-3 font-bold">2:50–2:53</td><td class="p-3 font-bold">E. Staying current</td><td class="p-3">Upgrade pain came up earlier</td><td class="p-3">None (talk track)</td><td class="p-3">Nothing</td></tr>
+        <tr class="bg-n2"><td class="p-3 font-bold">2:53–2:54</td><td class="p-3 font-bold">Close, hand to Kelsey</td><td class="p-3">Always</td><td class="p-3">None</td><td class="p-3">Stop sharing</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-4 mt-6">
+    <div class="rounded-xl2 bg-lf p-5"><p class="caption text-xs mb-2">Rule 1</p><p class="font-bold">Say what you'll show and why, in their words.</p><p class="text-sm mt-1">"Based on what you told us…"</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="caption text-xs mb-2">Rule 2</p><p class="font-bold">Check in after every piece.</p><p class="text-sm mt-1">"Is this what you had in mind? How would this change what you described?"</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="caption text-xs mb-2">Rule 3</p><p class="font-bold">Say out loud what's staged.</p><p class="text-sm mt-1">The live page stands in for both their design and their built page. The preview Mark builds is a review copy, not a CMS page. Measurements from screenshots are estimates.</p></div>
+  </div>
+</section>
+
+<!-- ===================== PREP ===================== -->
+<section id="prep">
+  <h2 class="text-3xl font-black mb-2">Prep</h2>
+  <p class="text-midfir mb-6">Everything here is point-and-click. Checkboxes are for you and may not persist if the canvas reloads.</p>
+
+  <!-- Before 1:00 PM today -->
+  <div class="rounded-xl3 border border-fir p-6 mb-6">
+    <h3 class="text-2xl font-extrabold mb-4">Before 1:00 PM today</h3>
+    <ol class="space-y-3">
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Confirm the Shutterfly brand pack is published and selectable in Mark.</strong> I couldn't see it from my side. Run <strong>P-0</strong> in a new thread. It should list the colors, the type styles and the component screenshots. If it doesn't, check that the pack finished publishing.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Make a folder called "Shutterfly demo" on your desktop</strong> and fill it using the <a href="#shots" class="underline">screenshot list</a> below. If your brand pack already has the component screenshots, you only need the phone shots and the staged comp.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Dry-run A → A2 → B → C in a thread named "Shutterfly – BACKUP"</strong> and leave it finished, including the preview from A2. Time how long the preview takes to build and write it on the A2 card. Confirm Mark can open the live page in B. Log credits in the <a href="#credits" class="underline">credit log</a>.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Click through the finished preview once:</strong> scroll it against your screenshots, click a carousel arrow and a dot, press Tab to see the focus outline, and open "Show build notes". <strong>Then test the share link:</strong> ask Kelsey or someone outside your team to open it. Don't promise the link to Shutterfly until it works for an outsider.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Find the Website QA Reviewer agent from the Oct 1 call</strong> in Mark's agent list and note its exact name. If it's gone, B works in plain chat.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Make the staged comp</strong> (recommended, see below). Without it B's design check will likely come back clean.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Record a backup video</strong> of A, A2, B and C (QuickTime or Loom), about 6 minutes. Save it in the folder.</span></label></li>
+      <li><label class="flex gap-3 items-start"><input type="checkbox" class="chk mt-1 accent-[#3AB533]"><span><strong>Only if you'll use the date in piece E:</strong> ask Kate which .NET version Shutterfly runs.</span></label></li>
+    </ol>
+  </div>
+
+  <!-- Shots -->
+  <div id="shots" class="rounded-xl3 bg-n2 p-6 mb-6">
+    <h3 class="text-xl font-extrabold mb-1">Screenshot list (take these by hand)</h3>
+    <p class="text-sm text-midfir mb-4">Open <strong>shutterfly.com/cards-stationery</strong> in your normal browser with the window wide. Use your computer's screenshot tool (Mac: Shift-Command-4; Windows: Windows-Shift-S) and save each file into the "Shutterfly demo" folder with the name shown.</p>
+    <div class="overflow-x-auto rounded-xl2 border border-fir bg-white">
+      <table class="w-full text-sm">
+        <thead class="bg-n3"><tr><th class="text-left p-3">File name</th><th class="text-left p-3">What it should show</th><th class="text-left p-3">Used in</th></tr></thead>
+        <tbody>
+          <tr class="border-t border-n4"><td class="p-3 font-bold">01-top.png</td><td class="p-3">Slice 1: from the very top of the page (anything above the header, the header and navigation, any row of buttons beneath it) down through the main hero banner</td><td class="p-3">A, A2</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold">02-middle.png</td><td class="p-3">Slice 2: starts exactly where slice 1 ended and runs down through the category section</td><td class="p-3">A, A2</td></tr>
+          <tr><td class="p-3 font-bold">03-bottom.png</td><td class="p-3">Slice 3: starts where slice 2 ended and runs to the bottom of the part of the page you want to show (stop after a banner so the preview stays short)</td><td class="p-3">A, A2</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold">04-phone-1.png, 05-phone-2.png, 06-phone-3.png</td><td class="p-3">On your phone, open the same page in the browser and screenshot as you scroll: top, middle, bottom</td><td class="p-3">A (phone, optional), B fallback</td></tr>
+          <tr><td class="p-3 font-bold">07-tablet.png (optional)</td><td class="p-3">The page on an iPad, or the browser window made narrow. Skip if it's fiddly.</td><td class="p-3">B fallback</td></tr>
+          <tr class="bg-n2"><td class="p-3 font-bold">design-comp-STAGED.png</td><td class="p-3">A copy of 01-top or 03-bottom with <strong>one</strong> visible change: a headline word, a promo code, or a button label</td><td class="p-3">B</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-sm mt-3"><strong>Take 01, 02 and 03 as three slices of one scroll, top to bottom, with no gaps</strong> (a line or two of overlap is fine). The preview build in A2 treats them as one page in name order, so a gap would make it look like a different page.</p>
+    <p class="text-sm mt-3"><strong>The staged comp:</strong> it plays the "approved design", and the live page plays the "built page". When Mark flags your one change, the audience sees what a catch looks like. Say so on the call: <em>"I changed one thing in this comp so you can see what a catch looks like."</em></p>
+  </div>
+
+  <!-- T-60 / T-15 -->
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="rounded-xl3 border border-fir p-6">
+      <h3 class="text-xl font-extrabold mb-3">1:00 PM ET today</h3>
+      <ul class="space-y-2 text-sm">
+        <li><label class="flex gap-3"><input type="checkbox" class="chk accent-[#3AB533]"><span>Open shutterfly.com/cards-stationery and check it still looks like your screenshots.</span></label></li>
+        <li><label class="flex gap-3"><input type="checkbox" class="chk accent-[#3AB533]"><span>Run P-0 again so you know the brand pack still loads.</span></label></li>
+        <li><label class="flex gap-3"><input type="checkbox" class="chk accent-[#3AB533]"><span>BACKUP thread and the finished preview both open and working. Backup video in the folder.</span></label></li>
+        <li><label class="flex gap-3"><input type="checkbox" class="chk accent-[#3AB533]"><span>Laptop on power, sleep off, notifications off.</span></label></li>
+      </ul>
+    </div>
+    <div class="rounded-xl3 border border-fir p-6">
+      <h3 class="text-xl font-extrabold mb-3">1:45 PM · screen setup</h3>
+      <p class="text-sm mb-2">One browser window, tabs in this order:</p>
+      <ol class="list-decimal pl-5 text-sm space-y-1">
+        <li>Mark, new thread <strong>"Shutterfly – LIVE"</strong>, Shutterfly brand pack selected</li>
+        <li>Mark, <strong>"Shutterfly – BACKUP"</strong> (finished dry run)</li>
+        <li>The finished <strong>preview</strong> from the dry run (backup for A2)</li>
+        <li>shutterfly.com/cards-stationery</li>
+        <li>The "Shutterfly demo" folder, open and ready to drag from</li>
+        <li>A blank whiteboard (for the pain sketch earlier in the call)</li>
+      </ol>
+      <p class="text-sm mt-3">Bookmarks bar hidden, browser zoom 125%. Share the browser window only, never the whole screen. Close everything else, including this script.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHERE THINGS ARE ===================== -->
+<section id="files">
+  <h2 class="text-3xl font-black mb-2">Where things are</h2>
+  <div class="overflow-x-auto rounded-xl2 border border-fir mt-6">
+    <table class="w-full text-sm">
+      <thead class="bg-n3"><tr><th class="text-left p-3">What</th><th class="text-left p-3">Where</th><th class="text-left p-3">Used in</th></tr></thead>
+      <tbody>
+        <tr class="border-t border-n4"><td class="p-3">Shutterfly brand pack (colors, type, component screenshots)</td><td class="p-3">In Mark, under Brand Packs. Not visible from my side; see the first item in Prep.</td><td class="p-3">A, B</td></tr>
+        <tr class="bg-n2"><td class="p-3">Design screenshots, phone shots, staged comp, backup video</td><td class="p-3">Desktop folder "Shutterfly demo"</td><td class="p-3">A, B, backup</td></tr>
+        <tr><td class="p-3">The page standing in for the design and the build</td><td class="p-3">shutterfly.com/cards-stationery (the page Shawna suggested)</td><td class="p-3">A, B</td></tr>
+        <tr class="bg-n2"><td class="p-3">Live and backup conversations</td><td class="p-3">Mark threads named "Shutterfly – LIVE" and "Shutterfly – BACKUP"</td><td class="p-3">All</td></tr>
+        <tr><td class="p-3">Website QA Reviewer agent (from Oct 1)</td><td class="p-3">Mark's agent list. Note its exact name.</td><td class="p-3">B (optional)</td></tr>
+        <tr class="bg-n2"><td class="p-3">The agenda</td><td class="p-3"><a class="underline" href="https://opal.optimizely.com/instances/61b98dd5a2f74189ae83e20cb9a0c3d0/artifacts?artifactId=dbkfrda9io6g008b75q0&spaceId=dbkfrda9io6g009ea230" target="_blank" rel="noopener noreferrer">Shutterfly – Mark Demo Agenda</a></td><td class="p-3">Whole call</td></tr>
+        <tr><td class="p-3">What Shutterfly told us on Oct 1</td><td class="p-3">Kelsey's discovery notes in the Teams group chat with Kate and Kelsey (Oct 22)</td><td class="p-3">Open, check-ins</td></tr>
+        <tr class="bg-n2"><td class="p-3">What Liana asked for</td><td class="p-3">Diana and Shawna's email to Kelsey (Oct 27)</td><td class="p-3">Open, E</td></tr>
+              <tr><td class="p-3">Clickable preview Mark builds in A2</td><td class="p-3">Created in the LIVE thread. The finished dry-run copy sits in the BACKUP thread. Test who can open the share link.</td><td class="p-3">A2</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== SCRIPT ===================== -->
+<section id="script">
+  <h2 class="text-3xl font-black mb-2">The script</h2>
+  <p class="text-midfir mb-8">Each piece has: <strong>Say</strong> · <strong>Do</strong> · <strong>Point out</strong> · <strong>For Liana</strong> (one business line) · <strong>Check in</strong>. Fill the <span class="bg-pink/40 px-1 rounded">[brackets]</span> with their own words from the Pain section earlier in the call.</p>
+
+  <!-- OPEN -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-4">
+      <h3 class="text-2xl font-extrabold">Open: tie it to their pain</h3>
+      <span class="caption text-sm bg-n3 rounded-full px-3 py-1">2:32 · 1 min</span>
+    </div>
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="text-lg border-l-4 border-lf pl-4 mb-4">"Based on what you told us, that <span class="bg-pink/40 px-1 rounded">[their words, e.g. a page takes most of a day to build and often comes back for fixes]</span>, I'm going to show you how a design could become a brief and a clickable preview that everyone signs off on before the CMS team builds, and how the finished page gets checked before anyone approves it. About <span class="bg-pink/40 px-1 rounded">[20]</span> minutes, then we talk. Tell me if I'm off."</blockquote>
+    <p class="caption text-xs text-lightfir mb-1">Do</p>
+    <p class="mb-4">Share the browser window only, on the LIVE thread tab.</p>
+    <p class="caption text-xs text-lightfir mb-1">Frame it once, up front</p>
+    <blockquote class="border-l-4 border-n4 pl-4">"Your team still decides what's approved and what goes live. Mark reads the design, writes the hand-off, builds a preview for review, and checks the finished page. Everything here works with your site as it is today."</blockquote>
+  </article>
+
+  <!-- PIECE A -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
+      <h3 class="text-2xl font-extrabold">A. The hand-off: design → build brief</h3>
+      <span class="caption text-sm bg-lf rounded-full px-3 py-1">2:33–2:37 · 4 min</span>
+    </div>
+    <p class="text-sm text-midfir mb-5">Show only if build time or back-and-forth between SiteOps and the CMS team was confirmed as pain.</p>
+
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="border-l-4 border-lf pl-4 mb-5">"This is the cards and stationery page Shawna pointed us to. Pretend it's the finished design that just came back from Creative, and your team needs to hand it to the CMS team. Today that hand-off is a design file and then a lot of questions. Here's what it looks like when Mark prepares the hand-off."</blockquote>
+
+    <p class="caption text-xs text-lightfir mb-1">Do</p>
+    <ol class="list-decimal pl-5 mb-3 space-y-1">
+      <li>Drag <strong>01-top</strong>, <strong>02-middle</strong> and <strong>03-bottom</strong> from the "Shutterfly demo" folder into the LIVE thread. (If you'd rather use the brand pack's own screenshots, see the alternate first line below.)</li>
+      <li>Copy <strong>P-A1</strong>, paste, send. While it works: "It's reading the design the way your builder would, section by section."</li>
+    </ol>
+    <div class="relative mb-3">
+      <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a1">Copy P-A1</button>
+<div id="p-a1" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28">You're helping Shutterfly's SiteOps team hand a finished design to the CMS team to build. The attached screenshots are the approved design for the Cards & Stationery landing page. Use the Shutterfly brand pack for exact colors and type styles.
+
+Write a hand-off brief the CMS team can build from without coming back with questions:
+
+1. Go through the page section by section, top to bottom.
+2. For each section give: what it's for (one line); the layout (columns, alignment, rough widths); the text, word for word; fonts and sizes; colors with their brand pack names (flag any color that isn't in the pack); spacing estimates; the images needed, described so someone can find them in our image library; and every link and button with where it should go.
+3. Suggest which kind of building block each section needs, using plain names (for example Hero, Category Tiles, Promo Band). Label these as suggestions, since you don't know our block library yet.
+4. Mark every estimate or guess with the word ASSUMPTION.
+5. End with two lists: "Questions to settle with Creative before building" and "Checklist for the builder".
+
+Plain English. Put it in a canvas I can share.</div>
+    </div>
+    <details class="mb-5">
+      <summary class="text-sm font-bold underline">Alternate first line: use the brand pack's own screenshots instead of attaching</summary>
+      <div class="relative mt-3">
+        <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a1-alt">Copy line</button>
+<div id="p-a1-alt" class="prompt bg-n2 border border-fir rounded-xl2 p-4 pr-28">Use the component screenshots in the Shutterfly brand pack for the Cards & Stationery page as the approved design.</div>
+      </div>
+      <p class="text-sm mt-2">Paste this line in place of "The attached screenshots are the approved design…" in P-A1. Test it in the dry run first.</p>
+    </details>
+
+    <p class="caption text-xs text-lightfir mb-1">Point out</p>
+    <ul class="list-disc pl-5 mb-5 space-y-1">
+      <li>Sections come out in page order, the way a builder works.</li>
+      <li>Colors are matched to <strong>Shutterfly's own brand pack</strong>, and anything off-brand is flagged.</li>
+      <li>Image descriptions are written so someone can search the image library.</li>
+      <li>The ASSUMPTION flags show where a person should double-check.</li>
+      <li><strong>"Questions to settle with Creative before building."</strong> Catching these before the build starts is the point.</li>
+    </ul>
+
+    <div class="rounded-xl2 bg-n3 p-4 mb-5">
+      <p class="caption text-xs mb-1">Say this caveat (it builds trust)</p>
+      <p>"From a screenshot, the measurements are estimates. A richer export with the design details, like the specs Shawna mentioned, would make them exact. We'd confirm the best format in a pilot."</p>
+    </div>
+
+    <p class="caption text-xs text-lightfir mb-1">Optional, only if they lean in (under 1 min)</p>
+    <p class="text-sm mb-2"><strong>Don't run this before A2.</strong> The phone shots are numbered 04–06, so the preview build would read them as more sections of the same page. If you want it, run it after A2.</p>
+    <div class="relative mb-5">
+      <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a1b">Copy P-A1b</button>
+<div id="p-a1b" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28">Now look at the attached phone screenshots and add a "Phone" section to the brief: what stacks or moves, what's hidden, what changes size, and which images need a different crop.</div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="rounded-xl2 bg-lf p-4"><p class="caption text-xs mb-1">For Liana</p><p class="font-bold">"The hand-off is complete before the CMS team starts, so they spend their time building instead of interpreting."</p></div>
+      <div class="rounded-xl2 border border-fir p-4"><p class="caption text-xs mb-1">Check in</p><p class="font-bold">"Is this what you had in mind? How would this change the <span class="bg-pink/40 px-1 rounded">[4–6 hours]</span> you described?"</p></div>
+    </div>
+    <p class="text-sm mt-4"><strong>Transition:</strong> "A brief is words. Let me turn the same design into something everyone can click through and approve before anyone builds."</p>
+  </article>
+
+    <!-- PIECE A2 -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
+      <h3 class="text-2xl font-extrabold">A2. Build the clickable preview</h3>
+      <span class="caption text-sm bg-lf rounded-full px-3 py-1">2:37–2:42 · 5 min</span>
+    </div>
+    <p class="text-sm text-midfir mb-5">Show only if build time, rework or sign-off before the build was confirmed as pain. <strong>I don't know how long the build takes.</strong> Time it in your dry run and write it here: <span class="bg-pink/40 px-1 rounded">[__ min]</span>.</p>
+
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="border-l-4 border-lf pl-4 mb-5">"The brief is words. Creative and your stakeholders will want to see the page before anyone builds it. So I'll have Mark turn the same design into a clickable preview. It takes <span class="bg-pink/40 px-1 rounded">[a few minutes]</span>, so I'll start it and we'll talk while it works."</blockquote>
+
+    <p class="caption text-xs text-lightfir mb-1">Do</p>
+    <ol class="list-decimal pl-5 mb-3 space-y-2">
+      <li>Same thread, right after the brief. Check that <strong>01-top</strong>, <strong>02-middle</strong> and <strong>03-bottom</strong> are attached, in that order. Don't add the phone shots or the staged comp here. (The prompt expects three numbered screenshots. The brand pack's own component screenshots may not be read as an ordered set, so test that in the dry run before relying on them.)</li>
+      <li>Copy <strong>P-A2</strong>, paste, send.</li>
+    </ol>
+    <div class="relative mb-5">
+      <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a2">Copy P-A2</button>
+<div id="p-a2" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28 max-h-96 overflow-y-auto">You're helping Shutterfly's SiteOps team turn an approved design into a clickable HTML preview. Creative, stakeholders and the CMS team will all review it before the CMS team builds the page. The attached screenshots are the approved design for the Cards &amp; Stationery landing page, shown top to bottom in file-name order (01, 02, 03). Use the Shutterfly brand pack for exact colors, type styles, button shapes and spacing.
+
+Build a single-file HTML preview that matches the screenshots as closely as possible:
+
+1. Rebuild the page section by section, top to bottom, in the same order as the screenshots. Don't add, drop or reorder any sections.
+
+2. For each section, match the following:
+   - Layout: columns, alignment and rough widths. Design for a 1440px desktop view with 1392px-wide modules and 24px side margins, and let the header and full-bleed bands span the whole width. On tablet and mobile, the layout should adapt sensibly.
+   - Text: copy every word exactly as it appears, including punctuation, capitalization, "FREE", promo codes and end dates. Use live text, not text baked into images.
+   - Fonts and sizes: use Ivar Headline for headlines (fallback: Georgia) and Söhne for everything else (fallback: Helvetica Neue, Arial). Match the weights and sizes in the screenshots.
+   - Colors: use the brand pack hex values only, and put each color's brand pack name in a code comment. If you need a color that isn't in the pack, use the closest match you can see and flag it.
+   - Spacing: estimate padding and gaps between modules from the screenshots.
+   - Images: crop product and lifestyle photos straight from the attached screenshots and host them so the preview shows the real imagery. If you can't crop an image cleanly, use a neutral placeholder the same size, with a short caption describing the shot so someone can find it in our image library. Use the official Shutterfly wordmark from the brand pack. Never recolor the Tiny Prints logo.
+   - Links and buttons: build every link, chip, CTA, nav item and carousel arrow. Point each link at its likely shutterfly.com URL and open it in a new tab. Carousel arrows and pager dots should actually work. Include hover states and visible keyboard focus states from the brand pack.
+
+3. Wrap each section in a clearly labelled HTML comment that suggests the kind of building block it needs, in plain names (for example Announcement Bar, Header, Quick-Link Chips, Hero Banner, Category Carousel, Sibling Brand Banner). Label these as suggestions, since you don't know our block library yet.
+
+4. Mark every estimate or guess in the code comments with the word ASSUMPTION (sizes, spacing, URLs, colors that aren't in the pack, cropped or placeholder images).
+
+5. Add a small "Show build notes" toggle fixed to the bottom corner. It should be hidden by default so the preview stays clean for sharing. When opened, it should show three lists:
+   - "Where the preview differs from the screenshots"
+   - "Questions to settle with Creative before building"
+   - "Checklist for the CMS builder"
+
+Keep it to one self-contained HTML file using Tailwind CSS. Put it in a canvas I can share. In the chat, give me just a two-sentence summary. Don't repeat the code.</div>
+    </div>
+    <ol class="list-decimal pl-5 mb-5 space-y-2" start="3">
+      <li><strong>While it builds, don't go quiet.</strong> Ask one of these and write down the answer:
+        <ul class="list-disc pl-5 mt-1 space-y-1">
+          <li>"Who has to sign off on a design before the CMS team builds it today, and how do they see it?"</li>
+          <li>"What happens when someone sees the finished page and says, 'that's not what I pictured'?"</li>
+        </ul>
+      </li>
+      <li><strong>When it lands, open the preview full size and walk it in this order (about 2 minutes):</strong>
+        <ul class="list-disc pl-5 mt-1 space-y-1">
+          <li>Scroll top to bottom next to your screenshots: "same sections, same order, nothing added."</li>
+          <li>Click a carousel arrow and a pager dot.</li>
+          <li>Hover a button, then press Tab to show the focus outline.</li>
+          <li>Click <strong>"Show build notes"</strong> in the bottom corner and read one item from <strong>"Questions to settle with Creative before building."</strong> Close it.</li>
+        </ul>
+      </li>
+      <li><strong>Don't click the page's links.</strong> They open best-guess shutterfly.com addresses in new tabs, and some may not exist. Hover them if you want to show them.</li>
+    </ol>
+
+    <div class="rounded-xl2 bg-n3 p-4 mb-5">
+      <p class="caption text-xs mb-1">Say these out loud</p>
+      <ul class="list-disc pl-5 space-y-1">
+        <li>"This is a preview to review. Your CMS team still builds the real page in your CMS."</li>
+        <li>"Where Mark couldn't cut a photo cleanly, it leaves a labeled placeholder."</li>
+        <li>If the fonts look a little different: "Mark uses stand-in fonts when it can't load yours. The real ones are applied when the page is built."</li>
+        <li>"The web addresses behind the links are Mark's best guesses. Your builder would confirm each one."</li>
+      </ul>
+    </div>
+
+    <div class="rounded-xl2 bg-n3 p-4 mb-5">
+      <p class="caption text-xs mb-1">Clock guard</p>
+      <p>If it isn't done by 2:40, keep asking questions. At 2:42, switch to the finished preview in your BACKUP tab ("Here's the one I built this morning") and go on to B. Don't wait. If you're behind, skip the walk-through and only open the build notes.</p>
+    </div>
+
+    <p class="caption text-xs text-lightfir mb-1">Point out</p>
+    <ul class="list-disc pl-5 mb-5 space-y-1">
+      <li>Same sections, same order. Nothing was added or dropped, because that was the instruction.</li>
+      <li>Colors, type styles and button shapes come from the Shutterfly brand pack.</li>
+      <li>It behaves like a page: arrows, dots, hover and keyboard focus all work.</li>
+      <li>The "Show build notes" tab is the hand-off packet: how the preview differs from the design, questions for Creative, and a checklist for the CMS builder.</li>
+    </ul>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="rounded-xl2 bg-lf p-4"><p class="caption text-xs mb-1">For Liana</p><p class="font-bold">"Creative and stakeholders see what will be built before the CMS team starts, so 'that's not what I pictured' comes up before the build, not after."</p></div>
+      <div class="rounded-xl2 border border-fir p-4"><p class="caption text-xs mb-1">Check in</p><p class="font-bold">"Is this what you had in mind? What would change if sign-off happened on something like this before the build started?"</p></div>
+    </div>
+    <p class="text-sm mt-4"><strong>Transition:</strong> "Once everyone signs off on this, the CMS team builds it. And when they say it's built, here's how it gets checked."</p>
+  </article>
+
+  <!-- PIECE B -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
+      <h3 class="text-2xl font-extrabold">B. Check the built page before approval</h3>
+      <span class="caption text-sm bg-lf rounded-full px-3 py-1">2:42–2:46 · 4 min</span>
+    </div>
+    <p class="text-sm text-midfir mb-5">Show only if mismatches or QA were confirmed as pain.</p>
+
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="border-l-4 border-lf pl-4 mb-5">"Say the CMS team tells you the page is built and ready to look at. Your preview is internal, so I'll use the live page as the stand-in. The check is the same either way."</blockquote>
+
+    <p class="caption text-xs text-lightfir mb-1">Do</p>
+    <ol class="list-decimal pl-5 mb-3 space-y-1">
+      <li>Same thread. If you have the Oct 1 Website QA Reviewer agent, call it by name and give it the link. Otherwise paste <strong>P-B1</strong>.</li>
+      <li>Attach <strong>design-comp-STAGED.png</strong> first and say: "I changed one thing in this comp so you can see what a catch looks like."</li>
+    </ol>
+    <div class="relative mb-3">
+      <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-b1">Copy P-B1</button>
+<div id="p-b1" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28">Treat https://www.shutterfly.com/cards-stationery/ as the page the CMS team just built, ready for preview. Check it before SiteOps approves it:
+
+1. Design match: compare it with the hand-off brief above and the attached approved design, section by section. List every difference.
+2. Links and buttons: does each one load, and does where it goes make sense for its label?
+3. Spelling and grammar.
+4. Images: anything missing, broken, stretched or blurry.
+5. How it looks on desktop, tablet and phone.
+
+Write the report for a non-technical reviewer. Start with one line: ready to approve, or not. Then a table with: the issue, where on the page, how serious (must fix / fix before publish / minor), and what "right" looks like.</div>
+    </div>
+    <details class="mb-5">
+      <summary class="text-sm font-bold underline">Fallback P-B2: if Mark can't open the page or show the different screen sizes</summary>
+      <div class="relative mt-3">
+        <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-b2">Copy P-B2</button>
+<div id="p-b2" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28">The attached screenshots show the page the CMS team just built, on desktop, tablet and phone. Check it against the hand-off brief above and the attached approved design: design differences, spelling and grammar, image problems, and layout problems at each size. Write the report for a non-technical reviewer. Start with one line: ready to approve, or not. Then a table with: the issue, where on the page, how serious (must fix / fix before publish / minor), and what "right" looks like.</div>
+      </div>
+      <p class="text-sm mt-2">Attach 01-top, 02-middle, 03-bottom and the phone shots. Add 07-tablet if you made it. Then say: "Link checking needs the real preview link. In a pilot it runs against that."</p>
+    </details>
+
+    <p class="caption text-xs text-lightfir mb-1">Point out</p>
+    <ul class="list-disc pl-5 mb-5 space-y-1">
+      <li>The first line tells a reviewer "ready to approve or not" without reading anything else.</li>
+      <li>How serious each issue is tells the team what blocks publishing and what can wait.</li>
+      <li>"What right looks like" gives the CMS team something they can act on without a meeting.</li>
+      <li>If Mark flags your staged change, say: "That's the kind of thing that slips through when you're checking by eye."</li>
+      <li>If the page comes back clean on something, say so: "Clean is a valid result."</li>
+    </ul>
+
+    <div class="rounded-xl2 bg-n3 p-4 mb-5">
+      <p class="caption text-xs mb-1">Connect to what they said on Oct 1</p>
+      <p>They said this looked faster and smoother than their current QA tool because it sits alongside Optimizely. Don't claim it replaces that tool. Ask about it instead (Check in).</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="rounded-xl2 bg-lf p-4"><p class="caption text-xs mb-1">For Liana</p><p class="font-bold">"Every page can get the same check before it goes live, and approving becomes a decision, not a hunt."</p></div>
+      <div class="rounded-xl2 border border-fir p-4"><p class="caption text-xs mb-1">Check in</p><p class="font-bold">"How does that compare to how you check pages today? What does your current check miss?"</p></div>
+    </div>
+    <p class="text-sm mt-4"><strong>Transition:</strong> "A report only helps if the builder can act on it. Let me show you that part."</p>
+  </article>
+
+  <!-- PIECE C -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
+      <h3 class="text-2xl font-extrabold">C. Fix list back to the CMS team</h3>
+      <span class="caption text-sm bg-lf rounded-full px-3 py-1">2:46–2:48 · 2 min</span>
+    </div>
+    <p class="text-sm text-midfir mb-5">Show only if rework or back-and-forth between SiteOps and the CMS team was confirmed as pain. If it wasn't, skip to D.</p>
+
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="border-l-4 border-lf pl-4 mb-5">"This is the message that normally takes someone twenty minutes to write. Let me have Mark turn the report into the note your team would send."</blockquote>
+
+    <p class="caption text-xs text-lightfir mb-1">Do</p>
+    <p class="mb-3">Same thread, right after the report. Copy <strong>P-C1</strong>, paste, send.</p>
+    <div class="relative mb-5">
+      <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-c1">Copy P-C1</button>
+<div id="p-c1" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28">Turn the QA report above into a short message from SiteOps to the CMS team. Put the must-fix items first, then the fix-before-publish items, then the minor ones. For each item say where it is, what's wrong, and what "right" looks like. If something needs a decision from Creative, say so. Friendly, specific, under 200 words, plain English. End with: "Let me know when these are fixed and I'll check the page again."</div>
+    </div>
+
+    <p class="caption text-xs text-lightfir mb-1">Say, don't run</p>
+    <blockquote class="border-l-4 border-n4 pl-4 mb-5">"When they reply that it's fixed, you run the same check again and Mark tells you only what's still open. I'm not running it here because the page hasn't changed, but that's how the loop closes."<br><span class="text-sm">(The prompt for later is in All prompts as P-C2. Don't run it live: it would just repeat the same findings.)</span></blockquote>
+
+    <p class="caption text-xs text-lightfir mb-1">Point out</p>
+    <ul class="list-disc pl-5 mb-5 space-y-1">
+      <li>Must-fix items come first, so the builder knows where to start.</li>
+      <li>Anything that needs Creative is routed there, not guessed.</li>
+      <li>Your team can edit it before sending. A person is still the sender.</li>
+    </ul>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="rounded-xl2 bg-lf p-4"><p class="caption text-xs mb-1">For Liana</p><p class="font-bold">"Fewer rounds of back-and-forth, because the first message already says what's wrong and what right looks like."</p></div>
+      <div class="rounded-xl2 border border-fir p-4"><p class="caption text-xs mb-1">Check in</p><p class="font-bold">"How many rounds does a page usually go back and forth today? Who ends up chasing it?"</p></div>
+    </div>
+    <p class="text-sm mt-4"><strong>Transition:</strong> "So that's the whole loop. Here's where the people sit in it."</p>
+  </article>
+
+  <!-- PIECE D -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
+      <h3 class="text-2xl font-extrabold">D. Where people approve</h3>
+      <span class="caption text-sm bg-lf rounded-full px-3 py-1">2:48–2:50 · 2 min</span>
+    </div>
+    <p class="text-sm text-midfir mb-5">Always, briefly. This is how it would be set up in a pilot. Everything today ran by hand. Say so.</p>
+
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="border-l-4 border-lf pl-4 mb-5">"In a pilot we'd set this up so every design goes through these steps, with a person approving at the end. Your team decides what goes live. Mark does the reading, the writing and the checking."</blockquote>
+
+    <div class="grid md:grid-cols-5 gap-3 mb-5">
+      <div class="rounded-xl2 bg-n3 p-4 text-center"><p class="caption text-xs mb-1">1 · Creative</p><p class="font-bold">Finishes the design</p></div>
+      <div class="rounded-xl2 bg-lf p-4 text-center"><p class="caption text-xs mb-1">2 · SiteOps + Mark</p><p class="font-bold">Hands off with a complete brief and a clickable preview</p></div>
+      <div class="rounded-xl2 bg-n3 p-4 text-center"><p class="caption text-xs mb-1">3 · CMS team</p><p class="font-bold">Builds the page</p></div>
+      <div class="rounded-xl2 bg-lf p-4 text-center"><p class="caption text-xs mb-1">4 · Mark</p><p class="font-bold">Checks the built page, writes the fix list</p></div>
+      <div class="rounded-xl2 bg-fir text-white p-4 text-center"><p class="caption text-xs mb-1 text-lf">5 · SiteOps</p><p class="font-bold">Approves, then publish</p></div>
+    </div>
+    <p class="text-sm mb-5">Creative and stakeholders review the preview before step 3 starts. If the check in step 4 finds a problem, the fix list goes back to step 3 and the check runs again before step 5.</p>
+
+    <p class="caption text-xs text-lightfir mb-1">Optional: let Mark draw it in their terms</p>
+    <div class="relative mb-5">
+      <button class="copy absolute top-3 right-3 text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-d1">Copy P-D1</button>
+<div id="p-d1" class="prompt bg-n2 border border-fir rounded-xl2 p-5 pr-28">Draw a simple hand-off flow for Shutterfly's SiteOps team: Creative finishes the design, SiteOps hands it off with the brief and a clickable preview that Creative and stakeholders review, the CMS team builds it, Mark checks the built page and writes the fix list, then SiteOps approves and the page is published. Show who gets notified at each step, what they see, and what happens when the check finds a problem. One screen, plain English, as a canvas.</div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="rounded-xl2 bg-lf p-4"><p class="caption text-xs mb-1">For Liana</p><p class="font-bold">"Designs reach the CMS team ready to build, and pages reach approval ready to approve."</p></div>
+      <div class="rounded-xl2 border border-fir p-4"><p class="caption text-xs mb-1">Check in</p><p class="font-bold">"Where would you want the approval to sit: with Shawna's team, with Waruna's, or both?"</p></div>
+    </div>
+  </article>
+
+  <!-- PIECE E -->
+  <article class="rounded-xl3 border-2 border-fir p-6 mb-8">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-1">
+      <h3 class="text-2xl font-extrabold">E. Staying current (talk track, no demo)</h3>
+      <span class="caption text-sm bg-lf rounded-full px-3 py-1">2:50–2:53 · up to 3 min</span>
+    </div>
+    <p class="text-sm text-midfir mb-5">Show only if upgrade pain came up earlier. Otherwise give one sentence ("Happy to cover getting current on CMS 12 another time") and go to the Close.</p>
+
+    <ol class="space-y-4 mb-5">
+      <li class="rounded-xl2 bg-n2 p-4"><p class="font-bold mb-1">1 · What you saw works with your site as it is.</p><p>"Nothing today needed a change to your site or to how your engineers built the front end."</p></li>
+      <li class="rounded-xl2 bg-n2 p-4"><p class="font-bold mb-1">2 · Mark keeps improving on its own.</p><p>"New abilities show up without an upgrade project on your side."</p></li>
+      <li class="rounded-xl2 bg-n2 p-4"><p class="font-bold mb-1">3 · Staying current on your CMS is routine maintenance, not a rebuild.</p><p>"Your engineering team schedules it like any other update. It doesn't mean starting over."</p>
+        <details class="mt-2">
+          <summary class="text-sm font-bold underline">If engineering asks for specifics</summary>
+          <p class="text-sm mt-2">"Microsoft ends support for the .NET 8 version on November 10. CMS 12 now supports .NET 10, which Microsoft supports through November 2028. If Shutterfly is still on .NET 8, that's the time-sensitive piece. It's a framework update on CMS 12, not a move to a new CMS version." (Confirm their version with Kate first. If they're already on .NET 10, say "You're already there.")</p>
+        </details></li>
+    </ol>
+
+    <div class="rounded-xl2 bg-n3 p-4 mb-5">
+      <p class="caption text-xs mb-1">If CMS 13 or an in-editor Mark button comes up</p>
+      <p>"That's a separate conversation for another time. Nothing we showed today depends on it."</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="rounded-xl2 bg-lf p-4"><p class="caption text-xs mb-1">For Liana</p><p class="font-bold">"Staying current is a calendar item for your engineers, and none of what you saw today waits on it."</p></div>
+      <div class="rounded-xl2 border border-fir p-4"><p class="caption text-xs mb-1">Check in</p><p class="font-bold">"What would 'staying upgraded' need to look like for you to feel good about it?"</p></div>
+    </div>
+    <p class="text-xs text-midfir mt-4">Sources for the engineering note: <a class="underline" href="https://world.optimizely.com/blogs/bien-nguyen/dates/2026/5/optimizely-cms-12-now-fully-supports-.net-10" target="_blank" rel="noopener noreferrer">Optimizely: CMS 12 now fully supports .NET 10</a> · <a class="underline" href="https://docs.optimizely.com/cms-12/docs/why-upgrade-to-content-cloud-cms-12" target="_blank" rel="noopener noreferrer">CMS 12 docs</a></p>
+  </article>
+
+  <!-- CLOSE -->
+  <article class="rounded-xl3 border-2 border-fir p-6">
+    <div class="flex items-baseline justify-between flex-wrap gap-2 mb-4">
+      <h3 class="text-2xl font-extrabold">Close and hand back to Kelsey</h3>
+      <span class="caption text-sm bg-n3 rounded-full px-3 py-1">2:53–2:54 · 1 min</span>
+    </div>
+    <p class="caption text-xs text-lightfir mb-1">Say</p>
+    <blockquote class="text-lg border-l-4 border-lf pl-4 mb-4">"That's what I had. On a scale of 0 to 10, how close is this to what you described? … What would make it a 10?"</blockquote>
+    <p class="mb-2">Write down the number and their answer. Don't defend anything. If it's under 7, ask "What's missing?" and stop there.</p>
+    <blockquote class="border-l-4 border-n4 pl-4">"Kelsey, over to you."</blockquote>
+    <p class="text-sm mt-4">Stop sharing. Kelsey runs next steps (2:54–3:00).</p>
+  </article>
+</section>
+
+<!-- ===================== ALL PROMPTS ===================== -->
+<section id="prompts">
+  <h2 class="text-3xl font-black mb-2">All prompts, in order</h2>
+  <p class="text-midfir mb-6">Same text as in the script, collected for quick copying. P-0 is for this morning and again at 1:00. P-C2 and P-POST are for later.</p>
+  <div class="space-y-3">
+    <div class="relative rounded-xl2 border border-fir p-4">
+      <div class="flex justify-between items-center mb-2"><p class="font-bold">P-0 · Brand pack check (this morning and again at 1:00)</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-0">Copy</button></div>
+<div id="p-0" class="prompt bg-n2 rounded-xl2 p-4">Using the Shutterfly brand pack, list its colors (name and hex) and its type styles. Then name the component screenshots it contains for the Cards & Stationery page.</div>
+    </div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-A1</strong> · Hand-off brief from the design</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a1">Copy</button></div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-A2</strong> · Build the clickable preview</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a2">Copy</button></div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-A1b</strong> · Add the phone section (optional, only after A2)</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-a1b">Copy</button></div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-B1</strong> · Check the built page</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-b1">Copy</button></div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-B2</strong> · Check from screenshots (fallback)</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-b2">Copy</button></div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-C1</strong> · Fix list for the CMS team</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-c1">Copy</button></div>
+    <div class="relative rounded-xl2 border border-fir p-4">
+      <div class="flex justify-between items-center mb-2"><p class="font-bold">P-C2 · Re-check after fixes (for a pilot; don't run live)</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-c2">Copy</button></div>
+<div id="p-c2" class="prompt bg-n2 rounded-xl2 p-4">The CMS team says the fixes are done. Check the page again against the same hand-off brief and approved design, and tell me only what is still open, in the same table, starting with one line: ready to approve, or not.</div>
+    </div>
+    <div class="rounded-xl2 border border-fir p-4 flex justify-between items-center"><p><strong>P-D1</strong> · Approval flow sketch (optional)</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-d1">Copy</button></div>
+    <div class="relative rounded-xl2 border border-fir p-4">
+      <div class="flex justify-between items-center mb-2"><p class="font-bold">P-POST · Recap draft for Kelsey (after the call, in a private thread)</p><button class="copy text-xs font-medium bg-lf text-fir rounded-full px-3 py-1" data-target="p-post">Copy</button></div>
+<div id="p-post" class="prompt bg-n2 rounded-xl2 p-4">Draft a short recap email from Kelsey to Liana, Diana and Shawna. Use only their words from these notes, not ours: [PASTE KATE'S NOTES]. Structure: what you told us (the problem and what it costs), what we showed and how you reacted, the open questions, and the agreed next step with a date. Under 200 words. No product superlatives.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTINGENCY ===================== -->
+<section id="contingency">
+  <h2 class="text-3xl font-black mb-2">If it goes sideways</h2>
+  <div class="overflow-x-auto rounded-xl2 border border-fir mt-6">
+    <table class="w-full text-sm">
+      <thead class="bg-n3"><tr><th class="text-left p-3">Situation</th><th class="text-left p-3">Do</th><th class="text-left p-3">Say</th></tr></thead>
+      <tbody>
+        <tr class="border-t border-n4"><td class="p-3">Mark takes more than 60 seconds</td><td class="p-3">Narrate what it's doing. At 90 seconds switch to the BACKUP thread.</td><td class="p-3">"Here's the same run from this morning."</td></tr>
+        <tr class="bg-n2"><td class="p-3">Mark can't open shutterfly.com</td><td class="p-3">Use P-B2 with the screenshots</td><td class="p-3">"In a pilot it runs on your preview link."</td></tr>
+        <tr><td class="p-3">The brand pack doesn't load</td><td class="p-3">Run without it. Tell Mark the main brand colors and fonts in the prompt.</td><td class="p-3">"I'll point it at the colors by hand for now. In a pilot it's wired to your pack."</td></tr>
+        <tr class="bg-n2"><td class="p-3">Output is wrong or odd</td><td class="p-3">Don't hide it. Ask Mark to correct it, or move on.</td><td class="p-3">"That's why a person approves."</td></tr>
+        <tr><td class="p-3">Total failure</td><td class="p-3">Play the backup video</td><td class="p-3">"I recorded this run last night."</td></tr>
+        <tr class="bg-n2"><td class="p-3">"Can it build the page in our CMS for us?"</td><td class="p-3">Be direct</td><td class="p-3">"Not today. What you saw is a brief, a clickable preview to review, and a check. The real page still gets built in your CMS, and connecting Mark to the CMS directly is something we'd scope in a pilot."</td></tr>
+        <tr><td class="p-3">"Does it read Figma directly?"</td><td class="p-3">Don't promise</td><td class="p-3">"Today it works from screenshots and exports. Richer exports make it more exact, and we'd confirm the best format in a pilot."</td></tr>
+        <tr class="bg-n2"><td class="p-3">"Is this our design?"</td><td class="p-3">None</td><td class="p-3">"No. The live page stands in for a design. In a pilot it'd be your real files."</td></tr>
+        <tr><td class="p-3">"What does it cost?" / credits</td><td class="p-3">Don't quote. Hand to Kelsey.</td><td class="p-3">"Kate's tracking credits as we go. We'll tie an estimate to your page volume."</td></tr>
+        <tr class="bg-n2"><td class="p-3">"Does this replace our QA tool?"</td><td class="p-3">Ask back</td><td class="p-3">"What would it need to do for that to be on the table?"</td></tr>
+        <tr><td class="p-3">Engineering goes deep</td><td class="p-3">30 seconds, then park it</td><td class="p-3">"Let's book a working session with your team for that."</td></tr>
+        <tr class="bg-n2"><td class="p-3">Running long</td><td class="p-3">Skip C, shorten D to one sentence, skip E unless pain was confirmed. In A2, skip the walk-through and only open the build notes. Close at 2:53 sharp.</td><td class="p-3">None</td></tr>
+        <tr><td class="p-3">The preview build is slow or fails</td><td class="p-3">Keep asking the A2 questions. At 2:42 switch to the BACKUP preview tab.</td><td class="p-3">"Here's the one I built this morning."</td></tr>
+        <tr class="bg-n2"><td class="p-3">Fonts, photos or spacing look off in the preview</td><td class="p-3">Don't apologize. Open the build notes.</td><td class="p-3">"That's a stand-in. The build notes list where it differs from the design."</td></tr>
+        <tr><td class="p-3">"Can we have the preview link?"</td><td class="p-3">Only if you tested that an outsider can open it. Otherwise hand to Kelsey.</td><td class="p-3">"Yes. Kelsey will send it with the recap."</td></tr>
+        <tr><td class="p-3">No pain confirmed on anything</td><td class="p-3">Don't demo. Go back to questions.</td><td class="p-3">"Sounds like this may not be a priority right now. Is that fair?"</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div id="credits" class="rounded-xl3 border border-fir p-6 mt-8">
+    <h3 class="text-xl font-extrabold mb-1">Credit log (fill in during the dry run)</h3>
+    <p class="text-sm text-midfir mb-4">For Kate's estimate. On Oct 1: about 12 credits for a simple task and about 156 for a six-step workflow. Click a cell to type in it.</p>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead class="bg-n3"><tr><th class="text-left p-3">Prompt</th><th class="text-left p-3">Dry run</th><th class="text-left p-3">Live</th><th class="text-left p-3">Notes</th></tr></thead>
+        <tbody>
+          <tr class="border-t border-n4"><td class="p-3">P-A1</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true"></td></tr>
+          <tr class="bg-n2"><td class="p-3">P-A2 (preview)</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">Likely the largest. Tell Kate.</td></tr>
+          <tr class="bg-n2"><td class="p-3">P-B1</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true"></td></tr>
+          <tr><td class="p-3">P-C1</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true"></td></tr>
+          <tr class="bg-n2"><td class="p-3">P-D1</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true"></td></tr>
+          <tr><td class="p-3 font-bold">Total per page (A + A2 + B + C)</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">—</td><td class="p-3" contenteditable="true">× pages per month = monthly estimate</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PARKED ===================== -->
+<section id="parked">
+  <h2 class="text-3xl font-black mb-2">Parked for a session with the CMS team and engineering</h2>
+  <p class="text-midfir mb-6">These are real pains, but they belong to the people who build and maintain the site, not to SiteOps. Mention them only if asked, and offer a working session.</p>
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">Tracing conflicting settings inside a page</p><p class="text-sm">What your developers raised. It was in the earlier version of this flow and is now out of the SiteOps story. It's the best material for a session with Waruna's team and engineering.</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">Connecting Mark to their CMS</p><p class="text-sm">Needed before Mark can act on pages directly. Mark has no built-in connection to CMS 12, so engineering builds one. Scope it in a pilot.</p></div>
+    <div class="rounded-xl2 bg-n3 p-5"><p class="font-bold mb-1">Reading Figma more exactly</p><p class="text-sm">Confirm which export format gives the most precise measurements before promising anything.</p></div>
+  </div>
+</section>
+
+<!-- ===================== AVOID ===================== -->
+<section id="avoid">
+  <h2 class="text-3xl font-black mb-2">Avoid</h2>
+  <div class="grid md:grid-cols-2 gap-6 mt-6">
+    <div class="rounded-xl3 bg-n3 p-6">
+      <h3 class="text-xl font-extrabold mb-3">On this call</h3>
+      <ul class="list-disc pl-5 space-y-2 text-sm">
+        <li>Demoing a piece whose pain wasn't confirmed.</li>
+        <li>Showing any technical screen: a code editor, a terminal, raw data, developer tools, or the code view of the preview canvas.</li>
+        <li>Promising that Mark builds or publishes pages in their CMS today.</li>
+        <li>Calling the preview "the page." It's a review copy. The real page gets built in the CMS.</li>
+        <li>Clicking the preview's links live. They open best-guess shutterfly.com addresses in new tabs, and some may not exist.</li>
+        <li>Mentioning the in-editor Mark button (it needs a newer CMS version).</li>
+        <li>Quoting hours saved or cost. Use their numbers or none.</li>
+        <li>Saying "the CMS is broken." If the settings-conflict topic comes up, say "we can look at that with your engineers."</li>
+      </ul>
+    </div>
+    <div class="rounded-xl3 border-2 border-fir p-6">
+      <h3 class="text-xl font-extrabold mb-3">From the older demo guide in the repo</h3>
+      <p class="text-sm mb-3">That guide was written for a developer audience. Don't reuse these in today's room:</p>
+      <ul class="list-disc pl-5 space-y-2 text-sm">
+        <li>It names the VP as <strong>"Leon."</strong> She's <strong>Liana Thompson</strong>.</li>
+        <li>Its time-savings figures (<strong>about 21–32 hours a week</strong>) are our estimate, not theirs.</li>
+        <li>Several claims are unverified: details of their build setup, "Waruna's 4-person team," and "zero lift."</li>
+        <li>Its later stages are for engineers and belong in a working session.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="bg-fir text-n4 mt-16">
+  <div class="max-w-6xl mx-auto px-6 py-8 text-sm">
+    <p>Built from: the Nov 3 agenda, Kelsey's Oct 1 discovery notes, and Diana and Shawna's Oct 27 email. The preview-build prompt (P-A2) is Marvin's own, used word for word. The Shutterfly brand pack wasn't visible when this was written. Confirm it before the call. The earlier, more technical version of this script is saved as version 1 of this canvas.</p>
+  </div>
+</footer>
+
+<script>
+  function copyText(text, btn) {
+    const done = () => { const o = btn.textContent; btn.textContent = 'Copied ✓'; btn.classList.add('bg-go','text-white'); setTimeout(() => { btn.textContent = o; btn.classList.remove('bg-go','text-white'); }, 1400); };
+    const fallback = () => {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.top = '-1000px';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = 'Select & copy'; }
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+    } else { fallback(); }
+  }
+  document.querySelectorAll('button.copy').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const el = document.getElementById(btn.dataset.target);
+      if (el) copyText(el.innerText.trim(), btn);
+    });
+  });
+</script>
+</body>
+</html>
