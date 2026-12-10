@@ -13,7 +13,7 @@ This document details:
 
 ## 1. Visual Builder Structural Hierarchy
 
-Visual Builder separates layout structure from content data. Experiences and pages are stored as a tree of `CompositionNode` instances:
+Visual Builder separates layout structure from content data. When authoring/pushing via the REST API, experiences and pages are stored as a tree of `CompositionNode` instances (the recursive schema defined in `cms-openapi.json`):
 
 ```
 Outline (Experience / Page)        ───> Flat, ordered list of Sections (layoutType: "outline")
@@ -23,14 +23,16 @@ Outline (Experience / Page)        ───> Flat, ordered list of Sections (la
                     └── Element     ───> CompositionComponentNode (Universal Primitives)
 ```
 
+> **Two schema layers, not three node classes.** `CompositionNode` is a single recursive type used only in the REST/push-time schema — the same type covers every level (experience root, section, row, column, element) when authoring content. At the GraphQL *read* layer (what the front end actually queries), there are only **two** shapes: `CompositionStructureNode` (experience root, sections, rows, columns) and `CompositionComponentNode` (leaf elements). These are the GraphQL `__typename` discriminator values returned by Graph (see the SDK's `util/baseTypeUtil.js`, e.g. `node.__typename === 'CompositionComponentNode'`, and its GraphQL fragments) — the SDK's `infer.d.ts` models the same two shapes at the TypeScript level under different names, `ExperienceStructureNode` and `ExperienceComponentNode`. The table below reflects the GraphQL read layer (using the `__typename` values), since that's what `opti-baseline` renders against.
+
 ### Node Classifications
 | Node Type | Node Class | Role in Visual Builder | Requires Schema Definition? |
 |---|---|---|---|
-| **Experience / Page** | `CompositionNode` | Routable top-level container (`layoutType: "outline"`). Stacks sections vertically. | **No** (Standard SDK type: `BlankExperienceContentType`) |
+| **Experience / Page** | `CompositionStructureNode` (GraphQL root of the `composition` field) | Routable top-level container (`layoutType: "outline"`). Stacks sections vertically. | **No** (Standard SDK type: `BlankExperienceContentType`) |
 | **Section** | `CompositionStructureNode` | Horizontal band of content (`layoutType: "grid"`). Manages row/column grids. | **No** (Standard SDK type: `BlankSectionContentType`) |
 | **Row** | `CompositionStructureNode` | Horizontal slice inside a section grid. Children are columns. `component` field is null. | **No** (Generated automatically by Visual Builder engine) |
 | **Column** | `CompositionStructureNode` | Vertical slot inside a row. Children are component elements. `component` field is null. | **No** (Generated automatically by Visual Builder engine) |
-| **Element / Component** | `CompositionComponentNode` | Terminal leaf node containing content data (e.g., `RichTextBlock`, `CardBlock`). | **Yes** (Defined with `baseType: '_component'`) |
+| **Element / Component** | `CompositionComponentNode` | Terminal leaf node containing content data (e.g., `RichTextBlock`, `CardPrimitiveBlock`). | **Yes** (Defined with `baseType: '_component'`) |
 
 ---
 
@@ -145,7 +147,7 @@ query AssembleIntentGrid(
   $domain: String = "security"
 ) {
   # Query matching Card primitives to populate a 3-column layout grid
-  CardBlock(
+  CardPrimitiveBlock(
     where: {
       Intent: { eq: $intent }
       Audience: { eq: $audience }
@@ -179,4 +181,4 @@ query AssembleIntentGrid(
 ```
 
 ### Conclusion
-You do not need to configure custom layout schemas. Your structural layout system (`BlankExperience`, `BlankSection`, Rows, Columns) is already operational in `opti-baseline`. Your only operational requirement is registering the **5 Universal Primitives** (`Prose`, `Card`, `Action`, `Media`, `Wayfinding`) so they can be dropped into these layout slots manually by editors or assembled deterministically by Optimizely Graph.
+You do not need to configure custom layout schemas. Your structural layout system (`BlankExperience`, `BlankSection`, Rows, Columns) is already operational in `opti-baseline`. Your only operational requirement is registering the **5 Universal Primitives** — `RichTextBlock` (Prose), `CardPrimitiveBlock` (Card), `ActionPrimitiveBlock` (Action), `MediaPrimitiveBlock` (Media), `WayfindingPrimitiveBlock` (Wayfinding) — so they can be dropped into these layout slots manually by editors or assembled deterministically by Optimizely Graph.
