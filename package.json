@@ -21,7 +21,11 @@
     "seed:experience": "node seed/scripts/seed-experience.mjs",
     "seed:homepage": "node seed/scripts/seed-experience.mjs seed/homepage.json",
     "seed:eventpage": "node seed/scripts/seed-experience.mjs seed/eventpage.json",
-    "seed:showcase": "node seed/scripts/seed-experience.mjs seed/sfa-showcase.json"
+    "seed:showcase": "node seed/scripts/seed-experience.mjs seed/sfa-showcase.json",
+    "seed:richtextblock": "node seed/scripts/seed-experience.mjs seed/richtextblock.json",
+    "seed:richtextblocks": "node seed/scripts/seed-blocks.mjs seed/richtextblocks.json",
+    "seed:herobannerblocks": "node seed/scripts/seed-blocks.mjs seed/herobannerblocks.json",
+    "seed:alertcalloutblocks": "node seed/scripts/seed-blocks.mjs seed/alertcalloutblocks.json"
   },
   "dependencies": {
     "@optimizely/cms-cli": "^2.0.0",

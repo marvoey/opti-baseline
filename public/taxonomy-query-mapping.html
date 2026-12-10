@@ -1,0 +1,777 @@
+
+<title>SFA Query → Taxonomy Mapping</title>
+<style>
+:root {
+  --bg: #F4EFE8;
+  --surface: #FFFFFF;
+  --surface-2: #EDE8DF;
+  --border: #DDD5C8;
+  --text: #1A1614;
+  --muted: #6B6258;
+  --accent: #B8702A;
+  --nav-bg: #1A1614;
+  --nav-text: #E4E8F0;
+
+  --chip-cat-text: #7A4F00;
+  --chip-cat-bg: #FEF3C7;
+  --chip-attr-text: #064E3B;
+  --chip-attr-bg: #D1FAE5;
+  --chip-rec-text: #4C1D95;
+  --chip-rec-bg: #EDE9FE;
+  --chip-evt-text: #1E3A8A;
+  --chip-evt-bg: #DBEAFE;
+  --chip-per-text: #9D174D;
+  --chip-per-bg: #FCE7F3;
+
+  --m1: #E85A2A;
+  --m2: #2A8A56;
+  --m3: #7A5230;
+  --m4: #8B2540;
+  --m5: #1A84A8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F1117;
+    --surface: #181C24;
+    --surface-2: #1E2330;
+    --border: #2A2E38;
+    --text: #E4E8F0;
+    --muted: #7A8094;
+    --accent: #D48040;
+    --nav-bg: #0C0E14;
+    --nav-text: #E4E8F0;
+
+    --chip-cat-text: #F5A940;
+    --chip-cat-bg: rgba(245, 169, 64, 0.14);
+    --chip-attr-text: #4ACA7A;
+    --chip-attr-bg: rgba(74, 202, 122, 0.12);
+    --chip-rec-text: #C085FF;
+    --chip-rec-bg: rgba(192, 133, 255, 0.13);
+    --chip-evt-text: #5BA8FF;
+    --chip-evt-bg: rgba(91, 168, 255, 0.12);
+    --chip-per-text: #FF8AAD;
+    --chip-per-bg: rgba(255, 138, 173, 0.12);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0F1117;
+  --surface: #181C24;
+  --surface-2: #1E2330;
+  --border: #2A2E38;
+  --text: #E4E8F0;
+  --muted: #7A8094;
+  --accent: #D48040;
+  --nav-bg: #0C0E14;
+  --nav-text: #E4E8F0;
+
+  --chip-cat-text: #F5A940;
+  --chip-cat-bg: rgba(245, 169, 64, 0.14);
+  --chip-attr-text: #4ACA7A;
+  --chip-attr-bg: rgba(74, 202, 122, 0.12);
+  --chip-rec-text: #C085FF;
+  --chip-rec-bg: rgba(192, 133, 255, 0.13);
+  --chip-evt-text: #5BA8FF;
+  --chip-evt-bg: rgba(91, 168, 255, 0.12);
+  --chip-per-text: #FF8AAD;
+  --chip-per-bg: rgba(255, 138, 173, 0.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ── Sticky nav ── */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--nav-bg);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  gap: 0;
+  padding: 0 24px;
+  height: 48px;
+  overflow-x: auto;
+}
+
+.nav-brand {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  white-space: nowrap;
+  padding-right: 20px;
+  border-right: 1px solid rgba(255,255,255,0.08);
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
+.nav-makers {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.nav-maker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.55);
+  transition: color 0.15s, background 0.15s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav-maker:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.07);
+}
+
+.nav-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── Page content ── */
+.page {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 48px 32px 80px;
+}
+
+/* ── Page header ── */
+.page-header {
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.page-title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  text-wrap: balance;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.page-desc {
+  font-size: 13.5px;
+  color: var(--muted);
+  max-width: 640px;
+  line-height: 1.75;
+}
+
+/* ── Legend ── */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 52px;
+}
+
+.legend-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+/* ── Chips ── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 10.5px;
+  font-weight: 600;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.chip-cat  { color: var(--chip-cat-text);  background: var(--chip-cat-bg); }
+.chip-attr { color: var(--chip-attr-text); background: var(--chip-attr-bg); }
+.chip-rec  { color: var(--chip-rec-text);  background: var(--chip-rec-bg); }
+.chip-evt  { color: var(--chip-evt-text);  background: var(--chip-evt-bg); }
+.chip-per  { color: var(--chip-per-text);  background: var(--chip-per-bg); }
+
+/* ── Maker section ── */
+.maker-section {
+  margin-bottom: 56px;
+  scroll-margin-top: 64px;
+}
+
+.maker-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--maker-color, var(--accent));
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 16px;
+}
+
+.maker-num {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-top: 4px;
+  min-width: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.maker-info { flex: 1; }
+
+.maker-name {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 3px;
+}
+
+.maker-desc {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.maker-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+/* ── Query grid ── */
+.query-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.query-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.query-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.query-n {
+  flex-shrink: 0;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-radius: 3px;
+  padding: 2px 5px;
+  margin-top: 1px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+
+.query-text {
+  font-size: 12.5px;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.query-mapping {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mapping-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.mapping-key {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  min-width: 88px;
+  flex-shrink: 0;
+  padding-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
+.mapping-vals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* ── Section divider ── */
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 56px 0;
+}
+
+@media (max-width: 720px) {
+  .query-grid { grid-template-columns: 1fr; }
+  .page { padding: 32px 16px 60px; }
+}
+</style>
+
+<nav class="top-nav">
+  <span class="nav-brand">SFA · Taxonomy Demo</span>
+  <div class="nav-makers" id="navMakers"></div>
+</nav>
+
+<div class="page">
+  <header class="page-header">
+    <p class="eyebrow">Phase 3 · AI Taxonomy Architecture</p>
+    <h1 class="page-title">Query → Canonical ID Mapping</h1>
+    <p class="page-desc">
+      Ten natural-language queries per maker profile, each resolved to validated canonical taxonomy IDs.
+      Color indicates dimension — the AI's only output; deterministic application code handles everything after.
+    </p>
+  </header>
+
+  <div class="legend">
+    <span class="legend-label">Dimension key</span>
+    <div class="legend-items">
+      <span class="chip chip-cat">productCategory</span>
+      <span class="chip chip-attr">makerAttribute</span>
+      <span class="chip chip-rec">recognition</span>
+      <span class="chip chip-evt">event</span>
+      <span class="chip chip-per">persona</span>
+    </div>
+  </div>
+
+  <div id="makersContainer"></div>
+</div>
+
+<script>
+const MAKERS = [
+  {
+    id: 'marias-fuego',
+    num: '01',
+    name: "Maria's Fuego",
+    desc: 'Authentic, small-batch family recipe salsa picante bringing heat with heart.',
+    color: '#E85A2A',
+    tags: [
+      { cls: 'cat',  id: 'hot_sauce' },
+      { cls: 'attr', id: 'minority_owned' },
+      { cls: 'attr', id: 'woman_owned' },
+      { cls: 'rec',  id: 'award_winning' },
+      { cls: 'rec',  id: 'sofi_gold' },
+      { cls: 'evt',  id: 'winter_fancy_food' },
+    ],
+    queries: [
+      {
+        text: 'Find me female-founded hot sauce brands that have won awards at the Vegas show',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['woman_owned'], recognition: ['award_winning'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: "Show me spicy sauce makers owned by women of color who took home a sofi Gold",
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], recognition: ['sofi_gold'] }
+      },
+      {
+        text: "Diverse female entrepreneurs making salsa picante who've earned SFA recognition",
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], recognition: ['award_winning'] }
+      },
+      {
+        text: 'Who are the award-winning latina-led hot sauce brands at Winter Fancy Food?',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], recognition: ['award_winning'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: "Minority women's hot sauce brands that have a sofi Gold from the winter show",
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], recognition: ['sofi_gold'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Build a portal for buyers discovering women-of-color founders in hot sauce at Winter Fancy',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], event: ['winter_fancy_food'], persona: ['retail_buyer'] }
+      },
+      {
+        text: 'Female-led minority businesses selling heat that picked up the big gold sofi',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], recognition: ['sofi_gold'] }
+      },
+      {
+        text: 'Underrepresented founders making pepper sauce who won sofi Gold in Vegas',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned'], recognition: ['sofi_gold'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Recognized women-run hot sauce makers from the winter specialty food show',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['woman_owned'], recognition: ['award_winning'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Grocer looking for award-winning diverse female-founded hot sauce at Winter Fancy Food Show',
+        mapping: { productCategory: ['hot_sauce'], makerAttribute: ['minority_owned','woman_owned'], recognition: ['award_winning'], event: ['winter_fancy_food'], persona: ['retail_buyer'] }
+      },
+    ]
+  },
+  {
+    id: 'green-pastures',
+    num: '02',
+    name: 'Green Pastures Creamery',
+    desc: '100% regenerative, carbon-neutral artisan cheese from happy cows.',
+    color: '#2A8A56',
+    tags: [
+      { cls: 'cat',  id: 'cheese' },
+      { cls: 'attr', id: 'sustainable' },
+      { cls: 'rec',  id: 'sofi_new_product' },
+      { cls: 'evt',  id: 'summer_fancy_food' },
+    ],
+    queries: [
+      {
+        text: 'Eco-friendly artisan cheese brands exhibiting at the summer show',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Cheese makers recognized for best new product showing at Summer Fancy',
+        mapping: { productCategory: ['cheese'], recognition: ['sofi_new_product'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Regenerative creameries that have a sofi for new products',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], recognition: ['sofi_new_product'] }
+      },
+      {
+        text: 'Sustainable dairy innovators featured at the summer specialty food event',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Carbon-neutral cheese brands that launched something award-worthy this year',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], recognition: ['sofi_new_product'] }
+      },
+      {
+        text: 'Green-minded artisan cheese makers debuting new lines at Summer Fancy Food Show',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Environmentally responsible cheesemakers with a sofi New Product win',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], recognition: ['sofi_new_product'] }
+      },
+      {
+        text: 'Buyer portal for planet-friendly artisan cheese at the NYC summer food show',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], event: ['summer_fancy_food'], persona: ['retail_buyer'] }
+      },
+      {
+        text: 'Dairy brands committed to sustainability that picked up a new product sofi this season',
+        mapping: { productCategory: ['cheese'], makerAttribute: ['sustainable'], recognition: ['sofi_new_product'] }
+      },
+      {
+        text: "sofi New Product winners in cheese from the summer show — let me see them all",
+        mapping: { productCategory: ['cheese'], recognition: ['sofi_new_product'], event: ['summer_fancy_food'] }
+      },
+    ]
+  },
+  {
+    id: 'veteran-cocoa',
+    num: '03',
+    name: 'Veteran Cocoa Co.',
+    desc: 'Micro-batch, handcrafted chocolates tempered by military veterans.',
+    color: '#7A5230',
+    tags: [
+      { cls: 'cat',  id: 'chocolate' },
+      { cls: 'attr', id: 'veteran_owned' },
+      { cls: 'attr', id: 'small_batch' },
+      { cls: 'rec',  id: 'trendspotter_pick' },
+      { cls: 'evt',  id: 'winter_fancy_food' },
+      { cls: 'evt',  id: 'summer_fancy_food' },
+    ],
+    queries: [
+      {
+        text: 'Micro-batch chocolate from veteran-owned brands that trend analysts are watching',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], recognition: ['trendspotter_pick'] }
+      },
+      {
+        text: "Handcrafted chocolates made by military vets that editors are buzzing about",
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned'], recognition: ['trendspotter_pick'] }
+      },
+      {
+        text: 'Small-batch chocolate makers founded by service members at both food shows this year',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], event: ['winter_fancy_food','summer_fancy_food'] }
+      },
+      {
+        text: 'Artisan chocolatiers with a veteran background who got a Trendspotter nod',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], recognition: ['trendspotter_pick'] }
+      },
+      {
+        text: 'Chocolate brands run by ex-military exhibiting at both the winter and summer shows',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned'], event: ['winter_fancy_food','summer_fancy_food'] }
+      },
+      {
+        text: 'Buyer experience around hand-tempered chocolate from veteran founders that trend analysts recommend',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], recognition: ['trendspotter_pick'], persona: ['retail_buyer'] }
+      },
+      {
+        text: 'Boutique limited-run chocolate from servicemen and women trending in the specialty food world',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], recognition: ['trendspotter_pick'] }
+      },
+      {
+        text: 'Military-owned confectionery with small-batch chocolates at both Vegas and NYC food shows',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], event: ['winter_fancy_food','summer_fancy_food'] }
+      },
+      {
+        text: 'Small-batch chocolatiers founded by vets getting Trendspotter attention at both shows this season',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], recognition: ['trendspotter_pick'], event: ['winter_fancy_food','summer_fancy_food'] }
+      },
+      {
+        text: 'Limited-edition chocolate from veteran entrepreneurs retailers should have on their radar this season',
+        mapping: { productCategory: ['chocolate'], makerAttribute: ['veteran_owned','small_batch'], event: ['winter_fancy_food','summer_fancy_food'], persona: ['retail_buyer'] }
+      },
+    ]
+  },
+  {
+    id: 'heritage-salumi',
+    num: '04',
+    name: 'Heritage Salumi',
+    desc: 'Hand-cured meats honoring generations of traditional butchery.',
+    color: '#8B2540',
+    tags: [
+      { cls: 'cat',  id: 'charcuterie' },
+      { cls: 'attr', id: 'minority_owned' },
+      { cls: 'attr', id: 'small_batch' },
+      { cls: 'rec',  id: 'award_winning' },
+      { cls: 'evt',  id: 'summer_fancy_food' },
+    ],
+    queries: [
+      {
+        text: 'Diverse-owned charcuterie makers with small-batch cured meats at the summer show',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned','small_batch'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Award-winning salumi brands from minority entrepreneurs at Summer Fancy Food',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned'], recognition: ['award_winning'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Artisan hand-cured meat producers run by underrepresented founders that have won recognition',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned'], recognition: ['award_winning'] }
+      },
+      {
+        text: 'Traditional butchery craft from diverse small-batch producers at the summer show',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned','small_batch'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Who makes award-winning charcuterie in limited runs for the specialty food market?',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['small_batch'], recognition: ['award_winning'] }
+      },
+      {
+        text: 'Buyer portal for BIPOC-founded heritage meat brands at Summer Fancy Food',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned'], event: ['summer_fancy_food'], persona: ['retail_buyer'] }
+      },
+      {
+        text: 'Small-batch salami and prosciutto from minority-owned family houses with recognized quality',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned','small_batch'], recognition: ['award_winning'] }
+      },
+      {
+        text: 'Old-world cured meats from diverse artisan producers showing at the NYC summer event',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: "Award-winning diverse-founded salumi brands at this summer's fancy food show",
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned'], recognition: ['award_winning'], event: ['summer_fancy_food'] }
+      },
+      {
+        text: 'Small-production charcuterie from minority-run butchers recognized for culinary excellence',
+        mapping: { productCategory: ['charcuterie'], makerAttribute: ['minority_owned','small_batch'], recognition: ['award_winning'] }
+      },
+    ]
+  },
+  {
+    id: 'sparkle-springs',
+    num: '05',
+    name: 'Sparkle Springs',
+    desc: 'Eco-friendly, naturally effervescent sparkling water sourced responsibly.',
+    color: '#1A84A8',
+    tags: [
+      { cls: 'cat',  id: 'beverages' },
+      { cls: 'attr', id: 'woman_owned' },
+      { cls: 'attr', id: 'sustainable' },
+      { cls: 'rec',  id: 'trendspotter_pick' },
+      { cls: 'evt',  id: 'winter_fancy_food' },
+    ],
+    queries: [
+      {
+        text: 'Female-founded sparkling water brands with an eco-friendly ethos at the winter show',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Trending sustainable beverages owned by women at Winter Fancy Food',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], recognition: ['trendspotter_pick'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Eco-conscious drink brands started by women getting trend attention in Vegas',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], recognition: ['trendspotter_pick'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Responsibly sourced carbonated drinks from female entrepreneurs that analysts are highlighting',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], recognition: ['trendspotter_pick'] }
+      },
+      {
+        text: "Woman-owned naturally sparkling beverages that are a Trendspotter pick at the winter show",
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned'], recognition: ['trendspotter_pick'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Green beverage brands helmed by women that are buzzing at Winter Fancy Food',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], recognition: ['trendspotter_pick'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Buyer experience for female-led environmentally conscious drink makers showing in Vegas',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], event: ['winter_fancy_food'], persona: ['retail_buyer'] }
+      },
+      {
+        text: 'Trending women-founded sustainable water or drink brands at the winter specialty food show',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], recognition: ['trendspotter_pick'], event: ['winter_fancy_food'] }
+      },
+      {
+        text: 'Eco-friendly effervescent drinks run by women that Trendspotters love',
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], recognition: ['trendspotter_pick'] }
+      },
+      {
+        text: "Retailer looking for female-run, planet-friendly beverage lines featured at Winter Fancy Food",
+        mapping: { productCategory: ['beverages'], makerAttribute: ['woman_owned','sustainable'], event: ['winter_fancy_food'], persona: ['retail_buyer'] }
+      },
+    ]
+  },
+];
+
+const CHIP_CLASS = {
+  productCategory: 'chip-cat',
+  makerAttribute:  'chip-attr',
+  recognition:     'chip-rec',
+  event:           'chip-evt',
+  persona:         'chip-per',
+};
+
+const KEY_LABEL = {
+  productCategory: 'productCategory',
+  makerAttribute:  'makerAttribute',
+  recognition:     'recognition',
+  event:           'event',
+  persona:         'persona',
+};
+
+function chip(cls, id) {
+  return `<span class="chip ${cls}">${id}</span>`;
+}
+
+function buildMappingRows(mapping) {
+  return Object.entries(mapping).map(([key, vals]) => {
+    const cls = CHIP_CLASS[key];
+    const chips = vals.map(v => chip(cls, v)).join('');
+    return `<div class="mapping-row">
+      <span class="mapping-key">${KEY_LABEL[key]}</span>
+      <div class="mapping-vals">${chips}</div>
+    </div>`;
+  }).join('');
+}
+
+function buildQueryCard(q, i) {
+  return `<div class="query-card">
+    <div class="query-top">
+      <span class="query-n">Q${String(i+1).padStart(2,'0')}</span>
+      <p class="query-text">"${q.text}"</p>
+    </div>
+    <div class="query-mapping">
+      ${buildMappingRows(q.mapping)}
+    </div>
+  </div>`;
+}
+
+function buildMakerSection(m) {
+  const tagsHtml = m.tags.map(t => chip(`chip-${t.cls}`, t.id)).join('');
+  const queriesHtml = m.queries.map((q, i) => buildQueryCard(q, i)).join('');
+  return `<section class="maker-section" id="${m.id}">
+    <div class="maker-header" style="--maker-color: ${m.color}">
+      <span class="maker-num">${m.num}</span>
+      <div class="maker-info">
+        <h2 class="maker-name">${m.name}</h2>
+        <p class="maker-desc">${m.desc}</p>
+        <div class="maker-tags">${tagsHtml}</div>
+      </div>
+    </div>
+    <div class="query-grid">${queriesHtml}</div>
+  </section>`;
+}
+
+function buildNav() {
+  const nav = document.getElementById('navMakers');
+  MAKERS.forEach(m => {
+    const a = document.createElement('a');
+    a.className = 'nav-maker';
+    a.href = `#${m.id}`;
+    a.innerHTML = `<span class="nav-dot" style="background:${m.color}"></span>${m.name}`;
+    nav.appendChild(a);
+  });
+}
+
+function buildContent() {
+  const container = document.getElementById('makersContainer');
+  MAKERS.forEach((m, i) => {
+    container.insertAdjacentHTML('beforeend', buildMakerSection(m));
+    if (i < MAKERS.length - 1) {
+      container.insertAdjacentHTML('beforeend', '<div class="divider"></div>');
+    }
+  });
+}
+
+buildNav();
+buildContent();
+</script>

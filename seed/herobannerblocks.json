@@ -1,0 +1,59 @@
+{
+  "container": "REPLACE_WITH_HERO_BANNER_CONTAINER_KEY",
+  "contentType": "SFA_HeroBannerBlock",
+  "locale": "en",
+  "items": [
+    {
+      "displayName": "Hot Sauce — Minority-Owned | Award-Winning | Winter Fancy Food",
+      "properties": {
+        "Heading": { "value": "Award-Winning Heat with Heritage" },
+        "Subtext": { "value": { "html": "<p>Discover minority-owned hot sauce makers bringing generations of culinary tradition to the specialty food market — honored at the Winter Fancy Food Show.</p>" } },
+        "ProductCategory": { "value": "101" },
+        "MakerAttribute":  { "value": "201" },
+        "Recognition":     { "value": "301" },
+        "Event":           { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Cheese — Sustainable | Summer Fancy Food",
+      "properties": {
+        "Heading": { "value": "The Future of Sustainable Dairy" },
+        "Subtext": { "value": { "html": "<p>Meet the artisan cheesemakers redefining the category through regenerative farming and carbon-neutral production — featured at the Summer Fancy Food Show.</p>" } },
+        "ProductCategory": { "value": "102" },
+        "MakerAttribute":  { "value": "204" },
+        "Event":           { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Chocolate — Veteran-Owned | Small Batch",
+      "properties": {
+        "Heading": { "value": "Mission-Driven Chocolate Craftsmanship" },
+        "Subtext": { "value": { "html": "<p>Veteran-owned confectioners applying military discipline to micro-batch chocolate making — ethically sourced, hand-tempered, and built on purpose.</p>" } },
+        "ProductCategory": { "value": "103" },
+        "MakerAttribute":  { "value": "203" }
+      }
+    },
+    {
+      "displayName": "Charcuterie — Minority-Owned | Award-Winning | Summer Fancy Food",
+      "properties": {
+        "Heading": { "value": "Old-World Craft, Modern Recognition" },
+        "Subtext": { "value": { "html": "<p>Minority-owned charcuterie producers preserving ancestral curing traditions — earning industry awards and drawing buyers to the Summer Fancy Food Show.</p>" } },
+        "ProductCategory": { "value": "104" },
+        "MakerAttribute":  { "value": "201" },
+        "Recognition":     { "value": "301" },
+        "Event":           { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Beverages — Woman-Owned | Trendspotter Pick | Winter Fancy Food",
+      "properties": {
+        "Heading": { "value": "Women-Led Beverage Innovation" },
+        "Subtext": { "value": { "html": "<p>Woman-owned beverage brands setting the pace for sustainability and premium quality — recognized as Trendspotter Picks at the Winter Fancy Food Show.</p>" } },
+        "ProductCategory": { "value": "105" },
+        "MakerAttribute":  { "value": "202" },
+        "Recognition":     { "value": "304" },
+        "Event":           { "value": "401" }
+      }
+    }
+  ]
+}

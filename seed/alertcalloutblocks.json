@@ -1,0 +1,153 @@
+{
+  "container": "REPLACE_WITH_ALERT_CALLOUT_CONTAINER_KEY",
+  "contentType": "SFA_AlertCalloutBlock",
+  "locale": "en",
+  "items": [
+    {
+      "displayName": "Hot Sauce — sofi Gold | Winter Fancy Food",
+      "properties": {
+        "CalloutTitle": { "value": "Just Announced" },
+        "Message":      { "value": { "html": "<p>An artisan hot sauce maker earns the sofi™ Award Gold at the Winter Fancy Food Show. Visit the award winners' showcase to taste the category's best.</p>" } },
+        "ThemeStyle":   { "value": "promo" },
+        "ProductCategory": { "value": "101" },
+        "Recognition":     { "value": "302" },
+        "Event":           { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Cheese — Sustainable | Summer Fancy Food",
+      "properties": {
+        "CalloutTitle": { "value": "Certification Update" },
+        "Message":      { "value": { "html": "<p>A featured artisan cheesemaker achieves 100% Carbon Neutral certification. Learn more about their regenerative dairy practices at the Summer Fancy Food Show.</p>" } },
+        "ThemeStyle":   { "value": "info" },
+        "ProductCategory": { "value": "102" },
+        "MakerAttribute":  { "value": "204" },
+        "Event":           { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Chocolate — Trendspotter Pick",
+      "properties": {
+        "CalloutTitle": { "value": "Trending Now" },
+        "Message":      { "value": { "html": "<p>A veteran-owned chocolate maker earns an SFA Trendspotter Pick for 2026. Micro-batch supply is highly limited — inquire with the producer directly.</p>" } },
+        "ThemeStyle":   { "value": "deadline" },
+        "ProductCategory": { "value": "103" },
+        "MakerAttribute":  { "value": "203" },
+        "Recognition":     { "value": "304" }
+      }
+    },
+    {
+      "displayName": "Charcuterie — Small Batch | Award-Winning | Summer Fancy Food",
+      "properties": {
+        "CalloutTitle": { "value": "Award Spotlight" },
+        "Message":      { "value": { "html": "<p>Small-batch charcuterie producers take top honors this season. Visit the award-winning artisan cured meat showcase at the Summer Fancy Food Show before daily tastings run out.</p>" } },
+        "ThemeStyle":   { "value": "promo" },
+        "ProductCategory": { "value": "104" },
+        "MakerAttribute":  { "value": "205" },
+        "Recognition":     { "value": "301" },
+        "Event":           { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Beverages — Sustainable | Trendspotter Pick",
+      "properties": {
+        "CalloutTitle": { "value": "Sustainability Spotlight" },
+        "Message":      { "value": { "html": "<p>A sustainable beverage brand earns the 2026 SFA Trendspotter Pick for verified zero-waste production. An industry benchmark for eco-conscious specialty drinks.</p>" } },
+        "ThemeStyle":   { "value": "promo" },
+        "ProductCategory": { "value": "105" },
+        "MakerAttribute":  { "value": "204" },
+        "Recognition":     { "value": "304" }
+      }
+    },
+    {
+      "displayName": "Event — Winter Fancy Food | Pavilion Open",
+      "properties": {
+        "CalloutTitle": { "value": "Attendee Alert" },
+        "Message":      { "value": { "html": "<p>The Winter Fancy Food Show tasting pavilion is now open. Badge scan required for entry.</p>" } },
+        "ThemeStyle":   { "value": "info" },
+        "Event":        { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Event — Summer Fancy Food | Venue Update",
+      "properties": {
+        "CalloutTitle": { "value": "Venue Update" },
+        "Message":      { "value": { "html": "<p>The Summer Fancy Food Show floorplan has been updated. Please download the latest interactive vendor map before navigating the show floor.</p>" } },
+        "ThemeStyle":   { "value": "info" },
+        "Event":        { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Event — Winter Fancy Food | Keynote",
+      "properties": {
+        "CalloutTitle": { "value": "Upcoming Keynote" },
+        "Message":      { "value": { "html": "<p>'Emerging Specialty Food Trends' begins in 15 minutes at the Winter Fancy Food main stage. Seating is limited.</p>" } },
+        "ThemeStyle":   { "value": "deadline" },
+        "Event":        { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Event — Summer Fancy Food | Pre-Registration",
+      "properties": {
+        "CalloutTitle": { "value": "Reminder" },
+        "Message":      { "value": { "html": "<p>The SFA after-hours networking event at the Summer Fancy Food Show requires pre-registration. Secure your spot before 5:00 PM.</p>" } },
+        "ThemeStyle":   { "value": "deadline" },
+        "Event":        { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Category Alert — Hot Sauce",
+      "properties": {
+        "CalloutTitle": { "value": "Category Alert: Hot Sauce" },
+        "Message":      { "value": { "html": "<p>High-heat sampling requires an age-verified wristband. Pick yours up at the information desk before visiting the hot sauce pavilion.</p>" } },
+        "ThemeStyle":   { "value": "deadline" },
+        "ProductCategory": { "value": "101" }
+      }
+    },
+    {
+      "displayName": "Category Alert — Cheese",
+      "properties": {
+        "CalloutTitle": { "value": "Category Alert: Cheese" },
+        "Message":      { "value": { "html": "<p>Temperature-controlled shipping logistics are available for wholesale buyers placing cheese orders on the show floor.</p>" } },
+        "ThemeStyle":   { "value": "info" },
+        "ProductCategory": { "value": "102" }
+      }
+    },
+    {
+      "displayName": "Category Alert — Chocolate",
+      "properties": {
+        "CalloutTitle": { "value": "Category Alert: Chocolate" },
+        "Message":      { "value": { "html": "<p>Join the Cacao Sourcing Panel at 2:00 PM to learn about fair-trade supply chain shifts impacting the artisan chocolate category.</p>" } },
+        "ThemeStyle":   { "value": "promo" },
+        "ProductCategory": { "value": "103" }
+      }
+    },
+    {
+      "displayName": "Category Alert — Charcuterie",
+      "properties": {
+        "CalloutTitle": { "value": "Category Alert: Charcuterie" },
+        "Message":      { "value": { "html": "<p>USDA compliance documentation for imported cured meats is now available via the SFA buyer portal.</p>" } },
+        "ThemeStyle":   { "value": "info" },
+        "ProductCategory": { "value": "104" }
+      }
+    },
+    {
+      "displayName": "Category Alert — Beverages",
+      "properties": {
+        "CalloutTitle": { "value": "Category Alert: Beverages" },
+        "Message":      { "value": { "html": "<p>Please use the designated recycling bins for all RTD beverage sampling containers throughout the show floor.</p>" } },
+        "ThemeStyle":   { "value": "info" },
+        "ProductCategory": { "value": "105" }
+      }
+    },
+    {
+      "displayName": "Category Alert — Snacks",
+      "properties": {
+        "CalloutTitle": { "value": "Category Alert: Snacks" },
+        "Message":      { "value": { "html": "<p>Discover the new Better-for-You snack aisle featuring low-sodium and plant-based innovations from emerging specialty producers.</p>" } },
+        "ThemeStyle":   { "value": "promo" },
+        "ProductCategory": { "value": "106" }
+      }
+    }
+  ]
+}

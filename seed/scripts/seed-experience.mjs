@@ -2,8 +2,9 @@
  * Create and publish a BlankExperience from a JSON seed file.
  *
  * Usage:
- *   node seed/scripts/seed-experience.mjs <path-to-seed.json> [--live]
+ *   node seed/scripts/seed-experience.mjs <path-to-seed.json> [--live] [--container=<key>]
  *   npm run seed:homepage
+ *   npm run seed:richtextblock -- --container=abc123
  *
  * Flags:
  *   --live   Use ROOT_CONTAINER_LIVE instead of ROOT_CONTAINER as the target folder.
@@ -35,7 +36,9 @@ if (
 const DEFAULT_GATEWAY = 'https://api.cms.optimizely.com';
 
 const live = process.argv.includes('--live');
+const containerArg = process.argv.find((a) => a.startsWith('--container='))?.split('=')[1];
 const ROOT_CONTAINER_KEY =
+  containerArg ??
   (live ? process.env.ROOT_CONTAINER_LIVE : process.env.ROOT_CONTAINER) ??
   '43f936c99b234ea397b261c538ad07c9';
 

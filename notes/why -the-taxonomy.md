@@ -1,0 +1,4 @@
+The reason for structuring the taxonomy the way we have is
+- Catches Fuzzy Inputs (Aliases): If a user types, "Find me female-founded artisanal sweets trending in Vegas," the AI can easily map "female-founded" to woman_owned, "artisanal" to small_batch, "sweets" to chocolate, and "Vegas" to winter_fancy_food.
+- Maintains Graph Determinism (IDs): Optimizely Graph doesn't have to guess what "female-founded sweets" means. It simply receives the GraphQL query containing MakerAttribute: { in: ["woman_owned", "small_batch"] } and ProductCategory: { in: ["chocolate"] }.
+- Protects the BlankExperience Assembly: Because the AI only returns canonical IDs, your application code can cleanly fetch the exact Maker nodes and safely inject them into the MainContentArea of the BlankExperience page without fear of broken layouts or empty search results due to hallucinated data.

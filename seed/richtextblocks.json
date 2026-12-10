@@ -1,0 +1,186 @@
+{
+  "container": "7374858f-5cc6-415b-aa4d-62d3895a0a54",
+  "contentType": "RichTextBlock",
+  "locale": "en",
+  "items": [
+    {
+      "displayName": "Maria's Fuego — Heat with Heart and Heritage",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Maria's Fuego</h2><h3>Heat with Heart and Heritage</h3><p>Welcome to the fiery world of <strong>Maria's Fuego</strong>, where we believe that true flavor tells a story. Founded on generations of authentic family recipes, our signature salsa picante is crafted to bring both intense heat and incredible depth to your table. As a proudly <strong>minority- and woman-owned business</strong>, we are passionate about representing our vibrant culture in the modern specialty food market.</p><p>Every single jar is produced in small batches, ensuring that the bold roasted peppers and fresh, locally sourced spices shine through in every bite. Our recent sofi™ Gold award validates what our family has known for decades: uncompromising quality and patience create the perfect sauce. Whether you are stocking a boutique grocery shelf or looking to elevate your restaurant's menu, our award-winning hot sauces are guaranteed to leave a lasting impression on your customers.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "ProductCategory": { "value": "101" },
+        "MakerAttribute":  { "value": "201" },
+        "Recognition":     { "value": "302" },
+        "Event":           { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Green Pastures Creamery — The Future of Regenerative Dairy",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Green Pastures Creamery</h2><h3>The Future of Regenerative Dairy</h3><p>At <strong>Green Pastures Creamery</strong>, we know that exceptional cheese begins with the soil. We are pioneering the future of artisan dairy through our commitment to <strong>100% carbon-neutral, regenerative farming</strong>. By prioritizing the health of our pastures and the happiness of our grass-fed cows, we produce milk of unparalleled richness and terroir.</p><p>Our master cheesemakers combine traditional European aging techniques with modern sustainability practices to craft wheels that are as good for the earth as they are for your palate. Recognized recently with a sofi™ New Product award, our aged cheddar boasts complex, nutty flavor profiles that stand out on any premium charcuterie board. We believe that consumers shouldn't have to choose between world-class culinary experiences and ecological responsibility. Taste the difference that true environmental stewardship brings to artisan cheese.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "ProductCategory": { "value": "102" },
+        "MakerAttribute":  { "value": "204" },
+        "Recognition":     { "value": "303" },
+        "Event":           { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Veteran Cocoa Co. — Micro-Batch Excellence",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Veteran Cocoa Co.</h2><h3>Micro-Batch Excellence</h3><p>Transitioning from military service to the culinary arts, the founders of <strong>Veteran Cocoa Co.</strong> apply unparalleled discipline to the craft of chocolate making. Every single bar we produce is a testament to precision, resilience, and passion. As a <strong>100% veteran-owned business</strong>, we source only the finest, ethically harvested cacao beans from sustainable cooperatives around the globe.</p><p>Our chocolates are roasted, ground, and <strong>tempered entirely by hand</strong> in strict micro-batches. This meticulous attention to detail results in a velvety, complex flavor profile that recently earned us a coveted SFA Trendspotter Pick. Whether you prefer the bright, fruity notes of our single-origin dark chocolate or the comforting richness of our milk chocolate blends, our products deliver an elite tasting experience. Partner with us to bring mission-driven, artisan confections to your discerning retail customers.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "ProductCategory": { "value": "103" },
+        "MakerAttribute":  { "value": "203" },
+        "Recognition":     { "value": "304" },
+        "Event":           { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Heritage Salumi — Traditions Set in Stone",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Heritage Salumi</h2><h3>Traditions Set in Stone</h3><p>Step back in time with <strong>Heritage Salumi</strong>, where the ancient art of meat curing is preserved and celebrated. Our philosophy is rooted in old-world butchery, relying on time, temperature, and premium ingredients rather than artificial shortcuts. As a <strong>minority-owned artisanal producer</strong>, we draw upon deep ancestral roots to craft cured meats that honor traditional European techniques.</p><p>We use only heritage-breed pork, carefully selected spices, and natural casings to produce our signature products. From our robust, spicy calabrese to our delicately aged prosciutto, every item is <strong>hand-cured in small batches</strong> to ensure the perfect texture and flavor development. Winning multiple industry awards, our charcuterie has become a staple for high-end restaurants and specialty grocers. Experience the authentic, unhurried taste of true artisan salumi that your customers will return for time and time again.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "ProductCategory": { "value": "104" },
+        "MakerAttribute":  { "value": "201" },
+        "Recognition":     { "value": "301" },
+        "Event":           { "value": "402" }
+      }
+    },
+    {
+      "displayName": "Sparkle Springs — Refreshingly Responsible",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Sparkle Springs</h2><h3>Refreshingly Responsible</h3><p>Discover the crisp, revitalizing taste of <strong>Sparkle Springs</strong>, a beverage company built on the principles of purity and environmental conservation. Sourced from protected, naturally replenished aquifers, our sparkling water delivers a pristine tasting experience with the perfect level of effervescence. As a <strong>woman-owned and deeply sustainable brand</strong>, we are on a mission to redefine the premium beverage category.</p><p>We bottle our water at the source using 100% renewable energy and package it in infinitely recyclable materials. Our commitment to zero-waste production recently caught the attention of industry experts, earning us an SFA Trendspotter Pick. With zero calories, zero sweeteners, and <strong>naturally occurring essential minerals</strong>, Sparkle Springs is the ideal pairing for fine dining or premium retail shelves. Elevate your beverage offerings with a brand that champions both exceptional quality and the health of our planet.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "ProductCategory": { "value": "105" },
+        "MakerAttribute":  { "value": "202" },
+        "Recognition":     { "value": "304" },
+        "Event":           { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Universal — The Specialty Food Standard",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>The Specialty Food Standard</h2><h3>Uncompromising Quality Guarantee</h3><p>When you choose products featured in the Specialty Food Association network, you are investing in an unparalleled standard of culinary excellence. <strong>Every artisan and maker</strong> represented in this catalog has undergone rigorous vetting to ensure their ingredients, processes, and business practices meet the highest industry benchmarks.</p><p>We believe that food should be an experience, not just a commodity. That is why we proudly stand behind the craftsmanship, flavor profiles, and ethical sourcing of our entire product line. Whether you are discovering a new trend or restocking a proven bestseller, you can trust that these goods represent the absolute pinnacle of their respective categories. <strong>Quality is never compromised</strong>, ensuring your retail customers or restaurant guests enjoy a truly memorable, premium gastronomic experience with every purchase.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" }
+      }
+    },
+    {
+      "displayName": "Universal — Partner With Us",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Partner With Us</h2><h3>Premium Wholesale Opportunities</h3><p>Elevate your retail shelves and delight your customer base by partnering with our dedicated network of artisan producers. We offer highly flexible, <strong>customized wholesale programs</strong> designed to support independent grocers, specialty food boutiques, and high-end hospitality venues.</p><p>Our logistics team ensures that every order, from micro-batch trial runs to high-volume pallet deliveries, is handled with the utmost care to preserve product integrity. By joining our wholesale program, you gain access to exclusive pricing tiers, dedicated account management, and <strong>comprehensive merchandising support</strong> to help tell our story in your store. We are actively seeking long-term partnerships with buyers who value authenticity and craft. Connect with our sales team today to request a curated sample kit and explore how we can grow our businesses together.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" }
+      }
+    },
+    {
+      "displayName": "Universal — Meet Us at the Show",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Meet Us at the Show</h2><h3>Live Tastings and Exhibitions</h3><p>There is simply no substitute for experiencing premium food and beverage products in person. We are proud, longstanding exhibitors at the industry's premier networking events, bringing our passion and our products directly to you. <strong>The Fancy Food Show</strong> serves as the ultimate stage for culinary innovation, and we invite you to visit our booth for an exclusive, guided tasting experience.</p><p>Our founders and master crafters will be on-site to walk you through our production methods, share our brand story, and debut our newest, unreleased product lines. This is the perfect opportunity for retail buyers and distributors to <strong>discuss customized wholesale programs</strong> face-to-face. Schedule a dedicated meeting with our team ahead of the exhibition, or drop by our pavilion to discover why our products are captivating the specialty food market.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" }
+      }
+    },
+    {
+      "displayName": "Universal — Our Commitment to Craft",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Our Commitment to Craft</h2><h3>Why Artisan Manufacturing Matters</h3><p>In an era of mass production and automated food science, we remain fiercely dedicated to the philosophy of artisan manufacturing. <strong>True craft cannot be rushed.</strong> It requires human intuition, generational knowledge, and an unwavering respect for raw ingredients.</p><p>By prioritizing quality over sheer volume, our makers maintain complete control over flavor development, texture, and safety. This hands-on approach allows us to adapt to seasonal ingredient variations and ensure that every single batch meets our exacting standards. When you purchase from our catalog, you are directly supporting <strong>independent businesses, sustainable agriculture, and traditional culinary arts</strong>. We invite you to taste the profound difference that passion, patience, and true human craftsmanship bring to the modern specialty food landscape.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" }
+      }
+    },
+    {
+      "displayName": "Universal — From Our Kitchen to Yours",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>From Our Kitchen to Yours</h2><h3>Nationwide Premium Shipping</h3><p>Bringing artisan quality directly to your doorstep has never been easier. We have partnered with top-tier logistics providers to offer <strong>fast, reliable nationwide shipping</strong> for all of our specialty products. Whether you are ordering a gift for a loved one or stocking your own pantry, we ensure that your items arrive in pristine condition.</p><p>Our packaging is carefully engineered to protect delicate textures and preserve peak freshness during transit, utilizing climate-controlled inserts when necessary. We also prioritize <strong>eco-friendly, recyclable shipping materials</strong> to minimize our environmental footprint. Tracking your premium culinary goods is seamless from the moment the batch leaves our facility to the second it arrives at your home. Experience the convenience of direct-to-consumer delivery without ever sacrificing the quality of artisan craftsmanship.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" }
+      }
+    },
+    {
+      "displayName": "Subset — Celebrating Diverse Founders",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Celebrating Diverse Founders</h2><h3>Innovation Through Inclusion</h3><p>The specialty food industry thrives on unique perspectives and rich cultural backgrounds. We are incredibly proud to be part of a vibrant community of <strong>minority-, woman-, and veteran-owned businesses</strong> that are reshaping the culinary landscape.</p><p>Diversity in ownership directly translates to diversity in flavor. By bringing our unique heritage, lived experiences, and distinct traditions to the kitchen, we create products that challenge the status quo and introduce exciting new profiles to the market. Supporting diverse founders isn't just about ethical purchasing; it is about <strong>investing in culinary innovation and community resilience</strong>. When you stock our products, you are amplifying underrepresented voices and ensuring that the future of the food industry remains dynamic, inclusive, and exceptionally delicious.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "MakerAttribute":  { "value": "201" }
+      }
+    },
+    {
+      "displayName": "Subset — Viva Las Vegas",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>Viva Las Vegas</h2><h3>Showcasing at Winter Fancy Food</h3><p>The culinary world converges in Las Vegas every year, and we are thrilled to be showcasing our latest innovations at the <strong>Winter Fancy Food Show</strong>. This premier West Coast event is the perfect backdrop for debuting our award-winning products to the industry's top retail buyers, distributors, and trendspotters.</p><p>If you are attending the winter exhibition, make sure to add our booth to your must-visit list. We will be offering <strong>exclusive, show-only product samplings</strong> and discussing specialized distribution strategies for the upcoming fiscal year. The energy in Vegas is unmatched, and we are bringing our absolute best to the showroom floor. Come meet our founders, taste the quality of our craft, and discover your next bestselling specialty item.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "Event":           { "value": "401" }
+      }
+    },
+    {
+      "displayName": "Subset — The New York Experience",
+      "properties": {
+        "Body": {
+          "value": {
+            "html": "<h2>The New York Experience</h2><h3>Exhibiting at Summer Fancy Food</h3><p>There is no stage quite like New York City, and we are honored to be featured prominently at the upcoming <strong>Summer Fancy Food Show</strong> at the Javits Center. As the largest specialty food industry event in North America, this exhibition is where culinary trends are born and lasting business partnerships are forged.</p><p>We invite all East Coast and international buyers to visit our pavilion to experience our artisanal products firsthand. We have prepared <strong>custom tasting flights and detailed wholesale literature</strong> specifically for our Summer attendees. Whether you are an independent boutique owner or a national grocery purchaser, our team is ready to demonstrate how our premium goods can elevate your retail portfolio. Join us in NYC to celebrate the art of specialty food.</p>"
+          }
+        },
+        "BlockWidth": { "value": "medium" },
+        "BackgroundColor": { "value": "Default" },
+        "Event":           { "value": "402" }
+      }
+    }
+  ]
+}
