@@ -12,62 +12,82 @@ export type FooterColumn = { heading: string; links: NavLink[] };
 
 export const siteConfig = {
   /** Used for the document <title> fallback and the logo alt text. */
-  name: 'CIBC Mellon',
+  name: 'Cinch Home Services',
   /** Default browser-tab title (per-page titles override via CMS MetaTitle). */
-  title: 'CIBC Mellon | Institutional Asset Servicing',
+  title: 'Cinch Home Services | Home Warranty Plans',
   /** Default meta description. */
   description:
-    "CIBC Mellon — the operational infrastructure for Canada's institutional investment industry.",
+    "Cinch Home Services offers home warranty plans that cover your home's essential systems and appliances. Get a quote today.",
 
   /** Header logo (place the asset in /public). */
   logoSrc: '/logo.svg',
-  logoAlt: 'CIBC Mellon',
+  logoAlt: 'Cinch Home Services',
 
   /** Top utility bar. */
   topNavLinks: [
-    { label: 'Client Access', href: '#' },
-    { label: 'Insights', href: '#' },
-    { label: 'Contact', href: '#' },
+    { label: 'Contact Us', href: 'https://www.cinchhomeservices.com/contact-us/' },
+    { label: 'Customers', href: 'https://repair.cinchhomeservices.com/account' },
+    { label: 'Agents & Partners', href: 'https://www.cinchhomeservices.com/partners/overview' },
   ] satisfies NavLink[],
-  phone: '1-800-387-0825',
+  phone: '(866) 408-0024',
 
   /** Primary header navigation. */
   mainNavLinks: [
-    { label: 'Solutions', href: '#' },
-    { label: 'Client Access', href: '#' },
-    { label: 'Straight Talk', href: '/services' },
-    { label: 'Market Bulletins', href: '/locations' },
+    { label: 'Plans & Coverage', href: 'https://www.cinchhomeservices.com/plans-and-coverage' },
+    { label: 'Why Cinch Home Services', href: 'https://www.cinchhomeservices.com/about-cinch/overview' },
+    { label: 'Resources', href: 'https://www.cinchhomeservices.com/homeowners/blog' },
   ] satisfies NavLink[],
   /** Header call-to-action button. */
-  primaryCta: { label: 'Get Started', href: '#' } satisfies NavLink,
+  primaryCta: { label: 'Get a Quote', href: 'https://buy.cinchhomeservices.com/enrollment/' } satisfies NavLink,
   /** Account / login button label. */
   accountLabel: 'Sign In',
 
   /** Footer. */
   footerTagline:
-    'The operational infrastructure for Canada’s institutional investment industry — asset servicing, settlement and analytics at scale.',
+    "America's trusted home warranty — protecting your home's systems and appliances with reliable coverage and fast service.",
   footerColumns: [
     {
-      heading: 'Solutions',
+      heading: 'Home Warranty Plans',
       links: [
-        { label: 'Asset Servicing', href: '#' },
-        { label: 'Settlement', href: '#' },
-        { label: 'Analytics', href: '#' },
+        { label: 'Repair Only', href: 'https://www.cinchhomeservices.com/homeowners/services/repair-only' },
+        { label: 'Repair + Replace', href: 'https://www.cinchhomeservices.com/homeowners/services/repair-replace' },
+        { label: 'Repair + Replace Premier', href: 'https://www.cinchhomeservices.com/homeowners/services/repair-replace-premier' },
+        { label: 'All Home Warranty Plans', href: 'https://www.cinchhomeservices.com/home-warranty' },
+        { label: 'Get a Quote', href: 'https://buy.cinchhomeservices.com/enrollment/' },
+        { label: 'FAQs', href: 'https://www.cinchhomeservices.com/homeowners/faq' },
       ],
     },
     {
-      heading: 'Resources',
+      heading: 'Manage Your Plan',
       links: [
-        { label: 'Straight Talk', href: '#' },
-        { label: 'Market Bulletins', href: '#' },
-        { label: 'Careers', href: '#' },
+        { label: 'Request Service', href: 'https://repair.cinchhomeservices.com/account' },
+        { label: 'My Account', href: 'https://repair.cinchhomeservices.com/account' },
+      ],
+    },
+    {
+      heading: 'About Us',
+      links: [
+        { label: 'Why Cinch Home Services', href: 'https://www.cinchhomeservices.com/about-cinch/overview' },
+        { label: 'Contact Us', href: 'https://www.cinchhomeservices.com/contact-us/' },
+        { label: 'Newsroom', href: 'https://www.cinchhomeservices.com/about-cinch/newsroom' },
+        { label: 'Leadership', href: 'https://www.cinchhomeservices.com/about-cinch/leadership' },
+        { label: 'Careers', href: 'https://www.cinchhomeservices.com/about-cinch/careers' },
+        { label: '180-Day Workmanship Guarantee', href: 'https://www.cinchhomeservices.com/about-cinch/180dayguarantee' },
+      ],
+    },
+    {
+      heading: 'Partnerships',
+      links: [
+        { label: 'Channel Partners', href: 'https://www.cinchhomeservices.com/partners/overview' },
+        { label: 'Real Estate', href: 'https://www.cinchhomeservices.com/partners/real-estate/overview' },
+        { label: 'Insurance', href: 'https://shop.cinchhomeservices.com/insurance' },
       ],
     },
   ] satisfies FooterColumn[],
-  footerLegal: `© ${'2026'} CIBC Mellon. A global leader in asset servicing infrastructure.`,
+  footerLegal: `© ${'2026'} Cinch Home Services. All rights reserved.`,
   footerLegalLinks: [
-    { label: 'Privacy', href: '#' },
-    { label: 'Terms', href: '#' },
+    { label: 'Terms of Use', href: 'https://www.cinchhomeservices.com/terms-of-use' },
+    { label: 'Privacy Policy', href: 'https://www.cinchhomeservices.com/privacy-policy' },
   ] satisfies NavLink[],
 } as const;
 

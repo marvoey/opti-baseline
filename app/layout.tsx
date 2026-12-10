@@ -1,24 +1,15 @@
 import type { Metadata } from "next";
-import { Source_Serif_4, Inter } from "next/font/google";
+import { Outfit } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import { siteConfig } from "@/lib/siteConfig";
 import "./globals.css";
 import "@/cms/registry";
 
-// Publico Banner (CIBC Mellon's display serif) is a licensed face; Source Serif 4
-// is the closest free substitute for the high-contrast institutional headings.
-const publico = Source_Serif_4({
-  variable: "--font-publico",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
-  weight: ["400", "600", "700"],
-  style: ["normal", "italic"],
-});
-
-// Akkurat Pro (the brand body face) → Inter as the closest grotesque substitute.
-const akkurat = Inter({
-  variable: "--font-akkurat",
-  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
 });
   
 export const metadata: Metadata = {
@@ -39,7 +30,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${publico.variable} ${akkurat.variable} h-full antialiased`}
+      className={`${outfit.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}
