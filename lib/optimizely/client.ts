@@ -21,6 +21,8 @@ import {
 
 const READY_TIMEOUT_MS = 2000;
 
+type OnReadyResult = { success: boolean; reason?: string };
+
 const globalForOptimizely = globalThis as unknown as {
   __optimizelyClient?: Client;
 };
@@ -48,7 +50,8 @@ export async function getOptimizelyClient(): Promise<Client | null> {
   // Cached on globalThis so dev-mode HMR doesn't spawn a new poller per reload.
   const client = (globalForOptimizely.__optimizelyClient ??= create(sdkKey));
 
-  const result = await client.onReady({ timeout: READY_TIMEOUT_MS });
+  // The SDK types onReady() as Promise<unknown> and doesn't export its result type.
+  const result = (await client.onReady({ timeout: READY_TIMEOUT_MS })) as OnReadyResult;
   if (!result.success) {
     // Log the reason only — never the SDK key.
     console.warn('[optimizely] client not ready:', result.reason);
