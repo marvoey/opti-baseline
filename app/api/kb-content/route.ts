@@ -55,6 +55,12 @@ export async function GET(request: Request) {
     overrideLabel:       result.overrides[0]?.InternalName ?? result.disclosures[0]?.InternalName ?? `${jurisdictionName} - ${topic}`,
     proceduralSafeguard: result.proceduralSafeguards[0]?.richTextHtml ?? null,
     disclosure:          hasJurisdiction ? (result.disclosures[0]?.richTextHtml ?? null) : null,
+    handlingNotes:       result.handlingNotes.map(n => ({
+      noteContentHtml: n.noteContentHtml,
+      severityLevel:   n.severityLevel,
+      ruleCategory:    n.ruleCategory,
+      applicableState: n.applicableState,
+    })),
   };
 
   const found = !!(content.corePrinciple || content.override || content.proceduralSafeguard || content.disclosure);

@@ -31,6 +31,13 @@ export type Customer = {
   callIntent: { topic: string; text: string };
 };
 
+export type HandlingNote = {
+  noteContentHtml: string;
+  severityLevel: string | null;
+  ruleCategory: string | null;
+  applicableState: string | null;
+};
+
 export type PolicyContent = {
   lob: string;
   topic: string;
@@ -42,6 +49,7 @@ export type PolicyContent = {
   overrideLabel: string;
   proceduralSafeguard: string | null;
   disclosure: string | null;
+  handlingNotes: HandlingNote[];
 };
 
 export type ResolvedContent = PolicyContent & { customer: Customer };
@@ -106,6 +114,7 @@ export function resolveContent(
     overrideLabel:       overrideBlock?.InternalName ?? `${code} - ${topic}`,
     proceduralSafeguard: safeguardBlock?.RichTextValue ?? null,
     disclosure:          disclosureBlock?.RichTextValue ?? null,
+    handlingNotes:       [],
   };
 }
 

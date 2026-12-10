@@ -1,4 +1,5 @@
 import type { PolicyContent } from "../_lib/twoPassResolve";
+import { SEVERITY_LEVEL, RULE_CATEGORY, US_JURISDICTION, labelFor, abbrFor } from "@/lib/cms/taxonomy";
 
 export function PolicyCard({ policy }: { policy: PolicyContent }) {
   return (
@@ -72,6 +73,40 @@ export function PolicyCard({ policy }: { policy: PolicyContent }) {
             className="text-gray-700 text-sm prose prose-sm max-w-none bg-red-50 border border-red-100 rounded p-3"
             dangerouslySetInnerHTML={{ __html: policy.disclosure }}
           />
+        </div>
+      )}
+
+      {/* Handling Notes */}
+      {policy.handlingNotes && policy.handlingNotes.length > 0 && (
+        <div className="border-t border-gray-100 pt-4 space-y-3">
+          <span className="inline-block text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-2 py-0.5 rounded border border-amber-200 mb-1">
+            Handling Notes
+          </span>
+          {policy.handlingNotes.map((note, i) => (
+            <div key={i} className="rounded border border-amber-300 bg-amber-50 p-3 space-y-2">
+              <div className="flex flex-wrap gap-2 text-xs font-medium">
+                {note.severityLevel != null && (
+                  <span className="rounded bg-amber-200 px-2 py-0.5 text-amber-800">
+                    {labelFor(SEVERITY_LEVEL, note.severityLevel)}
+                  </span>
+                )}
+                {note.ruleCategory != null && (
+                  <span className="rounded bg-gray-200 px-2 py-0.5 text-gray-700">
+                    {labelFor(RULE_CATEGORY, note.ruleCategory)}
+                  </span>
+                )}
+                {note.applicableState != null && (
+                  <span className="rounded bg-green-100 px-2 py-0.5 text-green-800">
+                    {abbrFor(US_JURISDICTION, note.applicableState)}
+                  </span>
+                )}
+              </div>
+              <div
+                className="prose prose-sm max-w-none text-gray-800"
+                dangerouslySetInnerHTML={{ __html: note.noteContentHtml }}
+              />
+            </div>
+          ))}
         </div>
       )}
 

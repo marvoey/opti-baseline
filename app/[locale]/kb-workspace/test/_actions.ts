@@ -2,8 +2,20 @@
 
 import '@/cms/registry';
 import { getClient } from '@optimizely/cms-sdk';
+import { LINE_OF_BUSINESS, US_JURISDICTION } from '@/lib/cms/taxonomy';
 
 // ─── CMS REST helpers (shared with admin actions) ─────────────────────────────
+
+// Reverse-lookup: display name → numeric enum code stored in CMS
+const LOB_CODE: Record<string, string> = Object.fromEntries(
+  Object.entries(LINE_OF_BUSINESS).map(([code, { displayName }]) => [displayName, code]),
+);
+// Reverse-lookup: state abbreviation → numeric enum code stored in CMS
+const STATE_CODE: Record<string, string> = Object.fromEntries(
+  Object.entries(US_JURISDICTION)
+    .filter(([, { abbr }]) => abbr)
+    .map(([code, { abbr }]) => [abbr!, code]),
+);
 
 const CMS_BASE = (process.env.OPTIMIZELY_CMS_API_URL || 'https://api.cms.optimizely.com').replace(/\/$/, '');
 const GRAPH_GATEWAY = (process.env.OPTIMIZELY_GRAPH_GATEWAY || 'https://cg.optimizely.com/content/v2').replace(/\/$/, '');
@@ -46,9 +58,18 @@ const FIELDS_WITHOUT_JURISDICTION = `
   RichTextValue { json }
 `;
 
+const HANDLING_NOTE_FIELDS = `
+  _metadata { key displayName }
+  NoteContent { json }
+  LineOfBusiness
+  ApplicableState
+  RuleCategory
+  SeverityLevel
+`;
+
 function buildQuery(withJurisdiction: boolean) {
   return `
-    query FetchKbBlocks($lob: String, $topic: String${withJurisdiction ? ', $jurisdiction: String' : ''}) {
+    query FetchKbBlocks($lob: String, $topic: String, $lobCode: String${withJurisdiction ? ', $jurisdiction: String' : ''}) {
       PrgvCorePrinciple(
         limit: 100
         where: { LOB: { eq: $lob } Topic: { eq: $topic } }
@@ -78,6 +99,13 @@ function buildQuery(withJurisdiction: boolean) {
         items { ${FIELDS_WITH_JURISDICTION} }
       }
       ` : ''}
+
+      prgv_HandlingNoteBlock(
+        limit: 100
+        where: { LineOfBusiness: { hasSome: [$lobCode] } }
+      ) {
+        items { ${HANDLING_NOTE_FIELDS} }
+      }
     }
   `;
 }
@@ -139,11 +167,21 @@ export type KbItem = {
   richTextHtml: string;
 };
 
+export type HandlingNoteItem = {
+  _metadata: { key: string; displayName?: string };
+  noteContentHtml: string;
+  lineOfBusiness: string[];
+  applicableState: string | null;
+  ruleCategory: string | null;
+  severityLevel: string | null;
+};
+
 export type FetchKbResult = {
   corePrinciples: KbItem[];
   proceduralSafeguards: KbItem[];
   overrides: KbItem[];
   disclosures: KbItem[];
+  handlingNotes: HandlingNoteItem[];
 };
 
 type RawItem = {
@@ -154,6 +192,26 @@ type RawItem = {
   Jurisdiction?: string;
   RichTextValue?: { json?: unknown };
 };
+
+type RawHandlingNote = {
+  _metadata?: { key?: string; displayName?: string };
+  NoteContent?: { json?: unknown };
+  LineOfBusiness?: string[];
+  ApplicableState?: string | null;
+  RuleCategory?: string | null;
+  SeverityLevel?: string | null;
+};
+
+function toHandlingNoteItem(raw: RawHandlingNote): HandlingNoteItem {
+  return {
+    _metadata: { key: raw._metadata?.key ?? '', displayName: raw._metadata?.displayName },
+    noteContentHtml: richTextToHtml(raw.NoteContent?.json),
+    lineOfBusiness: raw.LineOfBusiness ?? [],
+    applicableState: raw.ApplicableState ?? null,
+    ruleCategory: raw.RuleCategory ?? null,
+    severityLevel: raw.SeverityLevel ?? null,
+  };
+}
 
 function toKbItem(raw: RawItem): KbItem {
   return {
@@ -173,13 +231,27 @@ export async function fetchKbBlocks(
 ): Promise<FetchKbResult> {
   const client = getClient();
   const query = buildQuery(!!jurisdiction);
-  const variables = jurisdiction ? { lob, topic, jurisdiction } : { lob, topic };
+  const lobCode = LOB_CODE[lob] ?? '';
+  const stateCode = jurisdiction ? (STATE_CODE[jurisdiction] ?? null) : null;
+  const variables = jurisdiction
+    ? { lob, topic, jurisdiction, lobCode }
+    : { lob, topic, lobCode };
   const data = await client.request(query, variables);
+
+  const allHandlingNotes: HandlingNoteItem[] =
+    (data?.prgv_HandlingNoteBlock?.items ?? []).map(toHandlingNoteItem);
+
+  // Filter by state: include notes with no state (national) or matching state code
+  const handlingNotes = stateCode
+    ? allHandlingNotes.filter(n => n.applicableState === null || n.applicableState === stateCode)
+    : allHandlingNotes;
+
   return {
     corePrinciples: (data?.PrgvCorePrinciple?.items ?? []).map(toKbItem),
     proceduralSafeguards: (data?.PrgvProceduralSafeguard?.items ?? []).map(toKbItem),
     overrides: (data?.PrgvJurisdictionalOverride?.items ?? []).map(toKbItem),
     disclosures: (data?.PrgvStatutoryDisclosure?.items ?? []).map(toKbItem),
+    handlingNotes,
   };
 }
 
