@@ -5,7 +5,7 @@
  *
  * Only the vars the runtime truly needs to fetch content are required here.
  * CMS-CLI-only vars (client id/secret) and optional ones (Web snippet, preview
- * secret) are intentionally NOT required so `npm run dev` works as soon as Graph
+ * secret, Feature Experimentation SDK key) are intentionally NOT required so `npm run dev` works as soon as Graph
  * is configured.
  */
 
