@@ -3,13 +3,12 @@ import {
   initContentTypeRegistry,
   initDisplayTemplateRegistry,
   BlankExperienceContentType,
-  BlankSectionContentType,
 } from '@optimizely/cms-sdk';
 import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
 import { requireEnv } from '@/lib/env';
 
 import BlankExperience from './BlankExperience';
-import BlankSection from './BlankSection';
+import BlankSection, { BlankSectionContentType, BlankSectionDisplayTemplate } from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
 
@@ -53,7 +52,7 @@ export const registeredContentTypes = [
 
 initContentTypeRegistry(registeredContentTypes);
 
-initDisplayTemplateRegistry([]);
+initDisplayTemplateRegistry([BlankSectionDisplayTemplate]);
 
 initReactComponentRegistry({
   resolver: {
