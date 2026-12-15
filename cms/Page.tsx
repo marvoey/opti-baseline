@@ -2,6 +2,12 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 
 import { RichTextContentType } from './RichText';
+import { NerHeroBannerContentType } from './NerHeroBanner';
+import { NerFeatureCardGridContentType } from './NerFeatureCardGrid';
+import { NerImageTextRowContentType } from './NerImageTextRow';
+import { NerIntroVideoContentType } from './NerIntroVideo';
+import { NerCtaBandContentType } from './NerCtaBand';
+import { NerFaqAccordionContentType } from './NerFaqAccordion';
 
 /**
  * Page — a fixed-layout Page (`_page`). The body is a `Content` area: an ordered
@@ -112,7 +118,16 @@ export const PageContentType = contentType({
       isLocalized: true,
       items: {
         type: 'content',
-        allowedTypes: [RichTextContentType],
+        allowedTypes: [
+          RichTextContentType,
+          // New Relic ([NER]) blocks
+          NerHeroBannerContentType,
+          NerFeatureCardGridContentType,
+          NerImageTextRowContentType,
+          NerIntroVideoContentType,
+          NerCtaBandContentType,
+          NerFaqAccordionContentType,
+        ],
         restrictedTypes: [],
       },
     },

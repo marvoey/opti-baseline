@@ -27,7 +27,7 @@ export default function Error({
       </p>
       <button
         onClick={reset}
-        className="mt-8 rounded-full bg-blue-800 px-6 py-3 font-bold text-white transition-colors hover:bg-blue-900"
+        className="mt-8 inline-flex min-h-14 items-center justify-center rounded-full border border-blue-950 bg-blue-200 px-8 text-base font-medium text-blue-950 transition-colors hover:bg-blue-100 sm:min-h-16 sm:text-lg"
       >
         Try again
       </button>

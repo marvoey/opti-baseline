@@ -53,12 +53,6 @@ Repo specifics: app dir is `app/` (no `src/`); alias `@/* → ./*`; CMS code und
   no need to declare `compositionBehaviors` for sections.
 - **Publishing a `_experience` requires its SEO `GraphType`.** On a `BlankExperience`,
   `BlankExperienceSeoSettings.GraphType` is required and only accepts `-` or `article`.
-- **`BlankExperience` is defined in `cms/BlankExperience.tsx`, not taken from the SDK.**
-  The SDK's built-in `BlankExperienceContentType` has no properties, and the SDK only
-  fetches properties that are in its registry, so SEO/AEO fields (MetaTitle, OgImageUrl, …)
-  would never reach an experience page. The local definition mirrors the live CMS type;
-  `registry.ts` imports it from there. Don't also import the SDK constant (duplicate key).
-  Run `npm run cms:align` after changing it. `BlankSection` is still the SDK built-in.
 - **`opti-cli config push` discovers BOTH content types and display templates** from
   the `components` glob. Keep the registry module as `.ts` (not `.tsx`) so the
   `./cms/**/*.tsx` glob skips it.

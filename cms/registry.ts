@@ -2,15 +2,28 @@ import {
   config,
   initContentTypeRegistry,
   initDisplayTemplateRegistry,
+  BlankExperienceContentType,
   BlankSectionContentType,
 } from '@optimizely/cms-sdk';
 import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
 import { requireEnv } from '@/lib/env';
 
-import BlankExperience, { BlankExperienceContentType } from './BlankExperience';
+import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
+
+// New Relic ([NER]) blocks.
+import NerHeroBanner, { NerHeroBannerContentType } from './NerHeroBanner';
+import NerFeatureCardGrid, {
+  NerFeatureCard,
+  NerFeatureCardContentType,
+  NerFeatureCardGridContentType,
+} from './NerFeatureCardGrid';
+import NerImageTextRow, { NerImageTextRowContentType } from './NerImageTextRow';
+import NerIntroVideo, { NerIntroVideoContentType } from './NerIntroVideo';
+import NerCtaBand, { NerCtaBandContentType } from './NerCtaBand';
+import NerFaqAccordion, { NerFaqItem, NerFaqItemContentType, NerFaqAccordionContentType } from './NerFaqAccordion';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -42,13 +55,22 @@ config({
  * registered with the SDK below.
  */
 export const registeredContentTypes = [
-  // BlankExperience mirrors the CMS definition (see cms/BlankExperience.tsx);
-  // BlankSection is SDK-native.
+  // SDK-native types the CMS can send (e.g. during preview).
   BlankExperienceContentType,
   BlankSectionContentType,
   PageContentType,
   // Blocks
   RichTextContentType,
+  // New Relic ([NER]) blocks
+  NerHeroBannerContentType,
+  NerFeatureCardGridContentType,
+  NerImageTextRowContentType,
+  NerIntroVideoContentType,
+  NerCtaBandContentType,
+  NerFaqAccordionContentType,
+  // New Relic ([NER]) list items, used inside the blocks above
+  NerFeatureCardContentType,
+  NerFaqItemContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -62,5 +84,15 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    // New Relic ([NER]) blocks
+    NerHeroBanner,
+    NerFeatureCardGrid,
+    NerImageTextRow,
+    NerIntroVideo,
+    NerCtaBand,
+    NerFaqAccordion,
+    // New Relic ([NER]) list items
+    NerFeatureCard,
+    NerFaqItem,
   },
 });

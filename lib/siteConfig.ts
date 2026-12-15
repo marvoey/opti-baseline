@@ -13,12 +13,12 @@ export type FooterColumn = { heading: string; links: NavLink[] };
 
 export const siteConfig = {
   /** Used for the document <title> fallback and the logo alt text. */
-  name: 'Optimizely',
+  name: 'New Relic',
   /** Default browser-tab title (per-page titles override via CMS MetaTitle). */
-  title: 'Optimizely | Digital Experience Platform',
+  title: 'New Relic | AI-powered Observability',
   /** Default meta description. */
   description:
-    'Optimizely — the digital experience platform that helps teams create, test, and optimize digital experiences at scale.',
+    'New Relic is an AI-powered observability platform that correlates your telemetry across your entire stack, so you can isolate the root cause and reduce MTTR.',
 
   /**
    * Default social-share image (1200x630 JPEG) for og:image / twitter:image, used when a page has
@@ -26,13 +26,13 @@ export const siteConfig = {
    * `node scripts/make-og-image.mjs` (see its header for --logo / --bg / --bar / --photo options).
    * On rebrand, re-run the script and update `alt`.
    */
-  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Optimizely' },
+  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'New Relic' },
   /** Twitter/X handle of the organisation (e.g. '@optimizely'), for twitter:site. Empty = omitted. */
-  twitterSite: '@optimizely',
+  twitterSite: '@newrelic',
 
   /** Header logo (place the asset in /public). */
-  logoSrc: '/Optimizely_Primary-Logo_Medium_Green_RGB.png',
-  logoAlt: 'Optimizely',
+  logoSrc: '/newrelic-logo.svg',
+  logoAlt: 'New Relic',
 
   /** Top utility bar. */
   topNavLinks: [
@@ -50,47 +50,47 @@ export const siteConfig = {
   /** Links that are not CMS pages (external sites, etc.), appended after the tree. */
   mainNavExtraLinks: [] as NavLink[],
   /** Header call-to-action button. */
-  primaryCta: { label: 'Get started free', href: '#' } satisfies NavLink,
+  primaryCta: { label: 'Get Started Free', href: '#' } satisfies NavLink,
   /** Account / login button label. */
   accountLabel: 'Log in',
 
   /** Footer. */
   footerTagline:
-    'Create, test, and optimize digital experiences that turn visitors into loyal customers.',
+    'Intelligent Observability resolves issues at scale—before they impact your bottom line.',
   footerColumns: [
     {
-      heading: 'Products',
+      heading: 'Product',
       links: [
-        { label: 'Content Management', href: '#' },
-        { label: 'Experimentation', href: '#' },
-        { label: 'Commerce', href: '#' },
-        { label: 'Personalization', href: '#' },
-      ],
-    },
-    {
-      heading: 'Solutions',
-      links: [
-        { label: 'B2B Commerce', href: '#' },
-        { label: 'B2C Commerce', href: '#' },
-        { label: 'Digital Marketing', href: '#' },
-        { label: 'Customer Journeys', href: '#' },
+        { label: 'Platform', href: '#' },
+        { label: 'Integrations', href: '#' },
+        { label: 'Pricing', href: '#' },
+        { label: 'New Relic Free Tier', href: '#' },
       ],
     },
     {
       heading: 'Resources',
       links: [
         { label: 'Blog', href: '#' },
-        { label: 'Documentation', href: '#' },
+        { label: 'Docs', href: '#' },
         { label: 'Community', href: '#' },
-        { label: 'Webinars', href: '#' },
+        { label: 'New Relic University', href: '#' },
+      ],
+    },
+    {
+      heading: 'Company',
+      links: [
+        { label: 'About Us', href: '#' },
+        { label: 'Careers', href: '#' },
+        { label: 'Newsroom', href: '#' },
+        { label: 'Contact Us', href: '#' },
       ],
     },
   ] satisfies FooterColumn[],
-  footerLegal: `© ${2026} Optimizely. All rights reserved.`,
+  footerLegal: `© ${2026} New Relic, Inc. All rights reserved.`,
   footerLegalLinks: [
-    { label: 'Privacy Policy', href: '#' },
     { label: 'Terms of Service', href: '#' },
-    { label: 'Cookie Settings', href: '#' },
+    { label: 'Privacy', href: '#' },
+    { label: 'Website Terms', href: '#' },
   ] satisfies NavLink[],
 } as const;
 

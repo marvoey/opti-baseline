@@ -41,11 +41,13 @@ export default function GlobalError({
             style={{
               marginTop: '2rem',
               borderRadius: '9999px',
-              background: '#1d5b9c',
-              color: '#fff',
-              fontWeight: 700,
-              padding: '0.75rem 1.5rem',
-              border: 'none',
+              background: '#1ce783',
+              color: '#080f11',
+              fontWeight: 500,
+              fontSize: '1rem',
+              minHeight: '3.5rem',
+              padding: '0 2rem',
+              border: '1px solid #080f11',
               cursor: 'pointer',
             }}
           >

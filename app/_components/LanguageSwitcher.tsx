@@ -60,7 +60,7 @@ export default function LanguageSwitcher() {
       {open ? (
         <ul
           role="listbox"
-          className="absolute right-0 z-[60] mt-1 min-w-[10rem] overflow-hidden rounded-lg border border-slate-200 bg-white py-1 shadow-lg"
+          className="absolute right-0 z-[60] mt-1 min-w-[10rem] overflow-hidden rounded-2xl border border-slate-200 bg-white py-1 shadow-lg"
         >
           {LOCALES.map((locale) => {
             const active = locale.key === current.key;

@@ -11,8 +11,8 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
-  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
-    "Liberation Mono", "Courier New", monospace;
+  --font-mono: var(--font-brand-mono), ui-monospace, "SF Mono", SFMono-Regular,
+    Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
 
   /*
    * ┌──────────────────────────────────────────────────────────────────────┐
@@ -23,20 +23,22 @@
    * │  blue-800 = your primary; the rest are tints/shades between.          │
    * └──────────────────────────────────────────────────────────────────────┘
    *
-   * Optimizely brand green ramp.
-   * Anchors: Dark Fir #08251a (darkest), LFGreen #abff44 (signature accent).
+   * New Relic brand ramp (from newrelic.com).
+   * Anchors: Near-black #080f11 (darkest), New Relic green #1ce783 (signature).
+   * #1ce783 is too light for white text, so blue-800 is a deepened brand green
+   * that keeps white button text and links on white at WCAG AA (5.4:1).
    */
-  --color-blue-950: #08251a; /* Dark Fir — footer / hero background */
-  --color-blue-900: #0d3a29; /* Mid Fir — header bg */
-  --color-blue-800: #197050; /* Light Fir — primary green, links */
-  --color-blue-700: #3ab533; /* Good-to-go */
-  --color-blue-600: #4dc844;
-  --color-blue-500: #62d84f;
-  --color-blue-400: #7ddd3d; /* Grass */
-  --color-blue-300: #91dbda; /* Light Blue — teal accent */
-  --color-blue-200: #abff44; /* LFGreen — signature bright green */
-  --color-blue-100: #d8e4cb; /* Neutral 4 */
-  --color-blue-50:  #e4f0da; /* Neutral 3 — light wash */
+  --color-blue-950: #080f11; /* Near-black — footer, top bar, menus */
+  --color-blue-900: #080f11; /* Near-black — header bg, button hover */
+  --color-blue-800: #007a4a; /* Deep NR green — primary buttons, links */
+  --color-blue-700: #008c55;
+  --color-blue-600: #00ac69; /* NR green (dark) */
+  --color-blue-500: #00bd73;
+  --color-blue-400: #00ce7c; /* NR green (mid) — CTA hover */
+  --color-blue-300: #1dcad3; /* NR teal — secondary accent */
+  --color-blue-200: #1ce783; /* NR green — signature CTA, highlights */
+  --color-blue-100: #aaf2ce; /* Mint tint */
+  --color-blue-50:  #f1f0e4; /* NR cream — light wash */
 
   /* Named Optimizely brand tokens for direct use in custom components. */
   --color-lfgreen:    #abff44;
@@ -63,8 +65,29 @@ body {
   font-family: var(--font-sans);
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-display);
+/*
+ * New Relic heading style. In the base layer so a utility class on an element
+ * (e.g. `font-bold`, `font-sans`) can still override it.
+ *   h1     — Mona Sans, extra-bold and condensed: the newrelic.com hero look.
+ *   h2, h3 — Inter, medium weight with tight tracking.
+ * `text-wrap: balance` keeps long headings from leaving one-word lines on phones.
+ */
+@layer base {
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 75%;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+    text-wrap: balance;
+  }
+
+  h2,
+  h3 {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
 }

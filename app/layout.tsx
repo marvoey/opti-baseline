@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter } from "next/font/google";
+import { Mona_Sans, Inter, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
@@ -9,17 +9,24 @@ import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
-// VC Nudge (Optimizely's display face) is a licensed face; Space Grotesk is the
-// closest free substitute — chunky, geometric grotesque with strong personality.
-const displayFont = Space_Grotesk({
+// New Relic brand type (newrelic.com) — all three are free (SIL OFL) on Google Fonts.
+// Mona Sans: hero / h1 display face. Loaded as a variable font with the width
+// (`wdth`) axis so headings can use New Relic's condensed, extra-bold hero style.
+const displayFont = Mona_Sans({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  axes: ["wdth"],
 });
 
-// Die Grotesk B (the brand body face) → Inter as the closest neutral grotesque.
+// Inter: body copy and section headings (h2/h3), as on newrelic.com.
 const bodyFont = Inter({
   variable: "--font-body",
+  subsets: ["latin"],
+});
+
+// Geist Mono: small all-caps eyebrow labels and code (Tailwind `font-mono`).
+const monoFont = Geist_Mono({
+  variable: "--font-brand-mono",
   subsets: ["latin"],
 });
 
@@ -65,7 +72,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
+      className={`${displayFont.variable} ${bodyFont.variable} ${monoFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}

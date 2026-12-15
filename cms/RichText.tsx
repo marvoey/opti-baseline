@@ -54,7 +54,7 @@ export default function RichText({ content }: Props) {
 
   return (
     <section {...pa(block)} className="w-full px-6 py-12">
-      <div {...pa('Body')} className="prose mx-auto max-w-3xl">
+      <div {...pa('Body')} className="prose mx-auto max-w-3xl prose-headings:tracking-tight prose-h2:font-medium prose-h3:font-medium">
         <RichTextRenderer content={content.Body?.json} />
       </div>
     </section>

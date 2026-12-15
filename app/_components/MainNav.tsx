@@ -32,12 +32,12 @@ function DesktopItem({ node }: { node: NavNode }) {
         />
       </Link>
       <div className="invisible absolute left-0 top-full z-50 pt-3 opacity-0 transition-opacity group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-        <ul className="min-w-56 rounded-xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
+        <ul className="min-w-56 rounded-2xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
           {node.children.map((child) => (
             <li key={child.href}>
               <Link
                 href={child.href}
-                className="block rounded-lg px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white"
+                className="block rounded-full px-4 py-2 text-sm text-white/80 hover:bg-white/10 hover:text-white"
               >
                 {child.label}
               </Link>
@@ -55,7 +55,7 @@ function MobileItem({ node, depth = 0 }: { node: NavNode; depth?: number }) {
       <Link
         href={node.href}
         style={depth ? { paddingLeft: `${1 + depth}rem` } : undefined}
-        className={`block rounded-lg px-4 py-3 text-sm hover:bg-white/10 hover:text-white ${
+        className={`block rounded-full px-4 py-3 text-sm hover:bg-white/10 hover:text-white ${
           depth ? 'text-white/60' : 'font-medium text-white/85'
         }`}
       >
@@ -82,7 +82,7 @@ const MainNav = async ({ locale }: { locale?: string }) => {
         <div className="navbar-brand flex items-center" data-cms-field="brand_logo">
           <Link href="/" title="Go to home page" className="flex items-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-14 w-auto" />
+            <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-7 w-auto sm:h-8" />
           </Link>
         </div>
 
@@ -105,7 +105,7 @@ const MainNav = async ({ locale }: { locale?: string }) => {
           </button>
           <Link
             href={siteConfig.primaryCta.href}
-            className="hidden sm:inline-flex items-center px-4 py-2 bg-blue-200 text-blue-950 font-bold text-sm rounded-full hover:bg-blue-400 transition-colors"
+            className="hidden sm:inline-flex items-center rounded-full border border-blue-950 bg-blue-200 px-5 py-2.5 text-sm font-medium text-blue-950 transition-colors hover:bg-blue-100"
           >
             {siteConfig.primaryCta.label}
           </Link>
@@ -114,7 +114,7 @@ const MainNav = async ({ locale }: { locale?: string }) => {
               <Menu size={22} />
               <span className="sr-only">Open menu</span>
             </summary>
-            <div className="absolute right-0 mt-3 w-64 rounded-xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
+            <div className="absolute right-0 mt-3 w-64 rounded-2xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
               {topLevel.map((node) => (
                 <MobileItem key={node.href} node={node} />
               ))}
@@ -122,7 +122,7 @@ const MainNav = async ({ locale }: { locale?: string }) => {
                 <Link
                   key={link.label}
                   href={link.href}
-                  className="flex items-center gap-1 rounded-lg px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/10 hover:text-white"
+                  className="flex items-center gap-1 rounded-full px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/10 hover:text-white"
                 >
                   {link.label}
                   {link.external ? <ArrowUpRight size={14} className="opacity-70" /> : null}
