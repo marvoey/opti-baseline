@@ -2,6 +2,13 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 
 import { RichTextContentType } from './RichText';
+import { KhoHeroBlockContentType } from './KhoHeroBlock';
+import { KhoIntroBlockContentType } from './KhoIntroBlock';
+import { KhoStateMapBlockContentType } from './KhoStateMapBlock';
+import { KhoImageBandBlockContentType } from './KhoImageBandBlock';
+import { KhoImageTextRowBlockContentType } from './KhoImageTextRowBlock';
+import { KhoCarouselBlockContentType } from './KhoCarouselBlock';
+import { KhoReviewsBlockContentType } from './KhoReviewsBlock';
 
 /**
  * Page — a fixed-layout Page (`_page`). The body is a `Content` area: an ordered
@@ -112,7 +119,17 @@ export const PageContentType = contentType({
       isLocalized: true,
       items: {
         type: 'content',
-        allowedTypes: [RichTextContentType],
+        allowedTypes: [
+          RichTextContentType,
+          // K. Hovnanian blocks (the shared CMS type also lists other sites' blocks; never narrow it)
+          KhoHeroBlockContentType,
+          KhoIntroBlockContentType,
+          KhoStateMapBlockContentType,
+          KhoImageBandBlockContentType,
+          KhoImageTextRowBlockContentType,
+          KhoCarouselBlockContentType,
+          KhoReviewsBlockContentType,
+        ],
         restrictedTypes: [],
       },
     },

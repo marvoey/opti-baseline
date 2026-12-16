@@ -1,0 +1,21 @@
+{
+  "folder": { "name": "Kho States", "parent": "env:ASSET_BASE_FOLDER_ID" },
+  "contentType": "KhoMapState",
+  "locale": "en",
+  "publish": true,
+  "items": [
+    { "displayName": "Arizona", "properties": { "Name": "Arizona", "Link": { "url": "#", "text": "Arizona" } } },
+    { "displayName": "California", "properties": { "Name": "California", "Link": { "url": "#", "text": "California" } } },
+    { "displayName": "Delaware", "properties": { "Name": "Delaware", "Link": { "url": "#", "text": "Delaware" } } },
+    { "displayName": "Florida", "properties": { "Name": "Florida", "Link": { "url": "#", "text": "Florida" } } },
+    { "displayName": "Georgia", "properties": { "Name": "Georgia", "Link": { "url": "#", "text": "Georgia" } } },
+    { "displayName": "Maryland", "properties": { "Name": "Maryland", "Link": { "url": "#", "text": "Maryland" } } },
+    { "displayName": "New Jersey", "properties": { "Name": "New Jersey", "Link": { "url": "#", "text": "New Jersey" } } },
+    { "displayName": "Ohio", "properties": { "Name": "Ohio", "Link": { "url": "#", "text": "Ohio" } } },
+    { "displayName": "Pennsylvania", "properties": { "Name": "Pennsylvania", "Link": { "url": "#", "text": "Pennsylvania" } } },
+    { "displayName": "South Carolina", "properties": { "Name": "South Carolina", "Link": { "url": "#", "text": "South Carolina" } } },
+    { "displayName": "Texas", "properties": { "Name": "Texas", "Link": { "url": "#", "text": "Texas" } } },
+    { "displayName": "Virginia", "properties": { "Name": "Virginia", "Link": { "url": "#", "text": "Virginia" } } },
+    { "displayName": "West Virginia", "properties": { "Name": "West Virginia", "Link": { "url": "#", "text": "West Virginia" } } }
+  ]
+}

@@ -51,6 +51,7 @@
   --color-khov-stone: var(--khov-stone);
   --color-khov-green: var(--khov-green);
   --color-khov-red: var(--khov-red);
+  --color-khov-charcoal: var(--khov-charcoal);
 }
 
 /*
@@ -84,6 +85,7 @@
   --khov-stone: #a5a9ac;
   --khov-green: #57a144;
   --khov-red: #ab1b1b;
+  --khov-charcoal: #353a3e; /* dark band (khov.com bg-neutral-60) */
 
   /* Swap the fonts inside the site only (see app/layout.tsx). */
   --font-display: var(--font-brand-display);

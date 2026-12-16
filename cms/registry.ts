@@ -13,6 +13,15 @@ import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
 
+// K. Hovnanian (Kho) site blocks.
+import KhoHeroBlock, { KhoHeroBlockContentType } from './KhoHeroBlock';
+import KhoIntroBlock, { KhoIntroBlockContentType } from './KhoIntroBlock';
+import KhoStateMapBlock, { KhoMapStateContentType, KhoStateMapBlockContentType } from './KhoStateMapBlock';
+import KhoImageBandBlock, { KhoImageBandBlockContentType } from './KhoImageBandBlock';
+import KhoImageTextRowBlock, { KhoImageTextRowBlockContentType } from './KhoImageTextRowBlock';
+import KhoCarouselBlock, { KhoCarouselBlockContentType, KhoCarouselSlideContentType } from './KhoCarouselBlock';
+import KhoReviewsBlock, { KhoReviewsBlockContentType, KhoReviewStatContentType } from './KhoReviewsBlock';
+
 /**
  * Single configuration + registration point for the Optimizely SDK.
  * Imported for side effects by app/layout.tsx.
@@ -49,6 +58,18 @@ export const registeredContentTypes = [
   PageContentType,
   // Blocks
   RichTextContentType,
+  // K. Hovnanian blocks
+  KhoHeroBlockContentType,
+  KhoIntroBlockContentType,
+  KhoStateMapBlockContentType,
+  KhoImageBandBlockContentType,
+  KhoImageTextRowBlockContentType,
+  KhoCarouselBlockContentType,
+  KhoReviewsBlockContentType,
+  // K. Hovnanian item types (rendered by their parent block)
+  KhoMapStateContentType,
+  KhoCarouselSlideContentType,
+  KhoReviewStatContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -62,5 +83,12 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    KhoHeroBlock,
+    KhoIntroBlock,
+    KhoStateMapBlock,
+    KhoImageBandBlock,
+    KhoImageTextRowBlock,
+    KhoCarouselBlock,
+    KhoReviewsBlock,
   },
 });
