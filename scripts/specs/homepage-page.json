@@ -1,0 +1,75 @@
+{
+  "page": "085a4ee260b661dc672ee38cd265358b",
+  "contentType": "BlankExperience",
+  "locale": "en",
+  "displayName": "New Relic",
+  "composition": {
+    "nodeType": "experience",
+    "layoutType": "outline",
+    "nodes": [
+      {
+        "displayName": "Home 1 - Hero",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/0908f103eaae6b01eca1fad888deeb13"
+        }
+      },
+      {
+        "displayName": "Home 2 - Product highlights",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/ba8c8d093eec8b63fc44f04d5dc56f0b"
+        }
+      },
+      {
+        "displayName": "Home 3 - Trusted by",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/4e335a321dd8f5d9fbb33f824f051564"
+        }
+      },
+      {
+        "displayName": "Home 4 - Observability toolkit",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/1c83c42c1518b34debff03173fed932d"
+        }
+      },
+      {
+        "displayName": "Home 5 - IDC MarketScape",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/49f4c3c40e7ef8ebfa582cf24c586d59"
+        }
+      },
+      {
+        "displayName": "Home 6 - Observability built to understand AI",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/362658e2e1faf93ebd89316124a9235f"
+        }
+      },
+      {
+        "displayName": "Home 7 - Observability resources",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/b5474b422f4e3799706a749ccdbb2dd7"
+        }
+      },
+      {
+        "displayName": "Home 8 - More ship, less wreck",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/372254873b73e2e3c05133730e5dd8f9"
+        }
+      },
+      {
+        "displayName": "Home 9 - Platform highlights",
+        "nodeType": "component",
+        "component": {
+          "reference": "cms://content/10bfd8583be32915eb50f0f2c8ddfb61"
+        }
+      }
+    ]
+  }
+}

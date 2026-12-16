@@ -8,6 +8,9 @@ import { NerImageTextRowContentType } from './NerImageTextRow';
 import { NerIntroVideoContentType } from './NerIntroVideo';
 import { NerCtaBandContentType } from './NerCtaBand';
 import { NerFaqAccordionContentType } from './NerFaqAccordion';
+import { NerLogoStripContentType } from './NerLogoStrip';
+import { NerTabbedShowcaseContentType } from './NerTabbedShowcase';
+import { NerComparisonToggleContentType } from './NerComparisonToggle';
 
 /**
  * Page — a fixed-layout Page (`_page`). The body is a `Content` area: an ordered
@@ -127,6 +130,9 @@ export const PageContentType = contentType({
           NerIntroVideoContentType,
           NerCtaBandContentType,
           NerFaqAccordionContentType,
+          NerLogoStripContentType,
+          NerTabbedShowcaseContentType,
+          NerComparisonToggleContentType,
         ],
         restrictedTypes: [],
       },

@@ -1,0 +1,714 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "parent": "66f588bc6eeda6456ab5f594bff08cb3",
+    "key": "813ce147e2438e981f6e718f363c8c4c"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0908f103eaae6b01eca1fad888deeb13",
+      "contentType": "NerHeroBanner",
+      "displayName": "Home 1 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Observability that predicts",
+        "Subheading": "Intelligent Observability resolves issues at scale—before they impact your bottom line.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "https://newrelic.com/signup"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "https://newrelic.com/request-demo"
+        },
+        "Image": "cms://content/16c1512496a01f6f605e1e16f755be21",
+        "ImageAlt": "New Relic platform menu"
+      }
+    },
+    {
+      "key": "ba8c8d093eec8b63fc44f04d5dc56f0b",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Home 2 - Product highlights",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Cards": [
+          {
+            "displayName": "SRE Agent",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/59b929c4f6dccf0bbeb0b73726399749"
+              },
+              "ImageAlt": {
+                "value": "SRE Agent"
+              },
+              "Title": {
+                "value": "SRE Agent"
+              },
+              "Text": {
+                "value": "Move beyond assistance to automated remediation."
+              }
+            }
+          },
+          {
+            "displayName": "Session replay with AI",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/3848ffa03f49fc86a1cf5b13d1adef0b"
+              },
+              "ImageAlt": {
+                "value": "Session replay with AI"
+              },
+              "Title": {
+                "value": "Session replay with AI"
+              },
+              "Text": {
+                "value": "Skip searching the video. Have AI identify friction points for you."
+              }
+            }
+          },
+          {
+            "displayName": "Understand cloud costs",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/9b967d19ca54f26c5d8208435df1c96d"
+              },
+              "ImageAlt": {
+                "value": "Cloud costs and potential savings using New Relic"
+              },
+              "Title": {
+                "value": "Understand cloud costs"
+              },
+              "Text": {
+                "value": "Gain real-time visibility into multi-cloud and Kubernetes spend."
+              }
+            }
+          },
+          {
+            "displayName": "AI and agentic monitoring",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/9cab7c0f2cff8d4aee589c06fc814b2b"
+              },
+              "ImageAlt": {
+                "value": "AI agent monitoring"
+              },
+              "Title": {
+                "value": "AI and agentic monitoring"
+              },
+              "Text": {
+                "value": "Control behavior and token usage across your AI stack—automatically."
+              }
+            }
+          },
+          {
+            "displayName": "OpenTelemetry",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/6d7b6df9d01d8ca7a22b2cfffc4b7f82"
+              },
+              "ImageAlt": {
+                "value": "OpenTelemetry"
+              },
+              "Title": {
+                "value": "OpenTelemetry"
+              },
+              "Text": {
+                "value": "Future-proof on a universal, open standard for every signal."
+              }
+            }
+          },
+          {
+            "displayName": "Agentic Platform",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/0a1e725eb2b82f3c11e4c83ec1dbdfd4"
+              },
+              "ImageAlt": {
+                "value": "Agentic Platform"
+              },
+              "Title": {
+                "value": "Agentic Platform"
+              },
+              "Text": {
+                "value": "Deliver observability insights to AI agents where engineers work."
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "4e335a321dd8f5d9fbb33f824f051564",
+      "contentType": "NerLogoStrip",
+      "displayName": "Home 3 - Trusted by",
+      "properties": {
+        "Background": "white",
+        "Heading": "Trusted by the world’s best",
+        "HeaderButton": {
+          "text": "Customers",
+          "url": "https://newrelic.com/customers"
+        },
+        "Logos": [
+          {
+            "displayName": "Domino’s",
+            "contentType": "NerLogo",
+            "properties": {
+              "Image": {
+                "value": "cms://content/fb1f08a20111d3b789fdf2ad0c24cf96"
+              },
+              "CompanyName": {
+                "value": "Domino’s"
+              }
+            }
+          },
+          {
+            "displayName": "Shutterstock",
+            "contentType": "NerLogo",
+            "properties": {
+              "Image": {
+                "value": "cms://content/71aa2063f15296274f29fb8b3ea12cfe"
+              },
+              "CompanyName": {
+                "value": "Shutterstock"
+              }
+            }
+          },
+          {
+            "displayName": "Bangkok Bank",
+            "contentType": "NerLogo",
+            "properties": {
+              "Image": {
+                "value": "cms://content/7516595859e392af338bcd48b7fcd865"
+              },
+              "CompanyName": {
+                "value": "Bangkok Bank"
+              }
+            }
+          },
+          {
+            "displayName": "Atlassian",
+            "contentType": "NerLogo",
+            "properties": {
+              "Image": {
+                "value": "cms://content/efba11360c263dd3aaee2ffaf3f3198f"
+              },
+              "CompanyName": {
+                "value": "Atlassian"
+              }
+            }
+          },
+          {
+            "displayName": "Verizon",
+            "contentType": "NerLogo",
+            "properties": {
+              "Image": {
+                "value": "cms://content/b5c4b665a704b32a757e3000c69b0003"
+              },
+              "CompanyName": {
+                "value": "Verizon"
+              }
+            }
+          },
+          {
+            "displayName": "Toyota",
+            "contentType": "NerLogo",
+            "properties": {
+              "Image": {
+                "value": "cms://content/21ea64e945f54b17d77b6f167a85e939"
+              },
+              "CompanyName": {
+                "value": "Toyota"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "1c83c42c1518b34debff03173fed932d",
+      "contentType": "NerTabbedShowcase",
+      "displayName": "Home 4 - Observability toolkit",
+      "properties": {
+        "Background": "tint",
+        "Eyebrow": "Complete observability toolkit",
+        "Heading": "Clarity for the modern tech stack",
+        "HeaderButton": {
+          "text": "View Platform",
+          "url": "https://newrelic.com/platform"
+        },
+        "Tabs": [
+          {
+            "displayName": "APM",
+            "contentType": "NerShowcaseTab",
+            "properties": {
+              "Label": {
+                "value": "APM"
+              },
+              "Tags": {
+                "value": [
+                  "Protect revenue",
+                  "Reduce MTTR",
+                  "Developer productivity"
+                ]
+              },
+              "Title": {
+                "value": "Business-aligned."
+              },
+              "Text": {
+                "value": "Connect application performance to customer experience and revenue."
+              },
+              "Button": {
+                "value": {
+                  "text": "Explore APM",
+                  "url": "https://newrelic.com/platform/application-monitoring"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "Digital Experience Monitoring",
+            "contentType": "NerShowcaseTab",
+            "properties": {
+              "Label": {
+                "value": "Digital Experience Monitoring"
+              },
+              "Tags": {
+                "value": [
+                  "User satisfaction",
+                  "Maximize conversions",
+                  "Pinpoint customer friction"
+                ]
+              },
+              "Title": {
+                "value": "User-centric clarity."
+              },
+              "Text": {
+                "value": "Use AI to pinpoint session friction and UX flaws before they impact margins."
+              },
+              "Button": {
+                "value": {
+                  "text": "Explore Digital Experience",
+                  "url": "https://newrelic.com/solutions/digital-experience-monitoring"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "AI and Agentic Monitoring",
+            "contentType": "NerShowcaseTab",
+            "properties": {
+              "Label": {
+                "value": "AI and Agentic Monitoring"
+              },
+              "Tags": {
+                "value": [
+                  "Manage AI agents",
+                  "Scale AI safely",
+                  "Control AI costs"
+                ]
+              },
+              "Title": {
+                "value": "Control for accuracy and cost."
+              },
+              "Text": {
+                "value": "Monitor every model and agent interaction in real time."
+              },
+              "Button": {
+                "value": {
+                  "text": "Explore AI Monitoring",
+                  "url": "https://newrelic.com/platform/ai-monitoring"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "Infrastructure Monitoring",
+            "contentType": "NerShowcaseTab",
+            "properties": {
+              "Label": {
+                "value": "Infrastructure Monitoring"
+              },
+              "Tags": {
+                "value": [
+                  "Prevent outages",
+                  "Cost optimization",
+                  "Full hybrid visibility"
+                ]
+              },
+              "Title": {
+                "value": "System-wide context."
+              },
+              "Text": {
+                "value": "Manage cloud-native and K8s environments with infra health tied to applications."
+              },
+              "Button": {
+                "value": {
+                  "text": "Explore Infrastructure Monitoring",
+                  "url": "https://newrelic.com/platform/infrastructure"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "Logs",
+            "contentType": "NerShowcaseTab",
+            "properties": {
+              "Label": {
+                "value": "Logs"
+              },
+              "Tags": {
+                "value": [
+                  "Instant data search",
+                  "Simplify compliance",
+                  "Reduce data toil"
+                ]
+              },
+              "Title": {
+                "value": "Data-driven efficiency."
+              },
+              "Text": {
+                "value": "Scale your logging strategy cost by querying data in place."
+              },
+              "Button": {
+                "value": {
+                  "text": "Explore Log Management",
+                  "url": "https://newrelic.com/platform/log-management"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "Security",
+            "contentType": "NerShowcaseTab",
+            "properties": {
+              "Label": {
+                "value": "Security"
+              },
+              "Tags": {
+                "value": [
+                  "Prioritize critical risks",
+                  "Guided remediation",
+                  "Secure AI investments"
+                ]
+              },
+              "Title": {
+                "value": "Unified vulnerability management."
+              },
+              "Text": {
+                "value": "Prioritize and resolve using production impact and AI reasoning."
+              },
+              "Button": {
+                "value": {
+                  "text": "Explore Security",
+                  "url": "https://newrelic.com/platform/security-rx"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "49f4c3c40e7ef8ebfa582cf24c586d59",
+      "contentType": "NerCtaBand",
+      "displayName": "Home 5 - IDC MarketScape",
+      "properties": {
+        "Background": "brand",
+        "Heading": "New Relic Named a Leader in the 2026 IDC MarketScape for Worldwide AIOps",
+        "PrimaryButton": {
+          "text": "Download Report",
+          "url": "https://newrelic.com/resources/report/idc-marketscape-worldwide-aiops"
+        }
+      }
+    },
+    {
+      "key": "362658e2e1faf93ebd89316124a9235f",
+      "contentType": "NerComparisonToggle",
+      "displayName": "Home 6 - Observability built to understand AI",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "New Relic vs. other platforms",
+        "Heading": "Observability built to understand AI",
+        "HeaderButton": {
+          "text": "View Platform",
+          "url": "https://newrelic.com/platform"
+        },
+        "Caption": "Visibility across AI and traditional apps",
+        "FirstLabel": "With New Relic",
+        "FirstImage": "cms://content/7f527cc7bdb96775d1e83fd89d78eada",
+        "FirstImageAlt": "Intelligent Observability map",
+        "SecondLabel": "Other Tools",
+        "SecondImage": "cms://content/ec5c62612e40d3fbf58af5a051b1a048",
+        "SecondImageAlt": "New Relic vs other tools",
+        "Cards": [
+          {
+            "displayName": "End visibility silos",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/766e16865c46cd9d2b73dae9f91ef2d9"
+              },
+              "Title": {
+                "value": "End visibility silos"
+              },
+              "Text": {
+                "value": "Replace siloed AI and APM views with one correlated map of every agent, LLM, and microservice."
+              }
+            }
+          },
+          {
+            "displayName": "Pinpoint hallucinations",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/75e0b2490787543532c903658d378e43"
+              },
+              "Title": {
+                "value": "Pinpoint hallucinations"
+              },
+              "Text": {
+                "value": "Trace agent reasoning to code execution to identify where logic drifts from intended behavior."
+              }
+            }
+          },
+          {
+            "displayName": "Lower business risks",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/6ab9a87aa412c42336192c11bbcc290a"
+              },
+              "Title": {
+                "value": "Lower business risks"
+              },
+              "Text": {
+                "value": "Turn variable AI behaviors into predictable outcomes to protect your margins."
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "b5474b422f4e3799706a749ccdbb2dd7",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Home 7 - Observability resources",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Eyebrow": "Observability resources",
+        "HeaderButton": {
+          "text": "View all",
+          "url": "https://newrelic.com/resources"
+        },
+        "Cards": [
+          {
+            "displayName": "2026 AI Impact Report",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/c03999acbeb958f406740edb191e6972"
+              },
+              "ImageAlt": {
+                "value": "AI generated art of astronaut in an old structure"
+              },
+              "Title": {
+                "value": "2026 AI Impact Report"
+              },
+              "Text": {
+                "value": "Report · Analytics"
+              },
+              "Button": {
+                "value": {
+                  "text": "Get the report",
+                  "url": "https://newrelic.com/resources/report/ai-impact-2026"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "The 2026 Observability Forecast",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/29315a72471b77044d16c502e69f1a2d"
+              },
+              "ImageAlt": {
+                "value": "AI generated art of astronaut and planets"
+              },
+              "Title": {
+                "value": "The 2026 Observability Forecast"
+              },
+              "Text": {
+                "value": "Report · Analytics"
+              },
+              "Button": {
+                "value": {
+                  "text": "Get the report",
+                  "url": "https://newrelic.com/resources/report/observability-forecast/2026"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "22 Winning Observability Strategies",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/50f73293330b0fd86bc925758d41e13d"
+              },
+              "ImageAlt": {
+                "value": "AI generated art of futuristic city"
+              },
+              "Title": {
+                "value": "22 Winning Observability Strategies"
+              },
+              "Text": {
+                "value": "eBook · Case Studies"
+              },
+              "Button": {
+                "value": {
+                  "text": "Get the eBook",
+                  "url": "https://newrelic.com/resources/winning-observability-strategies"
+                }
+              }
+            }
+          },
+          {
+            "displayName": "New Relic Engineering Playbook for Hyperscale and Reliability",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/03da24ebb6a8543abcea2ce00037b3f5"
+              },
+              "ImageAlt": {
+                "value": "AI generated art of colorful geometric patterns"
+              },
+              "Title": {
+                "value": "New Relic Engineering Playbook for Hyperscale and Reliability"
+              },
+              "Text": {
+                "value": "Whitepaper · Analytics"
+              },
+              "Button": {
+                "value": {
+                  "text": "Get the whitepaper",
+                  "url": "https://newrelic.com/resources/white-papers/observability-at-new-relic"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "372254873b73e2e3c05133730e5dd8f9",
+      "contentType": "NerCtaBand",
+      "displayName": "Home 8 - More ship, less wreck",
+      "properties": {
+        "Background": "dark",
+        "Heading": "More ship. Less wreck.",
+        "Text": "Access the full platform for free. No credit card required.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "https://newrelic.com/signup"
+        }
+      }
+    },
+    {
+      "key": "10bfd8583be32915eb50f0f2c8ddfb61",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Home 9 - Platform highlights",
+      "properties": {
+        "Background": "tint",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "displayName": "Intelligence across your business and stack",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/c85e259d066e7b85a3f75b1041841557"
+              },
+              "Title": {
+                "value": "Intelligence across your business and stack"
+              }
+            }
+          },
+          {
+            "displayName": "800+ pre-built integrations",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/d62f1acdb11aa2f88d8b05e18765aec3"
+              },
+              "Title": {
+                "value": "800+ pre-built integrations"
+              }
+            }
+          },
+          {
+            "displayName": "Enterprise-grade security and governance",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/17680a1d7efc342a05ad3562fc029c76"
+              },
+              "Title": {
+                "value": "Enterprise-grade security and governance"
+              }
+            }
+          },
+          {
+            "displayName": "Smarter logs with context",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/88fd18ec671f87217082bc4e26f49673"
+              },
+              "Title": {
+                "value": "Smarter logs with context"
+              }
+            }
+          },
+          {
+            "displayName": "One inbox for all errors",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/a2455c6884fea563c46e76b550f2d744"
+              },
+              "Title": {
+                "value": "One inbox for all errors"
+              }
+            }
+          },
+          {
+            "displayName": "All-in-one full-stack observability",
+            "contentType": "NerFeatureCard",
+            "properties": {
+              "Image": {
+                "value": "cms://content/8312c7f4c311f3692c58725571f17243"
+              },
+              "Title": {
+                "value": "All-in-one full-stack observability"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

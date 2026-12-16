@@ -24,6 +24,13 @@ import NerImageTextRow, { NerImageTextRowContentType } from './NerImageTextRow';
 import NerIntroVideo, { NerIntroVideoContentType } from './NerIntroVideo';
 import NerCtaBand, { NerCtaBandContentType } from './NerCtaBand';
 import NerFaqAccordion, { NerFaqItem, NerFaqItemContentType, NerFaqAccordionContentType } from './NerFaqAccordion';
+import NerLogoStrip, { NerLogo, NerLogoContentType, NerLogoStripContentType } from './NerLogoStrip';
+import NerTabbedShowcase, {
+  NerShowcaseTab,
+  NerShowcaseTabContentType,
+  NerTabbedShowcaseContentType,
+} from './NerTabbedShowcase';
+import NerComparisonToggle, { NerComparisonToggleContentType } from './NerComparisonToggle';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -68,9 +75,14 @@ export const registeredContentTypes = [
   NerIntroVideoContentType,
   NerCtaBandContentType,
   NerFaqAccordionContentType,
+  NerLogoStripContentType,
+  NerTabbedShowcaseContentType,
+  NerComparisonToggleContentType,
   // New Relic ([NER]) list items, used inside the blocks above
   NerFeatureCardContentType,
   NerFaqItemContentType,
+  NerLogoContentType,
+  NerShowcaseTabContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -91,8 +103,13 @@ initReactComponentRegistry({
     NerIntroVideo,
     NerCtaBand,
     NerFaqAccordion,
+    NerLogoStrip,
+    NerTabbedShowcase,
+    NerComparisonToggle,
     // New Relic ([NER]) list items
     NerFeatureCard,
     NerFaqItem,
+    NerLogo,
+    NerShowcaseTab,
   },
 });

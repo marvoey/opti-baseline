@@ -2,7 +2,17 @@ import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, getPreviewUtils } from '@optimizely/cms-sdk/react/server';
 
 import { blockWidth, widthClass } from './blockWidth';
-import { EYEBROW, HEADING, SECTION_SPACING, TONES, assetUrl, readLink, toneField, toneOf } from './nerShared';
+import {
+  EYEBROW,
+  HEADING,
+  SECTION_SPACING,
+  TONES,
+  assetUrl,
+  buttonClass,
+  readLink,
+  toneField,
+  toneOf,
+} from './nerShared';
 
 /**
  * [NER] Feature Card Grid — a heading over a row of cards (2, 3 or 4 across on a laptop,
@@ -192,6 +202,14 @@ export const NerFeatureCardGridContentType = contentType({
       isLocalized: true,
       sortOrder: 30,
     },
+    HeaderButton: {
+      type: 'link',
+      displayName: 'Heading button',
+      description:
+        'Optional button next to the heading, e.g. "View all". With it, the heading moves to the left and the button to the right.',
+      isLocalized: true,
+      sortOrder: 35,
+    },
     Cards: {
       type: 'array',
       displayName: 'Cards',
@@ -224,13 +242,21 @@ export default function NerFeatureCardGrid({ content }: Props) {
   const columns = COLUMN_CLASS[String(content.Columns ?? '')] ?? COLUMN_CLASS['3'];
   const picture = content.PictureStyle === 'photo' ? 'photo' : 'icon';
   const cards = content.Cards ?? [];
-  const hasHeader = Boolean(content.Eyebrow || content.Heading || content.Intro);
+  const headerButton = readLink(content.HeaderButton);
+  const hasHeader = Boolean(content.Eyebrow || content.Heading || content.Intro || headerButton);
 
   return (
     <section {...pa(block)} className={`w-full ${t.section} ${SECTION_SPACING}`}>
       <div className={`mx-auto w-full ${widthClass(content.BlockWidth)}`}>
         {hasHeader ? (
-          <div className="mx-auto mb-10 max-w-3xl text-center lg:mb-14">
+          <div
+            className={
+              headerButton
+                ? 'mb-10 flex flex-col gap-6 lg:mb-14 lg:flex-row lg:items-end lg:justify-between'
+                : 'mx-auto mb-10 max-w-3xl text-center lg:mb-14'
+            }
+          >
+            <div className={headerButton ? 'max-w-3xl' : undefined}>
             {content.Eyebrow ? (
               <p {...pa('Eyebrow')} className={`${EYEBROW} ${t.eyebrow} mb-4`}>
                 {content.Eyebrow}
@@ -245,6 +271,19 @@ export default function NerFeatureCardGrid({ content }: Props) {
               <p {...pa('Intro')} className={`mt-4 text-lg leading-relaxed ${t.muted}`}>
                 {content.Intro}
               </p>
+            ) : null}
+            </div>
+            {headerButton ? (
+              <a
+                {...pa('HeaderButton')}
+                href={headerButton.href}
+                target={headerButton.target}
+                rel={headerButton.rel}
+                title={headerButton.title}
+                className={`${buttonClass(tone, 'secondary')} shrink-0`}
+              >
+                {headerButton.text}
+              </a>
             ) : null}
           </div>
         ) : null}
