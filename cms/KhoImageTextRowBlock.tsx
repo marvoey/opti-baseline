@@ -21,6 +21,8 @@ export const KhoImageTextRowBlockContentType = contentType({
   compositionBehaviors: ['elementEnabled', 'sectionEnabled'],
   mayContainTypes: [],
   properties: {
+    // Added in batch 2 (additive PATCH on the live type).
+    Eyebrow: { type: 'string', displayName: 'Eyebrow', description: 'Optional small label above the heading.', isLocalized: true, sortOrder: 5 },
     Heading: { type: 'string', displayName: 'Heading', description: 'Row heading, rendered as h2.', isLocalized: true, sortOrder: 10 },
     Body: { type: 'richText', displayName: 'Body', description: 'Formatted body text.', isLocalized: true, sortOrder: 20 },
     Cta: { type: 'link', displayName: 'Button', description: 'Optional button under the text.', isLocalized: true, sortOrder: 30 },
@@ -65,6 +67,14 @@ export default function KhoImageTextRowBlock({ content }: Props) {
           ) : null}
         </div>
         <div className={right ? 'md:order-1' : undefined}>
+          {content.Eyebrow ? (
+            <p
+              {...pa('Eyebrow')}
+              className={`mb-3 text-xs font-semibold uppercase tracking-[0.25em] ${dark ? 'text-white/70' : 'text-khov-graphite'}`}
+            >
+              {content.Eyebrow}
+            </p>
+          ) : null}
           {content.Heading ? (
             <h2 {...pa('Heading')} className={`${H2_CLASS} ${dark ? 'text-white' : 'text-blue-950'}`}>
               {content.Heading}

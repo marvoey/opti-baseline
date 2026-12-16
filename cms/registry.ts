@@ -21,6 +21,9 @@ import KhoImageBandBlock, { KhoImageBandBlockContentType } from './KhoImageBandB
 import KhoImageTextRowBlock, { KhoImageTextRowBlockContentType } from './KhoImageTextRowBlock';
 import KhoCarouselBlock, { KhoCarouselBlockContentType, KhoCarouselSlideContentType } from './KhoCarouselBlock';
 import KhoReviewsBlock, { KhoReviewsBlockContentType, KhoReviewStatContentType } from './KhoReviewsBlock';
+import KhoCommunityListBlock, { KhoCommunityContentType, KhoCommunityListBlockContentType } from './KhoCommunityListBlock';
+import KhoCityDirectoryBlock, { KhoCityDirectoryBlockContentType, KhoCityGroupContentType } from './KhoCityDirectoryBlock';
+import KhoTileGridBlock, { KhoTileContentType, KhoTileGridBlockContentType } from './KhoTileGridBlock';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -66,10 +69,16 @@ export const registeredContentTypes = [
   KhoImageTextRowBlockContentType,
   KhoCarouselBlockContentType,
   KhoReviewsBlockContentType,
+  KhoCommunityListBlockContentType,
+  KhoCityDirectoryBlockContentType,
+  KhoTileGridBlockContentType,
   // K. Hovnanian item types (rendered by their parent block)
   KhoMapStateContentType,
   KhoCarouselSlideContentType,
   KhoReviewStatContentType,
+  KhoCommunityContentType,
+  KhoCityGroupContentType,
+  KhoTileContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -90,5 +99,8 @@ initReactComponentRegistry({
     KhoImageTextRowBlock,
     KhoCarouselBlock,
     KhoReviewsBlock,
+    KhoCommunityListBlock,
+    KhoCityDirectoryBlock,
+    KhoTileGridBlock,
   },
 });

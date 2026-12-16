@@ -1,4 +1,4 @@
 {
-  "clientRenderedTypes": ["KhoCarouselBlock"],
+  "clientRenderedTypes": ["KhoCarouselBlock", "KhoCommunityListBlock"],
   "minCoverage": 0.8
 }

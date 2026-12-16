@@ -1,0 +1,451 @@
+{
+  "folder": {
+    "name": "Kho Communities",
+    "parent": "env:ASSET_BASE_FOLDER_ID"
+  },
+  "contentType": "KhoCommunity",
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "displayName": "Elevon",
+      "slug": "kho-community-elevon",
+      "properties": {
+        "Name": "Elevon",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/lavon/elevon/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Elevon Frankfurt Front of Home Farmhouse Palette 6 Level 1 Coastal Farmhouse",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Grand Opening & Model Opening",
+          "New Phase Now Open"
+        ],
+        "PriceText": "Starting from the low $400s",
+        "Price": 426900,
+        "Location": "Lavon, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $3,373"
+      }
+    },
+    {
+      "displayName": "Monterra",
+      "slug": "kho-community-monterra",
+      "properties": {
+        "Name": "Monterra",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/fate/monterra2/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Monterra II Stirling Front of Home Farmhouse Palette 3 Level 2 Farmhouse Rustic Refined",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "New Phase Now Open",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the upper $400s",
+        "Price": 499900,
+        "Location": "Fate, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $3,953"
+      }
+    },
+    {
+      "displayName": "Bent Tree Meadows",
+      "slug": "kho-community-bent-tree-meadows",
+      "properties": {
+        "Name": "Bent Tree Meadows",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/celina/bent-tree-meadows/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Bent Tree Meadows Santa Fe Front of Home Dusk Farmhouse Level 3",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Grand Opening & Model Opening",
+          "Now Selling"
+        ],
+        "PriceText": "Starting from the low $600s",
+        "Price": 639990,
+        "Location": "Celina, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $4,855"
+      }
+    },
+    {
+      "displayName": "Rolling Ridge",
+      "slug": "kho-community-rolling-ridge",
+      "properties": {
+        "Name": "Rolling Ridge",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/van-alstyne/rolling-ridge/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Rolling Ridge Tigris II Front of Home Farmhouse Palette 4 Ascend Traditional Farmhouse",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "New Phase Now Open",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the upper $200s",
+        "Price": 309900,
+        "Location": "Van Alstyne, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $2,444"
+      }
+    },
+    {
+      "displayName": "Aspire at Reunion",
+      "slug": "kho-community-aspire-at-reunion",
+      "properties": {
+        "Name": "Aspire at Reunion",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/newark/aspire-at-reunion/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Aspire at Reunion Tigris II Tigris II PS",
+        "AiAltered": true,
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the low $300s",
+        "Price": 324900,
+        "Location": "Newark, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $2,653"
+      }
+    },
+    {
+      "displayName": "Timberbrook",
+      "slug": "kho-community-timberbrook",
+      "properties": {
+        "Name": "Timberbrook",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/justin/timberbrook/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Timberbrook Santa Fe Santa Fe QN",
+        "AiAltered": true,
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Model Now Open",
+          "Now Selling"
+        ],
+        "PriceText": "Starting from the upper $300s",
+        "Price": 389900,
+        "Location": "Justin, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $3,201"
+      }
+    },
+    {
+      "displayName": "Heath Golf & Yacht Villas",
+      "slug": "kho-community-heath-golf-and-yacht-villas",
+      "properties": {
+        "Name": "Heath Golf & Yacht Villas",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/heath/heath-golf-yacht-villas/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Heath Golf and Yacht VIllas Hampton Hampton QN",
+        "AiAltered": true,
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Model Now Open",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the low $400s",
+        "Price": 415900,
+        "Location": "Heath, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $3,298"
+      }
+    },
+    {
+      "displayName": "Gateway Parks",
+      "slug": "kho-community-gateway-parks",
+      "properties": {
+        "Name": "Gateway Parks",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/forney/gateway-parks/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Gateway Parks Pasadena ESP Front of Home Classic Palette 5 Level 1 Modern Classic",
+        "PromoBadges": [
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Final Opportunities",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the upper $400s",
+        "Price": 485000,
+        "Location": "Forney, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $3,984"
+      }
+    },
+    {
+      "displayName": "North Sky",
+      "slug": "kho-community-north-sky",
+      "properties": {
+        "Name": "North Sky",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/celina/north-sky/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "North Sky Versailles ESP Elevation RQ Level 2",
+        "PromoBadges": [
+          "Promotion"
+        ],
+        "StatusBadges": [
+          "Grand Opening & Model Opening"
+        ],
+        "PriceText": "Starting from the upper $400s",
+        "Price": 489990,
+        "Location": "Celina, TX",
+        "HomeType": "Single Family Homes"
+      }
+    },
+    {
+      "displayName": "Wellington",
+      "slug": "kho-community-wellington",
+      "properties": {
+        "Name": "Wellington",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/fort-worth/wellington-estates-south/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Wellington Geneva Front of Home Classic Palette 3 Level 2 Traditional Classic",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the low $500s",
+        "Price": 516900,
+        "Location": "Fort Worth, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $4,130"
+      }
+    },
+    {
+      "displayName": "Kreymer at the Park",
+      "slug": "kho-community-kreymer-at-the-park",
+      "properties": {
+        "Name": "Kreymer at the Park",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/wylie/kreymer-at-the-park/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Kreymer at the Park Rotterdam Front of Home Classic Palette 5 Level 2 Fresh",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Model Now Open",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the low $500s",
+        "Price": 517900,
+        "Location": "Wylie, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $4,005"
+      }
+    },
+    {
+      "displayName": "Sterling Greene",
+      "slug": "kho-community-sterling-greene",
+      "properties": {
+        "Name": "Sterling Greene",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/arlington/sterling-greene/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Sterling Greene Frankfurt Frankfurt QN",
+        "AiAltered": true,
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Model Now Open",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the mid $500s",
+        "Price": 549900,
+        "Location": "Arlington, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $4,403"
+      }
+    },
+    {
+      "displayName": "Heath Golf & Yacht Estates",
+      "slug": "kho-community-heath-golf-and-yacht-estates",
+      "properties": {
+        "Name": "Heath Golf & Yacht Estates",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/heath/heath-golf-yacht/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "Heath Golf Yacht Estates Mykonos Front of Home Farmhouse Palette 4 Level 2 Fresh Farmhouse",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing",
+          "Special Financing"
+        ],
+        "StatusBadges": [
+          "Final Opportunities",
+          "Quick Move in Homes Available"
+        ],
+        "PriceText": "Starting from the mid $500s",
+        "Price": 569000,
+        "Location": "Heath, TX",
+        "HomeType": "Single Family Homes",
+        "MonthlyPayment": "Monthly payments starting from $4,649"
+      }
+    },
+    {
+      "displayName": "The Preserve at Green Meadows",
+      "slug": "kho-community-the-preserve-at-green-meadows",
+      "properties": {
+        "Name": "The Preserve at Green Meadows",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/celina/green-meadows/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "The Preserve at Green Meadows Stirling Front of Home Classic Palette 5 Level 3 Classic Universal",
+        "PromoBadges": [
+          "Promotion",
+          "Reduced Pricing"
+        ],
+        "StatusBadges": [
+          "Grand Opening & Model Opening",
+          "Now Selling"
+        ],
+        "PriceText": "Starting from the upper $500s",
+        "Price": 599990,
+        "Location": "Celina, TX",
+        "HomeType": "Single Family Homes"
+      }
+    },
+    {
+      "displayName": "The Preserve",
+      "slug": "kho-community-the-preserve",
+      "properties": {
+        "Name": "The Preserve",
+        "ExploreLink": {
+          "url": "https://www.khov.com/new-construction-homes/texas/gunter/the-preserve/",
+          "text": "Explore community"
+        },
+        "RequestInfoLink": {
+          "url": "#",
+          "text": "Request info"
+        },
+        "ImageAlt": "North Sky Stirling Elevation SN with Stone Level 2",
+        "PromoBadges": [
+          "Coming Soon"
+        ],
+        "StatusBadges": [
+          "Coming Soon"
+        ],
+        "PriceText": "Starting from the mid $500s",
+        "Location": "Gunter, TX",
+        "HomeType": "Single Family Homes"
+      }
+    }
+  ]
+}
