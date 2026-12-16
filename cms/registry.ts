@@ -21,6 +21,15 @@ import LogIconFeatureRow, {
 import LogConsultationFormBlock, { LogConsultationFormBlockContentType } from './LogConsultationFormBlock';
 import { LogPageBannerBlockContentType } from './LogPageBannerBlock';
 import LogMediaBandBlock, { LogMediaBandBlockContentType } from './LogMediaBandBlock';
+import { LogStoryHeaderBlockContentType } from './LogStoryHeaderBlock';
+import { LogStoryListingBlockContentType } from './LogStoryListingBlock';
+import LogTestimonialSliderBlock, {
+  LogTestimonialContentType,
+  LogTestimonialSliderBlockContentType,
+} from './LogTestimonialSliderBlock';
+// Story header and listing need next/* (breadcrumb, request path, Graph cache), so they render through wrappers.
+import LogStoryHeaderWithCrumbs from '../app/_components/LogStoryHeaderWithCrumbs';
+import LogStoryListingWithData from '../app/_components/LogStoryListingWithData';
 // The banner is rendered through a wrapper that adds the breadcrumb (it needs next/* and the CMS
 // content tree, which cms/*.tsx must not import). See app/_components/LogPageBannerWithCrumbs.tsx.
 import LogPageBannerWithCrumbs from '../app/_components/LogPageBannerWithCrumbs';
@@ -70,6 +79,10 @@ export const registeredContentTypes = [
   LogIconFeatureRowBlockContentType,
   LogConsultationFormBlockContentType,
   LogMediaBandBlockContentType,
+  LogStoryHeaderBlockContentType,
+  LogStoryListingBlockContentType,
+  LogTestimonialContentType,
+  LogTestimonialSliderBlockContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -89,5 +102,8 @@ initReactComponentRegistry({
     LogIconFeatureRowBlock: LogIconFeatureRow,
     LogConsultationFormBlock,
     LogMediaBandBlock,
+    LogStoryHeaderBlock: LogStoryHeaderWithCrumbs,
+    LogStoryListingBlock: LogStoryListingWithData,
+    LogTestimonialSliderBlock,
   },
 });

@@ -68,11 +68,20 @@ function MobileItem({ node, depth = 0 }: { node: NavNode; depth?: number }) {
   );
 }
 
+/** Drops the children of the pages listed in siteConfig.navHideChildrenOf (at any depth). */
+function pruneHidden(nodes: NavNode[]): NavNode[] {
+  const hidden = siteConfig.navHideChildrenOf;
+  return nodes.map((n) => ({
+    ...n,
+    children: hidden.some((p) => n.href === p || n.href.endsWith(p)) ? [] : pruneHidden(n.children),
+  }));
+}
+
 const MainNav = async ({ locale }: { locale?: string }) => {
   const tree = await getNavTree(locale);
   const topLevel: NavNode[] = [
     ...(tree.home ? [{ label: siteConfig.homeNavLabel, href: tree.home.href, children: [] }] : []),
-    ...tree.items,
+    ...pruneHidden(tree.items),
   ];
   const extras = siteConfig.mainNavExtraLinks;
 

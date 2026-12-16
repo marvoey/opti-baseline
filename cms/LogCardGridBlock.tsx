@@ -47,6 +47,13 @@ export const LogCardContentType = contentType({
       isLocalized: true,
       sortOrder: 50,
     },
+    Tag: {
+      type: 'string',
+      displayName: 'Tag',
+      description: 'Optional small topic label above the title, for example Electric Forklifts.',
+      isLocalized: true,
+      sortOrder: 60,
+    },
   },
 });
 
@@ -197,6 +204,7 @@ export default function LogCardGrid({ content }: Props) {
                     className={`aspect-video w-full rounded-card ${contain ? 'bg-black object-contain' : 'object-cover'}`}
                   />
                 ) : null}
+                {card.Tag ? <p className="-mb-2 text-sm font-bold">{card.Tag}</p> : null}
                 {card.Title ? <h3 className="font-display text-2xl font-extrabold">{card.Title}</h3> : null}
                 {card.Text ? <p className="text-base leading-relaxed">{card.Text}</p> : null}
                 {hasLink ? (

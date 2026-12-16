@@ -50,6 +50,11 @@ export const siteConfig = {
    */
   /** Label for the start page (the CMS names it after the site). */
   homeNavLabel: 'Home',
+  /**
+   * Pages whose child pages stay out of the main menu, by path (for example a listing with dozens of
+   * story pages). The children still appear in the breadcrumb.
+   */
+  navHideChildrenOf: ['/customer-stories/'] as string[],
   /** Links that are not CMS pages (external sites, etc.), appended after the tree. */
   mainNavExtraLinks: [] as NavLink[],
   /** Header call-to-action button. */

@@ -29,7 +29,7 @@ export const H2_CLASS =
 
 /** Body copy in rich text, in the brand slate instead of the typography plugin's grey. */
 export const PROSE_CLASS =
-  'prose max-w-none text-blue-950 [--tw-prose-body:#2f3f4a] [--tw-prose-bold:#2f3f4a] [--tw-prose-headings:#2f3f4a] [--tw-prose-bullets:#52778b] [--tw-prose-links:#2f3f4a]';
+  'prose max-w-none text-blue-950 [--tw-prose-body:#2f3f4a] [--tw-prose-bold:#2f3f4a] [--tw-prose-headings:#2f3f4a] [--tw-prose-bullets:#52778b] [--tw-prose-links:#2f3f4a] [&_h2]:mt-0 [&_h2]:font-display [&_h2]:text-3xl [&_h2]:font-extrabold [&_h2]:leading-tight md:[&_h2]:text-[2.125rem]';
 
 /**
  * A `contentReference` to an image as Graph delivers it. Only `url` (and, for media, `item`) is
