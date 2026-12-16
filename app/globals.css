@@ -23,31 +23,42 @@
    * │  blue-800 = your primary; the rest are tints/shades between.          │
    * └──────────────────────────────────────────────────────────────────────┘
    *
-   * Optimizely brand green ramp.
-   * Anchors: Dark Fir #08251a (darkest), LFGreen #abff44 (signature accent).
+   * Logisnext Americas slate / steel-blue ramp (logisnextamericas.com).
+   * Anchors: Integral Dark #2f3f4a (darkest), Integral Light #52778b (main,
+   * the logo colour). 700..50 are tints of #52778b mixed with white.
+   * Contrast: white on 950/900 10.9:1, white on 800 4.8:1, 950 on 200 7.9:1.
    */
-  --color-blue-950: #08251a; /* Dark Fir — footer / hero background */
-  --color-blue-900: #0d3a29; /* Mid Fir — header bg */
-  --color-blue-800: #197050; /* Light Fir — primary green, links */
-  --color-blue-700: #3ab533; /* Good-to-go */
-  --color-blue-600: #4dc844;
-  --color-blue-500: #62d84f;
-  --color-blue-400: #7ddd3d; /* Grass */
-  --color-blue-300: #91dbda; /* Light Blue — teal accent */
-  --color-blue-200: #abff44; /* LFGreen — signature bright green */
-  --color-blue-100: #d8e4cb; /* Neutral 4 */
-  --color-blue-50:  #e4f0da; /* Neutral 3 — light wash */
+  --color-blue-950: #2f3f4a; /* Integral Dark - footer, top bar, dropdowns */
+  --color-blue-900: #2f3f4a; /* Integral Dark - header bg, button hover */
+  --color-blue-800: #52778b; /* Integral Light - primary: links, buttons */
+  --color-blue-700: #6c8b9c; /* 15% tint */
+  --color-blue-600: #86a0ae; /* 30% tint */
+  --color-blue-500: #a0b4bf; /* 45% tint */
+  --color-blue-400: #b1c2cb; /* 55% tint - header CTA hover */
+  --color-blue-300: #c2cfd6; /* 65% tint */
+  --color-blue-200: #d4dde2; /* 75% tint - header CTA, footer headings */
+  --color-blue-100: #e5ebee; /* 85% tint */
+  --color-blue-50:  #f1f4f6; /* 92% tint - light wash */
 
-  /* Named Optimizely brand tokens for direct use in custom components. */
-  --color-lfgreen:    #abff44;
-  --color-grass:      #7ddd3d;
-  --color-good-to-go: #3ab533;
-  --color-dark-fir:   #08251a;
-  --color-mid-fir:    #0d3a29;
-  --color-light-fir:  #197050;
-  --color-light-blue: #91dbda;
-  --color-neutral-2:  #eff6e9;
-  --color-neutral-3:  #e4f0da;
+  /* Named Logisnext brand tokens for direct use in custom components. */
+  --color-integral-dark:  #2f3f4a;
+  --color-integral-light: #52778b;
+  --color-bright-yellow:  #f7bb17; /* accent: borders, footer top line */
+  --color-neutral-gray-1: #59656e;
+  --color-neutral-gray-2: #828c92;
+  --color-neutral-gray-3: #cbcfd2;
+  --color-neutral-gray-4: #edeef0; /* light section background */
+
+  /*
+   * Logisnext shapes (logisnextamericas.com): buttons and content cards are
+   * near-square (4px corners); large panels and menus use 12px. Gives the
+   * utilities rounded-button, rounded-card, rounded-panel, shadow-card(-soft).
+   */
+  --radius-button: 4px;
+  --radius-card: 4px;
+  --radius-panel: 12px;
+  --shadow-card: 0 4px 24px 0 rgb(47 63 74 / 0.24);
+  --shadow-card-soft: 0 4px 24px 0 rgb(47 63 74 / 0.08);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -67,4 +78,115 @@ h1,
 h2,
 h3 {
   font-family: var(--font-display);
+}
+
+/*
+ * Logisnext heading scale, used for rich text (prose). Phone and laptop sizes
+ * first, larger from 1440px wide, the same breakpoint the brand site uses.
+ * Headings are Libre Franklin ExtraBold, in normal case (never all caps).
+ */
+:root {
+  --type-h1: 3rem;      --type-h1-lh: 50px;
+  --type-h2: 2.125rem;  --type-h2-lh: 40px;
+  --type-h3: 2rem;      --type-h3-lh: 38px;
+  --type-h4: 1.625rem;  --type-h4-lh: 32px;
+  --type-h5: 1.25rem;   --type-h5-lh: 22px;
+}
+@media (min-width: 90em) {
+  :root {
+    --type-h1: 4rem;    --type-h1-lh: 84px;
+    --type-h2: 3rem;    --type-h2-lh: 58px;
+    --type-h3: 2.5rem;  --type-h3-lh: 48px;
+    --type-h4: 2rem;    --type-h4-lh: 40px;
+    --type-h5: 1.5rem;  --type-h5-lh: 28px;
+  }
+}
+.prose :where(h1, h2, h3, h4, h5, h6):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+  font-family: var(--font-display);
+  font-weight: 800;
+  overflow-wrap: break-word;
+}
+.prose :where(h6):not(:where([class~="not-prose"], [class~="not-prose"] *)) { font-weight: 700; }
+.prose :where(h1):not(:where([class~="not-prose"], [class~="not-prose"] *)) { font-size: var(--type-h1); line-height: var(--type-h1-lh); }
+.prose :where(h2):not(:where([class~="not-prose"], [class~="not-prose"] *)) { font-size: var(--type-h2); line-height: var(--type-h2-lh); }
+.prose :where(h3):not(:where([class~="not-prose"], [class~="not-prose"] *)) { font-size: var(--type-h3); line-height: var(--type-h3-lh); }
+.prose :where(h4):not(:where([class~="not-prose"], [class~="not-prose"] *)) { font-size: var(--type-h4); line-height: var(--type-h4-lh); }
+.prose :where(h5):not(:where([class~="not-prose"], [class~="not-prose"] *)) { font-size: var(--type-h5); line-height: var(--type-h5-lh); }
+
+/*
+ * Logisnext buttons: 4px corners, 2px border, bold Inter 14px (16px from
+ * 1440px), 12px x 16px padding. On hover the fill and text swap. At least
+ * 44px tall so they are easy to tap on a phone. In the components layer, so
+ * utilities such as `hidden sm:inline-flex` or `mt-8` still win.
+ *   .btn               filled, main colour (blue-800)
+ *   .btn-outline       outline on light backgrounds
+ *   .btn-on-dark       white button on dark sections (header, footer)
+ *   .btn-outline-on-dark
+ */
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--color-blue-800);
+    border-radius: var(--radius-button);
+    background-color: var(--color-blue-800);
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  }
+  .btn:hover,
+  .btn:focus-visible {
+    background-color: #ffffff;
+    color: var(--color-blue-800);
+  }
+  .btn:focus-visible {
+    outline: 2px solid #5e9ed6;
+    outline-offset: 2px;
+  }
+  .btn-outline {
+    background-color: transparent;
+    color: var(--color-blue-800);
+  }
+  .btn-outline:hover,
+  .btn-outline:focus-visible {
+    background-color: var(--color-blue-800);
+    color: #ffffff;
+  }
+  .btn-on-dark {
+    border-color: #ffffff;
+    background-color: #ffffff;
+    color: var(--color-blue-950);
+  }
+  .btn-on-dark:hover,
+  .btn-on-dark:focus-visible {
+    background-color: transparent;
+    color: #ffffff;
+  }
+  .btn-outline-on-dark {
+    border-color: #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+  }
+  .btn-outline-on-dark:hover,
+  .btn-outline-on-dark:focus-visible {
+    background-color: #ffffff;
+    color: var(--color-blue-950);
+  }
+  @media (min-width: 90em) {
+    .btn {
+      font-size: 1rem;
+      line-height: 1.375rem;
+    }
+  }
 }

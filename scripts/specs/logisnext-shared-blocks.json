@@ -1,0 +1,25 @@
+{
+  "folder": {
+    "name": "Shared Blocks",
+    "parent": "env:ASSET_BASE_FOLDER_ID",
+    "key": "70cf279e3aa5e22fc40e28677d56e657"
+  },
+  "contentType": "LogConsultationFormBlock",
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d80cbe5339f1752a6e8bad793b6e0f2a",
+      "displayName": "Consultation Form (shared)",
+      "properties": {
+        "Icon": "cms://content/18761188be349b9ff4cc0a01f903768e",
+        "Heading": "Request a Consultation",
+        "Intro": "Let's make your material handling operation more efficient. Our team will help you create a plan that connects equipment, energy, and technology to reach your goals.",
+        "SubmitLabel": "Submit",
+        "ThankYouHeading": "Thank you!",
+        "ThankYouText": "A Logisnext specialist will be in touch soon.",
+        "Background": "dark"
+      }
+    }
+  ]
+}

@@ -99,13 +99,15 @@ const MainNav = async ({ locale }: { locale?: string }) => {
         </nav>
 
         <div className="flex items-center gap-3">
-          <button className="hidden sm:flex items-center gap-2 px-3 py-1.5 text-white/70 font-medium text-sm hover:text-white transition-colors">
-            <User size={16} />
-            <span>{siteConfig.accountLabel}</span>
-          </button>
+          {siteConfig.accountLabel ? (
+            <button className="hidden sm:flex items-center gap-2 px-3 py-1.5 text-white/70 font-medium text-sm hover:text-white transition-colors">
+              <User size={16} />
+              <span>{siteConfig.accountLabel}</span>
+            </button>
+          ) : null}
           <Link
             href={siteConfig.primaryCta.href}
-            className="hidden sm:inline-flex items-center px-4 py-2 bg-blue-200 text-blue-950 font-bold text-sm rounded-full hover:bg-blue-400 transition-colors"
+            className="btn btn-on-dark hidden sm:inline-flex"
           >
             {siteConfig.primaryCta.label}
           </Link>

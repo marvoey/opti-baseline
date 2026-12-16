@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import { DEFAULT_LOCALE, LOCALES } from '@/lib/locales';
 import { siteOrigin } from '@/lib/siteHost';
 import { siteConfig } from '@/lib/siteConfig';
+import { setRequestPath } from '@/lib/requestPath';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
 
@@ -110,6 +111,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
  */
 async function Page({ params }: Props) {
   const { locale, slug = [] } = await params;
+  // Lets blocks (for example the page banner's breadcrumb) know which page they sit on.
+  setRequestPath(locale, slug);
   const content = await loadContent(locale, slug);
 
   if (!content) {

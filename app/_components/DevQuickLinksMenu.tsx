@@ -32,7 +32,7 @@ export default function DevQuickLinksMenu({ links }: { links: QuickLink[] }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="https://media.ffycdn.net/eu/episerver/YKPBoHJ87Gba79trvfkP.png?width=28"
-          alt="Optimizely quick links"
+          alt="Quick links"
           width={28}
           height={28}
           className="w-full h-full object-cover"

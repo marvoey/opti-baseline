@@ -12,6 +12,17 @@ import BlankExperience from './BlankExperience';
 import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
+import LogImageText, { LogImageTextBlockContentType } from './LogImageTextBlock';
+import LogCardGrid, { LogCardContentType, LogCardGridBlockContentType } from './LogCardGridBlock';
+import LogIconFeatureRow, {
+  LogIconFeatureContentType,
+  LogIconFeatureRowBlockContentType,
+} from './LogIconFeatureRowBlock';
+import LogConsultationFormBlock, { LogConsultationFormBlockContentType } from './LogConsultationFormBlock';
+import { LogPageBannerBlockContentType } from './LogPageBannerBlock';
+// The banner is rendered through a wrapper that adds the breadcrumb (it needs next/* and the CMS
+// content tree, which cms/*.tsx must not import). See app/_components/LogPageBannerWithCrumbs.tsx.
+import LogPageBannerWithCrumbs from '../app/_components/LogPageBannerWithCrumbs';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -49,6 +60,14 @@ export const registeredContentTypes = [
   PageContentType,
   // Blocks
   RichTextContentType,
+  // Logisnext (prefix Log) blocks
+  LogPageBannerBlockContentType,
+  LogImageTextBlockContentType,
+  LogCardContentType,
+  LogCardGridBlockContentType,
+  LogIconFeatureContentType,
+  LogIconFeatureRowBlockContentType,
+  LogConsultationFormBlockContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -62,5 +81,10 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    LogPageBannerBlock: LogPageBannerWithCrumbs,
+    LogImageTextBlock: LogImageText,
+    LogCardGridBlock: LogCardGrid,
+    LogIconFeatureRowBlock: LogIconFeatureRow,
+    LogConsultationFormBlock,
   },
 });

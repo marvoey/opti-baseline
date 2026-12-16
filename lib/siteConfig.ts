@@ -13,12 +13,12 @@ export type FooterColumn = { heading: string; links: NavLink[] };
 
 export const siteConfig = {
   /** Used for the document <title> fallback and the logo alt text. */
-  name: 'Optimizely',
+  name: 'Logisnext Americas',
   /** Default browser-tab title (per-page titles override via CMS MetaTitle). */
-  title: 'Optimizely | Digital Experience Platform',
+  title: 'Logisnext Americas | Logisnext',
   /** Default meta description. */
   description:
-    'Optimizely — the digital experience platform that helps teams create, test, and optimize digital experiences at scale.',
+    'Offering scalable forklift products, solutions and services supporting material handling, warehouse automation and extensive fleet support.',
 
   /**
    * Default social-share image (1200x630 JPEG) for og:image / twitter:image, used when a page has
@@ -26,18 +26,21 @@ export const siteConfig = {
    * `node scripts/make-og-image.mjs` (see its header for --logo / --bg / --bar / --photo options).
    * On rebrand, re-run the script and update `alt`.
    */
-  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Optimizely' },
-  /** Twitter/X handle of the organisation (e.g. '@optimizely'), for twitter:site. Empty = omitted. */
-  twitterSite: '@optimizely',
+  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Logisnext Americas' },
+  /**
+   * Twitter/X handle of the organisation (e.g. '@acme'), for twitter:site. Empty = omitted.
+   * Logisnext Americas has no X account (its site links to YouTube and LinkedIn only).
+   */
+  twitterSite: '',
 
   /** Header logo (place the asset in /public). */
-  logoSrc: '/Optimizely_Primary-Logo_Medium_Green_RGB.png',
-  logoAlt: 'Optimizely',
+  logoSrc: '/logisnext-logo.svg',
+  logoAlt: 'Logisnext',
 
   /** Top utility bar. */
   topNavLinks: [
-    { label: 'Partners', href: '#' },
-    { label: 'Support', href: '#' },
+    { label: 'Our Brands', href: '#' },
+    { label: 'US/CAN/MEX', href: '#' },
   ] satisfies NavLink[],
 
   /**
@@ -50,47 +53,47 @@ export const siteConfig = {
   /** Links that are not CMS pages (external sites, etc.), appended after the tree. */
   mainNavExtraLinks: [] as NavLink[],
   /** Header call-to-action button. */
-  primaryCta: { label: 'Get started free', href: '#' } satisfies NavLink,
-  /** Account / login button label. */
-  accountLabel: 'Log in',
+  primaryCta: { label: 'Find a Dealer', href: '#' } satisfies NavLink,
+  /** Account / login button label. Empty = no account button (Logisnext has no login). */
+  accountLabel: '',
 
   /** Footer. */
   footerTagline:
-    'Create, test, and optimize digital experiences that turn visitors into loyal customers.',
+    'Logisnext Americas is a leading provider of material handling solutions, offering scalable products and services from forklifts and automation to extensive fleet support.',
   footerColumns: [
     {
-      heading: 'Products',
+      heading: 'Our Brands',
       links: [
-        { label: 'Content Management', href: '#' },
-        { label: 'Experimentation', href: '#' },
-        { label: 'Commerce', href: '#' },
-        { label: 'Personalization', href: '#' },
+        { label: 'Cat Lift Trucks', href: '#' },
+        { label: 'Mitsubishi Forklift Trucks', href: '#' },
+        { label: 'Jungheinrich', href: '#' },
+        { label: 'UniCarriers', href: '#' },
       ],
     },
     {
-      heading: 'Solutions',
+      heading: 'Quick Links',
       links: [
-        { label: 'B2B Commerce', href: '#' },
-        { label: 'B2C Commerce', href: '#' },
-        { label: 'Digital Marketing', href: '#' },
-        { label: 'Customer Journeys', href: '#' },
+        { label: 'Careers', href: '#' },
+        { label: 'Parts', href: '#' },
+        { label: 'National Accounts', href: '#' },
+        { label: 'Customer Testimonials', href: '#' },
       ],
     },
     {
-      heading: 'Resources',
+      heading: 'Get In Touch',
       links: [
-        { label: 'Blog', href: '#' },
-        { label: 'Documentation', href: '#' },
-        { label: 'Community', href: '#' },
-        { label: 'Webinars', href: '#' },
+        { label: '2121 West Sam Houston Parkway North, Houston, Texas 77043', href: '#' },
+        { label: '(713)-365-1000', href: 'tel:+17133651000' },
+        { label: 'Contact Us', href: '#' },
+        { label: 'Find a Dealer', href: '#' },
       ],
     },
   ] satisfies FooterColumn[],
-  footerLegal: `© ${2026} Optimizely. All rights reserved.`,
+  footerLegal: `© ${2026} Logisnext Americas Inc.`,
   footerLegalLinks: [
     { label: 'Privacy Policy', href: '#' },
-    { label: 'Terms of Service', href: '#' },
-    { label: 'Cookie Settings', href: '#' },
+    { label: 'Terms & Conditions', href: '#' },
+    { label: 'Forced Labor Statement', href: '#' },
   ] satisfies NavLink[],
 } as const;
 

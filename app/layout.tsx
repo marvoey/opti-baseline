@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter } from "next/font/google";
+import { Libre_Franklin, Inter } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
@@ -9,18 +9,20 @@ import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
-// VC Nudge (Optimizely's display face) is a licensed face; Space Grotesk is the
-// closest free substitute — chunky, geometric grotesque with strong personality.
-const displayFont = Space_Grotesk({
+// Logisnext Americas uses Libre Franklin (headings, ExtraBold 800) and Inter
+// (body copy and buttons). Both are free Google Fonts (SIL Open Font License),
+// so these are the brand's own faces, not substitutes. Variable fonts: every
+// weight from 100 to 900 is available without listing them.
+const displayFont = Libre_Franklin({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  display: "swap",
 });
 
-// Die Grotesk B (the brand body face) → Inter as the closest neutral grotesque.
 const bodyFont = Inter({
   variable: "--font-body",
   subsets: ["latin"],
+  display: "swap",
 });
 
 /**

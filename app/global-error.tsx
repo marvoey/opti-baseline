@@ -40,12 +40,14 @@ export default function GlobalError({
             onClick={reset}
             style={{
               marginTop: '2rem',
-              borderRadius: '9999px',
-              background: '#1d5b9c',
+              borderRadius: '4px',
+              background: '#52778b',
               color: '#fff',
               fontWeight: 700,
-              padding: '0.75rem 1.5rem',
-              border: 'none',
+              fontSize: '0.875rem',
+              minHeight: '44px',
+              padding: '12px 16px',
+              border: '2px solid #52778b',
               cursor: 'pointer',
             }}
           >
