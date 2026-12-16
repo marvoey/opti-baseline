@@ -1,0 +1,220 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "093efa12a9c7ce2da20736fee8ff114c"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "72153c138b0818d7124970f396d6078a",
+      "contentType": "NerHeroBanner",
+      "displayName": "Digital Experience Monitoring 01 - Digital experience monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Digital experience monitoring",
+        "Eyebrow": "USER EXPERIENCE MONITORING SOLUTION",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "c7160c9fcad3a45f6b43fbb180884f2f",
+      "contentType": "NerLogoStrip",
+      "displayName": "Digital Experience Monitoring 02 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/cc8675195a611a96e642dc363859cbfe"
+          },
+          {
+            "reference": "cms://content/f443e2ec82cd1aecb44fd3bf0200b4d8"
+          },
+          {
+            "reference": "cms://content/65d6fc6a3dfb30e5ad96a12ac65b4a36"
+          },
+          {
+            "reference": "cms://content/057d6ccf631e24660ad95ffb3a370db3"
+          },
+          {
+            "reference": "cms://content/ec7345b325000e8fb68405f970b432b8"
+          }
+        ]
+      }
+    },
+    {
+      "key": "0c6b73044e6692fc5e5bbaa331177141",
+      "contentType": "NerCtaBand",
+      "displayName": "Digital Experience Monitoring 03 - Report: Doubling down: A 2x DEM Leader",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Report: Doubling down: A 2x DEM Leader",
+        "Text": "New Relic named a Leader in the 2025 Gartner® Magic Quadrant™ for Digital Experience Monitoring (DEM)",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-dem"
+        }
+      }
+    },
+    {
+      "key": "a4ae526a5fad5b3bae007839d57aafb5",
+      "contentType": "NerIntroVideo",
+      "displayName": "Digital Experience Monitoring 04 - Eliminate interruptions in digital experiences",
+      "properties": {
+        "Background": "white",
+        "Heading": "Eliminate interruptions in digital experiences",
+        "Body": {
+          "html": "<p>Tackle issues before they become problems for customers, with a fully integrated AI-powered DEM solution.</p>"
+        }
+      }
+    },
+    {
+      "key": "6e033b63f8cc347ed7fcefc5dfd874ee",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Digital Experience Monitoring 05 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/e5e3f9f79d3ec231638498a0d8e37240"
+          },
+          {
+            "reference": "cms://content/0f139ae63b03ff0c9a03f9c65745ea2f"
+          },
+          {
+            "reference": "cms://content/4a245102b72f1c7f28bce1c61a590339"
+          },
+          {
+            "reference": "cms://content/ea40ee2ea82986a28da98526550bd769"
+          },
+          {
+            "reference": "cms://content/df0fb1e5e4ebb189f1d70b9be5b8b983"
+          },
+          {
+            "reference": "cms://content/15c0322d7dfdeac19a00752d2acfef59"
+          }
+        ]
+      }
+    },
+    {
+      "key": "60fad7b34833fd5a20224993588d92ed",
+      "contentType": "NerImageTextRow",
+      "displayName": "Digital Experience Monitoring 06 - Fix everything customers don’t like, faster",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "REAL USER MONITORING",
+        "Heading": "Fix everything customers don’t like, faster",
+        "Body": {
+          "html": "<ul><li>Leverage AI-powered session summaries to highlight customer issues—no need to review hours of user sessions</li><li><a href=\"https://newrelic.com/platform/agentic-integrations\">Agentic integrations</a> with GitHub and ServiceNow bring observability data to add productivity</li><li>Aggregate your learnings beyond the frontend to improve system performance and customer satisfaction</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/mfipjngwul",
+        "VideoTitle": "Fix everything customers don’t like, faster"
+      }
+    },
+    {
+      "key": "e3b131109e8e38a9461a4393f14c29cd",
+      "contentType": "NerImageTextRow",
+      "displayName": "Digital Experience Monitoring 07 - Experience your apps through the eyes of your users",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "MOBILE USER MONITORING",
+        "Heading": "Experience your apps through the eyes of your users",
+        "Body": {
+          "html": "<ul><li>Troubleshoot faster with full-stack visibility by reviewing replays alongside detailed telemetry data for comprehensive mobile debugging</li><li>Record relevant sessions automatically through errored-session sampling that captures only valuable engineering data, with full API control over recording triggers</li><li>Receive out-of-the-box privacy and security with no PII collected, fully customizable masking, and server-side configuration updates independent of app adoption cycles</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/mobile-monitoring/mobile-monitoring-ui/mobile-session-replay/"
+        }
+      }
+    },
+    {
+      "key": "4b2dfee5a41edd3f76055523034faf85",
+      "contentType": "NerImageTextRow",
+      "displayName": "Digital Experience Monitoring 08 - Build your reputation for mobile excellence",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "DATA-DRIVEN INSIGHTS",
+        "Heading": "Build your reputation for mobile excellence",
+        "Body": {
+          "html": "<ul><li>Visualize crash patterns instantly by analyzing user journeys in real time</li><li>Improve analysis with full context, including app version, device, OS, and carrier</li><li>Understand the user action that caused the error and prevent future crashes with AI session summaries</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/bxpu4wwtsj",
+        "VideoTitle": "Build your reputation for mobile excellence"
+      }
+    },
+    {
+      "key": "8f0344849549ab1fd7d82e8a7ae0f448",
+      "contentType": "NerImageTextRow",
+      "displayName": "Digital Experience Monitoring 09 - Test your way to what customers want",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "SIMULATED USER TESTING",
+        "Heading": "Test your way to what customers want",
+        "Body": {
+          "html": "<ul><li>Use synthetics to determine user experiences under specific conditions for flawless interactions</li><li>Trace the connections between endpoint performance and application to business health</li><li>Add synthetic monitoring to CI/CD pipelines for performance optimization and problem resolution</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/znm8s5116k",
+        "VideoTitle": "Test your way to what customers want"
+      }
+    },
+    {
+      "key": "3cd06b7f43441a64fa9c3352f9c465a1",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Digital Experience Monitoring 10 - Related Resources",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Related Resources",
+        "Cards": [
+          {
+            "reference": "cms://content/99f4fc5a0e1f1e9c01a4684527fa9603"
+          },
+          {
+            "reference": "cms://content/6c29aa1b8320af70fb9da435c1247938"
+          },
+          {
+            "reference": "cms://content/27768cb34afc7a27e72c3562d24679bf"
+          },
+          {
+            "reference": "cms://content/3ec0ffe323e85b43161b38ceba245e58"
+          },
+          {
+            "reference": "cms://content/1044fbfe00676cd4352264b2c3578d74"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2d3178b9c57dc076c23b622fa6f9728d",
+      "contentType": "NerCtaBand",
+      "displayName": "Digital Experience Monitoring 11 - Learn how to optimize user interactions",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Learn how to optimize user interactions",
+        "PrimaryButton": {
+          "text": "Get Started for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

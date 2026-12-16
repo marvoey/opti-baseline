@@ -1,0 +1,40 @@
+{
+  "page": "a815b398b16a832484601a7f4923f7e5",
+  "path": "/platform/federated-logs/",
+  "locale": "en",
+  "displayName": "Federated Logs",
+  "routeSegment": "federated-logs",
+  "properties": {
+    "MetaTitle": "AI-Powered Log Management & Monitoring Software",
+    "MetaDescription": "Federated Logs for data residency: keep log data in your own cloud region and query it there, alongside APM and infrastructure telemetry.",
+    "Content": [
+      {
+        "reference": "cms://content/9648c44d786630f212eff02f2a9f07f2"
+      },
+      {
+        "reference": "cms://content/ef9aa2db20a48bbd790cbcb08eba64bc"
+      },
+      {
+        "reference": "cms://content/0a99f13b5305da9b47325d0413656529"
+      },
+      {
+        "reference": "cms://content/0111210e5d6fbaeb7f12620cc19eb73a"
+      },
+      {
+        "reference": "cms://content/ae6c0090acf43320fff4594b146ce39f"
+      },
+      {
+        "reference": "cms://content/3b1aa59ed2ad78d234c84ca5b5782263"
+      },
+      {
+        "reference": "cms://content/2e2a71e387d626a3e47e2379158027cc"
+      },
+      {
+        "reference": "cms://content/b9b56649e43d2b8b129485e7dc040ce4"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

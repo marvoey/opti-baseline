@@ -1,0 +1,29 @@
+{
+  "page": "66e9532b055f39eb0e7a27c40f5f6ac7",
+  "path": "/site-navigation/",
+  "locale": "en",
+  "displayName": "Site navigation",
+  "routeSegment": "site-navigation",
+  "properties": {
+    "MetaTitle": "Site navigation",
+    "MetaDescription": "Holds the header menus. Not linked from the site.",
+    "RobotsDirectives": "noindex, nofollow",
+    "Content": [
+      {
+        "reference": "cms://content/fff38366a216efa85edd3ac330adb89a"
+      },
+      {
+        "reference": "cms://content/86adfb23d2424be32ff9c9f287fc718f"
+      },
+      {
+        "reference": "cms://content/a18bc7ee7903b8f8b1f499eeb9f48f82"
+      },
+      {
+        "reference": "cms://content/6cc8974453155d002947160b1739b47a"
+      },
+      {
+        "reference": "cms://content/4aba739660b75812baa9f9e5c587d321"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "34714b80da3cf8ca52b47b1a7817dd6c"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "325ddfc4b9230073ed3ab0d97fd0f118",
+      "contentType": "NerLogo",
+      "displayName": "DevOps Logo 05.1 - AB InBev",
+      "properties": {
+        "CompanyName": "AB InBev",
+        "Link": {
+          "text": "AB InBev",
+          "url": "https://newrelic.com/cusomers/ABInBev"
+        }
+      }
+    },
+    {
+      "key": "16bda14bc84b18be9a0ca5ba179423b1",
+      "contentType": "NerLogo",
+      "displayName": "DevOps Logo 05.2 - Hearst",
+      "properties": {
+        "CompanyName": "Hearst",
+        "Link": {
+          "text": "Hearst",
+          "url": "https://newrelic.com/customers/hearst"
+        }
+      }
+    },
+    {
+      "key": "b37fd5ce6866f2334ed298ee81bd47d2",
+      "contentType": "NerLogo",
+      "displayName": "DevOps Logo 05.3 - American Eagle Outfitters",
+      "properties": {
+        "CompanyName": "American Eagle Outfitters",
+        "Link": {
+          "text": "American Eagle Outfitters",
+          "url": "https://newrelic.com/customers/american-eagle-outfitters"
+        }
+      }
+    },
+    {
+      "key": "b79627eeaf2dffa0c74469daca3702ec",
+      "contentType": "NerLogo",
+      "displayName": "DevOps Logo 05.4 - H&R Block",
+      "properties": {
+        "CompanyName": "H&R Block",
+        "Link": {
+          "text": "H&R Block",
+          "url": "https://newrelic.com/customers/hr-block-canada"
+        }
+      }
+    },
+    {
+      "key": "f02efa174a953c00bb042cbd52478ff8",
+      "contentType": "NerFeatureCard",
+      "displayName": "DevOps Card 06.1 - 3 steps Car IQ took to refocus DevOps from infra maintenance to shipp…",
+      "properties": {
+        "Title": "3 steps Car IQ took to refocus DevOps from infra maintenance to shipping features",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/how-to-relic/devops-shipping-features-car-iq"
+        }
+      }
+    },
+    {
+      "key": "cebecd0d05383231cfbb095c2ff4e043",
+      "contentType": "NerFeatureCard",
+      "displayName": "DevOps Card 06.2 - Koneksa fuels medical research with observability",
+      "properties": {
+        "Title": "Koneksa fuels medical research with observability",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/koneksa"
+        }
+      }
+    },
+    {
+      "key": "3436248edad071e4472ad40b7e9a8ff6",
+      "contentType": "NerFeatureCard",
+      "displayName": "DevOps Card 06.3 - Toyota’s “TORO” accelerates a full model change to a mobility company",
+      "properties": {
+        "Title": "Toyota’s “TORO” accelerates a full model change to a mobility company",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/toyota"
+        }
+      }
+    }
+  ]
+}

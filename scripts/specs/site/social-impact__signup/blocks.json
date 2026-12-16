@@ -1,0 +1,154 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "a62e0bc54b48a53678966ca3355860ec"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "87afc7004a889a6f48ba8b4e0609f4d3",
+      "contentType": "NerHeroBanner",
+      "displayName": "Nonprofit 01 - Observability for Good",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Observability for Good",
+        "Subheading": "We’re committed to driving social impact and a better future. We support nonprofits with free and discounted access to our observability platform. Start now with three full platform users and 1,000 GB of data ingest for free!",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "4336e657e7893ece84f7cea956e3ad7c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Nonprofit 02 - Helping orgs like yours.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Helping orgs like yours.",
+        "Body": {
+          "html": "<p>The New Relic Observability for Good program empowers eligible nonprofits, NGOs, and charities with comprehensive visibility and insights to help them grow, thrive, and provide an outstanding experience to their members, donors, and beneficiaries in a data-driven world.</p><p><strong>Why Observability for Good?</strong></p><ul><li>To find, troubleshoot, and fix problems quickly using data, not opinions. </li><li>To improve your entire stack with one best-in-class monitoring platform. </li><li>To streamline and simplify your team’s work. </li><li>To focus on what matters most—driving your organization's mission!</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "8e411571710bf4e09a931c81e8415cc0",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Nonprofit 03 - Discover how nonprofits thrive with New Relic",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Discover how nonprofits thrive with New Relic",
+        "Cards": [
+          {
+            "reference": "cms://content/3f99e8f215b960c218c7d071c201652c"
+          },
+          {
+            "reference": "cms://content/8ad77b52cf3c026b707a68875bf80d18"
+          },
+          {
+            "reference": "cms://content/bd54e015690dfd5d2d4fb401cd545a06"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e31bfbd6ed25d2a48366f6da2e2288d6",
+      "contentType": "NerIntroVideo",
+      "displayName": "Nonprofit 04 - How can I join?",
+      "properties": {
+        "Background": "dark",
+        "Heading": "How can I join?"
+      }
+    },
+    {
+      "key": "ebf50947d6bf15e2a360e4a204fbed1f",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Nonprofit 05 - FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/9ca065c6df5ab45f8336a2ddf968c880"
+          },
+          {
+            "reference": "cms://content/9ab1edd70ae7eede002f782da9eca1a2"
+          },
+          {
+            "reference": "cms://content/71502a3791070a011647c020fd0c0211"
+          },
+          {
+            "reference": "cms://content/6bac41afce6212c7237bff8df56a321a"
+          },
+          {
+            "reference": "cms://content/e6d8dc6548a2c04409b94e203a451ab9"
+          },
+          {
+            "reference": "cms://content/9000f79dd0d7924f0a3b3d3b3ef9aac3"
+          },
+          {
+            "reference": "cms://content/aaf4eb1b89ee07142757634bfb08631a"
+          },
+          {
+            "reference": "cms://content/6f74903535d25bd8795fcc900db44d64"
+          },
+          {
+            "reference": "cms://content/51e21a6ecd2404497304994e8af6628c"
+          },
+          {
+            "reference": "cms://content/06ca5ec6b7f36fe7fd126ee65b429bf3"
+          },
+          {
+            "reference": "cms://content/491d4b47e17c19a2bb6919a5618a5df6"
+          },
+          {
+            "reference": "cms://content/df6c9fea74d51260249e2e7c8302f521"
+          },
+          {
+            "reference": "cms://content/1c4d199d3b18e59353535c26d592a427"
+          },
+          {
+            "reference": "cms://content/766b365ec77e7802bc5b538a47c5364d"
+          },
+          {
+            "reference": "cms://content/765fc3ed5f7c1f60b29d9d66e17b1dea"
+          },
+          {
+            "reference": "cms://content/ff3aea886ec13e07a59e73b73f4dd7e6"
+          },
+          {
+            "reference": "cms://content/1736aebc904e3d04d86ba0c37613d023"
+          },
+          {
+            "reference": "cms://content/a08311083af7d6722af3574f79c0bd91"
+          }
+        ]
+      }
+    },
+    {
+      "key": "9c0bf269e722843588dd0e75a4b24eca",
+      "contentType": "NerImageTextRow",
+      "displayName": "Nonprofit 06 - Ready to get started?",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Heading": "Ready to get started?",
+        "Body": {
+          "html": "<p>Sign up for your free New Relic account today.</p>"
+        },
+        "Button": {
+          "text": "Create Account",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    }
+  ]
+}

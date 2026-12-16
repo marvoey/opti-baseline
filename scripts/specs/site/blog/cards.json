@@ -1,0 +1,166 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "ae2f3030c3ed7e747fffbda3c9f7ef61"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "f3f1353a89b91ecf7bb12aa1ee879c8d",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.1 - Federated Logs helps you meet data residency requirements without run…",
+      "properties": {
+        "Title": "Federated Logs helps you meet data residency requirements without running a second logging…",
+        "Text": "4 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/federated-logs-data-residency"
+        }
+      }
+    },
+    {
+      "key": "0da43c1d6c60f82d5380b9a058e2a23d",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.2 - Set Up Governance Before You Spend",
+      "properties": {
+        "Title": "Set Up Governance Before You Spend",
+        "Text": "5 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/govern-observability-spend-set-up"
+        }
+      }
+    },
+    {
+      "key": "5249b0895291f4d8a69b0c9e8897e35a",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.3 - Infrastructure 360: discover resources, map relationships, and track…",
+      "properties": {
+        "Title": "Infrastructure 360: discover resources, map relationships, and track changes",
+        "Text": "6 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/infrastructure-monitoring/infrastructure-360-generally-available"
+        }
+      }
+    },
+    {
+      "key": "40099927f733c10db8e1d09c66f6fe24",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.4 - What Road Trips and Production Deploys Have in Common",
+      "properties": {
+        "Title": "What Road Trips and Production Deploys Have in Common",
+        "Text": "6 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/ai/what-road-trips-and-production-deploys-have-in-common"
+        }
+      }
+    },
+    {
+      "key": "18356607d54a8da706f368a8bc776fbf",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.5 - Why engineering fundamentals matter more than ever",
+      "properties": {
+        "Title": "Why engineering fundamentals matter more than ever",
+        "Text": "4 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/ai/why-engineering-fundamentals-matter-more-than-ever"
+        }
+      }
+    },
+    {
+      "key": "51c749cbc7b561a51649870eb5b69bd2",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.6 - New Relic observability for SAP cloud edition is generally available",
+      "properties": {
+        "Title": "New Relic observability for SAP cloud edition is generally available",
+        "Text": "4 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/new-relic-observability-for-sap-cloud-edition-is-generally-available"
+        }
+      }
+    },
+    {
+      "key": "3fb4c6ee9b40531547f53ae7a466fd93",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.7 - How we cut Claude Code costs by 71% with OpenTelemetry and New Relic",
+      "properties": {
+        "Title": "How we cut Claude Code costs by 71% with OpenTelemetry and New Relic",
+        "Text": "13 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/how-we-cut-claude-code-costs-by-71-with-opentelemetry-and-newrelic"
+        }
+      }
+    },
+    {
+      "key": "b80651dcdb9ffc426356e2b6e859ab8a",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.8 - re:Invent—Announcing the next frontier of New Relic + AWS AI and SAP…",
+      "properties": {
+        "Title": "re:Invent—Announcing the next frontier of New Relic + AWS AI and SAP innovations",
+        "Text": "4 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/reinvent-announcing-the-next-frontier-of-new-relic-aws-ai-and-sap-innovations"
+        }
+      }
+    },
+    {
+      "key": "975fa45b738c021e61ea935c3a71f759",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.9 - Accelerate SAP Modernization on AWS with New Relic Observability",
+      "properties": {
+        "Title": "Accelerate SAP Modernization on AWS with New Relic Observability",
+        "Text": "1 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/new-relic-observability-sap-cloud-edition-ga"
+        }
+      }
+    },
+    {
+      "key": "da69cc73f022abeee42a8631df6790a8",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.10 - Manage observability as code with Terraform",
+      "properties": {
+        "Title": "Manage observability as code with Terraform",
+        "Text": "1 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/observability-as-code-terraform"
+        }
+      }
+    },
+    {
+      "key": "94defd25932fd7b0a5e5401618d5c76e",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.11 - Introducing New Relic AI playground and datasets",
+      "properties": {
+        "Title": "Introducing New Relic AI playground and datasets",
+        "Text": "5 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets"
+        }
+      }
+    },
+    {
+      "key": "d4f83ba41d446bddf6cb3260dfcfffa4",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Blog Card 01.12 - What is New Relic Compute? A Five-Minute Guide",
+      "properties": {
+        "Title": "What is New Relic Compute? A Five-Minute Guide",
+        "Text": "3 min read",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/what-is-new-relic-compute"
+        }
+      }
+    }
+  ]
+}

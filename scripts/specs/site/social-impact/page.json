@@ -1,0 +1,22 @@
+{
+  "page": "dfc0099baa0b51833c34e0c036ce2f91",
+  "path": "/social-impact/",
+  "locale": "en",
+  "displayName": "Social Impact",
+  "routeSegment": "social-impact",
+  "properties": {
+    "MetaTitle": "Social Impact",
+    "MetaDescription": "Observability for Good: New Relic for nonprofits and social impact.",
+    "Content": [
+      {
+        "reference": "cms://content/7655bcd44327439e39a1e9763304bb85"
+      },
+      {
+        "reference": "cms://content/53ec03465c3e22fddc73016c356ffbdc"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

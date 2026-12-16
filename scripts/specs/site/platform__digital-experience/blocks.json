@@ -1,0 +1,67 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "b61deb575827d7aa39d2d9fa240da21a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "6fad915841f892748cf3027f4394d62f",
+      "contentType": "NerHeroBanner",
+      "displayName": "Digital Experience Monitoring 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "Platform",
+        "Heading": "Digital Experience Monitoring",
+        "Subheading": "See every user's experience across web, mobile and streaming, and fix friction before it costs you.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "0e6ddbaed3013fdbfb3bc641682eb87a",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Digital Experience Monitoring 02 - Capabilities",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Everything in Digital Experience Monitoring",
+        "HeaderButton": {
+          "text": "View Platform",
+          "url": "cms://content/8759bd782850ba80dfa60e965a4467d8"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/3abb593a5c6a7737c6d227a7b19c7f8b"
+          },
+          {
+            "reference": "cms://content/f01cb7dca28c316f9ef2f271a239af06"
+          },
+          {
+            "reference": "cms://content/21da4e2768db96d230bae6ceca6e6762"
+          },
+          {
+            "reference": "cms://content/e1bbd7136a8206b7ffef17f33cc21239"
+          },
+          {
+            "reference": "cms://content/151ee22f0936c997a60d70482f0b828a"
+          },
+          {
+            "reference": "cms://content/ef1fed891ee4dd0fefaaf3cf56f784ce"
+          },
+          {
+            "reference": "cms://content/d305fcf42ca9c2e4b855169fa6e8b32d"
+          }
+        ]
+      }
+    }
+  ]
+}

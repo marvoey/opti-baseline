@@ -1,0 +1,162 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "38e0c4cce0c8b258b257b4ac14214142"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a2e935ecfe4c8654499945624de0f659",
+      "contentType": "NerHeroBanner",
+      "displayName": "New Relic AI 01 - New Relic AI",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic AI",
+        "Subheading": "Unlock observability for all. Get deep insights from heaps of telemetry data using everyday language and seamlessly integrated platform experiences.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "3aa5c88509f2a34e7f7ce8656470e7c9",
+      "contentType": "NerIntroVideo",
+      "displayName": "New Relic AI 02 - Get instant insights with New Relic AI.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Get instant insights with New Relic AI."
+      }
+    },
+    {
+      "key": "afb94491506f2837470faaf7326d6682",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic AI 03 - What can you ask New Relic AI?",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "What can you ask New Relic AI?",
+        "Cards": [
+          {
+            "reference": "cms://content/947e8c1c1bd30d431efa2c63dfbc628c"
+          },
+          {
+            "reference": "cms://content/da613c1b739530f048b2b07ccf38536d"
+          },
+          {
+            "reference": "cms://content/9bd01160bd17d248daccdbc89826fe1a"
+          },
+          {
+            "reference": "cms://content/e4c9646be2d9ecfd2d1e832364eb4f9c"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ec189c0fa3ddab9c0741a2e73a9ee4b8",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic AI 04 - Level up your DevOps game in minutes.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Level up your DevOps game in minutes.",
+        "Body": {
+          "html": "<p>Improve uptime and reliability with AI-powered insights from across your stack. New Relic AI can help you instrument your system, generate system health reports, and identify alert coverage gaps for full-stack observability.</p>"
+        }
+      }
+    },
+    {
+      "key": "6f3d76cb0ee8f4d131367531e6d9dfd4",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic AI 05 - Get to know your system with everyday language.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Get to know your system with everyday language.",
+        "Body": {
+          "html": "<p>Using large language models (LLMs) like OpenAI’s GPT-4, New Relic AI can translate natural language into queries, and explain what query results mean for your system and business. Now everyone, even execs, can be on the same page—in more than 50 languages.</p>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/uidpxbsl54",
+        "VideoTitle": "Get to know your system with everyday language."
+      }
+    },
+    {
+      "key": "c49e43daa3ab92832e9f000b4ff8a8cd",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic AI 06 - Get AI assistance investigating system changes.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Get AI assistance investigating system changes.",
+        "Body": {
+          "html": "<p>New to your system? Confused about a recent change? Need help starting your triage process? New Relic AI will analyze your telemetry data and software stack to direct you to what needs your attention.</p>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/b1d6a84kcu",
+        "VideoTitle": "Get AI assistance investigating system changes."
+      }
+    },
+    {
+      "key": "eb4cb9f0e14ca85f753d40464379b367",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic AI 07 - Enjoy smoother deployments with AI-powered troubleshooting.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Enjoy smoother deployments with AI-powered troubleshooting.",
+        "Body": {
+          "html": "<p>Improve mean time to resolution (MTTR) with the press of a button. New Relic AI can help pinpoint, explain, and apply fixes to code-level errors right in your IDE.</p>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/3nz3f35y02",
+        "VideoTitle": "Enjoy smoother deployments with AI-powered troubleshooting."
+      }
+    },
+    {
+      "key": "f8c36c8f5d6d27c10c930c4201d0760e",
+      "contentType": "NerFaqAccordion",
+      "displayName": "New Relic AI 08 - Learn more about New Relic AI.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Learn more about New Relic AI.",
+        "Questions": [
+          {
+            "reference": "cms://content/5e565415c658c3f01aa69cc3b7174a77"
+          },
+          {
+            "reference": "cms://content/3b7ad6f817973bbd8ded9e4ff162625b"
+          },
+          {
+            "reference": "cms://content/84831c0df9bf78447fb46937071fc296"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f87dd78245d9de446ee19c3416c25bb3",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic AI 09 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/5090795cc42a96a64d5adc24414021df"
+          },
+          {
+            "reference": "cms://content/0f2922a2a1aec60f16a3bbbd148478b1"
+          },
+          {
+            "reference": "cms://content/fe379e1ae8f62a97726ca2f910e6c946"
+          }
+        ]
+      }
+    }
+  ]
+}

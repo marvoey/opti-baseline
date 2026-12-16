@@ -1,0 +1,73 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "8f911a105707f2bc09517b679cb832a3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "082265f3f564329a0d8307abacb9c788",
+      "contentType": "NerFeatureCard",
+      "displayName": "Public Sector Card 02.1 - Manage Complex Systems",
+      "properties": {
+        "Title": "Manage Complex Systems",
+        "Text": "Reduce risk and get critical info on app dependencies."
+      }
+    },
+    {
+      "key": "929f38ad07bc6dcb2467e6dbd2e8112a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Public Sector Card 02.2 - Visibility into critical workloads",
+      "properties": {
+        "Title": "Visibility into critical workloads",
+        "Text": "Get a single, shared view of citizen interactions and channels."
+      }
+    },
+    {
+      "key": "5b4591dbf845f0f22d9ceccd68aeff51",
+      "contentType": "NerFeatureCard",
+      "displayName": "Public Sector Card 02.3 - End-to-end AI observability",
+      "properties": {
+        "Title": "End-to-end AI observability",
+        "Text": "Development and ops teams measure success and fix problems faster."
+      }
+    },
+    {
+      "key": "3d1c231a9238354b4a4f1edc920bd5d5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Public Sector Card 07.1 - New Relic Named a Leader in the 2026 IDC MarketScape for Worldwide AI…",
+      "properties": {
+        "Title": "New Relic Named a Leader in the 2026 IDC MarketScape for Worldwide AIOps",
+        "Button": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/report/idc-marketscape-worldwide-aiops"
+        }
+      }
+    },
+    {
+      "key": "50c6c24540caa07e7d6282781c77338b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Public Sector Card 07.2 - New Relic announces its commitment to achieving FedRAMP High authoriz…",
+      "properties": {
+        "Title": "New Relic announces its commitment to achieving FedRAMP High authorization",
+        "Button": {
+          "text": "Read Solutions Brief",
+          "url": "https://newrelic.com/sites/default/files/2026-06/New-Relic-FedRAMP-High-solution-06-2026.pdf"
+        }
+      }
+    },
+    {
+      "key": "7ffb630a5e14d20bdb177e8dd7c7edd6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Public Sector Card 07.3 - 2026 AI Impact Report",
+      "properties": {
+        "Title": "2026 AI Impact Report",
+        "Button": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/report/ai-impact-2026"
+        }
+      }
+    }
+  ]
+}

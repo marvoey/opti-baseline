@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "3a734080c3903ee3206c7c94d7141a32"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "9d33b1ebc6b1972705ac2fd44c341264",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 02.1 - Raise quality of experience (QoE).",
+      "properties": {
+        "Title": "Raise quality of experience (QoE).",
+        "Text": "Analyze video/ad reliability, engagement, and quality metrics."
+      }
+    },
+    {
+      "key": "d5ffd5ccbc18af4c78beaf1887385ada",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 02.2 - Maximize viewer engagement.",
+      "properties": {
+        "Title": "Maximize viewer engagement.",
+        "Text": "Track video/ad completion rates and concurrent view trends."
+      }
+    },
+    {
+      "key": "cfa599acdc31b1f5ce42afe7340595da",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 02.3 - Troubleshoot faster.",
+      "properties": {
+        "Title": "Troubleshoot faster.",
+        "Text": "Correlate client-side and backend data to resolve streaming issues faster."
+      }
+    },
+    {
+      "key": "9c0c4d325651bcf2cd8cd0fedd73176f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 02.4 - See what bugs customers.",
+      "properties": {
+        "Title": "See what bugs customers.",
+        "Text": "Visualize individual user sessions to pinpoint video playback issues."
+      }
+    },
+    {
+      "key": "56cb826221d7293e365ea531e06a80b4",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 06.1 - New Relic Now+ 2025: Announcements for digital experience monitoring…",
+      "properties": {
+        "Title": "New Relic Now+ 2025: Announcements for digital experience monitoring (DEM)",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-digital-experience-monitoring"
+        }
+      }
+    },
+    {
+      "key": "2c393c7775291c53ad0755a3ef53b4c0",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 06.2 - Unlocking observability analytics for QoE with Bitmovin and New Relic",
+      "properties": {
+        "Title": "Unlocking observability analytics for QoE with Bitmovin and New Relic",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/how-to-relic/unlocking-observability-analytics-for-qoe-with-bitmovin-and-new-relic"
+        }
+      }
+    },
+    {
+      "key": "7a59ea75cdafaf00f762962b5a55933a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Streaming Video and Ads Intelligence Card 06.3 - The observability challenge for media streaming",
+      "properties": {
+        "Title": "The observability challenge for media streaming",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/best-practices/media-streaming-observability"
+        }
+      }
+    }
+  ]
+}

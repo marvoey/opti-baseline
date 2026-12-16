@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "18069a984439b74c660c837ba89503f8"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "bb64306e0a8c7a1e7e3e6a34d449ba54",
+      "contentType": "NerHeroBanner",
+      "displayName": "Logs and Platform Capabilities 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "Platform",
+        "Heading": "Logs and Platform Capabilities",
+        "Subheading": "Logs, dashboards, alerts and the platform capabilities that tie all of your telemetry together.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "baf83bc98a03a497ddc7bb640d5033bb",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Logs and Platform Capabilities 02 - Capabilities",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Everything in Logs and Platform Capabilities",
+        "HeaderButton": {
+          "text": "View Platform",
+          "url": "cms://content/8759bd782850ba80dfa60e965a4467d8"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/e5053fa4dbc222e5d87a690e5daced15"
+          },
+          {
+            "reference": "cms://content/24ce52705abedf4b2e8b93e04d19a702"
+          },
+          {
+            "reference": "cms://content/4ab29ba932c552308a480dd92f67a0a3"
+          },
+          {
+            "reference": "cms://content/640ff239d137798451d95b35d6f3de1e"
+          },
+          {
+            "reference": "cms://content/f0af3ae26732f445d6ba9b60a94e56f9"
+          },
+          {
+            "reference": "cms://content/e09b0038008cdbaf79eb3e9fe555e6ef"
+          },
+          {
+            "reference": "cms://content/5b485a83c4c7f19442dfbc038fca1148"
+          },
+          {
+            "reference": "cms://content/31401dcc623a7f4d5d6436a02cc02c25"
+          },
+          {
+            "reference": "cms://content/b5360505c173836ade83c3614dfd2406"
+          },
+          {
+            "reference": "cms://content/eb7889acad698a6ad2bb7ce4a4a43c98"
+          },
+          {
+            "reference": "cms://content/7a98fe531556ef1785001db94d8854c9"
+          },
+          {
+            "reference": "cms://content/cc7aea47622dc28bd5338a8943fa696b"
+          }
+        ]
+      }
+    }
+  ]
+}

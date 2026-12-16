@@ -1,0 +1,199 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "6cec70339f745f846cd5ea626b19e08f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "055a6176f55a52b5fcb66f8cb486252e",
+      "contentType": "NerIntroVideo",
+      "displayName": "Platform 01 - Where system performance means business",
+      "properties": {
+        "Background": "white",
+        "Eyebrow": "INTELLIGENT OBSERVABILITY PLATFORM",
+        "Heading": "Where system performance means business",
+        "Body": {
+          "html": "<p>Bring telemetry, operational context, AI, and business data together for better, faster decisions.</p>"
+        },
+        "Button": {
+          "text": "Get Started for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    },
+    {
+      "key": "963502cc011f1c9737c4a954d3025b51",
+      "contentType": "NerIntroVideo",
+      "displayName": "Platform 02 - AI built in. Not bolted on.",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "Grounded Intelligence",
+        "Heading": "AI built in. Not bolted on.",
+        "Body": {
+          "html": "<p>Intelligence grounded in your telemetry and team knowledge — so it answers, alerts, diagnoses, and acts on evidence.</p>"
+        }
+      }
+    },
+    {
+      "key": "e46793ca0b19ab0f9f02780ac0e453aa",
+      "contentType": "NerTabbedShowcase",
+      "displayName": "Platform 03 - TabbedShowcase",
+      "properties": {
+        "Background": "dark",
+        "Tabs": [
+          {
+            "reference": "cms://content/2e5e44fcfed313849b620abaff1b1ea4"
+          },
+          {
+            "reference": "cms://content/aae37210d20aa6d353afe634d6a5abbe"
+          },
+          {
+            "reference": "cms://content/1f344f40c41387048ffbbbe9b8c9c7c1"
+          },
+          {
+            "reference": "cms://content/5cf98c00088e30c0c181f70430e19005"
+          },
+          {
+            "reference": "cms://content/780ff401a1dca79f0b7e7a5dfc69d593"
+          }
+        ]
+      }
+    },
+    {
+      "key": "65a7281e288ad01c9f3f165257022d56",
+      "contentType": "NerIntroVideo",
+      "displayName": "Platform 04 - Any data source. You decide.",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "One Unified Data Layer",
+        "Heading": "Any data source. You decide.",
+        "Body": {
+          "html": "<p>Every signal your business runs on, in one place.</p>"
+        }
+      }
+    },
+    {
+      "key": "7fa68359ddc899d2c7018e445991d57d",
+      "contentType": "NerTabbedShowcase",
+      "displayName": "Platform 05 - TabbedShowcase",
+      "properties": {
+        "Background": "dark",
+        "Tabs": [
+          {
+            "reference": "cms://content/c700a445d735eaa279d8899f57b2f743"
+          },
+          {
+            "reference": "cms://content/745f218d6abd8455a73794a2d4a158b5"
+          },
+          {
+            "reference": "cms://content/e49e87815eabd2b46eb55a857f5344d8"
+          },
+          {
+            "reference": "cms://content/eadd8dfe32da1b9bef6a87b9c6bc4197"
+          },
+          {
+            "reference": "cms://content/fdc7e6c794f3564f51b96ae4a816a7a5"
+          }
+        ]
+      }
+    },
+    {
+      "key": "15ef72caf23fcc62cf1c64d8eff20d5b",
+      "contentType": "NerIntroVideo",
+      "displayName": "Platform 06 - From kernel to customer. All in one place.",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "Complete Observability",
+        "Heading": "From kernel to customer. All in one place.",
+        "Body": {
+          "html": "<p>Correlate applications, infrastructure, logs, digital experiences, AI systems, and business outcomes.</p>"
+        }
+      }
+    },
+    {
+      "key": "07c94f699642513b16f10bbb98b1cec3",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Platform 07 - FeatureCardGrid",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/ae4b890778190dcc0e0139e52f653487"
+          },
+          {
+            "reference": "cms://content/971e136eda9fc959982dfcd1be4627a3"
+          },
+          {
+            "reference": "cms://content/8b6e9416b2cac4283f609c3a0a534a4d"
+          },
+          {
+            "reference": "cms://content/d02f302e831e87e9608837beba28256c"
+          },
+          {
+            "reference": "cms://content/c7ea172064c50206f99a8ee780329e49"
+          },
+          {
+            "reference": "cms://content/bf98461bbbd12008b059c9d31a7a0d95"
+          }
+        ]
+      }
+    },
+    {
+      "key": "47d4d82bd62eca4d8f296f37e070e3f0",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Platform 08 - Built for teams that ship at scale",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Eyebrow": "ENTERPRISE CUSTOMERS",
+        "Heading": "Built for teams that ship at scale",
+        "Cards": [
+          {
+            "reference": "cms://content/80e9b7e32f793fbf45cd937bc5c91e52"
+          },
+          {
+            "reference": "cms://content/d015f51b6bfc2335ed191367c084fd15"
+          },
+          {
+            "reference": "cms://content/53d11a263455accf74f65e5a431a05e9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "6fa0c5a872c6553813b4d9613bd1a518",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Platform 10 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/47afb15241b913b3d9c141aa8841f83b"
+          },
+          {
+            "reference": "cms://content/420c570e332d319b064ddc69cec0ee4e"
+          },
+          {
+            "reference": "cms://content/ace750c79377a2f26e51e0f098ce325f"
+          },
+          {
+            "reference": "cms://content/3144efeb1cd9b8bb85d806e4b128de5d"
+          },
+          {
+            "reference": "cms://content/a29da0e5935c0733430dd1e0dfbdd1dc"
+          },
+          {
+            "reference": "cms://content/7a0e1b74bc0883fc332d1395d9f9af5a"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "d5739e4274a2943a2313293e75171dc9"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "9ca065c6df5ab45f8336a2ddf968c880",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.1 - How can I join?",
+      "properties": {
+        "Question": "How can I join?",
+        "Answer": {
+          "html": "<ol><li>You'll need a <a href=\"cms://content/d06d2ac617f9b26156a3f74303b651f3\">free New Relic account</a> to get started. </li><li>Check out our <a href=\"https://docs.newrelic.com/docs/accounts/accounts/subscription-pricing/eligibility-guidelines-new-relic-nonprofit-program\">eligibility guidelines</a> to see if your nonprofit qualifies.</li><li>Click Sign Up on this page. </li><li>You’ll be directed to our validation partner, Goodstack, who will facilitate the validation process with you.</li><li>Once verified via our validation partner Goodstack, you will be required to sign an order form with New Relic. When this form has been processed and approved your nonprofit benefits will be added onto your New Relic account. This process may take up to three to five business days.</li></ol><p><a href=\"https://page.techsoup.org/validation-services\">Need help? Have questions? Email us at o4ginfo@newrelic.com.</a></p>"
+        }
+      }
+    },
+    {
+      "key": "9ab1edd70ae7eede002f782da9eca1a2",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.2 - Am I eligible?",
+      "properties": {
+        "Question": "Am I eligible?",
+        "Answer": {
+          "html": "<p>Many global nonprofit, charity, and NGO organizations are eligible for the New Relic Observability for Good program. First, the organization must have a recognized legal status in their respective country equal to 501(c)(3) status under the United States Internal Revenue Code, with certain exceptions. Second, all organizations must be verified by our validation partner: Goodstack. <a href=\"https://docs.newrelic.com/docs/accounts/accounts/subscription-pricing/eligibility-guidelines-new-relic-nonprofit-program/\">Review our eligibility guidelines here.</a></p>"
+        }
+      }
+    },
+    {
+      "key": "71502a3791070a011647c020fd0c0211",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.3 - What does the program include?",
+      "properties": {
+        "Question": "What does the program include?",
+        "Answer": {
+          "html": "<p>All eligible organizations receive:</p><ul><li>3 standard full-stack observability seats (additional Standard seats are $99 per user)</li><li>1 TB/month of data ingest to New Relic platform</li><li>Data Plus:<ul><li>SAML SSO (single sign-on)</li><li>10k Synthetics checks included every month</li><li>Extended data retention</li><li>Up to 10x the max duration per query and 3x the max query limit </li><li>Advanced logs obfuscation controls</li><li>Enhanced streaming and historical-data exports</li><li>New Relic Security RX</li><li>Cloud provider choice </li><li>You can also access governance, and compliance capabilities, including FedRAMP Moderate and HIPAA eligibility.</li></ul></li><li>Ticketed support</li></ul><p>Many global nonprofits, NGOs, .orgs, and charity organizations qualify.</p><p><a href=\"https://docs.newrelic.com/docs/accounts/accounts/subscription-pricing/eligibility-guidelines-new-relic-nonprofit-program\">See full eligibility requirements</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "6bac41afce6212c7237bff8df56a321a",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.4 - I’m already a New Relic customer. Can I still apply to get better pri…",
+      "properties": {
+        "Question": "I’m already a New Relic customer. Can I still apply to get better pricing?",
+        "Answer": {
+          "html": "<p>Please email o4ginfo@newrelic.com with your <a href=\"https://docs.newrelic.com/docs/accounts/accounts-billing/account-structure/account-id/\">Account ID</a> number and organization name. We’d love to connect and see how we can welcome you to the program.</p>"
+        }
+      }
+    },
+    {
+      "key": "e6d8dc6548a2c04409b94e203a451ab9",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.5 - I’m a current Observability for Good customer and I have a question a…",
+      "properties": {
+        "Question": "I’m a current Observability for Good customer and I have a question about my account. Who do I contact?",
+        "Answer": {
+          "html": "<p>We’re thrilled to hear from you. If you need <a href=\"https://docs.newrelic.com/docs/new-relic-solutions/solve-common-issues/find-help-use-support-portal/\">technical support</a>, please open a ticket. If you have a question about the O4G program, please email o4ginfo@newrelic.com to connect with us.</p>"
+        }
+      }
+    },
+    {
+      "key": "9000f79dd0d7924f0a3b3d3b3ef9aac3",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.6 - What is New Relic?",
+      "properties": {
+        "Question": "What is New Relic?",
+        "Answer": {
+          "html": "<p>New Relic is a platform that helps you build better software. So, what does that mean? You can bring in data from any digital source so that you can understand your tech stack, systems, and applications and know how to improve them. We help every engineer do their best work at every single stage of the software development lifecycle.</p>"
+        }
+      }
+    },
+    {
+      "key": "aaf4eb1b89ee07142757634bfb08631a",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.7 - What does New Relic do?",
+      "properties": {
+        "Question": "What does New Relic do?",
+        "Answer": {
+          "html": "<p>New Relic instruments your application at a code level through the use of one of our many language agents. New Relic is by technical definition a software as a service (SaaS) that brings all of your data together across your technology stack, allowing you to analyze your data and fix any problems in your infrastructure.</p>"
+        }
+      }
+    },
+    {
+      "key": "6f74903535d25bd8795fcc900db44d64",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.8 - Why do I need New Relic?",
+      "properties": {
+        "Question": "Why do I need New Relic?",
+        "Answer": {
+          "html": "<p>New Relic gives you the ability to go back in time to figure out what happened when things go wrong with your web applications. To dig deep into your data logs. To visualize your data in insightful new ways. New Relic automatically uses agents to gather metrics from your applications and send them to New Relic so you can monitor your application via dashboards.</p>"
+        }
+      }
+    },
+    {
+      "key": "51e21a6ecd2404497304994e8af6628c",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.9 - Who is New Relic for?",
+      "properties": {
+        "Question": "Who is New Relic for?",
+        "Answer": {
+          "html": "<p>New Relic is an ultimate software engineering system, but you don’t have to be a technical superstar to use New Relic. New Relic is easy to use to explore all of your web system’s overall performance checks. New Relic offers pre-built dashboards, already configured data visualizations, and tooling perfect for pulling together reports in a snap for technical PMs, technical account managers, help desk support staff, product managers, and operations managers.</p>"
+        }
+      }
+    },
+    {
+      "key": "06ca5ec6b7f36fe7fd126ee65b429bf3",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.10 - What else can New Relic do, other than monitoring your web applicatio…",
+      "properties": {
+        "Question": "What else can New Relic do, other than monitoring your web applications?",
+        "Answer": {
+          "html": "<p>New Relic is also a powerful data analytics tool that allows you to explore and visualize your mobile apps’, servers’ and browser’s data patterns, errors, and problems to discover truly unique data insights.</p>"
+        }
+      }
+    },
+    {
+      "key": "491d4b47e17c19a2bb6919a5618a5df6",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.11 - Can you tell me ten awesome benefits I might not know New Relic offer…",
+      "properties": {
+        "Question": "Can you tell me ten awesome benefits I might not know New Relic offers?",
+        "Answer": {
+          "html": "<ol><li>Real-time monitoring</li><li>Manage complex systems</li><li>Improve client-side experiences</li><li>Build and run better software</li><li>Eliminate data silos</li><li>Add end-to-end visibility</li><li>Improve cross-team collaboration</li><li>Perpetual free tier</li><li>Full context in one place</li><li>Mobile app monitoring</li></ol>"
+        }
+      }
+    },
+    {
+      "key": "df6c9fea74d51260249e2e7c8302f521",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.12 - How can I install New Relic to monitor my web applications?",
+      "properties": {
+        "Question": "How can I install New Relic to monitor my web applications?",
+        "Answer": {
+          "html": "<p>Get started with New Relic in just a few short steps:</p><ol><li><a href=\"cms://content/ab3e350475de89c842a24b7e16707fc0\">Sign up</a> for a New Relic Observability for Good (O4G) account.</li><li>Install the language agent for your app: C, Go, Java, .Net, Node.js, PHP, Python, or Ruby.</li></ol>"
+        }
+      }
+    },
+    {
+      "key": "1c4d199d3b18e59353535c26d592a427",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.13 - Observability. What does that mean?",
+      "properties": {
+        "Question": "Observability. What does that mean?",
+        "Answer": {
+          "html": "<p>New Relic thinks about observability as a way to monitor your entire stack in a snap. Respond faster, optimize better, and build more perfect software. Observability with New Relic allows you to understand the why and how to monitor your entire stack on a single platform and be equipped with data-driven insights to act on.</p>"
+        }
+      }
+    },
+    {
+      "key": "766b365ec77e7802bc5b538a47c5364d",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.14 - Is New Relic an open source project?",
+      "properties": {
+        "Question": "Is New Relic an open source project?",
+        "Answer": {
+          "html": "<p>Yes, we maintain <a href=\"https://opensource.newrelic.com/\">open source projects</a> and open source standards. We believe in open standards, open instrumentation, and open collaboration.</p><p>We support the Pixie open source observability tool for Kubernetes applications.</p><p><a href=\"https://github.com/pixie-io/pixie\">https://github.com/pixie-io/pixie</a></p><p>We support OpenTelemetry, which provides portable telemetry as a built-in feature of cloud-native software.</p><p><a href=\"https://github.com/open-telemetry\">https://github.com/open-telemetry</a></p><p>We support W3C Distributed Tracing Working Group, which defines common standards for propagating traces and context between tracing tools.</p><p><a href=\"https://github.com/w3c/distributed-tracing-wg/\">https://github.com/w3c/distributed-tracing-wg/</a></p><p>We support Adopt OpenJDK, the community and code behind the Build Farm that produces high quality, free OpenJDK (Java) binaries.</p><p><a href=\"https://github.com/AdoptOpenJDK\">https://github.com/AdoptOpenJDK</a></p>"
+        }
+      }
+    },
+    {
+      "key": "765fc3ed5f7c1f60b29d9d66e17b1dea",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.15 - Is New Relic free for charity organizations and not for profits?",
+      "properties": {
+        "Question": "Is New Relic free for charity organizations and not for profits?",
+        "Answer": {
+          "html": "<p>Through our Observability for Good program, nonprofits of all sizes from around the world can gain affordable access to the New Relic platform. All eligible organizations receive:</p><ul><li>3 standard full-stack observability seats</li><li>1 TB/month of data send to our platform</li><li>Ticketed support</li></ul><p>Many global nonprofits, NGOs, .orgs, and charity organizations qualify.</p><p><a href=\"https://docs.newrelic.com/docs/accounts/accounts/subscription-pricing/eligibility-guidelines-new-relic-nonprofit-program\">See full eligibility requirements</a></p>"
+        }
+      }
+    },
+    {
+      "key": "ff3aea886ec13e07a59e73b73f4dd7e6",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.16 - How do I start using New Relic?",
+      "properties": {
+        "Question": "How do I start using New Relic?",
+        "Answer": {
+          "html": "<p>As an eligible not-for-profit customer, we offer you some serious product discounts and technical help. Sign up here: <a href=\"cms://content/ab3e350475de89c842a24b7e16707fc0\">https://newrelic.com/social-impact/signup</a></p>"
+        }
+      }
+    },
+    {
+      "key": "1736aebc904e3d04d86ba0c37613d023",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.17 - How does New Relic support environmental, social, and governance (ESG…",
+      "properties": {
+        "Question": "How does New Relic support environmental, social, and governance (ESG) programs?",
+        "Answer": {
+          "html": "<p>New Relic is committed to measuring our environmental, social, and governance impact. Read our 2022 ESG report: <a href=\"https://newrelic.com/blog/nerd-life/esg-report-2022\">https://newrelic.com/blog/nerd-life/esg-report-2022</a></p>"
+        }
+      }
+    },
+    {
+      "key": "a08311083af7d6722af3574f79c0bd91",
+      "contentType": "NerFaqItem",
+      "displayName": "Nonprofit FAQ 05.18 - Did something change in the New Relic UI?",
+      "properties": {
+        "Question": "Did something change in the New Relic UI?",
+        "Answer": {
+          "html": "<p>We've redesigned the<a href=\"https://youtu.be/c8gxuwEFtuU\"> New Relic UI </a>to make it simpler, faster, and more convenient so you can focus on the data that matters most.</p>"
+        }
+      }
+    }
+  ]
+}

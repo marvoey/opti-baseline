@@ -1,0 +1,46 @@
+{
+  "page": "67289b8dc5ed62043548cbc5bfb6ef1a",
+  "path": "/practices/reactive-to-responsive/",
+  "locale": "en",
+  "displayName": "SRE",
+  "routeSegment": "reactive-to-responsive",
+  "properties": {
+    "MetaTitle": "How to go from reactive to responsive",
+    "MetaDescription": "Continuously improve alert quality with incident response optimization to deliver actionable alerts that ensure rapid incident resolution, and maximum uptime.",
+    "Content": [
+      {
+        "reference": "cms://content/ed0d014d61b1222b6b923ad4b74cdc3f"
+      },
+      {
+        "reference": "cms://content/ffd0154967c9218822207cd24be67028"
+      },
+      {
+        "reference": "cms://content/d7645e72a91a4af0a3d54de57354bea5"
+      },
+      {
+        "reference": "cms://content/a2e8935e0ac94de012ac6f5cd52b78eb"
+      },
+      {
+        "reference": "cms://content/948e71ed1b7e3b034082fd6c75fc1ebc"
+      },
+      {
+        "reference": "cms://content/16f89b26dbcbf8a3ce7cd387d7f2cdea"
+      },
+      {
+        "reference": "cms://content/fa526104a9863b59971bc78dd977bd73"
+      },
+      {
+        "reference": "cms://content/68636732c850623574ea47c72d740c81"
+      },
+      {
+        "reference": "cms://content/90d85d3568d6fc9bd6c50f931b56016f"
+      },
+      {
+        "reference": "cms://content/676df6615e8ad0a96b556c45227a194d"
+      },
+      {
+        "reference": "cms://content/d71b36ccfebdb5fab8d128358dae7429"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "4a95e1758829564a121d987362063568"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "97cc7d17697269b851a24c21329cb3c7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Practices Card 1 - SRE",
+      "properties": {
+        "Title": "SRE",
+        "Text": "Continuously improve alert quality with incident response optimization to deliver actionable alerts that ensure rapid incident resolution, and maximum uptime.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/67289b8dc5ed62043548cbc5bfb6ef1a"
+        }
+      }
+    }
+  ]
+}

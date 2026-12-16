@@ -1,0 +1,76 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "d363997069c70782817982dd5fa439f5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "16f4b2c589aa2e28c7602b64f6817ee8",
+      "contentType": "NerHeroBanner",
+      "displayName": "New Relic Intelligence Engine 01 - New Relic Intelligence Engine",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Intelligence Engine",
+        "Subheading": "New Relic Intelligence Engine is the foundation of the platform that enables every business to become predictive, autonomous, and connected.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "0473201d69ea0965ab1ebbc4f362d4fb",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Intelligence Engine 02 - Intelligence that fuels your business growth and innovation.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS NEW RELIC INTELLIGENCE ENGINE?",
+        "Heading": "Intelligence that fuels your business growth and innovation.",
+        "Cards": [
+          {
+            "reference": "cms://content/22cdb9809ff0342bdd40076553e88d35"
+          },
+          {
+            "reference": "cms://content/ee77a1189bb980965b3f66d1c97ca0ae"
+          },
+          {
+            "reference": "cms://content/6138a6e4c8d6329638d3e9ffa6250e66"
+          },
+          {
+            "reference": "cms://content/5f6928ad1285816a7a59f6904c2e0180"
+          }
+        ]
+      }
+    },
+    {
+      "key": "5bec4f57533f008074e58cc340c1561d",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Intelligence Engine 03 - See New Relic Intelligence in action.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "See New Relic Intelligence in action.",
+        "Cards": [
+          {
+            "reference": "cms://content/26a5096a5006b3b6a3266539d4840586"
+          },
+          {
+            "reference": "cms://content/2be14e28e26bc883cb8779334847c802"
+          },
+          {
+            "reference": "cms://content/998d71d95c9591a39ea4bd3752947f8f"
+          }
+        ]
+      }
+    }
+  ]
+}

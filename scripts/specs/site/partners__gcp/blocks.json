@@ -1,0 +1,178 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "ef498b0f950d7d76c4cd49cdbe6bf685"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "6917e0b7368798d1cefe7bf32e128f04",
+      "contentType": "NerHeroBanner",
+      "displayName": "Google Cloud Monitoring 01 - Google Cloud Platform Observability",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Google Cloud Platform Observability",
+        "Eyebrow": "SECURE GOOGLE CLOUD OBSERVABILITY",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "a8dc4aecc9de6d5b2dba0d5e471f3900",
+      "contentType": "NerIntroVideo",
+      "displayName": "Google Cloud Monitoring 02 - Monitor Google Cloud securely and at scale.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Monitor Google Cloud securely and at scale.",
+        "Body": {
+          "html": "<p>Bring Google Cloud infrastructure telemetry into New Relic. Onboard securely, get deep infrastructure metrics, and connect cloud health to application performance in one platform.</p>"
+        }
+      }
+    },
+    {
+      "key": "927680326f3c06d86ce6d5df5f3efee3",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Google Cloud Monitoring 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/2274599f35a6041d6198f75d05f706b8"
+          },
+          {
+            "reference": "cms://content/13967ec0de66427c3adeca962f162da4"
+          },
+          {
+            "reference": "cms://content/69972ba7d41c87e8e08b1f8c9bb55d7c"
+          },
+          {
+            "reference": "cms://content/86c82481438b66e6345a0a245ed27b26"
+          },
+          {
+            "reference": "cms://content/60cd7da54f63af3724ed054dbc1b83df"
+          },
+          {
+            "reference": "cms://content/0f168dc422251d0a87fd97b716e8a7b2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "35fd826b256f560d44a48310c40dd09b",
+      "contentType": "NerImageTextRow",
+      "displayName": "Google Cloud Monitoring 04 - Eliminate blind spots across your entire Google Cloud estate",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "COMPREHENSIVE VISIBILITY",
+        "Heading": "Eliminate blind spots across your entire Google Cloud estate",
+        "Body": {
+          "html": "<ul><li>Explore dimensional metrics for supported services within your New Relic workflows</li><li>Use native Google Cloud labels as queryable dimensions for richer investigation context</li><li>Gain entity context, curated dashboards, and alerts for supported priority services</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/google-cloud-platform-integrations/get-started/introduction-google-cloud-platform-integrations/"
+        }
+      }
+    },
+    {
+      "key": "9e5bcb7956d0de7bf18936c467078db9",
+      "contentType": "NerImageTextRow",
+      "displayName": "Google Cloud Monitoring 05 - Deploy Google Cloud monitoring at scale securely",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "ENTERPRISE SCALE & SECURITY",
+        "Heading": "Deploy Google Cloud monitoring at scale securely",
+        "Body": {
+          "html": "<ul><li>Use Workload Identity Federation (WIF) with short-lived tokens instead of long-lived static keys</li><li>Deploy repeatable, auditable monitoring configurations across projects with Terraform</li><li>Align monitoring onboarding with enterprise IAM and security requirements</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/google-cloud-platform-integrations/get-started/introduction-google-cloud-platform-integrations/"
+        }
+      }
+    },
+    {
+      "key": "825ba00f1a6b626bdceae0cfcb50bb8b",
+      "contentType": "NerImageTextRow",
+      "displayName": "Google Cloud Monitoring 06 - Connect Google Cloud health to application performance",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "TROUBLESHOOT IN CONTEXT",
+        "Heading": "Connect Google Cloud health to application performance",
+        "Body": {
+          "html": "<ul><li>Correlate Google Cloud infrastructure telemetry with New Relic APM signals</li><li>Use metrics, labels, and entity context to map infrastructure performance to application impact</li><li>Work in one observability platform instead of switching between disconnected tools</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/google-cloud-platform-integrations/get-started/introduction-google-cloud-platform-integrations/"
+        }
+      }
+    },
+    {
+      "key": "536660ac919fee424958f0b87dbb18b1",
+      "contentType": "NerImageTextRow",
+      "displayName": "Google Cloud Monitoring 07 - Detect and resolve critical issues before they impact revenue",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "IDENTIFY ISSUES SOONER",
+        "Heading": "Detect and resolve critical issues before they impact revenue",
+        "Body": {
+          "html": "<ul><li>Bring lower-latency service metrics into New Relic alerts and dashboards</li><li>Give SRE teams timely context to triage critical service issues faster</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/google-cloud-platform-integrations/get-started/introduction-google-cloud-platform-integrations/"
+        }
+      }
+    },
+    {
+      "key": "7527792b790296f570e4ad3062809fdf",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Google Cloud Monitoring 08 - Want to learn more? Explore these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Explore these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/b75ed909787a0abfd2f5a38a33a403e6"
+          },
+          {
+            "reference": "cms://content/da78d30a47b3552b2f71a3f8e5e25c97"
+          }
+        ]
+      }
+    },
+    {
+      "key": "a92f284e217fdd0b4a685bef1b86a14c",
+      "contentType": "NerCtaBand",
+      "displayName": "Google Cloud Monitoring 09 - Get more from Google Cloud with New Relic",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Get more from Google Cloud with New Relic",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

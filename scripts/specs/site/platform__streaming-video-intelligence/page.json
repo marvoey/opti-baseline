@@ -1,0 +1,34 @@
+{
+  "page": "f6ffc1f2e6eded4472c5e40c6bc427e5",
+  "path": "/platform/streaming-video-intelligence/",
+  "locale": "en",
+  "displayName": "Streaming Video and Ads Intelligence",
+  "routeSegment": "streaming-video-intelligence",
+  "properties": {
+    "MetaTitle": "Streaming Video Intelligence",
+    "MetaDescription": "Monitor and optimize video and ad streaming performance with intelligent insights into quality of experience metrics.",
+    "Content": [
+      {
+        "reference": "cms://content/87b3062c8b94a9250e690a660b0a9e87"
+      },
+      {
+        "reference": "cms://content/c649a179789d16fdba3dfe9a56a4579c"
+      },
+      {
+        "reference": "cms://content/8d9f3fce152757ebcf8f29b40ab12441"
+      },
+      {
+        "reference": "cms://content/9be33ea7b7bfbfab35638d9053eb2209"
+      },
+      {
+        "reference": "cms://content/2242f771fde8ef49c8ba9561ad1518c1"
+      },
+      {
+        "reference": "cms://content/7720a53108cc5f8b52057966e1f152d1"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

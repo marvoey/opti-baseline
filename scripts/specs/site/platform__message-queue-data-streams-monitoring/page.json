@@ -1,0 +1,31 @@
+{
+  "page": "8ccdcaa58477f0985e6ffe89c0a5674c",
+  "path": "/platform/message-queue-data-streams-monitoring/",
+  "locale": "en",
+  "displayName": "Queues and Streams",
+  "routeSegment": "message-queue-data-streams-monitoring",
+  "properties": {
+    "MetaTitle": "Queues & Streams",
+    "MetaDescription": "Monitor and optimize message queues and data streams with real-time, bi-directional insights into both producer (sender) and consumer (receiver) metrics.",
+    "Content": [
+      {
+        "reference": "cms://content/8f82157682fb1850bab81caaa4d22252"
+      },
+      {
+        "reference": "cms://content/267e0fba9a8f7b91af394e4780e82f00"
+      },
+      {
+        "reference": "cms://content/3ffcb89682b62939851c7cbbe8204150"
+      },
+      {
+        "reference": "cms://content/3f464d1ad32b99b06db693e232dc133c"
+      },
+      {
+        "reference": "cms://content/f012475e1d57c314d1814a2f197d0c94"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

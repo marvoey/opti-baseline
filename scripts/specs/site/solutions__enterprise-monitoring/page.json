@@ -1,0 +1,40 @@
+{
+  "page": "07fa1b914834ec5e7d639dcf9c7f53dc",
+  "path": "/solutions/enterprise-monitoring/",
+  "locale": "en",
+  "displayName": "Intelligent Enterprise Observability",
+  "routeSegment": "enterprise-monitoring",
+  "properties": {
+    "MetaTitle": "Enterprise Observability",
+    "MetaDescription": "AI-driven for speed and power, New Relic is how enterprises outsmart complexity to get more from their technology by taking enterprise monitoring to the next level.",
+    "Content": [
+      {
+        "reference": "cms://content/c7a081682a1f17c14b8777f400240e14"
+      },
+      {
+        "reference": "cms://content/e8a88240c8d46d4a4ffe79763a38e4b1"
+      },
+      {
+        "reference": "cms://content/4f57404bae068a50b96e009af4bb997e"
+      },
+      {
+        "reference": "cms://content/24fb2f0d12f8ae39f2ea29500a0020c0"
+      },
+      {
+        "reference": "cms://content/bbcd6f4110a1b8f5bb39c7910c5955d6"
+      },
+      {
+        "reference": "cms://content/8ba136c0d03e820b731d327d926d1cf0"
+      },
+      {
+        "reference": "cms://content/8c771ed611f9c33e8b7f3fadf195c77c"
+      },
+      {
+        "reference": "cms://content/ae4a1f055169a292d6913a954afe19eb"
+      },
+      {
+        "reference": "cms://content/e09e1da38877a39061158fe0ff2ff3b8"
+      }
+    ]
+  }
+}

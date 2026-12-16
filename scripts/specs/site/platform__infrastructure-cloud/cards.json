@@ -1,0 +1,114 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "8a034ca5da6149e16db5d692ada4633d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0513b2c7c79b057c903291396a1c6703",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 01 - Infrastructure Monitoring",
+      "properties": {
+        "Title": "Infrastructure Monitoring",
+        "Text": "Monitor hybrid and cloud infrastructure in one view",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/98126eb1497de0259e6b1379ae925522"
+        }
+      }
+    },
+    {
+      "key": "6fa21a07c09d482db595e11240079e35",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 02 - Kubernetes Monitoring",
+      "properties": {
+        "Title": "Kubernetes Monitoring",
+        "Text": "Correlate metrics, logs, and traces across clusters",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/d815f2b7367e7a7040cd83f68aa30b30"
+        }
+      }
+    },
+    {
+      "key": "aaddfe77fe287d674c2054baab3b72a4",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 03 - Database Monitoring",
+      "properties": {
+        "Title": "Database Monitoring",
+        "Text": "Diagnose slow queries and database bottlenecks",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/c11037cff30bac1ec435de95a3e18edf"
+        }
+      }
+    },
+    {
+      "key": "177facdc08404f011ab4195b9fd39816",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 04 - Network Monitoring",
+      "properties": {
+        "Title": "Network Monitoring",
+        "Text": "Pinpoint network performance issues faster",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/7200e4e1b980a82b5f4b95b8eed6ed06"
+        }
+      }
+    },
+    {
+      "key": "6ecce4058754c0f9194c6293b58197e7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 05 - Prometheus Monitoring",
+      "properties": {
+        "Title": "Prometheus Monitoring",
+        "Text": "Simplify Prometheus monitoring without managing infrastructure",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/948b92ca6abeace3934ebf4ef227bd7c"
+        }
+      }
+    },
+    {
+      "key": "e52123b49110656e47304af878bcc34e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 06 - AWS Cloud Monitoring",
+      "properties": {
+        "Title": "AWS Cloud Monitoring",
+        "Text": "Monitor and analyze performance across AWS services",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/1cc75e87b914455ed44b48582012f987"
+        }
+      }
+    },
+    {
+      "key": "9831e16f5b2a5a352483078a87be18d0",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 07 - Azure Cloud Monitoring",
+      "properties": {
+        "Title": "Azure Cloud Monitoring",
+        "Text": "AI-powered observability built for Azure environments",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/770a8b000e86ff425f53e7571ba47887"
+        }
+      }
+    },
+    {
+      "key": "59c30c6ef42454ca5ad550de3011c87d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure and Cloud Monitoring Card 08 - Google Cloud Monitoring",
+      "properties": {
+        "Title": "Google Cloud Monitoring",
+        "Text": "Unified visibility across applications and GCP services",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/d3aef1d75b7cd2d756e0041f10bf798e"
+        }
+      }
+    }
+  ]
+}

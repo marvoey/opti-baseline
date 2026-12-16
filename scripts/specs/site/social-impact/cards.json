@@ -1,0 +1,23 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "25e3c554755021eaa4ded6a154765ca4"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0e7e88522bc2f79132c1ee445701d129",
+      "contentType": "NerFeatureCard",
+      "displayName": "Social Impact Card 1 - Nonprofit",
+      "properties": {
+        "Title": "Nonprofit",
+        "Text": "Get powerful tech without the high cost. New Relic for nonprofits provides free and discounted access to help mission-driven organizations optimize performance and maximize impact.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/ab3e350475de89c842a24b7e16707fc0"
+        }
+      }
+    }
+  ]
+}

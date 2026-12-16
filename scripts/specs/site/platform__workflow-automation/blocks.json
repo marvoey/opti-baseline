@@ -1,0 +1,136 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "821d02910f716ed357345ceba255a39f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c7f63899b71fb1bd3e41963fa91434e3",
+      "contentType": "NerHeroBanner",
+      "displayName": "Workflow Automation 01 - Workflow Automation",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Workflow Automation",
+        "Subheading": "Transform observability data into executable actions. Build intelligent workflows to automate incident response.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        },
+        "SecondaryButton": {
+          "text": "Get Pricing",
+          "url": "https://newrelic.com/request-pricing"
+        }
+      }
+    },
+    {
+      "key": "d673675231a614259901729f48975c10",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Workflow Automation 02 - Close the loop from detection to resolution with intelligent automati…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS WORKFLOW AUTOMATION?",
+        "Heading": "Close the loop from detection to resolution with intelligent automation",
+        "Cards": [
+          {
+            "reference": "cms://content/725daba60c8ec299343f252aa69bcf66"
+          },
+          {
+            "reference": "cms://content/8b0995288df6df914b6f6d6d764e8ce2"
+          },
+          {
+            "reference": "cms://content/fe43795de8c31d9f1d8f109b53bd3047"
+          },
+          {
+            "reference": "cms://content/b774c82b68a40fd4529370b44c023396"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d949c5623b2823311b4f0923d1107e2d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Workflow Automation 03 - Build self-healing systems that work while you sleep",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Intelligent Automation",
+        "Heading": "Build self-healing systems that work while you sleep",
+        "Body": {
+          "html": "<ul><li>Automatically detect, diagnose, and remediate issues without human intervention, reducing MTTR</li><li>Turn alerts into immediate actions across your entire technology stack (AWS, Slack, Jira, PagerDuty, and more)</li><li>Execute workflows with conditional logic, loops, and data transformations for complex multi-step scenarios</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/workflow-automation/introduction-to-workflow/"
+        }
+      }
+    },
+    {
+      "key": "9ef26e7cea48666a3e02f689af890997",
+      "contentType": "NerImageTextRow",
+      "displayName": "Workflow Automation 04 - Create complex workflows without writing a line of code",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "AI-Powered Builder",
+        "Heading": "Create complex workflows without writing a line of code",
+        "Body": {
+          "html": "<ul><li>Describe what you need in plain language—New Relic AI builds the workflow for you </li><li>Drag-and-drop visual canvas makes automation accessible to everyone on your team</li><li>Pre-built integrations link to AWS, Slack, Jira, ServiceNow, Pagerduty, and more</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "6fd9ffc3ab68c01244ea47b050c43e67",
+      "contentType": "NerImageTextRow",
+      "displayName": "Workflow Automation 05 - Close the loop from insight to action—all in one platform",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Unified Platform",
+        "Heading": "Close the loop from insight to action—all in one platform",
+        "Body": {
+          "html": "<ul><li>Monitor → Alert → Automate → Remediate → Verify. Complete closed-loop observability in a single platform</li><li>Built on NRDB unified telemetry data, tap complete system context for smarter automation decisions</li><li>Execute live NRQL queries within workflows to make real-time, data-driven remediation decisions</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "299199446b58632741f9e541b6d4d103",
+      "contentType": "NerImageTextRow",
+      "displayName": "Workflow Automation 06 - Eliminate manual tasks and gain engineering capacity",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Operational Efficiency",
+        "Heading": "Eliminate manual tasks and gain engineering capacity",
+        "Body": {
+          "html": "<ul><li>Eliminate operational toil so teams can redirect effort from firefighting to innovating</li><li>Scale operations with the engineering teams and budgets you already have</li><li>Reduce on-call burden, alert fatigue, and burnout by automating repetitive incident response tasks</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "acaddfa572b947e57ccf9519b658688e",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Workflow Automation 07 - Want to learn more? Check out these resources on intelligent automati…",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Check out these resources on intelligent automation",
+        "Cards": [
+          {
+            "reference": "cms://content/d2c541d8731155c55ff502e3322ac4d9"
+          },
+          {
+            "reference": "cms://content/0506d880f7d4c5ef999ef754b9d26077"
+          },
+          {
+            "reference": "cms://content/91f5d51d84cda76a9b9707b45839db55"
+          }
+        ]
+      }
+    }
+  ]
+}

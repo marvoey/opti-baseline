@@ -1,0 +1,52 @@
+{
+  "page": "cef6ad7f03f201bb16880f198136a665",
+  "path": "/platform/applied-intelligence/",
+  "locale": "en",
+  "displayName": "AIOps",
+  "routeSegment": "applied-intelligence",
+  "properties": {
+    "MetaTitle": "AIOps and Applied Intelligence",
+    "MetaDescription": "Use AIOps to detect and manage incidents, dependencies, and anomalies across your stack. Alert teams, determine root cause, and resolve critical issues faster.",
+    "Content": [
+      {
+        "reference": "cms://content/d879cdd5fed33498e7b8511310834924"
+      },
+      {
+        "reference": "cms://content/573ba283c016e0db5e6d991c39ed4c5c"
+      },
+      {
+        "reference": "cms://content/3b61b4856dcce79e9c9fb758e466d981"
+      },
+      {
+        "reference": "cms://content/c6dd3db4de14280f1ee9cd0b3667c158"
+      },
+      {
+        "reference": "cms://content/a6859b914502a8dcc3d48e7c132993ed"
+      },
+      {
+        "reference": "cms://content/1dad172e7f15c5cdf8161a69fdb1d11a"
+      },
+      {
+        "reference": "cms://content/f625bc65456fd4db2d1b6ba1e2764545"
+      },
+      {
+        "reference": "cms://content/bddafd87b41c87a0ee4a10658aab1e3a"
+      },
+      {
+        "reference": "cms://content/699e580edfa65053fc756b772a05cf8a"
+      },
+      {
+        "reference": "cms://content/2a62f9355819662db5dd5f868fcad0ce"
+      },
+      {
+        "reference": "cms://content/73ddb1df5f0eb79efa205f70b465e0b3"
+      },
+      {
+        "reference": "cms://content/d5f3ac9fa39a921e79b9a98ba058cca9"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

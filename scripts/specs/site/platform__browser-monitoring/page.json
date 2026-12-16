@@ -1,0 +1,49 @@
+{
+  "page": "5d68817c19af5c614f16a56cac2c8e3a",
+  "path": "/platform/browser-monitoring/",
+  "locale": "en",
+  "displayName": "Browser Monitoring",
+  "routeSegment": "browser-monitoring",
+  "properties": {
+    "MetaTitle": "Browser Monitoring",
+    "MetaDescription": "Unlock a better user experience with browser monitoring from New Relic. Part of our fully-integrated, AI-driven DEM solution",
+    "Content": [
+      {
+        "reference": "cms://content/7af2e9356dc3c5e3ce126eda31920ba6"
+      },
+      {
+        "reference": "cms://content/b2e5a666ea9b6f0bfcc463e1612fc63d"
+      },
+      {
+        "reference": "cms://content/20ada37113c755668c8f23774de31738"
+      },
+      {
+        "reference": "cms://content/c592e90c45f223c786ad94158004cb57"
+      },
+      {
+        "reference": "cms://content/32eb0e447ef31d918959d59f577ac730"
+      },
+      {
+        "reference": "cms://content/03fbcf6e855378df1f5eed523e6081cf"
+      },
+      {
+        "reference": "cms://content/611cc72e558e6c4217df95f26327b768"
+      },
+      {
+        "reference": "cms://content/0ca3202e76883ca4963bd9ee03f0abdc"
+      },
+      {
+        "reference": "cms://content/cca4a2b4620b537537725a7b64274ba1"
+      },
+      {
+        "reference": "cms://content/464661d4e9b2d3c393dadaa03dd711bb"
+      },
+      {
+        "reference": "cms://content/71366d887453b81f48535109aa188302"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "f4bbb2eb91655fa542fb48ed3ad0d033"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "156f35fd61fce0a26c3a73abb033f4c2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 02.1 - AI log alert summarization",
+      "properties": {
+        "Title": "AI log alert summarization",
+        "Text": "Get an immediate AI-generated hypothesis to slash MTTR."
+      }
+    },
+    {
+      "key": "bb9efa0e5e5208d3c2e25666ade893fe",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 02.2 - No-code parsing",
+      "properties": {
+        "Title": "No-code parsing",
+        "Text": "Extract log attributes instantly with our visual builder—no Regex or coding required."
+      }
+    },
+    {
+      "key": "5d0291e03794d200bbbfde1ea4756b51",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 02.3 - Query petabytes easily",
+      "properties": {
+        "Title": "Query petabytes easily",
+        "Text": "Transform messy, unstructured logs at any scale into insights without sidecars or third-party apps."
+      }
+    },
+    {
+      "key": "9ccd9277402aa60111bd949879b5b3b9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 02.4 - Unified logs, anywhere",
+      "properties": {
+        "Title": "Unified logs, anywhere",
+        "Text": "Analyze logs without moving your data or rehydration costs with Federated Logs."
+      }
+    },
+    {
+      "key": "bd7121ee3e84731f19c4486126dfbf44",
+      "contentType": "NerQuote",
+      "displayName": "Logs Intelligence Quote 10.1 - Dani Konstantinovski",
+      "properties": {
+        "Quote": "We were using logging tools like ELK that we were finding complex to use. So, adding logs into New Relic was a 'wow' moment, because for the first time we had everything in the same system, making it so much easier to understand and to identify problems.",
+        "PersonName": "Dani Konstantinovski",
+        "JobTitle": "Global Tech Support Manager",
+        "Company": "Gett"
+      }
+    },
+    {
+      "key": "29559329926a410f67a2a5bf426a703b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 11.1 - tech.SB (Simply Business) selects New Relic log management over ELK f…",
+      "properties": {
+        "Title": "tech.SB (Simply Business) selects New Relic log management over ELK for best practices.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/how-to-relic/simply-business-elk-logs"
+        }
+      }
+    },
+    {
+      "key": "ffedcbcd389a41f3c8d476f0225b2b47",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 11.2 - World Kinect reduced troubleshooting from 1 hour to 15 minutes.",
+      "properties": {
+        "Title": "World Kinect reduced troubleshooting from 1 hour to 15 minutes.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/world-kinect"
+        }
+      }
+    },
+    {
+      "key": "1d620a0686d5393a3e1c6bf732d7500c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 11.3 - Shutterstock protects customer information and gains efficiency by st…",
+      "properties": {
+        "Title": "Shutterstock protects customer information and gains efficiency by standardizing on New Relic",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/shutterstock"
+        }
+      }
+    },
+    {
+      "key": "b8707a2ee37669fe929e8a35a8de3646",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 13.1 - Logs Management Evolved: Introducing Federated Logs and No-Code Parsi…",
+      "properties": {
+        "Title": "Logs Management Evolved: Introducing Federated Logs and No-Code Parsing",
+        "Button": {
+          "text": "Log Management",
+          "url": "https://newrelic.com/blog/log/federated-logs-and-no-code-parsing"
+        }
+      }
+    },
+    {
+      "key": "86e761660297bbe678e53a4d9e1fcf42",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 13.2 - Federated Logs",
+      "properties": {
+        "Title": "Federated Logs",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/a815b398b16a832484601a7f4923f7e5"
+        }
+      }
+    },
+    {
+      "key": "6aa93dfd8550562f9d12a7160869d612",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs Intelligence Card 13.3 - 2026 AI Impact Report",
+      "properties": {
+        "Title": "2026 AI Impact Report",
+        "Button": {
+          "text": "Report",
+          "url": "https://newrelic.com/resources/report/ai-impact-2026"
+        }
+      }
+    }
+  ]
+}

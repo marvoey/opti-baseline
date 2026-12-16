@@ -1,0 +1,37 @@
+{
+  "page": "b53189b6099b00cee476d008ea02854d",
+  "path": "/platform/ebpf/",
+  "locale": "en",
+  "displayName": "eBPF",
+  "routeSegment": "ebpf",
+  "properties": {
+    "MetaTitle": "New Relic eBPF",
+    "MetaDescription": "Deploy and monitor everything easily — applications, Kubernetes, infrastructure, and networks — using New Relic eBPF's no-code instrumentation.",
+    "Content": [
+      {
+        "reference": "cms://content/0bb0d014933c3a91b5bdf42b3e09213e"
+      },
+      {
+        "reference": "cms://content/95fb23842eacdce128e61b8c1bcbea9d"
+      },
+      {
+        "reference": "cms://content/c699c0665a47767d56be7c5fee7b65be"
+      },
+      {
+        "reference": "cms://content/dff6dc4d85ee8230139c646ed35ca833"
+      },
+      {
+        "reference": "cms://content/fb26a9ee46f4a9ca767d95e410ead7a7"
+      },
+      {
+        "reference": "cms://content/743968727b4410e4d8912977c20692fe"
+      },
+      {
+        "reference": "cms://content/71ae64e277dc8c86d20bf3b1a0783cf3"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

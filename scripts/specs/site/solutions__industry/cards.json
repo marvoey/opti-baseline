@@ -1,0 +1,62 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "5a433ac3c02e9846b55bc595c9b5b117"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "67b52121462ead4ee1d97ace4f86d73c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Industries Card 1 - Media & Entertainment",
+      "properties": {
+        "Title": "Media & Entertainment",
+        "Text": "Deliver flawless streaming experiences. Monitor video quality, ad performance, and infrastructure with AI-based observability for media companies.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/86864c14871bbd2b9bbeb89b5084504a"
+        }
+      }
+    },
+    {
+      "key": "517fc10d64c9fa9eb4faaabaffdf7bfa",
+      "contentType": "NerFeatureCard",
+      "displayName": "Industries Card 2 - Healthcare",
+      "properties": {
+        "Title": "Healthcare",
+        "Text": "New Relic for healthcare | The only HIPAA-enabled observability platform for metrics, events, logs, and traces.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/86b60183806c5e0466ca2c223ace533e"
+        }
+      }
+    },
+    {
+      "key": "008409485f95ac2ddb1260d70472860d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Industries Card 3 - Public Sector",
+      "properties": {
+        "Title": "Public Sector",
+        "Text": "New Relic delivers the deep visibility stakeholders need for insights into their most critical workloads, all backed by the highest security standards.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/5470022033641bcf1a78ee6ac6ecebc0"
+        }
+      }
+    },
+    {
+      "key": "de475bc6319d5d70d90b17015af0619f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Industries Card 4 - Retail & Ecommerce",
+      "properties": {
+        "Title": "Retail & Ecommerce",
+        "Text": "Predict issues before they impact revenue. Monitor every touchpoint from mobile apps to checkout with AI-powered observability for retail.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/4a6774add8293738e62567699f35dd7f"
+        }
+      }
+    }
+  ]
+}

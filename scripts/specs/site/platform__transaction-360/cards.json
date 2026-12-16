@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "d4e00e0f62c59f9e428eac400eb9c493"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c137ff58d206d1974de1b78891f1b35c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 02.1 - Simplify transaction analysis",
+      "properties": {
+        "Title": "Simplify transaction analysis",
+        "Text": "Automatically group relevant entities across your transaction stack in one unified view."
+      }
+    },
+    {
+      "key": "d6e7072db29a546a3081350df0469261",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 02.2 - Surface dynamic insights",
+      "properties": {
+        "Title": "Surface dynamic insights",
+        "Text": "See only critical data across the stack impacting your transactions in real time."
+      }
+    },
+    {
+      "key": "5f560d0eb84bca5101a271b6bd687d60",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 02.3 - Track total change impact",
+      "properties": {
+        "Title": "Track total change impact",
+        "Text": "View all deployments and configurations impacting transactions in one place."
+      }
+    },
+    {
+      "key": "85f3bce9fa63cad93342f46406ab681f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 02.4 - Improve decisions with historical data",
+      "properties": {
+        "Title": "Improve decisions with historical data",
+        "Text": "Use weeks and months of transaction data to distinguish real trends from blips."
+      }
+    },
+    {
+      "key": "f9d4aabdfb6cd6bb4bd8e836be549eb9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 06.1 - New Relic Now+ 2025: Announcements for business uptime",
+      "properties": {
+        "Title": "New Relic Now+ 2025: Announcements for business uptime",
+        "Button": {
+          "text": "Read blog",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-business-uptime"
+        }
+      }
+    },
+    {
+      "key": "f79c417cd8fd917a61408d2ab6cf511c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 06.2 - New Relic Now+ 2025: Announcements for digital experience monitoring…",
+      "properties": {
+        "Title": "New Relic Now+ 2025: Announcements for digital experience monitoring (DEM)",
+        "Button": {
+          "text": "Read blog",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-digital-experience-monitoring"
+        }
+      }
+    },
+    {
+      "key": "abcba43002729404b726b00b1897e94e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Transaction 360 Card 06.3 - Introducing New Relic APM 360",
+      "properties": {
+        "Title": "Introducing New Relic APM 360",
+        "Button": {
+          "text": "Read blog",
+          "url": "https://newrelic.com/blog/nerdlog/apm-360"
+        }
+      }
+    }
+  ]
+}

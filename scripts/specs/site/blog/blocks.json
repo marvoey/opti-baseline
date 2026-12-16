@@ -1,0 +1,58 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "fed3d0b4f1a0c0614a855bbef52fbe2f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d398c42080e996337ed20ad421389bae",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Blog 01 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/f3f1353a89b91ecf7bb12aa1ee879c8d"
+          },
+          {
+            "reference": "cms://content/0da43c1d6c60f82d5380b9a058e2a23d"
+          },
+          {
+            "reference": "cms://content/5249b0895291f4d8a69b0c9e8897e35a"
+          },
+          {
+            "reference": "cms://content/40099927f733c10db8e1d09c66f6fe24"
+          },
+          {
+            "reference": "cms://content/18356607d54a8da706f368a8bc776fbf"
+          },
+          {
+            "reference": "cms://content/51c749cbc7b561a51649870eb5b69bd2"
+          },
+          {
+            "reference": "cms://content/3fb4c6ee9b40531547f53ae7a466fd93"
+          },
+          {
+            "reference": "cms://content/b80651dcdb9ffc426356e2b6e859ab8a"
+          },
+          {
+            "reference": "cms://content/975fa45b738c021e61ea935c3a71f759"
+          },
+          {
+            "reference": "cms://content/da69cc73f022abeee42a8631df6790a8"
+          },
+          {
+            "reference": "cms://content/94defd25932fd7b0a5e5401618d5c76e"
+          },
+          {
+            "reference": "cms://content/d4f83ba41d446bddf6cb3260dfcfffa4"
+          }
+        ]
+      }
+    }
+  ]
+}

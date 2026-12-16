@@ -1,0 +1,188 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "ae4bc91566874e981b41ec9ee19ff70e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "2686f1ad7433cc0991071f49ea8dacfc",
+      "contentType": "NerLogo",
+      "displayName": "Open Source Logo 02.1 - Open Telemetry OTel",
+      "properties": {
+        "CompanyName": "Open Telemetry OTel",
+        "Link": {
+          "text": "Open Telemetry OTel",
+          "url": "cms://content/cef7da5334afed12ac2d12998622db22"
+        }
+      }
+    },
+    {
+      "key": "7363cbbac062d7e6212d52b741ee7f89",
+      "contentType": "NerLogo",
+      "displayName": "Open Source Logo 02.2 - Kubernetes",
+      "properties": {
+        "CompanyName": "Kubernetes",
+        "Link": {
+          "text": "Kubernetes",
+          "url": "cms://content/d815f2b7367e7a7040cd83f68aa30b30"
+        }
+      }
+    },
+    {
+      "key": "008e145d5b20a2cc602df1e30e4e376d",
+      "contentType": "NerLogo",
+      "displayName": "Open Source Logo 02.3 - Prometheus",
+      "properties": {
+        "CompanyName": "Prometheus",
+        "Link": {
+          "text": "Prometheus",
+          "url": "cms://content/948b92ca6abeace3934ebf4ef227bd7c"
+        }
+      }
+    },
+    {
+      "key": "3ef559d26b277282b3aadfce67371deb",
+      "contentType": "NerLogo",
+      "displayName": "Open Source Logo 02.4 - Kafka",
+      "properties": {
+        "CompanyName": "Kafka",
+        "Link": {
+          "text": "Kafka",
+          "url": "https://newrelic.com/instant-observability/kafka"
+        }
+      }
+    },
+    {
+      "key": "1c2d1a7865b8098e24c3bbf287bbf485",
+      "contentType": "NerLogo",
+      "displayName": "Open Source Logo 02.5 - Docker",
+      "properties": {
+        "CompanyName": "Docker",
+        "Link": {
+          "text": "Docker",
+          "url": "https://newrelic.com/instant-observability/docker"
+        }
+      }
+    },
+    {
+      "key": "0bd8d53b475c6154dffd647a9caaeef1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 04.1 - Built on First-Class OpenTelemetry",
+      "properties": {
+        "Title": "Built on First-Class OpenTelemetry",
+        "Text": "First-Class OTel for agents and collectors—instrument with OTel APIs; ingest and automatically correlate logs, metrics, and traces across services using CNCF-backed standards."
+      }
+    },
+    {
+      "key": "e4c7683521ecbf671f98ea4934534a99",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 04.2 - Full-stack transaction visibility",
+      "properties": {
+        "Title": "Full-stack transaction visibility",
+        "Text": "Trace critical business flows using enriched New Relic insights and troubleshoot 5x faster with Transaction 360.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/136d87863defb05472ffd9783a7760be"
+        }
+      }
+    },
+    {
+      "key": "00be9b7a7702d0bbd04803ebafe70213",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 04.3 - Zero-code Kubernetes monitoring",
+      "properties": {
+        "Title": "Zero-code Kubernetes monitoring",
+        "Text": "Deploy curated OTel Collectors for instant visibility into pods, clusters, and workloads."
+      }
+    },
+    {
+      "key": "c5944e6635e2041e32a1e814b218cf7f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 04.4 - Prebuilt collector distributions",
+      "properties": {
+        "Title": "Prebuilt collector distributions",
+        "Text": "Use New Relic OTel distributions through Infra NRDOT to instrument Kubernetes and host environments using adaptive telemetry to manage high-volume process metrics."
+      }
+    },
+    {
+      "key": "bec08248207f66cb36e21fd7285f6d35",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 04.5 - OTel agent and SDK compatibility",
+      "properties": {
+        "Title": "OTel agent and SDK compatibility",
+        "Text": "Send OTel data from Java, Node.js, Python, and more."
+      }
+    },
+    {
+      "key": "175e699a5e81e8a848ab4ecfbff5d5f7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 04.6 - Open source toolchain support",
+      "properties": {
+        "Title": "Open source toolchain support",
+        "Text": "Integrate Prometheus, Fluent Bit, and other popular tools using open protocols and unified dashboards."
+      }
+    },
+    {
+      "key": "48a8b55948b931444845060acaa3545a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 09.1 - Introduction to OpenTelemetry and New Relic",
+      "properties": {
+        "Title": "Introduction to OpenTelemetry and New Relic",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/opentelemetry/opentelemetry-introduction/"
+        }
+      }
+    },
+    {
+      "key": "120bbd0439f953d59c9563e966ecd510",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 09.2 - APM: Monitor apps and services with OpenTelemetry",
+      "properties": {
+        "Title": "APM: Monitor apps and services with OpenTelemetry",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/opentelemetry/get-started/apm-monitoring/opentelemetry-apm-intro/"
+        }
+      }
+    },
+    {
+      "key": "28d3c25132baa3ba905d6f602e89cc02",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 09.3 - Prometheus integrations",
+      "properties": {
+        "Title": "Prometheus integrations",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/integrations-list/integrations-list-intro/"
+        }
+      }
+    },
+    {
+      "key": "e466a5821a39f06b635a1c45a42e7fbe",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 09.4 - New Relic makes OpenTelemetry easier to adopt and trust",
+      "properties": {
+        "Title": "New Relic makes OpenTelemetry easier to adopt and trust",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/first-class-opentelemetry-break-free-without-breaking-workflows"
+        }
+      }
+    },
+    {
+      "key": "b982c5c8aa32c74dd13378714bbfef40",
+      "contentType": "NerFeatureCard",
+      "displayName": "Open Source Card 09.5 - New Relic Open Source Categories",
+      "properties": {
+        "Title": "New Relic Open Source Categories",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/licenses/open-source/oss-category/"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "page": "d52b9fbe17e74ac34e78b79fb49d5fb6",
+  "path": "/platform/value-calculator/",
+  "locale": "en",
+  "displayName": "Observability Value Calculator",
+  "routeSegment": "value-calculator",
+  "properties": {
+    "MetaTitle": "Value Calculator",
+    "MetaDescription": "Value Calculator",
+    "Content": [
+      {
+        "reference": "cms://content/bcd0c74b33beb2d90e21a5ff0e80a127"
+      },
+      {
+        "reference": "cms://content/3ede1f8f2a9e8491ee4aebaca45de158"
+      },
+      {
+        "reference": "cms://content/642dd4cda3f446b06db309b2647caa08"
+      },
+      {
+        "reference": "cms://content/5666a4f41b309f50ba667180a5faea51"
+      }
+    ]
+  }
+}

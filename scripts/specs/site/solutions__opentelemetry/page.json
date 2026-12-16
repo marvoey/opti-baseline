@@ -1,0 +1,40 @@
+{
+  "page": "cef7da5334afed12ac2d12998622db22",
+  "path": "/solutions/opentelemetry/",
+  "locale": "en",
+  "displayName": "OpenTelemetry",
+  "routeSegment": "opentelemetry",
+  "properties": {
+    "MetaTitle": "OpenTelemetry | Visualize and Analyze Data",
+    "MetaDescription": "Visualize and analyze all your OpenTelemetry data with New Relic. We make it easy to ingest and explore all your telemetry data at pennies per gigabyte.",
+    "Content": [
+      {
+        "reference": "cms://content/18ddac52c5079535ae2a6259de5cb524"
+      },
+      {
+        "reference": "cms://content/a21d4ffa5292ddca44b38683920104b6"
+      },
+      {
+        "reference": "cms://content/fededfd470ea4cafe122efed1f68b5c8"
+      },
+      {
+        "reference": "cms://content/f680b0decb6a62264fffaa5d25b89eeb"
+      },
+      {
+        "reference": "cms://content/3e061d99ad5543d805b1f2b24fb328bc"
+      },
+      {
+        "reference": "cms://content/3d25154a53a4dee98cbf7b4d22d22af3"
+      },
+      {
+        "reference": "cms://content/342def0550ece327f42800b00562965d"
+      },
+      {
+        "reference": "cms://content/c40017b24848a70bf0c1d80bf0e897d9"
+      },
+      {
+        "reference": "cms://content/89650d9c7277ed16b0c88e9e89142f69"
+      }
+    ]
+  }
+}

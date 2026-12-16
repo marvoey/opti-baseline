@@ -1,0 +1,87 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "3ce54d48d5eb2ece57e1f1868e814b50"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "1622f3ce65b995a5bceb1fec68d1506b",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.1 - What is Cloud Cost Intelligence?",
+      "properties": {
+        "Question": "What is Cloud Cost Intelligence?",
+        "Answer": {
+          "html": "<p>New Relic Cloud Cost Intelligence is an observability-native FinOps capability that gives teams real-time visibility into cloud and Kubernetes costs so they can monitor spend, identify waste, and improve cost accountability.</p>"
+        }
+      }
+    },
+    {
+      "key": "4f931680fe0ee8f86c2ee7d29ae0227e",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.2 - How is Cloud Cost Intelligence different from standalone FinOps tools?",
+      "properties": {
+        "Question": "How is Cloud Cost Intelligence different from standalone FinOps tools?",
+        "Answer": {
+          "html": "<p>By connecting cloud-cost data with New Relic telemetry and observability workflows, it helps teams tie spend to actual infrastructure usage, service performance, and operational context in one platform.</p>"
+        }
+      }
+    },
+    {
+      "key": "5aded1c7c5f6d580645fc953cf622cf9",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.3 - What cloud environments does Cloud Cost Intelligence support?",
+      "properties": {
+        "Question": "What cloud environments does Cloud Cost Intelligence support?",
+        "Answer": {
+          "html": "<p>It currently supports cloud cost visibility across AWS, Azure, and GCP, with Kubernetes cost visibility included in the experience. Some capabilities may vary, with more on the way.</p>"
+        }
+      }
+    },
+    {
+      "key": "9af9e0f8681ae302b7a773feee92bff1",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.4 - What can teams do with telemetry-backed recommendations?",
+      "properties": {
+        "Question": "What can teams do with telemetry-backed recommendations?",
+        "Answer": {
+          "html": "<p>Teams can identify opportunities for savings and right-sizing using recommendations grounded in infrastructure usage, patterns, and seasonality—so engineers can act faster with more certainty.</p>"
+        }
+      }
+    },
+    {
+      "key": "a0e9f12dd2828eeeddba61d1cc35741c",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.5 - Who is Cloud Cost Intelligence for?",
+      "properties": {
+        "Question": "Who is Cloud Cost Intelligence for?",
+        "Answer": {
+          "html": "<p>It’s for engineering, FinOps, finance, product, and platform teams that need a shared view of cloud spend and cost accountability across the organization.</p>"
+        }
+      }
+    },
+    {
+      "key": "8122f0af762e9f37854b1e6111139d05",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.6 - Does Cloud Cost Intelligence support budgets and alerts?",
+      "properties": {
+        "Question": "Does Cloud Cost Intelligence support budgets and alerts?",
+        "Answer": {
+          "html": "<p>Yes. Budgets and threshold-based alerting can be set to help teams strengthen financial governance and respond faster to overspend risks.</p>"
+        }
+      }
+    },
+    {
+      "key": "c672b249ee8e582ce5b91000511a4d3e",
+      "contentType": "NerFaqItem",
+      "displayName": "Cloud Cost Intelligence FAQ 08.7 - Is New Relic Cloud Cost Intelligence a FinOps Foundation Member?",
+      "properties": {
+        "Question": "Is New Relic Cloud Cost Intelligence a FinOps Foundation Member?",
+        "Answer": {
+          "html": "<p>Yes, New Relic is a FinOps Foundation Member. Cloud Cost Intelligence was developed keeping in mind the foundation's best practices to offer demonstrated capabilities in cloud financial management.</p>"
+        }
+      }
+    }
+  ]
+}

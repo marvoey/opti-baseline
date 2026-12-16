@@ -1,0 +1,158 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "10b4211826bae74a680cba10dd8e3695"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "cb5b94743674da004ffd7cf69f6e61cd",
+      "contentType": "NerHeroBanner",
+      "displayName": "Serverless Monitoring 01 - Serverless Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Serverless Monitoring",
+        "Subheading": "Get complete visibility into all your serverless cloud functions with real-time insights, automatic instrumentation, and detailed telemetry for every request.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "632fda0e49ae20a1f3f5d2f79de95f78",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Serverless Monitoring 02 - Observability into all your cloud-managed functions.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS SERVERLESS MONITORING?",
+        "Heading": "Observability into all your cloud-managed functions.",
+        "Cards": [
+          {
+            "reference": "cms://content/38089c8e46d1f522c328c5c2af837b68"
+          },
+          {
+            "reference": "cms://content/dcba8150b2d04bcc7aff4dafcff190c1"
+          },
+          {
+            "reference": "cms://content/c96df5bb28cdd935b89208bbfdfaea22"
+          },
+          {
+            "reference": "cms://content/35c235e13892c03140079efadf5a57c2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "31f9951c6460b6c98f21c024030ec4e0",
+      "contentType": "NerImageTextRow",
+      "displayName": "Serverless Monitoring 03 - Simplify your serverless computing.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Simplify your serverless computing.",
+        "Body": {
+          "html": "<ul><li>Monitor, troubleshoot, and alert on all your serverless functions and take action in real time. </li><li>See correlated performance of serverless functions across your stack in a single view.</li><li>Quickly and easily highlight issues with a high-cardinality view of all requests and services.</li></ul>"
+        },
+        "Button": {
+          "text": "Start Now",
+          "url": "https://docs.newrelic.com/docs/serverless-function-monitoring/overview/"
+        }
+      }
+    },
+    {
+      "key": "47b224d5aa273f1aed67caf279cc3dcf",
+      "contentType": "NerImageTextRow",
+      "displayName": "Serverless Monitoring 04 - Find and fix problems before they impact users.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Find and fix problems before they impact users.",
+        "Body": {
+          "html": "<ul><li>Know and correlate every request’s journey through the code and dependent services. </li><li>Get automatic, immediate alerts and insights into serverless functions.</li><li>Find the root cause fast with code-level request and error details in the context of the end user.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "a989620a57a3363fc4bb204b8ac0c6fb",
+      "contentType": "NerImageTextRow",
+      "displayName": "Serverless Monitoring 05 - Work faster in any cloud.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Work faster in any cloud.",
+        "Body": {
+          "html": "<ul><li>Automatically track all functions, whether your serverless applications run on AWS, Azure, or GCP.</li><li>Streamline your serverless process with no-code instrumentation.</li><li>Simplify monitoring of your serverless functions with our easy onboarding tool.</li></ul>"
+        },
+        "Button": {
+          "text": "Instrument Serverless Functions",
+          "url": "https://docs.newrelic.com/docs/serverless-function-monitoring/overview/"
+        }
+      }
+    },
+    {
+      "key": "b4570c93da35fbbd1bb8769197dcd75b",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Serverless Monitoring 06 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Cards": [
+          {
+            "reference": "cms://content/45d1ebb2007beb92429e14ae88621ba5"
+          },
+          {
+            "reference": "cms://content/0979871f4b0ba48967909ee1369e67d2"
+          },
+          {
+            "reference": "cms://content/f3f7843d8f4dc4f96922124d855fec91"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f597b751562d825be51e40063306979b",
+      "contentType": "NerTestimonial",
+      "displayName": "Serverless Monitoring 07 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/4dede1071ed59320bf519f9554df251f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "fada05b6aa260c4b26d8ba34077bc695",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Serverless Monitoring 09 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/20f149ae26aae56ed4bfb1fd6289eb1d"
+          },
+          {
+            "reference": "cms://content/f48ce452d3e6705dc4004e151efd44f6"
+          },
+          {
+            "reference": "cms://content/ffb8ba0900e44908f3a461515206005c"
+          }
+        ]
+      }
+    }
+  ]
+}

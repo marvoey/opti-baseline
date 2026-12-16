@@ -1,0 +1,43 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "a83f97303c32dcaad635e0473704a103"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "df6028839ffd1c7949d9c0b2db34feed",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE Agent FAQ 08.1 - What is the New Relic SRE Agent?",
+      "properties": {
+        "Question": "What is the New Relic SRE Agent?",
+        "Answer": {
+          "html": "<p>The SRE Agent is an AI-powered assistant that helps engineering teams detect incidents, understand system behavior, and resolve issues faster using insights from the New Relic observability platform.</p>"
+        }
+      }
+    },
+    {
+      "key": "07e1e88208065a7b520cba7d968afc51",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE Agent FAQ 08.2 - How does the SRE Agent reduce MTTR?",
+      "properties": {
+        "Question": "How does the SRE Agent reduce MTTR?",
+        "Answer": {
+          "html": "<p>By correlating telemetry across metrics, logs, traces, and deployments, the SRE Agent explains incidents and recommends troubleshooting actions so teams can resolve problems faster.</p>"
+        }
+      }
+    },
+    {
+      "key": "5b688ec69be29f2a658f14c382e3de1a",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE Agent FAQ 08.3 - Who should use the SRE Agent?",
+      "properties": {
+        "Question": "Who should use the SRE Agent?",
+        "Answer": {
+          "html": "<p>SRE teams, DevOps engineers, and platform teams responsible for maintaining reliability and resolving production incidents.</p>"
+        }
+      }
+    }
+  ]
+}

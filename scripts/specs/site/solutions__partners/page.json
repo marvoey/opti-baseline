@@ -1,0 +1,22 @@
+{
+  "page": "03b3e9cddcff616a0ad2b80ffa7c8c9d",
+  "path": "/solutions/partners/",
+  "locale": "en",
+  "displayName": "Partner Solutions",
+  "routeSegment": "partners",
+  "properties": {
+    "MetaTitle": "Partner Solutions",
+    "MetaDescription": "New Relic with the cloud platforms and tools you already use.",
+    "Content": [
+      {
+        "reference": "cms://content/e54a99fa1487cce5f9bacaeea5303a25"
+      },
+      {
+        "reference": "cms://content/4611588d04f81c16a284b265bcdf9216"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "e3290b256202ad59d513707f497be8cd"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "83b56e4b32ef82baa60358674563c69f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 02.1 - Eliminate screen swivel",
+      "properties": {
+        "Title": "Eliminate screen swivel",
+        "Text": "Visualize relationships between infra, network, and app performance to find and fix problems fast"
+      }
+    },
+    {
+      "key": "6057bb4cbbc86273abba03b1415a6860",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 02.2 - Know system health instantly",
+      "properties": {
+        "Title": "Know system health instantly",
+        "Text": "View status of hosts, events, and alerts activity to get a clear picture of your system"
+      }
+    },
+    {
+      "key": "0a3441965712cd54dde39d2daabee0a9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 02.3 - See the impact of every incident",
+      "properties": {
+        "Title": "See the impact of every incident",
+        "Text": "Analyze impacts of app deployments on hosts by using embedded change tracking"
+      }
+    },
+    {
+      "key": "04901a60790dba6621be011c0d186937",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 02.4 - No peak billing",
+      "properties": {
+        "Title": "No peak billing",
+        "Text": "Get 3x the value, pay for what you use, avoid peak billing, and get consistent per-GB pricing"
+      }
+    },
+    {
+      "key": "46a638233d2d1553c2b29e376fac3b77",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 07.1 - Amazon Web Services integration",
+      "properties": {
+        "Title": "Amazon Web Services integration",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/amazon-cloudwatch-metric-streams"
+        }
+      }
+    },
+    {
+      "key": "96770645503b0926de690fa68a669d77",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 07.2 - Microsoft Azure integration",
+      "properties": {
+        "Title": "Microsoft Azure integration",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/azure-api-management"
+        }
+      }
+    },
+    {
+      "key": "a49196c9876406b00cfebc5dc6a324d7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 07.3 - WordPress Integration",
+      "properties": {
+        "Title": "WordPress Integration",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/wordpress"
+        }
+      }
+    },
+    {
+      "key": "14ea6d50437dcd0c12ea3ea5d7bb1da6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 07.4 - MySQL quickstart",
+      "properties": {
+        "Title": "MySQL quickstart",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/mysql"
+        }
+      }
+    },
+    {
+      "key": "87b795c4e964f2426ca7c632cc3422d4",
+      "contentType": "NerLogo",
+      "displayName": "Infrastructure Monitoring Logo 08.1 - AB Inbev",
+      "properties": {
+        "CompanyName": "AB Inbev"
+      }
+    },
+    {
+      "key": "3526dc438e1e650b45be946e933e773f",
+      "contentType": "NerLogo",
+      "displayName": "Infrastructure Monitoring Logo 08.2 - Morningstar",
+      "properties": {
+        "CompanyName": "Morningstar"
+      }
+    },
+    {
+      "key": "a72f0c2bdeda5dc5715cf275aaceb44b",
+      "contentType": "NerLogo",
+      "displayName": "Infrastructure Monitoring Logo 08.3 - Chegg",
+      "properties": {
+        "CompanyName": "Chegg"
+      }
+    },
+    {
+      "key": "f77699e4da7b4b57e384d4f06c2805b5",
+      "contentType": "NerLogo",
+      "displayName": "Infrastructure Monitoring Logo 08.4 - Shutterstock",
+      "properties": {
+        "CompanyName": "Shutterstock"
+      }
+    },
+    {
+      "key": "365f7fc46586f62188c143cd49fd10d7",
+      "contentType": "NerLogo",
+      "displayName": "Infrastructure Monitoring Logo 08.5 - World Kinect",
+      "properties": {
+        "CompanyName": "World Kinect"
+      }
+    },
+    {
+      "key": "7e5dd74c54c57f3fb721dd0490789e11",
+      "contentType": "NerQuote",
+      "displayName": "Infrastructure Monitoring Quote 09.1 - Rizwan Nazir",
+      "properties": {
+        "Quote": "With New Relic, we can diagnose host-driven performance issues by correlating the health of our applications and hosts in real time, quickly detect anomalous behavior, and deploy fixes—all while reducing operational expenditures.",
+        "PersonName": "Rizwan Nazir",
+        "JobTitle": "Director of SRE Engineering Operations at DigiCert"
+      }
+    },
+    {
+      "key": "c6e2040ca78bbe84fce07737a229d8ff",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 11.1 - Credit Sense Saves on its AWS Bill and Achieves 80% Reduction in MTTD…",
+      "properties": {
+        "Title": "Credit Sense Saves on its AWS Bill and Achieves 80% Reduction in MTTD with New Relic",
+        "Button": {
+          "text": "Read Case Study",
+          "url": "https://newrelic.com/customers/credit-sense-observability-critical-business-infrastructure"
+        }
+      }
+    },
+    {
+      "key": "d864d175a21c0c02b0db0139a275a9be",
+      "contentType": "NerFeatureCard",
+      "displayName": "Infrastructure Monitoring Card 11.2 - World Fuel Services Sets a Course for the AWS Cloud Powered by New Re…",
+      "properties": {
+        "Title": "World Fuel Services Sets a Course for the AWS Cloud Powered by New Relic",
+        "Button": {
+          "text": "Read Case Study",
+          "url": "https://newrelic.com/customers/world-fuel"
+        }
+      }
+    }
+  ]
+}

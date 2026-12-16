@@ -1,0 +1,43 @@
+{
+  "page": "f6c83c0748849538e4b876f16624eda7",
+  "path": "/platform/synthetics/",
+  "locale": "en",
+  "displayName": "Synthetic Monitoring",
+  "routeSegment": "synthetics",
+  "properties": {
+    "MetaTitle": "Synthetic Monitoring | Test and Improve Your Code",
+    "MetaDescription": "Enhance user experience with synthetics. Simulate user journeys, troubleshoot faster, and collaborate with this powerful monitoring tool. Start for free!",
+    "Content": [
+      {
+        "reference": "cms://content/b54b49e184bf95ae6e5b95d844c611bb"
+      },
+      {
+        "reference": "cms://content/2ddf6b118077e454dcc6a858260a4718"
+      },
+      {
+        "reference": "cms://content/1752964a2af40888d245a6a589922523"
+      },
+      {
+        "reference": "cms://content/622ad5cd94e8e86534448e086b4c8f78"
+      },
+      {
+        "reference": "cms://content/183d2f3661b579df0b5b444ed92c6588"
+      },
+      {
+        "reference": "cms://content/1015c42c2949d30cc04c99cd7dac244c"
+      },
+      {
+        "reference": "cms://content/800b986b99afe1c732791609dc2da1e3"
+      },
+      {
+        "reference": "cms://content/464661d4e9b2d3c393dadaa03dd711bb"
+      },
+      {
+        "reference": "cms://content/e995ecca445ccf854b0799835b125c81"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

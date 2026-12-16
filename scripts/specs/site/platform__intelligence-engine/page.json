@@ -1,0 +1,22 @@
+{
+  "page": "c36aaa06f60da63779d95a7468173b73",
+  "path": "/platform/intelligence-engine/",
+  "locale": "en",
+  "displayName": "New Relic Intelligence Engine",
+  "routeSegment": "intelligence-engine",
+  "properties": {
+    "MetaTitle": "Intelligence Engine",
+    "MetaDescription": "New Relic Intelligence Engine is a native analytics and optimization layer that powers continuous business insights from telemetry data.",
+    "Content": [
+      {
+        "reference": "cms://content/16f4b2c589aa2e28c7602b64f6817ee8"
+      },
+      {
+        "reference": "cms://content/0473201d69ea0965ab1ebbc4f362d4fb"
+      },
+      {
+        "reference": "cms://content/5bec4f57533f008074e58cc340c1561d"
+      }
+    ]
+  }
+}

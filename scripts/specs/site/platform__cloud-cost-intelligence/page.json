@@ -1,0 +1,43 @@
+{
+  "page": "896fc92f1ddb0163a315839d49e63fab",
+  "path": "/platform/cloud-cost-intelligence/",
+  "locale": "en",
+  "displayName": "Cloud Cost Intelligence",
+  "routeSegment": "cloud-cost-intelligence",
+  "properties": {
+    "MetaTitle": "Cloud Cost Intelligence",
+    "MetaDescription": "Connect cloud and AI spend to service performance through real-time visibility, intelligent recommendations, and AI-powered actions.",
+    "Content": [
+      {
+        "reference": "cms://content/8076ab88a5617c45f6457956a8563656"
+      },
+      {
+        "reference": "cms://content/2748084959527b6919582f0e46445c9b"
+      },
+      {
+        "reference": "cms://content/935a327a7b88f64ab8d3c0e93e0028f3"
+      },
+      {
+        "reference": "cms://content/65a4af94b1c6d079466fbfbfc28ec1ba"
+      },
+      {
+        "reference": "cms://content/f2079c80f332ae30d64e0286683e8dec"
+      },
+      {
+        "reference": "cms://content/ad91681461bd25a2ff72851411c2f685"
+      },
+      {
+        "reference": "cms://content/fc91b8387e0c0787fd6c9f6242bc469a"
+      },
+      {
+        "reference": "cms://content/4b2de383a11f64bd910dfadc2acd25d5"
+      },
+      {
+        "reference": "cms://content/057699391a55aabfda3a92a8f4d27553"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

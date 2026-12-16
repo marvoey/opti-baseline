@@ -1,0 +1,200 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "a5ba13b87b6ab2266165d16539a24296"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "6987fd336f90d78581e388ac879340ab",
+      "contentType": "NerHeroBanner",
+      "displayName": "Security Rx 01 - Security RX",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Security RX",
+        "Subheading": "Treat security as a reliability problem. Surface exploitable risks with runtime context to eliminate noise and accelerate remediation.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "6d87557218291c659dc7d7a23180dd07",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Security Rx 02 - Operationalize security to only focus on the risks that matter",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS SECURITY RX?",
+        "Heading": "Operationalize security to only focus on the risks that matter",
+        "Cards": [
+          {
+            "reference": "cms://content/df87d979068fcdebde484d6d5cdbc943"
+          },
+          {
+            "reference": "cms://content/8419e56a5be963e01e1819206c9158de"
+          },
+          {
+            "reference": "cms://content/3bf24689712c22945c751bd16a3f75cc"
+          },
+          {
+            "reference": "cms://content/8ab58b459006c28979599429a3b65872"
+          }
+        ]
+      }
+    },
+    {
+      "key": "858f4a8cb3c9a58c7d5eb0ddafe0509d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security Rx 03 - Target loaded libraries. Ignore the noise.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "RUNTIME-FIRST SECURITY",
+        "Heading": "Target loaded libraries. Ignore the noise.",
+        "Body": {
+          "html": "<ul><li>Filter out non-running libraries automatically so you can focus on production risks first</li><li>Instantly validate patches and provide runtime-context on why each vulnerability matters</li><li>Eliminate hours wasted on static analysis by shifting your effort to real security issues running in your environment</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/vulnerability-management/overview/"
+        }
+      }
+    },
+    {
+      "key": "af484a6805ca5e7afc015c4782955675",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security Rx 04 - Validate infrastructure patches in real time",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "CONTINUOUS SECURITY ASSESSMENT",
+        "Heading": "Validate infrastructure patches in real time",
+        "Body": {
+          "html": "<ul><li>Monitor threats and host vulnerabilities in real time without periodic scanning</li><li>Immediately confirm when a patch is applied and effective, reducing uncertainty and risk</li><li>Secure your fleet by filtering host risks by service—without waiting for reports from other teams</li></ul>"
+        },
+        "Button": {
+          "text": "See Documentation",
+          "url": "https://docs.newrelic.com/docs/vulnerability-management/security-workflow-infra/"
+        }
+      }
+    },
+    {
+      "key": "092206a76b68779528deb130e8efb8fe",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security Rx 05 - Gain instant threat insights",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SECURITY FOR EVERYONE",
+        "Heading": "Gain instant threat insights",
+        "Body": {
+          "html": "<ul><li>Use existing New Relic agents to uncover security insights across your environment—no sidecars or complex kernel tuning needed</li><li>Understand the blast radius of a threat using one unified view of application and infrastructure risks</li><li>Prevent breaches by known vulnerabilities to lower security risks across your stack</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "19e5a4588633031cd7e55d907f64b557",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security Rx 06 - Stop wasting time fixing non-exploitable risks",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "ENHANCED PRIORITIZATION",
+        "Heading": "Stop wasting time fixing non-exploitable risks",
+        "Body": {
+          "html": "<ul><li>Rate vulnerabilities using exploits in the wild and active ransomware data</li><li>Powerful security analytics prioritizes which risks need to be fixed first</li><li>Claw back time wasted on fixing vulnerabilities that pose no real risk</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "e7d139a8c656ea0686f762ad3c6e5bd2",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Security Rx 07 - Ready to integrate your current security tools?",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Ready to integrate your current security tools?",
+        "Intro": "Ready to integrate your current security tools? Get more value and unify insights from your assessment tools in just a few clicks.",
+        "HeaderButton": {
+          "text": "Start building security observability today",
+          "url": "https://newrelic.com/codestream#getstarted"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/5c19a07c2dc391af5ed60a3c1f075de2"
+          },
+          {
+            "reference": "cms://content/a1489ccab1332a8686e603e3476f1b1b"
+          },
+          {
+            "reference": "cms://content/e3c771f463679bb36793212fc2c7ca3b"
+          },
+          {
+            "reference": "cms://content/983bc173eb3b76764af0fa57f2e47326"
+          }
+        ]
+      }
+    },
+    {
+      "key": "80bc85c437562b35eb0a913ef2c9f4b3",
+      "contentType": "NerTestimonial",
+      "displayName": "Security Rx 08 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/a56b26641d0c55273df21c1fcbdc40b2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "1d176f16a0e69f37830e2489c6998262",
+      "contentType": "NerIntroVideo",
+      "displayName": "Security Rx 09 - Only pay for what you need, not a bundle of SKUs.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Only pay for what you need, not a bundle of SKUs.",
+        "Body": {
+          "html": "<ul><li>Transparent user-based pricing</li><li>100 GB/month free data</li><li>$0.40/GB as you grow</li><li>Start now for free</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Pricing",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "7c30869fdb5f31c5eeee888664d57846",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Security Rx 10 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/5fcf8071faf8d7c01f3c7914be98d1ea"
+          },
+          {
+            "reference": "cms://content/c7c95cc2f9bb0cc5cdf7dc8d23b9c5c5"
+          },
+          {
+            "reference": "cms://content/bb9eeb90bdd61c8d7babf0996b9bf041"
+          }
+        ]
+      }
+    }
+  ]
+}

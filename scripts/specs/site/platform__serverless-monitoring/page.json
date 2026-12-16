@@ -1,0 +1,43 @@
+{
+  "page": "8ab57b42c3b93851d9f25289f14f352b",
+  "path": "/platform/serverless-monitoring/",
+  "locale": "en",
+  "displayName": "Serverless Monitoring",
+  "routeSegment": "serverless-monitoring",
+  "properties": {
+    "MetaTitle": "Serverless Monitoring",
+    "MetaDescription": "With New Relic Serverless, monitor, visualize, and alert on all your serverless functions in a single place. Get answers faster with complete visibility across your entire estate.",
+    "Content": [
+      {
+        "reference": "cms://content/cb5b94743674da004ffd7cf69f6e61cd"
+      },
+      {
+        "reference": "cms://content/632fda0e49ae20a1f3f5d2f79de95f78"
+      },
+      {
+        "reference": "cms://content/31f9951c6460b6c98f21c024030ec4e0"
+      },
+      {
+        "reference": "cms://content/47b224d5aa273f1aed67caf279cc3dcf"
+      },
+      {
+        "reference": "cms://content/a989620a57a3363fc4bb204b8ac0c6fb"
+      },
+      {
+        "reference": "cms://content/b4570c93da35fbbd1bb8769197dcd75b"
+      },
+      {
+        "reference": "cms://content/f597b751562d825be51e40063306979b"
+      },
+      {
+        "reference": "cms://content/c5df9ad240b783cde2619b32b8fce36b"
+      },
+      {
+        "reference": "cms://content/fada05b6aa260c4b26d8ba34077bc695"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "77d81f43cf7691147039ce9507197bff"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "3f99e8f215b960c218c7d071c201652c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Nonprofit Card 03.1 - Speed meets precision: Watch Duty's real-time data model in wildfire…",
+      "properties": {
+        "Title": "Speed meets precision: Watch Duty's real-time data model in wildfire emergencies",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/watch-duty"
+        }
+      }
+    },
+    {
+      "key": "8ad77b52cf3c026b707a68875bf80d18",
+      "contentType": "NerFeatureCard",
+      "displayName": "Nonprofit Card 03.2 - Royal Society of Chemistry gets a global view of real-user monitoring",
+      "properties": {
+        "Title": "Royal Society of Chemistry gets a global view of real-user monitoring",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/royal-society-of-chemistry"
+        }
+      }
+    },
+    {
+      "key": "bd54e015690dfd5d2d4fb401cd545a06",
+      "contentType": "NerFeatureCard",
+      "displayName": "Nonprofit Card 03.3 - Trek Medics increases ability to respond to emergency incidents 9x",
+      "properties": {
+        "Title": "Trek Medics increases ability to respond to emergency incidents 9x",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/trek-medics"
+        }
+      }
+    }
+  ]
+}

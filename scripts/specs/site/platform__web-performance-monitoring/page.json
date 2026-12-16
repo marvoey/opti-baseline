@@ -1,0 +1,49 @@
+{
+  "page": "25354fcd8096ca405e9deebdeffdbfe8",
+  "path": "/platform/web-performance-monitoring/",
+  "locale": "en",
+  "displayName": "Web Performance Monitoring",
+  "routeSegment": "web-performance-monitoring",
+  "properties": {
+    "MetaTitle": "Web Performance Monitoring - Observability for Websites",
+    "MetaDescription": "Learn how New Relic Web Performance Monitoring can help website owners monitor and improve their websites.",
+    "Content": [
+      {
+        "reference": "cms://content/ead39cf0b15bc8e1660d5968a350e965"
+      },
+      {
+        "reference": "cms://content/240b4dea9cfcd7c6141acb97c651ace9"
+      },
+      {
+        "reference": "cms://content/19847ae3cab0254d9357b09b0d52109b"
+      },
+      {
+        "reference": "cms://content/2c1efe5d63d6548180c1e71097afa616"
+      },
+      {
+        "reference": "cms://content/0e29d1d13b83e18b1b7675a9e4463268"
+      },
+      {
+        "reference": "cms://content/1158bcfcefa1914b891dbcd9f2bf4da6"
+      },
+      {
+        "reference": "cms://content/aefcce34962f927f5e94999d2a011128"
+      },
+      {
+        "reference": "cms://content/bee26d552b7615ed2b7e61090cd68278"
+      },
+      {
+        "reference": "cms://content/1e760cfff22d6493cf9073816cbe4964"
+      },
+      {
+        "reference": "cms://content/52173cca377015ea1d464c226e558e91"
+      },
+      {
+        "reference": "cms://content/53ab55cd9b6f037ceab4890cf5d87710"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

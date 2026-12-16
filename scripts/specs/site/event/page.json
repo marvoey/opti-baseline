@@ -1,0 +1,22 @@
+{
+  "page": "b225922194c6611fc9dd254480861011",
+  "path": "/event/",
+  "locale": "en",
+  "displayName": "Events",
+  "routeSegment": "event",
+  "properties": {
+    "MetaTitle": "Events",
+    "MetaDescription": "New Relic flagship events.",
+    "Content": [
+      {
+        "reference": "cms://content/07d3aea50a0bcdcb566a7ec2aec0b5cf"
+      },
+      {
+        "reference": "cms://content/9d212dbcffbde02954fd0ccaaf4723f8"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

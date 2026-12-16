@@ -1,0 +1,188 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "b809abde41a476350d8c20b329b3012b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "7af2e9356dc3c5e3ce126eda31920ba6",
+      "contentType": "NerHeroBanner",
+      "displayName": "Browser Monitoring 01 - Browser Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Browser Monitoring",
+        "Subheading": "Refine end-user experience with integrated user monitoring. Spot and resolve backend issues to improve app speed and ensure customer retention.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "b2e5a666ea9b6f0bfcc463e1612fc63d",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Browser Monitoring 02 - The easy way to track real-user patterns and changes in page performa…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS BROWSER MONITORING?",
+        "Heading": "The easy way to track real-user patterns and changes in page performance.",
+        "Cards": [
+          {
+            "reference": "cms://content/6b97c3e8314a00f870571c7a678dca72"
+          },
+          {
+            "reference": "cms://content/ae51753d5b4faa9cac2ad4054d1f44a5"
+          },
+          {
+            "reference": "cms://content/2814b933a65efaf395d983dc1be2e322"
+          },
+          {
+            "reference": "cms://content/6298160f2be3ac13bd2e6c7c5b919a91"
+          }
+        ]
+      }
+    },
+    {
+      "key": "20ada37113c755668c8f23774de31738",
+      "contentType": "NerImageTextRow",
+      "displayName": "Browser Monitoring 03 - Optimize web experiences and user journeys.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Optimize web experiences and user journeys.",
+        "Body": {
+          "html": "<ul><li>Predict every path. See how users navigate with Sankey diagrams and identify common routes and drop-offs.</li><li>Focus your efforts. Prioritize development by focusing on high-traffic user journeys to maximize impact. </li><li>Find and repeat wins.Identify the \"happy path\" to boost conversions and create seamless user experiences.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "c592e90c45f223c786ad94158004cb57",
+      "contentType": "NerImageTextRow",
+      "displayName": "Browser Monitoring 04 - Spot and solve frontend issues before they affect your business.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Spot and solve frontend issues before they affect your business.",
+        "Body": {
+          "html": "<ul><li>Automatically collect and correlate user interactions and frustration signals with instant engagement insights—no instrumentation needed.</li><li>Identify and improve pages with underperforming core web vitals that may affect your site's SEO.</li><li>Use <a href=\"https://docs.newrelic.com/docs/browser/new-relic-browser/browser-pro-features/browser-data-distributed-tracing/\">distributed tracing</a> to connect browser incidents to backend code—and fix them fast. </li><li>Make every deployment successful by enhancing real-time browser data with synthetic tests.</li><li>Identify specific points of friction with advanced filtering options that enable granular exploration of session data.</li></ul>"
+        },
+        "Button": {
+          "text": "Watch Video",
+          "url": "https://www.youtube.com/watch?v=iZz54PfcBAc&t=1s"
+        }
+      }
+    },
+    {
+      "key": "32eb0e447ef31d918959d59f577ac730",
+      "contentType": "NerImageTextRow",
+      "displayName": "Browser Monitoring 05 - Enhance performance metrics based on user perception.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Enhance performance metrics based on user perception.",
+        "Body": {
+          "html": "<ul><li>Precisely measure user engagement by <a href=\"https://docs.newrelic.com/docs/browser/new-relic-browser/browser-pro-features/geography-webpage-metrics-location/\">filtering by geography</a> and type of device. </li><li>See exactly how faster page speeds reduce bounce rate to boost customer satisfaction. </li><li>Set targeted alerts for key performance indicators so you can react in real time.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "03fbcf6e855378df1f5eed523e6081cf",
+      "contentType": "NerImageTextRow",
+      "displayName": "Browser Monitoring 06 - Track changes in error rates to keep new deploys on track.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Track changes in error rates to keep new deploys on track.",
+        "Body": {
+          "html": "<ul><li>Use deployment markers to easily benchmark web page performance. </li><li>Visualize changes in vital web performance with line graphs in the <a href=\"https://docs.newrelic.com/docs/change-tracking/change-tracking-view-analyze/\">deployment dashboard</a>. </li><li>Keep an eye on sudden drops in application performance to quickly roll back code if needed.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "611cc72e558e6c4217df95f26327b768",
+      "contentType": "NerImageTextRow",
+      "displayName": "Browser Monitoring 07 - Filter, find, and fix code-level errors in record time.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Filter, find, and fix code-level errors in record time.",
+        "Body": {
+          "html": "<ul><li>Refine web performance by browser type, page views, and other key factors.</li><li>Keep errors from recurring with access to granular error data to reproduce issues locally.</li><li>Quickly troubleshoot backend services that affect users by comparing source maps and stack <a href=\"https://docs.newrelic.com/docs/browser/browser-monitoring/browser-pro-features/session-traces-explore-webpages-life-cycle/\">traces</a>.</li><li>Collect console logs at the flip of a switch and access them in actionable context for faster debugging.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "0ca3202e76883ca4963bd9ee03f0abdc",
+      "contentType": "NerCtaBand",
+      "displayName": "Browser Monitoring 08 - Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025…",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025 Gartner® Magic Quadrant™ for Digital Experience Monitoring (DEM)",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-dem"
+        }
+      }
+    },
+    {
+      "key": "cca4a2b4620b537537725a7b64274ba1",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Browser Monitoring 09 - Ready to start quickly?",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Ready to start quickly?",
+        "Intro": "Start monitoring your browser in a few clicks with New Relic Instant Observability quickstarts.",
+        "HeaderButton": {
+          "text": "View 800+ Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/3cc18b168aa2def68169b00ae851a8cc"
+          },
+          {
+            "reference": "cms://content/291ff758b2c7a819d2cd24fd73636cca"
+          },
+          {
+            "reference": "cms://content/2d63c794b26213f3594f6a29e6b6e18b"
+          },
+          {
+            "reference": "cms://content/71560602c78ad27d0a0d967a4e891fb9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "71366d887453b81f48535109aa188302",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Browser Monitoring 11 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/70c7cc1558b870702e450cdcf04f58b7"
+          },
+          {
+            "reference": "cms://content/ef65f33bd982df842e1692bf7b60c076"
+          },
+          {
+            "reference": "cms://content/9d2b36f7a22f8e873b6b8a12da3bcecf"
+          }
+        ]
+      }
+    }
+  ]
+}

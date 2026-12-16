@@ -1,0 +1,44 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "321a070ab4196eb58a1749c805e4779c"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "07d3aea50a0bcdcb566a7ec2aec0b5cf",
+      "contentType": "NerHeroBanner",
+      "displayName": "Events 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Events",
+        "Subheading": "New Relic flagship events.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "9d212dbcffbde02954fd0ccaaf4723f8",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Events 02 - Explore",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Explore events",
+        "Cards": [
+          {
+            "reference": "cms://content/9a1c1c748b188751240f937866450d09"
+          }
+        ]
+      }
+    }
+  ]
+}

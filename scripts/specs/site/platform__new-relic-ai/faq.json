@@ -1,0 +1,43 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "d286199b5cb1bc57115232ec34b5f4b4"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "5e565415c658c3f01aa69cc3b7174a77",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic AI FAQ 08.1 - How does New Relic AI work and how do you use LLMs?",
+      "properties": {
+        "Question": "How does New Relic AI work and how do you use LLMs?",
+        "Answer": {
+          "html": "<p>New Relic AI is deeply embedded into the New Relic all-in-one observability platform, which unifies your data, context, tools, and teams into one integrated experience.</p><p>The output quality of any generative AI solution improves with access to more context. Combining the power of leading large language models (LLMs) with the breadth of our unified telemetry data platform helps produce higher-quality AI responses, and with 30+ capabilities sharing a single database, New Relic AI can help approach a problem from multiple angles.</p>"
+        }
+      }
+    },
+    {
+      "key": "3b7ad6f817973bbd8ded9e4ff162625b",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic AI FAQ 08.2 - Who can use New Relic AI?",
+      "properties": {
+        "Question": "Who can use New Relic AI?",
+        "Answer": {
+          "html": "<p>New Relic AI is designed to make observability accessible to all. Because New Relic AI relies on plain language inputs (in more than 50 languages), a user doesn’t need to know how to proficiently write a query to get insights from their data.</p><p>Here are some things New Relic AI can do for you:</p><ul><li><strong>Developers and QA: </strong>Analyze error logs, explain stack traces, and troubleshoot errors down to the line of code in your IDE.</li><li><strong>DevOps engineers: </strong>Get a report on the impacts of recent changes to monitor directional shifts in the health of your system. </li><li><strong>Product: </strong>Identify opportunities for improving end-user experience.</li><li><strong>Support:</strong> Quickly gather insights about recent anomalies and issues.</li><li><strong>Executives: </strong>Keep a finger on the pulse of every launch. </li></ul><p>Note: FedRAMP- and HIPAA-enabled customers are not eligible to use New Relic AI at this time.</p>"
+        }
+      }
+    },
+    {
+      "key": "84831c0df9bf78447fb46937071fc296",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic AI FAQ 08.3 - How do you prioritize user data security in the context of AI?",
+      "properties": {
+        "Question": "How do you prioritize user data security in the context of AI?",
+        "Answer": {
+          "html": "<p>GenAI technology is growing and developing at an incredible pace, and New Relic is committed to maintaining a proactive approach to protecting the integrity of our customers’ data. From how we evaluate AI-related vendors to how we select the necessary context and access rights of each backend service of New Relic AI, our team remains focused on building a generative AI observability assistant that's as helpful and powerful as possible, while protecting customer data. We remain diligent in seeking talent, technology, and external partnerships that keep data security as the first consideration with New Relic AI development.</p>"
+        }
+      }
+    }
+  ]
+}

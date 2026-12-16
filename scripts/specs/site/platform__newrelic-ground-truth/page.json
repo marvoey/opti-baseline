@@ -1,0 +1,37 @@
+{
+  "page": "82a38fd4c4707b33a87cc4d7a4f68745",
+  "path": "/platform/newrelic-ground-truth/",
+  "locale": "en",
+  "displayName": "New Relic Ground Truth",
+  "routeSegment": "newrelic-ground-truth",
+  "properties": {
+    "MetaTitle": "New Relic Ground Truth",
+    "MetaDescription": "New Relic Ground Truth transforms telemetry into operational intelligence, reducing AI cost and complexity while powering autonomous operations.",
+    "Content": [
+      {
+        "reference": "cms://content/4caaa260f452120948faf447acb9b72c"
+      },
+      {
+        "reference": "cms://content/6da97679b3e7a623d87a410963761c6f"
+      },
+      {
+        "reference": "cms://content/69cc55341f283ea9507433c72c5d3961"
+      },
+      {
+        "reference": "cms://content/ccd0d7503b766707d5cf0cf162466ce8"
+      },
+      {
+        "reference": "cms://content/bd2898386f84b79d8f0435682e25a942"
+      },
+      {
+        "reference": "cms://content/3c73ff9da1af0297f3203d12a6d27f7a"
+      },
+      {
+        "reference": "cms://content/0b324edac6f6604efb64e066fb2e8cc2"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

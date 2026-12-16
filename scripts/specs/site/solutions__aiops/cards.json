@@ -1,0 +1,172 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "5316ed4f1555fde23d311c26b0c71415"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "978d58d5f1f8a10926e9e224c6d62133",
+      "contentType": "NerLogo",
+      "displayName": "AIOps Logo 02.1 - Aeromexico",
+      "properties": {
+        "CompanyName": "Aeromexico",
+        "Link": {
+          "text": "Aeromexico",
+          "url": "https://newrelic.com/customers/aeromexico"
+        }
+      }
+    },
+    {
+      "key": "85ef19283624f190c1c8a6e654a31a60",
+      "contentType": "NerLogo",
+      "displayName": "AIOps Logo 02.2 - PicPay",
+      "properties": {
+        "CompanyName": "PicPay",
+        "Link": {
+          "text": "PicPay",
+          "url": "https://newrelic.com/customers/picpay"
+        }
+      }
+    },
+    {
+      "key": "5ab569c6b6356e7df199eeed0acb86a0",
+      "contentType": "NerLogo",
+      "displayName": "AIOps Logo 02.3 - Serko",
+      "properties": {
+        "CompanyName": "Serko",
+        "Link": {
+          "text": "Serko",
+          "url": "https://newrelic.com/customers/serko"
+        }
+      }
+    },
+    {
+      "key": "0b3b14e5b4f881280aef90b8e2eb5c0f",
+      "contentType": "NerLogo",
+      "displayName": "AIOps Logo 02.4 - Shutterstock",
+      "properties": {
+        "CompanyName": "Shutterstock",
+        "Link": {
+          "text": "Shutterstock",
+          "url": "https://newrelic.com/customers/serko"
+        }
+      }
+    },
+    {
+      "key": "b15f43f797abbf1787a016ce03af847e",
+      "contentType": "NerLogo",
+      "displayName": "AIOps Logo 02.5 - Tokopedia",
+      "properties": {
+        "CompanyName": "Tokopedia",
+        "Link": {
+          "text": "Tokopedia",
+          "url": "https://newrelic.com/customers/tokopedia"
+        }
+      }
+    },
+    {
+      "key": "9284fa964385cffd4bdf67407f83da3b",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 04.1 - Eliminate operational blind spots",
+      "properties": {
+        "Title": "Eliminate operational blind spots",
+        "Text": "AI-powered scanning identifies uncovered entities and silent conditions, ensuring comprehensive monitoring across your entire stack without manual configuration."
+      }
+    },
+    {
+      "key": "3361cf87eae64116c90d0fec473ee9f1",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 04.2 - Govern AI with confidence",
+      "properties": {
+        "Title": "Govern AI with confidence",
+        "Text": "Enterprise-grade controls ensure every AI action is authenticated, authorized, and audit-logged. Build trust with human-in-the-loop governance for production systems."
+      }
+    },
+    {
+      "key": "ac280e20d747979efcd8064f62bfe90a",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 04.3 - Diagnose root cause in seconds",
+      "properties": {
+        "Title": "Diagnose root cause in seconds",
+        "Text": "AI-powered causal reasoning pinpoints probable root causes in seconds, eliminating hours of manual investigation to significantly reduce MTTR."
+      }
+    },
+    {
+      "key": "91a1ff4521ab81eeda5e2348df1a5a47",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 04.4 - Protect revenue with AI",
+      "properties": {
+        "Title": "Protect revenue with AI",
+        "Text": "Connect technical metrics to business outcomes. Prioritize fixes based on revenue impact with full customer journey visibility."
+      }
+    },
+    {
+      "key": "9c826ffaf0288d3470b7323dc0d57509",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 04.5 - Resolve incidents autonomously",
+      "properties": {
+        "Title": "Resolve incidents autonomously",
+        "Text": "Deploy AI agents that investigate root causes, recall past context, and execute remediation tasks 24/7—moving your team from reactive firefighting to proactive engineering."
+      }
+    },
+    {
+      "key": "032aef09fe065e1fae05aafd9273cde7",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 04.6 - One platform, lower TCO",
+      "properties": {
+        "Title": "One platform, lower TCO",
+        "Text": "Consolidate tools into one automated platform. Reduce operational overhead, eliminate tool sprawl, and manage costs with usage-based pricing."
+      }
+    },
+    {
+      "key": "09a6375b3fd5846fac9bd67ca8cd49ed",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 09.1 - What Is AIOps?",
+      "properties": {
+        "Title": "What Is AIOps?",
+        "Button": {
+          "text": "AIOps",
+          "url": "https://newrelic.com/blog/ai/what-is-aiops"
+        }
+      }
+    },
+    {
+      "key": "855b0f1a4bea91e9d0ce4f490157fd99",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 09.2 - New Relic Recognized as Leader in 2025 IDC MarketScape for Asia/Pacif…",
+      "properties": {
+        "Title": "New Relic Recognized as Leader in 2025 IDC MarketScape for Asia/Pacific AIOps Software",
+        "Button": {
+          "text": "News",
+          "url": "https://newrelic.com/blog/news/new-relic-recognized-as-leader-in-2025-idc-marketscape-for-asiapacific-aiops-software"
+        }
+      }
+    },
+    {
+      "key": "c1012694e79684067e1a4bb3fb5e9f7c",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 09.3 - AIOps and Applied Intelligence",
+      "properties": {
+        "Title": "AIOps and Applied Intelligence",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    },
+    {
+      "key": "5f543ac6bcc46b2ab1b144bcd644e645",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 09.4 - Every incident has a timestamp and it usually points to a change",
+      "properties": {
+        "Title": "Every incident has a timestamp and it usually points to a change",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/every-incident-has-a-timestamp-and-it-usually-points-to-a-change"
+        }
+      }
+    }
+  ]
+}

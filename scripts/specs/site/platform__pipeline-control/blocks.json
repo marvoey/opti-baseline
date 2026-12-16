@@ -1,0 +1,118 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "1cbf335a466a54351727e8cc614170d5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "1ae7f670c2c05bdc36f0dee9163414a6",
+      "contentType": "NerHeroBanner",
+      "displayName": "Pipeline Control 01 - Pipeline Control",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Pipeline Control",
+        "Subheading": "Gain full control of all the data you ingest into New Relic. Maximize its value to you and your business.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "b5a853ef7537ea39d6b1b4ff6ae6e9e0",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Pipeline Control 02 - Tame telemetry volume and complexity. Get full control of your data p…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHY PIPELINE CONTROL?",
+        "Heading": "Tame telemetry volume and complexity. Get full control of your data pipeline.",
+        "Cards": [
+          {
+            "reference": "cms://content/861de814bc10f5f8f1da7d951664f376"
+          },
+          {
+            "reference": "cms://content/8e082e1561fbab641a9c32a533596fbd"
+          },
+          {
+            "reference": "cms://content/9f0860f4385a66c2245bcc74b0dffe5d"
+          },
+          {
+            "reference": "cms://content/ec1a546dcc8f324a135dc033d3bc6c20"
+          }
+        ]
+      }
+    },
+    {
+      "key": "b78b7eba18253bdfe23a6e2bb5fc079d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Pipeline Control 03 - Maximize the value of your data.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "CONTROL INGEST",
+        "Heading": "Maximize the value of your data.",
+        "Body": {
+          "html": "<ul><li>Filter data to reduce ingest costs, including the expenses associated with storage.</li><li>Create and manage pipeline telemetry rules for all telemetry types, including logs and OTel.</li><li>Improve security posture with rules for sensitive data.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "ae4a8fbfd1e18e264283c3d15b90c47a",
+      "contentType": "NerImageTextRow",
+      "displayName": "Pipeline Control 04 - Visualize ROI with minimal effort.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "QUANTIFY SAVINGS",
+        "Heading": "Visualize ROI with minimal effort.",
+        "Body": {
+          "html": "<ul><li>See the impact of pipeline rules on the data you’re sending, including how much data, and where it goes.</li><li>Easily add up the value of all pipeline filter controls at each stage.</li><li>Use rich visualizations to improve your budgeting and forecasting.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "875e4ab2a360daf061e6aa3bff910693",
+      "contentType": "NerImageTextRow",
+      "displayName": "Pipeline Control 05 - Make your data more useful.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "COMING SOON",
+        "Heading": "Make your data more useful.",
+        "Body": {
+          "html": "<ul><li>Route data flows to multiple destinations, including external endpoints and across New Relic accounts.</li><li>Contextualize your data by adding additional attributes, tags, and metadata in flight.</li><li>Shape, standardize, and transform data to maximize its utility for diverse applications.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "9b5b483147779e956eb5cb87639865f1",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Pipeline Control 06 - Want to learn more about getting full control of your data? Check out…",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more about getting full control of your data? Check out these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/bee083e4725e91daee291b0212d770f8"
+          },
+          {
+            "reference": "cms://content/06e5b61af9c711d7012b8b8a9dd090e2"
+          },
+          {
+            "reference": "cms://content/a4f41a8381ac487a12febbb6812dc992"
+          }
+        ]
+      }
+    }
+  ]
+}

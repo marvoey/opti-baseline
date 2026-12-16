@@ -1,0 +1,101 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "a4497c4d4598375a44d944eb4fddc88b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "3abb593a5c6a7737c6d227a7b19c7f8b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 01 - Browser Monitoring",
+      "properties": {
+        "Title": "Browser Monitoring",
+        "Text": "Understand real-user experiences in the browser",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/5d68817c19af5c614f16a56cac2c8e3a"
+        }
+      }
+    },
+    {
+      "key": "f01cb7dca28c316f9ef2f271a239af06",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 02 - Mobile Monitoring",
+      "properties": {
+        "Title": "Mobile Monitoring",
+        "Text": "Full-stack visibility for rapid de-bugging and better UX",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/8489aeea552f37248a02896205f5246c"
+        }
+      }
+    },
+    {
+      "key": "21da4e2768db96d230bae6ceca6e6762",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 03 - Session Replay",
+      "properties": {
+        "Title": "Session Replay",
+        "Text": "Real visibility into critical user experiences across mobile and web",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/4cf32126cb19680ba92f046e8e523afa"
+        }
+      }
+    },
+    {
+      "key": "e1bbd7136a8206b7ffef17f33cc21239",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 04 - Synthetic Monitoring",
+      "properties": {
+        "Title": "Synthetic Monitoring",
+        "Text": "Detect issues early with simulated user journeys",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/f6c83c0748849538e4b876f16624eda7"
+        }
+      }
+    },
+    {
+      "key": "151ee22f0936c997a60d70482f0b828a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05 - Risks and Errors Inbox",
+      "properties": {
+        "Title": "Risks and Errors Inbox",
+        "Text": "Prioritize and resolve errors from one unified inbox",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/077407501bf390131e6e5df4efedd0a6"
+        }
+      }
+    },
+    {
+      "key": "ef1fed891ee4dd0fefaaf3cf56f784ce",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 06 - Streaming Video and Ads Intelligence",
+      "properties": {
+        "Title": "Streaming Video and Ads Intelligence",
+        "Text": "Improve streaming quality and viewer engagement",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/f6ffc1f2e6eded4472c5e40c6bc427e5"
+        }
+      }
+    },
+    {
+      "key": "d305fcf42ca9c2e4b855169fa6e8b32d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 07 - Web Performance Monitoring",
+      "properties": {
+        "Title": "Web Performance Monitoring",
+        "Text": "Keep websites fast, reliable, and error-free",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/25354fcd8096ca405e9deebdeffdbfe8"
+        }
+      }
+    }
+  ]
+}

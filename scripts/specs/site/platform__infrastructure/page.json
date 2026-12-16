@@ -1,0 +1,52 @@
+{
+  "page": "98126eb1497de0259e6b1379ae925522",
+  "path": "/platform/infrastructure/",
+  "locale": "en",
+  "displayName": "Infrastructure Monitoring",
+  "routeSegment": "infrastructure",
+  "properties": {
+    "MetaTitle": "Infrastructure Monitoring | Proactive Troubleshooting",
+    "MetaDescription": "Infrastructure monitoring with proactive troubleshooting—view cloud, K8s, AWS, Azure, GCP, App and network performance in one, unified platform.",
+    "Content": [
+      {
+        "reference": "cms://content/efb2b067a6c64f93d546ccb0381ece30"
+      },
+      {
+        "reference": "cms://content/cde960ef621c5b4a856bae01cc5a7a89"
+      },
+      {
+        "reference": "cms://content/9ea1aebec5b84a86c9147e1f55aeb3de"
+      },
+      {
+        "reference": "cms://content/1193787c6023d9d3e2a64c2b6b726eb5"
+      },
+      {
+        "reference": "cms://content/3a860ed87f11a039ebce95bf4cb89794"
+      },
+      {
+        "reference": "cms://content/2378af6b82816d3ed7094022f63906fe"
+      },
+      {
+        "reference": "cms://content/1810be180acb975e7dac60a8db13a76a"
+      },
+      {
+        "reference": "cms://content/a6100cacf70bb8f435feb0f85d35df86"
+      },
+      {
+        "reference": "cms://content/62063432925657a1ccc7990a135081d9"
+      },
+      {
+        "reference": "cms://content/f907d775ae861df80a8974c74e8a2d78"
+      },
+      {
+        "reference": "cms://content/289f66db72958d983ef48c6bab168c92"
+      },
+      {
+        "reference": "cms://content/7b9e5b543ed588bd1194346b0663f44f"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

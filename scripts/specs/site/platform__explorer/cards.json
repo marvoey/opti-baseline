@@ -1,0 +1,133 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "9d47f0b8ab8ea5ed73c11bb70d57cc1b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "13f0731ce38bd3ea56198aa6811aba81",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 02.1 - Get an Instant view of anomalies.",
+      "properties": {
+        "Title": "Get an Instant view of anomalies.",
+        "Text": "Spot unusual trends and behaviors in all your entities with New Relic Lookout."
+      }
+    },
+    {
+      "key": "809313c72208ff7db2025cf39de7c2d4",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 02.2 - Pinpoint issues immediately.",
+      "properties": {
+        "Title": "Pinpoint issues immediately.",
+        "Text": "Detect problems and health patterns in seconds with the New Relic Navigator."
+      }
+    },
+    {
+      "key": "cac47dd1b7fb8ea5aafe39add97951e8",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 02.3 - Easily map the performance of entities.",
+      "properties": {
+        "Title": "Easily map the performance of entities.",
+        "Text": "Group and filter all your entities to quickly connect performance and find issues fast."
+      }
+    },
+    {
+      "key": "1bb48f963c1432bcb159a97b5f7c2e78",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 02.4 - Know the state of your system in real-time.",
+      "properties": {
+        "Title": "Know the state of your system in real-time.",
+        "Text": "Understand precisely what’s happening in a snap with a color-coded health status."
+      }
+    },
+    {
+      "key": "e7249866e1e2fb6c4a73a4307a3e0fe5",
+      "contentType": "NerLogo",
+      "displayName": "New Relic Explorer Logo 06.1 - William Hill",
+      "properties": {
+        "CompanyName": "William Hill"
+      }
+    },
+    {
+      "key": "f19771228ff6df7564e47dfe0b551c83",
+      "contentType": "NerLogo",
+      "displayName": "New Relic Explorer Logo 06.2 - Kurt Geiger",
+      "properties": {
+        "CompanyName": "Kurt Geiger"
+      }
+    },
+    {
+      "key": "0445c9641c21f562980673d92ba05e45",
+      "contentType": "NerLogo",
+      "displayName": "New Relic Explorer Logo 06.3 - Anheuser-Busch",
+      "properties": {
+        "CompanyName": "Anheuser-Busch"
+      }
+    },
+    {
+      "key": "01bed3d99d12c67d34b5f5d0926d55d4",
+      "contentType": "NerLogo",
+      "displayName": "New Relic Explorer Logo 06.4 - AB Inbev",
+      "properties": {
+        "CompanyName": "AB Inbev"
+      }
+    },
+    {
+      "key": "4937121ba9ec4c06253f08b423699d64",
+      "contentType": "NerLogo",
+      "displayName": "New Relic Explorer Logo 06.5 - Airwallex",
+      "properties": {
+        "CompanyName": "Airwallex"
+      }
+    },
+    {
+      "key": "815f6c3f9f5baaa9eb6bdca3223a2606",
+      "contentType": "NerQuote",
+      "displayName": "New Relic Explorer Quote 07.1 - Moti Ferentz",
+      "properties": {
+        "Quote": "New Relic Lookout provided us with much needed visibility into issues and helped us narrow down correlation errors between various applications quickly.",
+        "PersonName": "Moti Ferentz",
+        "JobTitle": "Architect",
+        "Company": "William Hill"
+      }
+    },
+    {
+      "key": "5f0c284a964538db567380230de6b198",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 09.1 - What Full-Stack Observability Requires Today",
+      "properties": {
+        "Title": "What Full-Stack Observability Requires Today",
+        "Button": {
+          "text": "Read E-Book",
+          "url": "https://newrelic.com/resources/ebooks/what-is-observability"
+        }
+      }
+    },
+    {
+      "key": "abb3894fe80cd6045bef146f1ec56c4f",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 09.2 - The New Relic All-in One Platform: Observability Simplified",
+      "properties": {
+        "Title": "The New Relic All-in One Platform: Observability Simplified",
+        "Button": {
+          "text": "Read White Paper",
+          "url": "https://newrelic.com/resources/white-papers/new-relic-one-complete-observability-simplified"
+        }
+      }
+    },
+    {
+      "key": "e9349b662c0930eb8e5349ace5bc9293",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Explorer Card 09.3 - Observability Made Even Simpler—and Much More Intuitive",
+      "properties": {
+        "Title": "Observability Made Even Simpler—and Much More Intuitive",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-explorer-simple-intuitive-observability"
+        }
+      }
+    }
+  ]
+}

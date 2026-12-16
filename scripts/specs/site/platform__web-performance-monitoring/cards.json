@@ -1,0 +1,116 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "1f2885df56e9e8f2b181ed74350d66f3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "15080eb04c96da94f9204e864e05709e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Web Performance Monitoring Card 02.1 - Catch outages faster.",
+      "properties": {
+        "Title": "Catch outages faster.",
+        "Text": "Don’t wait for customers to complain. Identify and fix issues faster with proactive monitoring."
+      }
+    },
+    {
+      "key": "b4b9b3a46d0f6887388ec012a6ae2bf8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Web Performance Monitoring Card 02.2 - Boost SEO and traffic.",
+      "properties": {
+        "Title": "Boost SEO and traffic.",
+        "Text": "Integrated Lighthouse monitoring tracks what search engines value, boosting performance."
+      }
+    },
+    {
+      "key": "a81cfd83e863f683e2d7dc8eb1bf3a81",
+      "contentType": "NerFeatureCard",
+      "displayName": "Web Performance Monitoring Card 02.3 - Easily benchmark web vitals.",
+      "properties": {
+        "Title": "Easily benchmark web vitals.",
+        "Text": "Compare against industry standards to spot underperforming pages in a snap."
+      }
+    },
+    {
+      "key": "56eac410e09e18a49a6105ed057a7049",
+      "contentType": "NerFeatureCard",
+      "displayName": "Web Performance Monitoring Card 02.4 - Save time and effort.",
+      "properties": {
+        "Title": "Save time and effort.",
+        "Text": "No more manual one-off snapshots. Automate checks at any scale."
+      }
+    },
+    {
+      "key": "a933f95ce49e69fdb99fd97b4d57fe14",
+      "contentType": "NerStat",
+      "displayName": "Web Performance Monitoring Stat 03.1 - increase in conversion for every 1 second of improved load time",
+      "properties": {
+        "Value": "2%",
+        "Label": "increase in conversion for every 1 second of improved load time"
+      }
+    },
+    {
+      "key": "f06d1fcc4e5a3ba30a5289f09db9a449",
+      "contentType": "NerStat",
+      "displayName": "Web Performance Monitoring Stat 03.2 - lower page abandonment on sites meeting Core Web Vitals thresholds",
+      "properties": {
+        "Value": "24%",
+        "Label": "lower page abandonment on sites meeting Core Web Vitals thresholds"
+      }
+    },
+    {
+      "key": "f952ddf78689c096add615fd82248735",
+      "contentType": "NerStat",
+      "displayName": "Web Performance Monitoring Stat 03.3 - advertising revenue increase by improving Core Web Vitals",
+      "properties": {
+        "Value": "18%",
+        "Label": "advertising revenue increase by improving Core Web Vitals"
+      }
+    },
+    {
+      "key": "8b064e23e12058b6e339d39b3c5e2fab",
+      "contentType": "NerQuote",
+      "displayName": "Web Performance Monitoring Quote 09.1 - Chet Patel",
+      "properties": {
+        "Quote": "We saw our Core Web Vitals score jump from 45 to 90. We're exceeding our expectations. Now I don’t get customer complaints that the site is slow. We’re sure that 99% of our customers are having a good experience.",
+        "PersonName": "Chet Patel",
+        "JobTitle": "QA Manager",
+        "Company": "Kurt Geiger"
+      }
+    },
+    {
+      "key": "cbdb3564c09b333a4acd62d012a558e6",
+      "contentType": "NerLogo",
+      "displayName": "Web Performance Monitoring Logo 10.1 - Shutterstock",
+      "properties": {
+        "CompanyName": "Shutterstock"
+      }
+    },
+    {
+      "key": "83edad408b30bbe6fe79246e573f153f",
+      "contentType": "NerLogo",
+      "displayName": "Web Performance Monitoring Logo 10.2 - Github",
+      "properties": {
+        "CompanyName": "Github"
+      }
+    },
+    {
+      "key": "69c407d965193cd8f34b43cd6a5d41ef",
+      "contentType": "NerLogo",
+      "displayName": "Web Performance Monitoring Logo 10.3 - Atlassian",
+      "properties": {
+        "CompanyName": "Atlassian"
+      }
+    },
+    {
+      "key": "14308b56c772dd62abf7fa842f137338",
+      "contentType": "NerLogo",
+      "displayName": "Web Performance Monitoring Logo 10.4 - Chegg",
+      "properties": {
+        "CompanyName": "Chegg"
+      }
+    }
+  ]
+}

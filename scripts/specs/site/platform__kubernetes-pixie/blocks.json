@@ -1,0 +1,168 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "c6253a41eb2a9c75b8903b8ef07735da"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "ef8571333d6dc853164e65133176972c",
+      "contentType": "NerHeroBanner",
+      "displayName": "Kubernetes Monitoring 01 - Kubernetes Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Kubernetes Monitoring",
+        "Subheading": "Analyze your entire cluster, correlating metrics, traces, and logs from everywhere all together.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "44ebf40b2f0d95843612e890aada2b7d",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Kubernetes Monitoring 02 - New Relic connects Kubernetes, applications, and all telemetry across…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS KUBERNETES MONITORING?",
+        "Heading": "New Relic connects Kubernetes, applications, and all telemetry across the stack for faster incident resolution.",
+        "Cards": [
+          {
+            "reference": "cms://content/57473befd2174380e3149b71dc204927"
+          },
+          {
+            "reference": "cms://content/47b03a87e41bb372f5429fc6f872489c"
+          },
+          {
+            "reference": "cms://content/a68e64b4802642632b4f89a12f04f32c"
+          },
+          {
+            "reference": "cms://content/2e885a72bfe44dae35aa35c7475349f9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "834d117e7cb99e4733eda902afda8f4a",
+      "contentType": "NerImageTextRow",
+      "displayName": "Kubernetes Monitoring 03 - Get started quickly with automatic instrumentation.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "ONE-STEP KUBERNETES",
+        "Heading": "Get started quickly with automatic instrumentation.",
+        "Body": {
+          "html": "<ul><li>Get Kubernetes observability quickly and easily with our simple, guided install.</li><li>Streamline APM and Kubernetes monitoring with<a href=\"https://docs.newrelic.com/docs/kubernetes-pixie/kubernetes-integration/installation/k8s-agent-operator/\"> APM auto-attach</a>, enabling automatic APM instrumentation together with Kubernetes deployments without requiring any code modifications.</li><li>Have instant, no-code (language agnostic) observability using eBPF.</li><li>Get insights immediately with out-of-the-box alerting for nodes and pods.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/nerdlog/one-step-observability-kubernetes"
+        }
+      }
+    },
+    {
+      "key": "aa6275ccc19fea42e8235eca2422f6e3",
+      "contentType": "NerImageTextRow",
+      "displayName": "Kubernetes Monitoring 04 - View OpenTelemetry and Prometheus insights on a native UI.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "SIMPLIFY OPEN SOURCE",
+        "Heading": "View OpenTelemetry and Prometheus insights on a native UI.",
+        "Body": {
+          "html": "<ul><li>Get started quickly with one-step instrumentation for <a href=\"https://docs.newrelic.com/docs/kubernetes-pixie/kubernetes-integration/installation/k8s-otel/\">OTel-instrumented Kubernetes clusters</a> and <a href=\"https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/get-started/send-prometheus-metric-data-new-relic/\">Prometheus-instrumented workloads</a>.</li><li>Identify issues faster with out-of-the-box dashboards and native UIs with standardized golden metrics.</li><li>Faster debugging enabled by automatic relationship mapping and correlation with application and infrastructure logs.</li></ul>"
+        },
+        "Button": {
+          "text": "OpenTelemetry",
+          "url": "https://docs.newrelic.com/docs/kubernetes-pixie/kubernetes-integration/installation/k8s-otel/"
+        }
+      }
+    },
+    {
+      "key": "d131f56c876e5e6243110ce5023cc887",
+      "contentType": "NerImageTextRow",
+      "displayName": "Kubernetes Monitoring 05 - Multiple Kubernetes clusters. One pane of glass.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SINGLE SOURCE OF TRUTH",
+        "Heading": "Multiple Kubernetes clusters. One pane of glass.",
+        "Body": {
+          "html": "<ul><li>See everything in your clusters, from apps to infrastructure, with platform-wide observability.</li><li>Quickly diagnose cluster problems such as OOMKilled errors, failed image pulls, and crash loops.</li><li>Understand resource health with color-coded UIs and preconfigured alerting policies.</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/kubernetes-pixie/kubernetes-integration/installation/kubernetes-integration-install-configure/"
+        }
+      }
+    },
+    {
+      "key": "84b4bb6475a30fd3b1b0030d28d2b73f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Kubernetes Monitoring 06 - Quickly find the root cause of performance issues.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "FASTER INSIGHTS",
+        "Heading": "Quickly find the root cause of performance issues.",
+        "Body": {
+          "html": "<ul><li>Understand how your Kubernetes pods, nodes, containers, and applications impact each other.</li><li>Analyze workload performance across all your clusters in a single, curated UI.</li><li>Get real-time alerts with an activity stream for K8s events and critical issues.</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/apm/apm-ui-pages/monitoring/kubernetes-summary-page/"
+        }
+      }
+    },
+    {
+      "key": "14d2909bb4d79aab4d04e52641186133",
+      "contentType": "NerImageTextRow",
+      "displayName": "Kubernetes Monitoring 07 - No-code instrumentation with eAPM.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "NO-CODE INSTRUMENTATION",
+        "Heading": "No-code instrumentation with eAPM.",
+        "Body": {
+          "html": "<ul><li>Deploy a single eBPF agent to automatically discover, instrument, and monitor application performance within Kubernetes clusters without any code changes.</li><li>Monitor all golden metrics, transaction details, database performance, and more in New Relic’s APM UI.</li><li>Identify critical span issues easily with intelligent span sampling, making it simpler to solve performance-impacting issues. </li><li>Switch from eAPM to APM agents to get deeper insights without any gaps in the APM UI, eliminating the need to re-create custom dashboards and alerts. </li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/platform/eapm"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/cflts4qe4r",
+        "VideoTitle": "No-code instrumentation with eAPM."
+      }
+    },
+    {
+      "key": "8b1cac7f02cd1c785f35bfbffa1c52a8",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Kubernetes Monitoring 09 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/2b979fa9730daa1ab7812d18ef525856"
+          },
+          {
+            "reference": "cms://content/bf4cde0d23acc1f6fcd15b148fb8b46f"
+          },
+          {
+            "reference": "cms://content/4950b0bcc65b02915bd472218e9a8876"
+          }
+        ]
+      }
+    }
+  ]
+}

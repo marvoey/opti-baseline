@@ -1,0 +1,219 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "302e3389f01e3eeb396a4a9ba3a2ef60"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c6ac4abd857eed84190ca1d189d355a8",
+      "contentType": "NerHeroBanner",
+      "displayName": "Homepage and Dashboards 01 - Data Discovery",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Data Discovery",
+        "Subheading": "Easily discover, combine, and analyze all your observability and business data. Use the personalized Homepage, shareable Notebooks, and advanced queries and dashboards.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "683f3b6c85ba66ca2e49ef21517e05c6",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Homepage and Dashboards 02 - Simplified querying of entities, telemetry, and business data",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "DATA DISCOVERY AND ANALYSIS",
+        "Heading": "Simplified querying of entities, telemetry, and business data",
+        "Cards": [
+          {
+            "reference": "cms://content/32438a268a68a82b9a2127351fb616e6"
+          },
+          {
+            "reference": "cms://content/d3371bfa8950b979dd5ce5892a81d745"
+          },
+          {
+            "reference": "cms://content/dc9de1f410661545437a45af75dfdf32"
+          },
+          {
+            "reference": "cms://content/a7644ac9c8663c2193846f83b1dd9082"
+          }
+        ]
+      }
+    },
+    {
+      "key": "dfd580ec0398146f2c159f282a302445",
+      "contentType": "NerImageTextRow",
+      "displayName": "Homepage and Dashboards 03 - Unify data for deep context and meaning",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Unify data for deep context and meaning",
+        "Body": {
+          "html": "<ul><li><a href=\"https://docs.newrelic.com/docs/query-your-data/nrql-new-relic-query-language/get-started/introduction-nrql-tutorial/\">Stream and track events</a> and their sources from across your stack</li><li>Instantly share insights beyond New Relic users, including business leaders, non-technical teams, and even customers</li><li>Add external data from Snowflake, Google Sheets, Fluentd, OpenTelemetry, Prometheus, Zipkin, and more</li><li>Create <a href=\"https://docs.newrelic.com/docs/data-apis/custom-data/custom-events/collect-custom-attributes/\">custom attributes and event types</a> to monitor for issues in your unique business context</li><li>Link entities, traces, and logs to find root causes and understand data relationships</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "5a9b6183098add5b1acb108affbc920d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Homepage and Dashboards 04 - Explore your data at a glance",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Explore your data at a glance",
+        "Body": {
+          "html": "<ul><li>Use New Relic Lens to query multiple external data sources without ingesting the data they contain</li><li>Your New Relic Homepage is personalized with the real-time health and performance data most relevant to you </li><li>Quickly <a href=\"https://docs.newrelic.com/docs/query-your-data/explore-query-data/dashboards/filter-new-relic-one-dashboards-facets/\">slice and dice</a> relevant data into one view with the world’s most powerful telemetry database</li><li>Analyze more than 50 billion events with a lightning-fast median response time of 60 ms per query</li><li>Instantly get the data you need by simply plugging a value into a template variable in your dashboard widget query</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "575fff53eb279080453a1f2646663a9f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Homepage and Dashboards 05 - Collaborate and share insights",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Collaborate and share insights",
+        "Body": {
+          "html": "<ul><li>Share investigations, research, and post-mortems using dynamic runbooks created in Notebooks</li><li>Easily create and share dashboards using a single database and query language</li><li>Utilize built-in security controls to determine who can create, manage, and revoke links</li><li>Invite others to your dashboards simply by copying and sharing a permalink</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "ce4ea27cddb56690d480553d5a4c7d3f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Homepage and Dashboards 06 - Go from complex searches to easy answers",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Go from complex searches to easy answers",
+        "Body": {
+          "html": "<ul><li>Access critical apps, services, and hosts from your personalized Homepage</li><li>Explore, filter, and add searches in a click with New Relic Query Language (NRQL) or data explorer</li><li>View data in context with easy-to-use tools, including brush and zoom, chart scrubber, <a href=\"https://docs.newrelic.com/docs/query-your-data/explore-query-data/dashboards/introduction-dashboards/#key-visual-tools\">and more</a></li><li>Instantly recognize which values are important to filter with the variables filter bar and template variables</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "a09174f98c1b4a280c39da03d681bc7d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Homepage and Dashboards 07 - Take more control and increase efficiency",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Take more control and increase efficiency",
+        "Body": {
+          "html": "<ul><li>Take advantage of automation with dashboards as code with the New Relic provider for Terraform</li><li>Easily create, configure, and export dashboards with the NerdGraph API</li><li>Create dashboard templates using template variables that pull from a query-generated list of values</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "e75d9516f6c88e547d177ae2bcafc935",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Homepage and Dashboards 08 - Ready to start using dashboards quickly?",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Ready to start using dashboards quickly?",
+        "Intro": "Ready to start using dashboards quickly? Choose from hundreds of preconfigured dashboards from our library of instant integrations for cloud services, tools, and open standards.",
+        "HeaderButton": {
+          "text": "View 800+ Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/bd0ee006b6ce4f3693236035ecf6b69e"
+          },
+          {
+            "reference": "cms://content/cc603b1f159fad3303a0cb95717aadb7"
+          },
+          {
+            "reference": "cms://content/6365b63cb2f3b6719e712c7299541b51"
+          },
+          {
+            "reference": "cms://content/074d6ee71c8052105f5da89e493f1b6a"
+          }
+        ]
+      }
+    },
+    {
+      "key": "cd2c7a4cc4001a87edb3cacaaa75fd0b",
+      "contentType": "NerLogoStrip",
+      "displayName": "Homepage and Dashboards 09 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/0825b1a90e4e169d6b1abce1cfcbf67a"
+          },
+          {
+            "reference": "cms://content/125db9ff9392bbd4a81f20ea7a8ec32d"
+          },
+          {
+            "reference": "cms://content/4e565a5521edcc89854bd75c2870c5cb"
+          },
+          {
+            "reference": "cms://content/84af172801a40cf01611b03ee7cc2000"
+          },
+          {
+            "reference": "cms://content/0732a63364056b58ed12ff742b702570"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e1e749689747ed20133db8ed3c8e1405",
+      "contentType": "NerTestimonial",
+      "displayName": "Homepage and Dashboards 10 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/2c69e8948d573ac54541870002adc7aa"
+          },
+          {
+            "reference": "cms://content/ec692e0ce9ac558d310e51cbd53cbd8f"
+          },
+          {
+            "reference": "cms://content/d3c53ca0b67b33169e8bb23ad0cc979e"
+          },
+          {
+            "reference": "cms://content/5dd41ab8af90eb86ca8cf86ad1b254e3"
+          }
+        ]
+      }
+    },
+    {
+      "key": "4c56f660c1c99042b3a6ce627996487f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Homepage and Dashboards 12 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/a18622838936b1e23e6abe0f9f3008be"
+          },
+          {
+            "reference": "cms://content/c98138f17f4d81bafbac39cb0c434bc3"
+          },
+          {
+            "reference": "cms://content/d9b19adc3f112d3431306e3f504d1849"
+          }
+        ]
+      }
+    }
+  ]
+}

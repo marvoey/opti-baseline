@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "c3c085e04e2fd59bcbc5da9e37db0909"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "6b60aa5614c79d8e007928ccac7e8a80",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 03.1 - Fix mobile bugs faster",
+      "properties": {
+        "Title": "Fix mobile bugs faster",
+        "Text": "Debug with mobile replays synced to full end-user session telemetry."
+      }
+    },
+    {
+      "key": "8f826211c60a573fd0a79fe14e4956f1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 03.2 - Shared backend UI experience",
+      "properties": {
+        "Title": "Shared backend UI experience",
+        "Text": "Navigate web and mobile replay sessions the same way to get results fast."
+      }
+    },
+    {
+      "key": "b2784463e7caae5110caf6febb828ee7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 03.3 - Identify customer pain points",
+      "properties": {
+        "Title": "Identify customer pain points",
+        "Text": "Stop searching and jump straight to the moments of friction with user playbacks."
+      }
+    },
+    {
+      "key": "35ed25cacf2bb0dc891d4a2d4e918cbd",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 03.4 - Safeguard user privacy",
+      "properties": {
+        "Title": "Safeguard user privacy",
+        "Text": "User data and PII are secure and anonymous with privacy controls out of the box."
+      }
+    },
+    {
+      "key": "534592d01cfd6193e6ac49b7f15367f2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 09.1 - Browser monitoring: Easily detect patterns and performance changes.",
+      "properties": {
+        "Title": "Browser monitoring: Easily detect patterns and performance changes.",
+        "Button": {
+          "text": "Read More",
+          "url": "cms://content/5d68817c19af5c614f16a56cac2c8e3a"
+        }
+      }
+    },
+    {
+      "key": "13794719ec68b400cbe97be93b1eb5ef",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 09.2 - Mobile monitoring: Get end-to-end visibility of mobile apps.",
+      "properties": {
+        "Title": "Mobile monitoring: Get end-to-end visibility of mobile apps.",
+        "Button": {
+          "text": "Read More",
+          "url": "cms://content/8489aeea552f37248a02896205f5246c"
+        }
+      }
+    },
+    {
+      "key": "3565a1eee9b555eb8922d6d8eb8a865d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Session Replay Card 09.3 - Synthetic monitoring: Proactively test apps to catch errors before yo…",
+      "properties": {
+        "Title": "Synthetic monitoring: Proactively test apps to catch errors before your users do.",
+        "Button": {
+          "text": "Read More",
+          "url": "cms://content/f6c83c0748849538e4b876f16624eda7"
+        }
+      }
+    }
+  ]
+}

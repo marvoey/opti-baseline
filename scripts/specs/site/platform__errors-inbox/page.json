@@ -1,0 +1,55 @@
+{
+  "page": "077407501bf390131e6e5df4efedd0a6",
+  "path": "/platform/errors-inbox/",
+  "locale": "en",
+  "displayName": "Risks and Errors Inbox",
+  "routeSegment": "errors-inbox",
+  "properties": {
+    "MetaTitle": "Performance Risks and Errors Inbox",
+    "MetaDescription": "Meet Performance Risks and Errors Inbox, now part of New Relic full-stack observability.",
+    "Content": [
+      {
+        "reference": "cms://content/315a340eb8746cce3cf9839dd681bc6f"
+      },
+      {
+        "reference": "cms://content/e04b72a97215c6d0fae74a277d2516f5"
+      },
+      {
+        "reference": "cms://content/fc075eb0a45a76bd6f0552b1312032a9"
+      },
+      {
+        "reference": "cms://content/8625245981ec58f562d11a5fec57ff52"
+      },
+      {
+        "reference": "cms://content/7ce122f340494b505b46037783f0646c"
+      },
+      {
+        "reference": "cms://content/401e1ac5d95e9f8e87628774e291bd2c"
+      },
+      {
+        "reference": "cms://content/a5945a80b79bfbaa9d956e0a099d1599"
+      },
+      {
+        "reference": "cms://content/d0632c78170a3cf9f766020753e76c8d"
+      },
+      {
+        "reference": "cms://content/6a03686f208b599913e21bba04236e62"
+      },
+      {
+        "reference": "cms://content/62a6d626a64a60e7b400c6376812040a"
+      },
+      {
+        "reference": "cms://content/68ed7792320e4558e61c9fccfce625f2"
+      },
+      {
+        "reference": "cms://content/4fa3c22619e906923c7a0bceec6dd94a"
+      },
+      {
+        "reference": "cms://content/b53630fffa54883df04f7f304fe8a519"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

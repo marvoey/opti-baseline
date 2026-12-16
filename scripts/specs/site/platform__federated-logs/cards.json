@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "7bd819dd159d90fbde434a528ff5a61e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b27ba8493bc854ff8a6f4e0fb2ddfd05",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 02.1 - Residency by design",
+      "properties": {
+        "Title": "Residency by design",
+        "Text": "Logs stored at rest in your cloud environment and region."
+      }
+    },
+    {
+      "key": "480f3ff1f72f53ffed483820573f2d2b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 02.2 - Managed query engine",
+      "properties": {
+        "Title": "Managed query engine",
+        "Text": "New Relic runs it in your region, nothing to size or scale."
+      }
+    },
+    {
+      "key": "85676591819f718fe1699f4e331a5f5b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 02.3 - Context built-in",
+      "properties": {
+        "Title": "Context built-in",
+        "Text": "Gateway processors tie operational logs to traces, APM, and infrastructure data."
+      }
+    },
+    {
+      "key": "6b8f54ec64bf50886f3a592196d21f52",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 02.4 - Predictable economics",
+      "properties": {
+        "Title": "Predictable economics",
+        "Text": "Pay for what the gateway processes and what you query."
+      }
+    },
+    {
+      "key": "c82828620e300009df7b846595266a63",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 08.1 - Shutterstock protects customer information and gains efficiency",
+      "properties": {
+        "Title": "Shutterstock protects customer information and gains efficiency",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/shutterstock"
+        }
+      }
+    },
+    {
+      "key": "a408e35c50d9f6a67899904759adde51",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 08.2 - Learn how to get started with Log Management",
+      "properties": {
+        "Title": "Learn how to get started with Log Management",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/logs/get-started/get-started-log-management"
+        }
+      }
+    },
+    {
+      "key": "540a6204bb67e640d53f976ec44408d7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Federated Logs Card 08.3 - Learn how customers are using Federated Logs",
+      "properties": {
+        "Title": "Learn how customers are using Federated Logs",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/federated-logs-and-no-code-parsing"
+        }
+      }
+    }
+  ]
+}

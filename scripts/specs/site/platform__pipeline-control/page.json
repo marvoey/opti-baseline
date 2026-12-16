@@ -1,0 +1,31 @@
+{
+  "page": "61dcb8403f999b3e19a8f8b0ec21b0fe",
+  "path": "/platform/pipeline-control/",
+  "locale": "en",
+  "displayName": "Pipeline Control",
+  "routeSegment": "pipeline-control",
+  "properties": {
+    "MetaTitle": "Pipeline Control",
+    "MetaDescription": "New Relic's Pipeline control gives you full control of your telemetry data pipeline management to maximize its value and boost your team's efficiency.",
+    "Content": [
+      {
+        "reference": "cms://content/1ae7f670c2c05bdc36f0dee9163414a6"
+      },
+      {
+        "reference": "cms://content/b5a853ef7537ea39d6b1b4ff6ae6e9e0"
+      },
+      {
+        "reference": "cms://content/b78b7eba18253bdfe23a6e2bb5fc079d"
+      },
+      {
+        "reference": "cms://content/ae4a8fbfd1e18e264283c3d15b90c47a"
+      },
+      {
+        "reference": "cms://content/875e4ab2a360daf061e6aa3bff910693"
+      },
+      {
+        "reference": "cms://content/9b5b483147779e956eb5cb87639865f1"
+      }
+    ]
+  }
+}

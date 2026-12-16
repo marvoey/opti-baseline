@@ -1,0 +1,209 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "eed8b8e6179e3182c1c7632073f18cd2"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "627b096de924a727e97ae6e1f541e6e6",
+      "contentType": "NerHeroBanner",
+      "displayName": "AIOps 01 - Intelligent AIOps",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Intelligent AIOps",
+        "Eyebrow": "AUTOMATE REMEDIATION",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Watch Demo",
+          "url": "https://newrelic.com/lp/on-demand-demo"
+        }
+      }
+    },
+    {
+      "key": "ab77bc8be5a4fc13a488be9ecbebd072",
+      "contentType": "NerLogoStrip",
+      "displayName": "AIOps 02 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/978d58d5f1f8a10926e9e224c6d62133"
+          },
+          {
+            "reference": "cms://content/85ef19283624f190c1c8a6e654a31a60"
+          },
+          {
+            "reference": "cms://content/5ab569c6b6356e7df199eeed0acb86a0"
+          },
+          {
+            "reference": "cms://content/0b3b14e5b4f881280aef90b8e2eb5c0f"
+          },
+          {
+            "reference": "cms://content/b15f43f797abbf1787a016ce03af847e"
+          }
+        ]
+      }
+    },
+    {
+      "key": "74249e9d4cdf02561841b3a4ae241395",
+      "contentType": "NerIntroVideo",
+      "displayName": "AIOps 03 - AIOps that stops incidents before they start",
+      "properties": {
+        "Background": "white",
+        "Heading": "AIOps that stops incidents before they start",
+        "Body": {
+          "html": "<p>New Relic automates observability with AI agents delivering the contextual intelligence needed to prevent and resolve incidents before they impact your business.</p>"
+        }
+      }
+    },
+    {
+      "key": "73df5521a3f675bbb4863d1d857b2e25",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AIOps 04 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/9284fa964385cffd4bdf67407f83da3b"
+          },
+          {
+            "reference": "cms://content/3361cf87eae64116c90d0fec473ee9f1"
+          },
+          {
+            "reference": "cms://content/ac280e20d747979efcd8064f62bfe90a"
+          },
+          {
+            "reference": "cms://content/91a1ff4521ab81eeda5e2348df1a5a47"
+          },
+          {
+            "reference": "cms://content/9c826ffaf0288d3470b7323dc0d57509"
+          },
+          {
+            "reference": "cms://content/032aef09fe065e1fae05aafd9273cde7"
+          }
+        ]
+      }
+    },
+    {
+      "key": "497eec25986431949410096317adc2e7",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 05 - Catch issues early with Smart Alerts",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "PROACTIVE DETECTION",
+        "Heading": "Catch issues early with Smart Alerts",
+        "Body": {
+          "html": "<ul><li>Smart coverage scanning identifies gaps and applies condition standards automatically </li><li>AI anomaly detection spots performance issues and coding anti-patterns before they impact users</li><li>Predictive insights analyze patterns to prevent incidents before impact</li></ul>"
+        },
+        "Button": {
+          "text": "Learn about Smart Alerts",
+          "url": "cms://content/19dde00c57c69d5a595f61167a017940"
+        }
+      }
+    },
+    {
+      "key": "c5ea824c9672e208f4ef2bfd00b8948f",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 06 - Pinpoint root causes in seconds with Intelligent RCA",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "INTELLIGENT DIAGNOSIS",
+        "Heading": "Pinpoint root causes in seconds with Intelligent RCA",
+        "Body": {
+          "html": "<ul><li>Causal reasoning distinguishes actual root causes from symptoms using topology graphs</li><li>Interactive canvas visualizes causal chains, blast radius, and evidence in one view</li><li>Closed-loop automation integrates with Workflows and SRE Agent for safe remediation</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Intelligent RCA",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    },
+    {
+      "key": "d16b8ee2300cfd98afe186acebbdf0df",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 07 - Active Incident Resolution with SRE Agent",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "AUTONOMOUS RESPONSE",
+        "Heading": "Active Incident Resolution with SRE Agent",
+        "Body": {
+          "html": "<ul><li>Intelligent remediation executes targeted fixes autonomously, from database scaling to cache purging</li><li>Context-aware actions maintain memory across incidents, recalling runbooks and past resolutions</li><li>Guardrails and governance require human approval for critical actions, building trust through transparency</li></ul>"
+        },
+        "Button": {
+          "text": "Explore SRE Agent",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    },
+    {
+      "key": "31c3f7680f819fb4cfa948733dbbc360",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 08 - Manage incident lifecycle from detection to postmortem",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "UNIFIED OPERATIONS",
+        "Heading": "Manage incident lifecycle from detection to postmortem",
+        "Body": {
+          "html": "<ul><li>Resolve issues faster with a workflow that’s an overlay on your telemetry</li><li>Unified timelines keep stakeholders in sync, eliminating context switching between tools</li><li>AI-assisted postmortems generate incident documentation, turning days of manual work into minutes</li></ul>"
+        },
+        "Button": {
+          "text": "See Proactive AIOps",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    },
+    {
+      "key": "dd217fbadcbc59b3d4da7856e32e47b5",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AIOps 09 - Learn more about AIOps",
+      "properties": {
+        "Background": "dark",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Learn more about AIOps",
+        "Cards": [
+          {
+            "reference": "cms://content/09a6375b3fd5846fac9bd67ca8cd49ed"
+          },
+          {
+            "reference": "cms://content/855b0f1a4bea91e9d0ce4f490157fd99"
+          },
+          {
+            "reference": "cms://content/c1012694e79684067e1a4bb3fb5e9f7c"
+          },
+          {
+            "reference": "cms://content/5f543ac6bcc46b2ab1b144bcd644e645"
+          }
+        ]
+      }
+    },
+    {
+      "key": "046b1d304d998fcdd7e09c1a3e7be8bd",
+      "contentType": "NerCtaBand",
+      "displayName": "AIOps 10 - Get started with autonomous AIOps",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Get started with autonomous AIOps",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Contact Sales",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    }
+  ]
+}

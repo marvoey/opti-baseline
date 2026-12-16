@@ -1,0 +1,44 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "0677fe597925dea7014005e074e5642e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "249b868a032872d698d68740ee036547",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - 30+ capabilities. One platform. One price.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "30+ capabilities. One platform. One price.",
+        "PrimaryButton": {
+          "url": "https://newrelic.com/signup",
+          "text": "Start for Free"
+        },
+        "SecondaryButton": {
+          "url": "https://newrelic.com/pricing",
+          "text": "Pricing Plans"
+        }
+      }
+    },
+    {
+      "key": "9fc592362e6ac59f600bdb2ee830b82e",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - Get started today for free",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Get started today for free",
+        "PrimaryButton": {
+          "url": "https://newrelic.com/signup",
+          "text": "Get Started Free"
+        },
+        "SecondaryButton": {
+          "url": "https://newrelic.com/request-demo",
+          "text": "Get Demo"
+        }
+      }
+    }
+  ]
+}

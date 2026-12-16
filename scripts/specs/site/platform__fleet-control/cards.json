@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "2ecf789339a2aac9675ff773b80431c6"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4b73e822c0d8bf365de0059c3a322005",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 02.1 - Centralize your estate",
+      "properties": {
+        "Title": "Centralize your estate",
+        "Text": "Don’t toggle environments. Install, configure, and upgrade agents from one interface to eliminate toil and efficiency."
+      }
+    },
+    {
+      "key": "5b0197fbf69048d15bfad5f761140c9d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 02.2 - Prevent expensive outages",
+      "properties": {
+        "Title": "Prevent expensive outages",
+        "Text": "Track rollouts and detect configuration drift instantly to stop inconsistent instrumentation from breaking production."
+      }
+    },
+    {
+      "key": "f6cbedcce10885d1b7b0ff672e6a1e0e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 02.3 - Enforce global standards",
+      "properties": {
+        "Title": "Enforce global standards",
+        "Text": "Apply automated policies for upgrades and feature retirement to maintain a lean, reliable estate without manual policing."
+      }
+    },
+    {
+      "key": "61dd95b62bc42875bbecf30923ce31ec",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 02.4 - Scale via automation",
+      "properties": {
+        "Title": "Scale via automation",
+        "Text": "Align agent management with your GitOps workflows. Support safe, autonomous, and agentic operations."
+      }
+    },
+    {
+      "key": "95c2fa1306931999790cfe67f5eaa92b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 06.1 - Get started with New Relic Control",
+      "properties": {
+        "Title": "Get started with New Relic Control",
+        "Button": {
+          "text": "Documentation",
+          "url": "https://docs.newrelic.com/docs/new-relic-control/getting-started/"
+        }
+      }
+    },
+    {
+      "key": "90eb1e4e8b806e986a9304b75f5a1ff9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 06.2 - New Relic Now+ 2025: Guide to innovation announcements for engineerin…",
+      "properties": {
+        "Title": "New Relic Now+ 2025: Guide to innovation announcements for engineering excellence",
+        "Button": {
+          "text": "Blog Post",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-engineering-excellence"
+        }
+      }
+    },
+    {
+      "key": "190b837b3131ca0fe6a2ebfbc08f06c7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 06.3 - Tame telemetry volume and complexity with Pipeline Control",
+      "properties": {
+        "Title": "Tame telemetry volume and complexity with Pipeline Control",
+        "Button": {
+          "text": "Capability",
+          "url": "cms://content/61dcb8403f999b3e19a8f8b0ec21b0fe"
+        }
+      }
+    },
+    {
+      "key": "22614ec5b3305a34ad05ae2816de10cb",
+      "contentType": "NerFeatureCard",
+      "displayName": "Fleet Control Card 06.4 - 2026 AI Impact Report",
+      "properties": {
+        "Title": "2026 AI Impact Report",
+        "Button": {
+          "text": "Report",
+          "url": "https://newrelic.com/resources/report/ai-impact-2026"
+        }
+      }
+    }
+  ]
+}

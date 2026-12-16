@@ -1,0 +1,40 @@
+{
+  "page": "d3aef1d75b7cd2d756e0041f10bf798e",
+  "path": "/partners/gcp/",
+  "locale": "en",
+  "displayName": "Google Cloud Monitoring",
+  "routeSegment": "gcp",
+  "properties": {
+    "MetaTitle": "Partners - Google Cloud Platform Observability",
+    "MetaDescription": "Visibility across infrastructure, applications and digital customer experiences on Google Cloud Platform (GCP)",
+    "Content": [
+      {
+        "reference": "cms://content/6917e0b7368798d1cefe7bf32e128f04"
+      },
+      {
+        "reference": "cms://content/a8dc4aecc9de6d5b2dba0d5e471f3900"
+      },
+      {
+        "reference": "cms://content/927680326f3c06d86ce6d5df5f3efee3"
+      },
+      {
+        "reference": "cms://content/35fd826b256f560d44a48310c40dd09b"
+      },
+      {
+        "reference": "cms://content/9e5bcb7956d0de7bf18936c467078db9"
+      },
+      {
+        "reference": "cms://content/825ba00f1a6b626bdceae0cfcb50bb8b"
+      },
+      {
+        "reference": "cms://content/536660ac919fee424958f0b87dbb18b1"
+      },
+      {
+        "reference": "cms://content/7527792b790296f570e4ad3062809fdf"
+      },
+      {
+        "reference": "cms://content/a92f284e217fdd0b4a685bef1b86a14c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "d9982ab93c7d82e079ed37dad0f08bf5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "2ff6cfd8256077b0159aa4f03367f6fe",
+      "contentType": "NerHeroBanner",
+      "displayName": "SRE Agent 01 - New Relic SRE Agent",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic SRE Agent",
+        "Subheading": "New Relic SRE Agent correlates telemetry across your stack to detect regressions and resolve issues faster.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Join Public Preview",
+          "url": "https://newrelic.com/platform/product-preview"
+        }
+      }
+    },
+    {
+      "key": "f9f500ff34e5089bfcfdc18a431e7f72",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SRE Agent 02 - Eliminate the guesswork with AI guidance",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "AI Reliability",
+        "Heading": "Eliminate the guesswork with AI guidance",
+        "Cards": [
+          {
+            "reference": "cms://content/ded8c698dd7e2caa4327469c89f1daf5"
+          },
+          {
+            "reference": "cms://content/b1b8d982d956e00e7b2341e5dc029989"
+          },
+          {
+            "reference": "cms://content/6a119b63a7572a81377bd63e361ce54e"
+          },
+          {
+            "reference": "cms://content/44b12de34e3e378d6c951636c355028c"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bd0bdccd4c0f1792ec36d8cc45ad97df",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE Agent 03 - Let AI assist with incident investigation",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Autonomous Investigation",
+        "Heading": "Let AI assist with incident investigation",
+        "Body": {
+          "html": "<ul><li>Retry queries and validates hypotheses against live telemetry</li><li>Analyze service dependencies to isolate likely root causes faster</li><li><p>Reduce manual troubleshooting and investigation time</p></li></ul>"
+        },
+        "Button": {
+          "text": "Explore AI Investigation",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/sre-agent/overview/"
+        }
+      }
+    },
+    {
+      "key": "9e9d6f260036df159aea5d1226012c27",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE Agent 04 - Share operational context across tools and teams",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Context Intelligence",
+        "Heading": "Share operational context across tools and teams",
+        "Body": {
+          "html": "<ul><li>Index runbooks and past incidents with persistent memory</li><li>Share findings across tools like Slack, Jira, and incident workflows</li><li>Maintain situational awareness across incidents and services</li></ul>"
+        },
+        "Button": {
+          "text": "See Context Insights",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/sre-agent/overview/"
+        }
+      }
+    },
+    {
+      "key": "b05c4394c26d4bab3cc90fb82562f99d",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE Agent 05 - Resolve incidents faster with guided remediation",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Active Remediation",
+        "Heading": "Resolve incidents faster with guided remediation",
+        "Body": {
+          "html": "<ul><li>Get remediation recommendations based on telemetry insights</li><li>Execute approved runbook actions with human confirmation</li><li>Ensure safe production changes with governance guardrails</li></ul>"
+        },
+        "Button": {
+          "text": "See Remediation",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/sre-agent/overview/"
+        }
+      }
+    },
+    {
+      "key": "a39cdc11ef65f8d263ac5f772939d174",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE Agent 06 - Pave the path from alert to resolution automatically",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Agent Orchestration",
+        "Heading": "Pave the path from alert to resolution automatically",
+        "Body": {
+          "html": "<ul><li>Coordinate specialized agents with runtime orchestration engine </li><li>Execute complex diagnostic workflows without manual scripting</li><li>Enable scalable automation for modern reliability operations</li></ul>"
+        },
+        "Button": {
+          "text": "Learn About Orchestration",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/sre-agent/overview/"
+        }
+      }
+    },
+    {
+      "key": "8201ce9287054da0839dfbfd4c96b18b",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SRE Agent 07 - Learn more about AI-driven reliability operations",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Learn more about AI-driven reliability operations",
+        "Cards": [
+          {
+            "reference": "cms://content/af21a54ca2ac23a91b72f5849718eacd"
+          },
+          {
+            "reference": "cms://content/47b7684539d3077a6f33624d033b4efc"
+          }
+        ]
+      }
+    },
+    {
+      "key": "3239b4188b0f43ad28a4d1446822ba4d",
+      "contentType": "NerFaqAccordion",
+      "displayName": "SRE Agent 08 - Capability FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Capability FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/df6028839ffd1c7949d9c0b2db34feed"
+          },
+          {
+            "reference": "cms://content/07e1e88208065a7b520cba7d968afc51"
+          },
+          {
+            "reference": "cms://content/5b688ec69be29f2a658f14c382e3de1a"
+          }
+        ]
+      }
+    }
+  ]
+}

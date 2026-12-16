@@ -1,0 +1,34 @@
+{
+  "page": "d9f508a424d949a3d36660bbf02fe5a1",
+  "path": "/platform/service-architecture-intelligence/",
+  "locale": "en",
+  "displayName": "Service Architecture Intelligence",
+  "routeSegment": "service-architecture-intelligence",
+  "properties": {
+    "MetaTitle": "Service Architecture Intelligence",
+    "MetaDescription": "New Relic Service Architecture Intelligence lets engineering teams scale software-release velocity with searchable catalogs and maps.",
+    "Content": [
+      {
+        "reference": "cms://content/66429e23a6454af9b4d93889f2e1ffeb"
+      },
+      {
+        "reference": "cms://content/fd429cc29c1b59fa7e8f44d8212e0321"
+      },
+      {
+        "reference": "cms://content/a3ce73b994d2b93bd41d05f01198529b"
+      },
+      {
+        "reference": "cms://content/f4bb698fdd6afb7a21ee8f66f12d39aa"
+      },
+      {
+        "reference": "cms://content/d7bab473f9682a13d35b5859ba2c969f"
+      },
+      {
+        "reference": "cms://content/50f99f7e6457bd9562ff0cb6b979cbda"
+      },
+      {
+        "reference": "cms://content/523127947f847701f9b31a52b3ec4f90"
+      }
+    ]
+  }
+}

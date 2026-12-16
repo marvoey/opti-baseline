@@ -1,0 +1,192 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "e5bcbacd1d667871e9b6e0b41bc8878a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e48170f4525c7fd35c2673379e9fbdf7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 02.1 - Headless observability. Full-stack intelligence.",
+      "properties": {
+        "Title": "Headless observability. Full-stack intelligence.",
+        "Text": "Fix what matters most, from any screen.",
+        "Button": {
+          "text": "Save your seat",
+          "url": "https://newrelic.com/events/new-relic-advance-2027"
+        }
+      }
+    },
+    {
+      "key": "72764d8f995b6ba8d579e7f2d966a7bc",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 02.2 - New Relic and AWS Gameday at re:Invent",
+      "properties": {
+        "Title": "New Relic and AWS Gameday at re:Invent",
+        "Text": "New Relic joins forces with AWS to bring you the ultimate hands-on Gameday experience at AWS re:invent on Agentic AI & AI Application Monitoring.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2026-12-01/new-relic-aws-reinvent-gameday"
+        }
+      }
+    },
+    {
+      "key": "3703a6a4d4e493eac1ba069b841f3cfb",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.1 - Product Pulse Live",
+      "properties": {
+        "Title": "Product Pulse Live",
+        "Text": "Location Online Time 8:00AM PT Date Every last Thursday of the Month",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/product-pulse-live"
+        }
+      }
+    },
+    {
+      "key": "71e04025fd84e4c121934d1e3d0c0f8d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.2 - New Relic at AWS re:Invent 2026",
+      "properties": {
+        "Title": "New Relic at AWS re:Invent 2026",
+        "Text": "Location Las Vegas Time 11.30am | 2 pm Date Live Demo",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/event/aws-reinvent-2026"
+        }
+      }
+    },
+    {
+      "key": "33de2e30c27b324f836c4888577b724f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.3 - New Relic x AWS Singapore Meet Up",
+      "properties": {
+        "Title": "New Relic x AWS Singapore Meet Up",
+        "Text": "Location Level 2, East Tower, 2 Central Boulevard, Singapore 018916 Time 1:30pm - 5pm Date 17 December 2026",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2026-12-17/new-relic-aws-singapore"
+        }
+      }
+    },
+    {
+      "key": "27747b95a057629bd7a9a504e0e5eb81",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.4 - Visit New Relic’s Booth #2710 at NRF 2027: Retail’s Big Show",
+      "properties": {
+        "Title": "Visit New Relic’s Booth #2710 at NRF 2027: Retail’s Big Show",
+        "Text": "Location Javits Center - 429 11th Avenue, New York, NY 10001, United States Time 9:00am - 5:00pm EST Date Jan 10-12, 2027",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2027-01-10/nrf-big-show"
+        }
+      }
+    },
+    {
+      "key": "40b1dbd266a95ddb5490940d7652bcaa",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.5 - From hours to minutes: Observability for the agentic era",
+      "properties": {
+        "Title": "From hours to minutes: Observability for the agentic era",
+        "Text": "Location Arjaan by Rotana, King Salman Bin Abdulaziz Al Saud St - Al Safouh Second - Al Sufouh - Dubai Time 11:00am GST | Dubai Date 13 January 2027 Presenters Presenters Presenters",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2026-01-13/emea-dubai-event-observability-for-the-agentic-era"
+        }
+      }
+    },
+    {
+      "key": "79529980114d569a29dcf6271dac919a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.6 - Using OpenTelemetry with New Relic (EMEA)",
+      "properties": {
+        "Title": "Using OpenTelemetry with New Relic (EMEA)",
+        "Text": "Location Online Time 10am GMT / 11am CET Date 28 January 2026 Presenters",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2027-01-28/using-opentelemetry-with-new-relic-emea"
+        }
+      }
+    },
+    {
+      "key": "7cc700ead1de9099771854a73829fa3d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.7 - o11y Hacks: Berlin",
+      "properties": {
+        "Title": "o11y Hacks: Berlin",
+        "Text": "Location Factory Berlin, Rheinsberger Str. 76/77 10115 Berlin Germany Time 3pm - 7pm CET Date January 28, 2027 Presenters Presenters Presenters",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2027-01-28/o11y-hacks-berlin"
+        }
+      }
+    },
+    {
+      "key": "f3384bb66c9b6ee003a833a52c3f3e1c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.8 - [Webinar] Understanding AI: How LLMs and AI Agents Really Work (APAC)",
+      "properties": {
+        "Title": "[Webinar] Understanding AI: How LLMs and AI Agents Really Work (APAC)",
+        "Text": "Location Online Time 3pm AEDT / 9:30am IST / 12pm SGT Date 16th February",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2027-02-16/understanding-ai-webinar-apac"
+        }
+      }
+    },
+    {
+      "key": "8a01885cad34be99362f19f53ca6bc6c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.9 - [Webinar] Using AI Effectively: Practical Skills for Everyday Use (AP…",
+      "properties": {
+        "Title": "[Webinar] Using AI Effectively: Practical Skills for Everyday Use (APAC)",
+        "Text": "Location Online Time 3pm AEDT / 9:30am IST / 12pm SGT Date 17 February",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2027-02-17/ai-practical-skills-webinar-apac"
+        }
+      }
+    },
+    {
+      "key": "e30c979d2b698f36031258dd8db37936",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.10 - [Webinar] New Relic for AI: Observability for AI, AI for Observabilit…",
+      "properties": {
+        "Title": "[Webinar] New Relic for AI: Observability for AI, AI for Observability (APAC)",
+        "Text": "Location Online Time 3pm AEDT / 9:30am IST / 12pm SGT Date 18th February",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2027-02-18/ai-for-observability-webinar-apac"
+        }
+      }
+    },
+    {
+      "key": "bed5e96348c3dfe5e4d231a87de3a6a5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.11 - re:Invent in 30: The AWS & New Relic Wrap-Up",
+      "properties": {
+        "Title": "re:Invent in 30: The AWS & New Relic Wrap-Up",
+        "Text": "Location Online Time Watch on demand Date On-Demand Presenters Presenters",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2026-12-10/new-relic-aws-reinvent-fireside-chat"
+        }
+      }
+    },
+    {
+      "key": "78a27d35faf23c1edf15b0d18879b54b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events & Webinars Card 03.12 - [On-demand] re:Invent Unpacked: The AWS & New Relic Wrap-Up + SAP Inn…",
+      "properties": {
+        "Title": "[On-demand] re:Invent Unpacked: The AWS & New Relic Wrap-Up + SAP Innovations (EMEA)",
+        "Text": "Location Online Time Recording Date On-Demand Presenters Presenters",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/events/2026-12-09/new-relic-aws-reinvent-sap-emea-on-demand"
+        }
+      }
+    }
+  ]
+}

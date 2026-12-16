@@ -1,0 +1,99 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "ce27d3c7bf79c5ebf9a0922fd31b7d77"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0caf5bac2e203ed479f8ac1325f08a40",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Why - Know the health of an app in a snap",
+      "properties": {
+        "ImageAlt": "APM 360",
+        "Title": "Know the health of an app in a snap",
+        "Text": "Get at-a-glance health insights at every development stage and every part of the stack.",
+        "Image": "cms://content/ed5404f8c4bb98fb5421b3cdf4a0dcf9"
+      }
+    },
+    {
+      "key": "0da6d5218c7826f2374f9e64ea1c15fc",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Why - View full-stack performance",
+      "properties": {
+        "ImageAlt": "APM 360 2",
+        "Title": "View full-stack performance",
+        "Text": "Get code-level insights from browser to infra, and spot the root cause in a few clicks.",
+        "Image": "cms://content/59dd5990d8a81444ac477f9590fd1594"
+      }
+    },
+    {
+      "key": "1a8259420d185cb5a1f1dc5c6258facf",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Why - Focus on critical business transactions",
+      "properties": {
+        "ImageAlt": "APM 360 3",
+        "Title": "Focus on critical business transactions",
+        "Text": "Use Transaction 360 for an instant, dynamic view of the entire app stack impacting key transactions.",
+        "Image": "cms://content/73b212c74265fafbc6938b6085a72f09"
+      }
+    },
+    {
+      "key": "df1184d33022656eca2983bdd5d7ad35",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Why - Eliminate blind spots",
+      "properties": {
+        "ImageAlt": "APM 360 4",
+        "Title": "Eliminate blind spots",
+        "Text": "Nix monitoring gaps—including uninstrumented services, missing alerts, and vulnerabilities.",
+        "Image": "cms://content/ba295b62eadc860d70529fb9dbada821"
+      }
+    },
+    {
+      "key": "14f313a63674405963aa4802dc73120b",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Resource - Introducing Intelligent Workloads",
+      "properties": {
+        "ImageAlt": "Démo en direct",
+        "Title": "Introducing Intelligent Workloads",
+        "Text": "Providing Business-Aligned Observability",
+        "Button": {
+          "url": "https://newrelic.com/blog/apm/introducing-intelligent-workloads-providing-business-aligned-observability",
+          "text": "Read Article"
+        },
+        "Image": "cms://content/037c0ffd8cd310c022db90dddb57bf9b"
+      }
+    },
+    {
+      "key": "59a9282aaad6344baee615898d3756b9",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Resource - William Hill",
+      "properties": {
+        "ImageAlt": "William Hill logo layered over wavelike background",
+        "Title": "William Hill",
+        "Text": "Learn how William Hill resolves issues 80% faster.",
+        "Button": {
+          "url": "https://newrelic.com/customers/william-hill",
+          "text": "Read Customer Story"
+        },
+        "Image": "cms://content/062f8f7e8818afff13f5c68e2a2491a2"
+      }
+    },
+    {
+      "key": "2d5c4bf91d56ea7e92c5e0ce94570e09",
+      "contentType": "NerFeatureCard",
+      "displayName": "APM Resource - PicPay",
+      "properties": {
+        "ImageAlt": "PicPay logo layered over a hexagon graphic",
+        "Title": "PicPay",
+        "Text": "Find out how PicPay reduced incident volume by 65%.",
+        "Button": {
+          "url": "https://newrelic.com/customers/picpay",
+          "text": "Read Customer Story"
+        },
+        "Image": "cms://content/3a843ebbfc9bc81b29a9cc8770c325dc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "c5578372dd8ed49f63f0cbb07c54e910"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4d59e730e593705cdc4505b1b22d3517",
+      "contentType": "NerHeroBanner",
+      "displayName": "Database Monitoring 01 - Database 360",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Database 360",
+        "Subheading": "Gain deep visibility into your database’s performance. Resolve issues faster with detailed slow query analysis, wait types, and execution plans across applications and infrastructure.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "d6997b079ed4a255240be4cac4418339",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Database Monitoring 02 - Track performance at a glance",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHY DATABASE MONITORING",
+        "Heading": "Track performance at a glance",
+        "Intro": "Get instant insights into DB performance with pre-built dashboards in APM",
+        "Cards": [
+          {
+            "reference": "cms://content/395a347380e883c6c0e5c8f1e9c359e5"
+          },
+          {
+            "reference": "cms://content/c46ee09a6a8bf5011c9ce9c7e2768eec"
+          },
+          {
+            "reference": "cms://content/244b8e2e1386376ce3dcaff39054234a"
+          }
+        ]
+      }
+    },
+    {
+      "key": "283bd9efc9a88d917a97a3de177f6c1a",
+      "contentType": "NerImageTextRow",
+      "displayName": "Database Monitoring 03 - Instantly see how your database impacts your application’s performance",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Optimize Database Performance",
+        "Heading": "Instantly see how your database impacts your application’s performance",
+        "Body": {
+          "html": "<ul><li>Gain full visibility into database and application performance, all within the APM UI</li><li>Automatically map relationships and correlations between database performance and your apps</li><li>Proactively detect and resolve performance issues before they impact your applications</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/1cehkjyd4k",
+        "VideoTitle": "Instantly see how your database impacts your application’s performance"
+      }
+    },
+    {
+      "key": "a8a2243a479590985548fcd31b0f8139",
+      "contentType": "NerImageTextRow",
+      "displayName": "Database Monitoring 04 - Monitor database performance with real-time insights",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "COMPLETE DATABASE MONITORING",
+        "Heading": "Monitor database performance with real-time insights",
+        "Body": {
+          "html": "<ul><li>Collect database telemetry with host-based agents even without APM agents</li><li>Analyze slow queries with plans, waits, and locks to find root cause</li><li>Correlate database behavior to app traces and infrastructure entities</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/vhk6t5mpjk",
+        "VideoTitle": "Monitor database performance with real-time insights"
+      }
+    },
+    {
+      "key": "07db62ee72c10d7b746e5684792fa1ab",
+      "contentType": "NerImageTextRow",
+      "displayName": "Database Monitoring 05 - Integrate with top databases for complete DB visibility",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "DATABASE INTEGRATIONS",
+        "Heading": "Integrate with top databases for complete DB visibility",
+        "Body": {
+          "html": "<ul><li>Monitor Microsoft SQL Server, Oracle DB, MySQL, PostgreSQL, MongoDB, and more with built-in integrations for faster insights</li><li>Visualize key metrics, set alerts, and create custom queries using powerful pre-built dashboards</li><li>Track database performance and billing for Azure Cosmos DB with AI monitoring and alerts</li><li>Get deep insights into DynamoDB service health, performance, and metadata</li></ul>"
+        },
+        "Button": {
+          "text": "View all database integrations",
+          "url": "https://newrelic.com/instant-observability?search=database"
+        }
+      }
+    },
+    {
+      "key": "0a301e8c09115fbb5c592726b982fc28",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Database Monitoring 06 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/57e3450da469434908d06c71999aa669"
+          },
+          {
+            "reference": "cms://content/5b9f495f2c068cf09f4e350daee1bd4e"
+          },
+          {
+            "reference": "cms://content/e9a848d9e1ea04c926c924e6b967043a"
+          }
+        ]
+      }
+    }
+  ]
+}

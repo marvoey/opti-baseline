@@ -1,0 +1,156 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "4d641406dba21cd5a6acd32a38cc7973"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "76d7f9e775ca6415011ae993d048e05d",
+      "contentType": "NerHeroBanner",
+      "displayName": "New Relic Autopilot 01 - New Relic Autopilot",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Autopilot",
+        "Subheading": "Your autonomous fleet of experts that investigates, explains, and resolves production incidents in minutes—not hours.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "0ca7f42c6f1e9fdb4d7fc029f8bf239a",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Autopilot 02 - Intelligent automation for incident resolution",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "AGENTIC OPERATIONS",
+        "Heading": "Intelligent automation for incident resolution",
+        "Cards": [
+          {
+            "reference": "cms://content/da0aec529c695e85507d8f8142399b58"
+          },
+          {
+            "reference": "cms://content/bbe30ec8872ec14629f942dcb0681721"
+          },
+          {
+            "reference": "cms://content/bd77f25cb232ef51446f4eed10d443e9"
+          },
+          {
+            "reference": "cms://content/bea8481a66e7ce273fd9acad74def259"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d77f3c0c9e35f4bfd3388cbfbe7d17d1",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Autopilot 03 - Accelerate MTTR with specialized agents",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "FLEET OF EXPERTS",
+        "Heading": "Accelerate MTTR with specialized agents",
+        "Body": {
+          "html": "<p>Turn hours of troubleshooting into minutes by using the right agent for the task:</p><ul><li>Spin up domain specialists that finds root cause and recommend fixes</li><li>Ground every investigation in live telemetry, dependencies, alerts, and recent changes</li><li>Speed troubleshooting by guiding engineers to the highest-impact signals</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "c37533563a7d893abce68153281727dd",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Autopilot 04 - Have full confidence in each agentic recommendation",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "TRANSPARENT REASONING",
+        "Heading": "Have full confidence in each agentic recommendation",
+        "Body": {
+          "html": "<p>Understand every recommendation from the operational evidence behind it:</p><ul><li>Lead with the final recommendation, backed by clear reasoning</li><li>Review the exact telemetry and logs supporting each insight</li><li>Route high-rated answers automatically for model improvement</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "018a05a0f011e5d8121a1b22f6b58600",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Autopilot 05 - Automation that knows your environment.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "IN-CONTEXT AUTOMATION",
+        "Heading": "Automation that knows your environment.",
+        "Body": {
+          "html": "<p>New Relic Autopilot learns from your environment and recommends actions, so a first-week responder can act like a veteran:</p><ul><li>Ground actions in your runbooks, retros, and past incidents</li><li>Connect to Jira and GitHub to pinpoint code details</li><li>Retain shared tribal knowledge across team-scoped memory</li></ul>"
+        },
+        "Button": {
+          "text": "View New Relic Workflow Automation",
+          "url": "cms://content/4072cf803063109feedd6471ea36f5ac"
+        }
+      }
+    },
+    {
+      "key": "fa8c2bacfe71efade2221c8c242badad",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Autopilot 06 - Find out more",
+      "properties": {
+        "Background": "dark",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Find out more",
+        "Cards": [
+          {
+            "reference": "cms://content/9bd0c832e626d99c966f2bfb7832995d"
+          },
+          {
+            "reference": "cms://content/ecfefe995087986abfeac8e2c65b49b4"
+          },
+          {
+            "reference": "cms://content/a46d70cff72952c614002a885f50ea0b"
+          },
+          {
+            "reference": "cms://content/d8daff0b61b0448f2cc686578e67bbf9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "8809253066489bf3ea5c1f9555ef03af",
+      "contentType": "NerFaqAccordion",
+      "displayName": "New Relic Autopilot 07 - New Relic Autopilot FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "New Relic Autopilot FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/810944e81c4587ac9e60fd10e0cd04b9"
+          },
+          {
+            "reference": "cms://content/e3e41513488d524d9da94fbffc960755"
+          },
+          {
+            "reference": "cms://content/db1cb45904e061d8deefc51410694b0a"
+          },
+          {
+            "reference": "cms://content/877496e9f85a9f5dcf0cccab8962491e"
+          },
+          {
+            "reference": "cms://content/85da4da4f6cde3271eb717ca7aa5bbdd"
+          },
+          {
+            "reference": "cms://content/f1ad757a3c6139e354a71de65520ddee"
+          },
+          {
+            "reference": "cms://content/b77b68940d9532ceb3dc5467bc65eb47"
+          },
+          {
+            "reference": "cms://content/9c0980b80645c9ed43dd2fb50424856a"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "5ac3eb7868e9f669713588c00c58c759"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "267b92ae9340f66ff000c1697947eb32",
+      "contentType": "NerFeatureCard",
+      "displayName": "Partner Solutions Card 1 - Azure Cloud Monitoring",
+      "properties": {
+        "Title": "Azure Cloud Monitoring",
+        "Text": "AI-powered observability built for Azure environments",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/770a8b000e86ff425f53e7571ba47887"
+        }
+      }
+    },
+    {
+      "key": "316c93245c5f7c147b6cb7cae3c51b8e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Partner Solutions Card 2 - Pivotal Cloud Foundry",
+      "properties": {
+        "Title": "Pivotal Cloud Foundry",
+        "Text": "Have a complete view of your Pivotal Cloud Foundry (PCF) environment, speed up deployments, and get more value from your cloud native initiative.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/136eedee360956830aa211b97830f079"
+        }
+      }
+    }
+  ]
+}

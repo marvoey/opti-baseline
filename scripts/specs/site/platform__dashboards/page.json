@@ -1,0 +1,52 @@
+{
+  "page": "b93c7cebd9125c561a2c280085df6c58",
+  "path": "/platform/dashboards/",
+  "locale": "en",
+  "displayName": "Homepage and Dashboards",
+  "routeSegment": "dashboards",
+  "properties": {
+    "MetaTitle": "Dashboards for New Relic",
+    "MetaDescription": "New Relic Data Discovery seamlessly combines and analyzes observability and business data to drive business outcomes.",
+    "Content": [
+      {
+        "reference": "cms://content/c6ac4abd857eed84190ca1d189d355a8"
+      },
+      {
+        "reference": "cms://content/683f3b6c85ba66ca2e49ef21517e05c6"
+      },
+      {
+        "reference": "cms://content/dfd580ec0398146f2c159f282a302445"
+      },
+      {
+        "reference": "cms://content/5a9b6183098add5b1acb108affbc920d"
+      },
+      {
+        "reference": "cms://content/575fff53eb279080453a1f2646663a9f"
+      },
+      {
+        "reference": "cms://content/ce4ea27cddb56690d480553d5a4c7d3f"
+      },
+      {
+        "reference": "cms://content/a09174f98c1b4a280c39da03d681bc7d"
+      },
+      {
+        "reference": "cms://content/e75d9516f6c88e547d177ae2bcafc935"
+      },
+      {
+        "reference": "cms://content/cd2c7a4cc4001a87edb3cacaaa75fd0b"
+      },
+      {
+        "reference": "cms://content/e1e749689747ed20133db8ed3c8e1405"
+      },
+      {
+        "reference": "cms://content/73ddb1df5f0eb79efa205f70b465e0b3"
+      },
+      {
+        "reference": "cms://content/4c56f660c1c99042b3a6ce627996487f"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "1ad5e3aaa7aa2b7853d6ab5471a5a6d5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a73f4ea44b84daab7d994291139fa196",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 02.1 - Find service context quickly",
+      "properties": {
+        "Title": "Find service context quickly",
+        "Text": "Search a unified catalog of all services, components, and AI usage."
+      }
+    },
+    {
+      "key": "05bef237a785241c4b9f4ebd368b6435",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 02.2 - Automate knowledge updates",
+      "properties": {
+        "Title": "Automate knowledge updates",
+        "Text": "Update catalog, scorecards, and maps automatically from telemetry."
+      }
+    },
+    {
+      "key": "aef6f8478a056e23291628131a3170a8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 02.3 - Strengthen team collaboration",
+      "properties": {
+        "Title": "Strengthen team collaboration",
+        "Text": "Eliminate silos to work together more effectively."
+      }
+    },
+    {
+      "key": "e3d4e2662edbc5fcf62866ec1b0aadb1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 02.4 - Scale production readiness reviews",
+      "properties": {
+        "Title": "Scale production readiness reviews",
+        "Text": "Standardize and repeat best practices to speed up delivery."
+      }
+    },
+    {
+      "key": "0d5468dd388c4a148f9484f5b5324b4b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 07.1 - How New Relic Catalogs improves developer productivity",
+      "properties": {
+        "Title": "How New Relic Catalogs improves developer productivity",
+        "Button": {
+          "text": "Log Management",
+          "url": "https://newrelic.com/blog/log/how-new-relic-catalogs-improves-developer-productivity"
+        }
+      }
+    },
+    {
+      "key": "df803a37cf81dc1f2af27f04e5bf9476",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 07.2 - Team collaboration speeds incident response",
+      "properties": {
+        "Title": "Team collaboration speeds incident response",
+        "Button": {
+          "text": "Observability",
+          "url": "https://newrelic.com/blog/observability/team-collaboration-speeds-incident-response"
+        }
+      }
+    },
+    {
+      "key": "51fe5c3aabd2f19ccacf44f012a7fbd9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 07.3 - How to Drive Engineering Excellence Through Gamified Scorecards",
+      "properties": {
+        "Title": "How to Drive Engineering Excellence Through Gamified Scorecards",
+        "Button": {
+          "text": "Dashboards",
+          "url": "https://newrelic.com/blog/observability/how-to-drive-engineering-excellence-through-gamified-scorecards"
+        }
+      }
+    },
+    {
+      "key": "c1fa8b8518085b3690608da009de6215",
+      "contentType": "NerFeatureCard",
+      "displayName": "Service Architecture Intelligence Card 07.4 - You can’t improve what you can’t define or measure",
+      "properties": {
+        "Title": "You can’t improve what you can’t define or measure",
+        "Button": {
+          "text": "Observability",
+          "url": "https://newrelic.com/blog/observability/you-cant-improve-what-you-cant-define-or-measure"
+        }
+      }
+    }
+  ]
+}

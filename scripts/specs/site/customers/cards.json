@@ -1,0 +1,340 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "8f59eac81a5840a6b8a3e5d117ffbfeb"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "56756101eee57ad676603262d804746b",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.1 - Verizon",
+      "properties": {
+        "CompanyName": "Verizon",
+        "Link": {
+          "text": "Verizon",
+          "url": "cms://content/cb369bdd759d699850ff02a45584a84f"
+        }
+      }
+    },
+    {
+      "key": "779b38542f24b5eb79e2fdc37ee9f40f",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.2 - Shutterstock",
+      "properties": {
+        "CompanyName": "Shutterstock",
+        "Link": {
+          "text": "Shutterstock",
+          "url": "https://newrelic.com/customers/shutterstock"
+        }
+      }
+    },
+    {
+      "key": "d34fd3d2da5bc7fba7c463f5f452014e",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.3 - toyota",
+      "properties": {
+        "CompanyName": "toyota",
+        "Link": {
+          "text": "toyota",
+          "url": "https://newrelic.com/customers/toyota"
+        }
+      }
+    },
+    {
+      "key": "536652648574ebd0e3c1dfd577114ccb",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.4 - William Hill",
+      "properties": {
+        "CompanyName": "William Hill",
+        "Link": {
+          "text": "William Hill",
+          "url": "cms://content/e81131cf0b97d9a43635c7947e1423a4"
+        }
+      }
+    },
+    {
+      "key": "6478382a42b9e08956cffc87dbe08b28",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.5 - Tokopedia",
+      "properties": {
+        "CompanyName": "Tokopedia",
+        "Link": {
+          "text": "Tokopedia",
+          "url": "https://newrelic.com/customers/tokopedia"
+        }
+      }
+    },
+    {
+      "key": "1b70d7d72d03271e5a71d9343643759b",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.6 - World Kinect",
+      "properties": {
+        "CompanyName": "World Kinect",
+        "Link": {
+          "text": "World Kinect",
+          "url": "https://newrelic.com/customers/world-kinect"
+        }
+      }
+    },
+    {
+      "key": "2542965264a240fe5b798902785ee2bf",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.7 - Seven",
+      "properties": {
+        "CompanyName": "Seven",
+        "Link": {
+          "text": "Seven",
+          "url": "https://newrelic.com/customers/seven"
+        }
+      }
+    },
+    {
+      "key": "d540ae0c9918354b2ab4a0b4842a1512",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.8 - Adidas Runtastic",
+      "properties": {
+        "CompanyName": "Adidas Runtastic"
+      }
+    },
+    {
+      "key": "3bce4f84e1f77abc2b9d21bbfca84914",
+      "contentType": "NerLogo",
+      "displayName": "Customers Logo 02.9 - Zenhub",
+      "properties": {
+        "CompanyName": "Zenhub",
+        "Link": {
+          "text": "Zenhub",
+          "url": "https://newrelic.com/customers/zenhub"
+        }
+      }
+    },
+    {
+      "key": "c73639563d9aadca4c6ffc805d3d0374",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 03.1 - Domino’s makes fast pizza delivery even faster.",
+      "properties": {
+        "Title": "Domino’s makes fast pizza delivery even faster.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    },
+    {
+      "key": "0a63e7ad12c3b1a435089f404691ba02",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 03.2 - William Hill keeps millions of gamers, and wagers, secure.",
+      "properties": {
+        "Title": "William Hill keeps millions of gamers, and wagers, secure.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/william-hill-video"
+        }
+      }
+    },
+    {
+      "key": "782ce780131f5f2ed18eb346cd41ab9f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 03.3 - Informa brings industry-leading events and publications to life.",
+      "properties": {
+        "Title": "Informa brings industry-leading events and publications to life.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/informa"
+        }
+      }
+    },
+    {
+      "key": "53ae2d25e53b74c2f271778ab6cc2a64",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 03.4 - Capillary Technologies efficiently scales a customer loyalty program.",
+      "properties": {
+        "Title": "Capillary Technologies efficiently scales a customer loyalty program.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/capillary-technologies-video"
+        }
+      }
+    },
+    {
+      "key": "77e94580ccf0fa713446d12f5091123d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 03.5 - EveryMatrix fuels year-on-year growth with business insights",
+      "properties": {
+        "Title": "EveryMatrix fuels year-on-year growth with business insights",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "cms://content/d5a5ddfca65162cd49228464b5074d7b"
+        }
+      }
+    },
+    {
+      "key": "fc46aaf800c29655e438734a07f4dfad",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 04.1 - Verisk slashed alert volume by 59%",
+      "properties": {
+        "Title": "Verisk slashed alert volume by 59%",
+        "Body": {
+          "html": "<p><strong>Reduced Alert Volume</strong></p><p>Global technology leader integrated New Relic MCP and AWS DevOps Agent to resolve incidents faster and optimize infrastructure costs.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/verisk"
+        }
+      }
+    },
+    {
+      "key": "2c86c9648c59a7d3a3fcaf275e353063",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 04.2 - BlackLine saved $16 million per year.",
+      "properties": {
+        "Title": "BlackLine saved $16 million per year.",
+        "Body": {
+          "html": "<p><strong>Reduced Costs</strong></p><p>Software innovator consolidated tools to simplify monitoring and streamline new ways to build code.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/best-practices/blackline-monitoring-tools-cost"
+        }
+      }
+    },
+    {
+      "key": "b85e2d4d2651aeea38b9bf4e7659cb3f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 04.3 - Kurt Geiger improved Core Web Vitals by 50%.",
+      "properties": {
+        "Title": "Kurt Geiger improved Core Web Vitals by 50%.",
+        "Body": {
+          "html": "<p><strong>Enhanced Customer Experience</strong></p><p>Luxury brand built dashboard to quickly spot improvements and measure real-time user experience.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/best-practices/kurt-geiger-core-web-vitals"
+        }
+      }
+    },
+    {
+      "key": "5747423db37a2eeefa16131b7a919056",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 04.4 - Shutterstock cut time generating reports by 75%.",
+      "properties": {
+        "Title": "Shutterstock cut time generating reports by 75%.",
+        "Body": {
+          "html": "<p><strong>Gained Efficiency</strong></p><p>Stock photo company standardizes on New Relic, reducing log spend while increasing monitoring capabilities.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/shutterstock"
+        }
+      }
+    },
+    {
+      "key": "51aa465df175da272acc7226b0759a87",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 04.5 - Statista cut latency by 95%.",
+      "properties": {
+        "Title": "Statista cut latency by 95%.",
+        "Body": {
+          "html": "<p><strong>Expanded Observability</strong></p><p>Data analytics firm used the New Relic free tier to shift left and easily scale their observability deployment.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/how-to-relic/statista-free-tier-monitoring"
+        }
+      }
+    },
+    {
+      "key": "053997b1dc4bc4c46ef3269bddd32535",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 04.6 - Watch Duty supports 1.5M+ concurrent users.",
+      "properties": {
+        "Title": "Watch Duty supports 1.5M+ concurrent users.",
+        "Body": {
+          "html": "<p><strong>Gained Confidence.</strong></p><p>Nonprofit immediately digs into issues as they arise and before they impact users.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/watch-duty"
+        }
+      }
+    },
+    {
+      "key": "8223eea15fc7e8079c9db08916079841",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 06.1 - Dustin moved from DevOps to DevSecOps.",
+      "properties": {
+        "Title": "Dustin moved from DevOps to DevSecOps.",
+        "Text": "Here’s how Dustin embedded security monitoring into applications from the get-go.",
+        "Button": {
+          "text": "Read Their Story",
+          "url": "https://newrelic.com/blog/how-to-relic/monitoring-solution-merger-dustin"
+        }
+      }
+    },
+    {
+      "key": "9e67f5cadf8485868a5181cb647f94ef",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 06.2 - Domino’s UK modernized reliability operations with SRE.",
+      "properties": {
+        "Title": "Domino’s UK modernized reliability operations with SRE.",
+        "Text": "Learn how they combined cutting-edge theory with dashboards to reduce errors and speed change.",
+        "Button": {
+          "text": "Read Their Story",
+          "url": "https://newrelic.com/blog/best-practices/dominos-building-sre-function"
+        }
+      }
+    },
+    {
+      "key": "04596700c4c84addf7fdf05a927135b8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 06.3 - ANZ Bank boosts the customer experience with observability.",
+      "properties": {
+        "Title": "ANZ Bank boosts the customer experience with observability.",
+        "Text": "See how they use observability of their ANZ app to monitor all users in real time.",
+        "Button": {
+          "text": "Read Their Story",
+          "url": "https://newrelic.com/blog/how-to-relic/anz-classic-real-time-monitoring"
+        }
+      }
+    },
+    {
+      "key": "78cc1d840ecb402baabbca3caff292c2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 06.4 - Seismic standardized on Terraform to support massive growth.",
+      "properties": {
+        "Title": "Seismic standardized on Terraform to support massive growth.",
+        "Text": "Learn how they use observability to stay focused on customer needs and manage tech complexity.",
+        "Button": {
+          "text": "Read Their Story",
+          "url": "https://newrelic.com/blog/how-to-relic/terraform-scale-cloud-seismic"
+        }
+      }
+    },
+    {
+      "key": "62088d7205482c5167e35e4d2c5f1a2d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 07.1 - The Business Value of the New Relic Observability Platform",
+      "properties": {
+        "Title": "The Business Value of the New Relic Observability Platform",
+        "Button": {
+          "text": "White Paper",
+          "url": "https://newrelic.com/resources/white-papers/idc-business-value"
+        }
+      }
+    },
+    {
+      "key": "0b8868671b496aef14c3c601efd5916d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Customers Card 07.2 - This is your roadmap to better digital experiences.",
+      "properties": {
+        "Title": "This is your roadmap to better digital experiences.",
+        "Button": {
+          "text": "Video",
+          "url": "https://newrelic.com/customers/observability-blueprint"
+        }
+      }
+    }
+  ]
+}

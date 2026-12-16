@@ -1,0 +1,129 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "203a06804121b95c8c7dcf3262a74b0e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "38089c8e46d1f522c328c5c2af837b68",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 02.1 - Scale up and down, instantly.",
+      "properties": {
+        "Title": "Scale up and down, instantly.",
+        "Text": "Know what’s happening, everywhere, for stable services no matter how fast they change."
+      }
+    },
+    {
+      "key": "dcba8150b2d04bcc7aff4dafcff190c1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 02.2 - Process requests fast with rich data.",
+      "properties": {
+        "Title": "Process requests fast with rich data.",
+        "Text": "Automatically analyze complex attributes in milliseconds, not minutes."
+      }
+    },
+    {
+      "key": "c96df5bb28cdd935b89208bbfdfaea22",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 02.3 - Easily trace requests across your stack.",
+      "properties": {
+        "Title": "Easily trace requests across your stack.",
+        "Text": "Know exactly what happens in the code when it responds to a request."
+      }
+    },
+    {
+      "key": "35c235e13892c03140079efadf5a57c2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 02.4 - Instrument components at code level.",
+      "properties": {
+        "Title": "Instrument components at code level.",
+        "Text": "Quickly measure and optimize workloads for peak efficiency."
+      }
+    },
+    {
+      "key": "45d1ebb2007beb92429e14ae88621ba5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 06.1 - Lambda",
+      "properties": {
+        "Title": "Lambda",
+        "Button": {
+          "text": "Instrument AWS Lambda",
+          "url": "https://docs.newrelic.com/docs/serverless-function-monitoring/aws-lambda-monitoring/instrument-lambda-function/configure-serverless-aws-monitoring/"
+        }
+      }
+    },
+    {
+      "key": "0979871f4b0ba48967909ee1369e67d2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 06.2 - Azure",
+      "properties": {
+        "Title": "Azure",
+        "Button": {
+          "text": "Instrument Azure Functions",
+          "url": "https://docs.newrelic.com/docs/serverless-function-monitoring/azure-function-monitoring/install-serverless-azure-monitoring/"
+        }
+      }
+    },
+    {
+      "key": "f3f7843d8f4dc4f96922124d855fec91",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 06.3 - Google Cloud",
+      "properties": {
+        "Title": "Google Cloud",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://one.newrelic.com/launcher/catalog-pack-details.launcher/?pane=eyJuZXJkbGV0SWQiOiJjYXRhbG9nLXBhY2stZGV0YWlscy5jYXRhbG9nLXBhY2stY29udGVudHMiLCJxdWlja3N0YXJ0SWQiOiJiOGQ0M2MzMy1jMWUzLTRjZTAtYWM3Ny1lZmE0OGYzMzllYTcifQ=="
+        }
+      }
+    },
+    {
+      "key": "4dede1071ed59320bf519f9554df251f",
+      "contentType": "NerQuote",
+      "displayName": "Serverless Monitoring Quote 07.1 - Steve Evans",
+      "properties": {
+        "Quote": "Customers can expect a great experience with Chegg because New Relic gives our engineers insights on the behavior of their applications, so they can continuously improve that experience.",
+        "PersonName": "Steve Evans",
+        "JobTitle": "Vice President of Engineering Services",
+        "Company": "Chegg"
+      }
+    },
+    {
+      "key": "20f149ae26aae56ed4bfb1fd6289eb1d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 09.1 - The Path from Monolith to Serverless for Morningstar.com",
+      "properties": {
+        "Title": "The Path from Monolith to Serverless for Morningstar.com",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/morningstar"
+        }
+      }
+    },
+    {
+      "key": "f48ce452d3e6705dc4004e151efd44f6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 09.2 - AWS Serverless with New Relic",
+      "properties": {
+        "Title": "AWS Serverless with New Relic",
+        "Button": {
+          "text": "Read Data Sheet",
+          "url": "https://newrelic.com/resources/datasheets/aws-serverless"
+        }
+      }
+    },
+    {
+      "key": "ffb8ba0900e44908f3a461515206005c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Serverless Monitoring Card 09.3 - Chegg uses New Relic to ensure positive experiences for students",
+      "properties": {
+        "Title": "Chegg uses New Relic to ensure positive experiences for students",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/chegg"
+        }
+      }
+    }
+  ]
+}

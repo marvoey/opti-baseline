@@ -1,0 +1,40 @@
+{
+  "page": "136eedee360956830aa211b97830f079",
+  "path": "/solutions/partners/pivotal/",
+  "locale": "en",
+  "displayName": "Pivotal Cloud Foundry",
+  "routeSegment": "pivotal",
+  "properties": {
+    "MetaTitle": "Partners - Pivotal",
+    "MetaDescription": "Have a complete view of your Pivotal Cloud Foundry (PCF) environment, speed up deployments, and get more value from your cloud native initiative.",
+    "Content": [
+      {
+        "reference": "cms://content/a3405409cfcb6c3d1df92d68a23b2733"
+      },
+      {
+        "reference": "cms://content/f66c15aeacec13798360310a8dac7f25"
+      },
+      {
+        "reference": "cms://content/48012a359625a65d3a566ddaf9f6f8f6"
+      },
+      {
+        "reference": "cms://content/b9a02dcd468e3aa27758dbeb9946fb5a"
+      },
+      {
+        "reference": "cms://content/1edc051cfd801d4ec98d441a00a769e1"
+      },
+      {
+        "reference": "cms://content/861d4f0afb79156fb6dfc806c35ced03"
+      },
+      {
+        "reference": "cms://content/f5c32585b88fab0bafd6e484dfb55ea7"
+      },
+      {
+        "reference": "cms://content/1dffee5b186e767d2175b9006a6295ac"
+      },
+      {
+        "reference": "cms://content/fe19fa0b12153ee9b92f336caa1643be"
+      }
+    ]
+  }
+}

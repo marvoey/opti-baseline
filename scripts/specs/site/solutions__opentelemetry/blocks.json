@@ -1,0 +1,165 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "ef77c518ff281b99bdfa935a37eb13dd"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "18ddac52c5079535ae2a6259de5cb524",
+      "contentType": "NerHeroBanner",
+      "displayName": "OpenTelemetry 01 - OpenTelemetry observability, simplified",
+      "properties": {
+        "Background": "dark",
+        "Heading": "OpenTelemetry observability, simplified",
+        "Subheading": "Instrument once, monitor everything, and migrate seamlessly with first-class OpenTelemetry (OTel) on New Relic. Unify metrics, logs, and traces from any source for complete, single-platform visibility.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "a21d4ffa5292ddca44b38683920104b6",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "OpenTelemetry 02 - Effortless OpenTelemetry for your enterprise",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "Complexity solved",
+        "Heading": "Effortless OpenTelemetry for your enterprise",
+        "Cards": [
+          {
+            "reference": "cms://content/893555f903d5d7a0a79088411473b0ee"
+          },
+          {
+            "reference": "cms://content/cdead6a0f6e95d9b560ee0c08f4fb638"
+          },
+          {
+            "reference": "cms://content/b512f989cc546458ae42f6f9859a2b68"
+          },
+          {
+            "reference": "cms://content/f96ec366323578c6ddf1916d76e09cc8"
+          }
+        ]
+      }
+    },
+    {
+      "key": "fededfd470ea4cafe122efed1f68b5c8",
+      "contentType": "NerImageTextRow",
+      "displayName": "OpenTelemetry 03 - See how OpenTelemetry works seamlessly with New Relic",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "See how OpenTelemetry works seamlessly with New Relic",
+        "Body": {
+          "html": "<h3>See how OpenTelemetry works<br>seamlessly with New Relic</h3>"
+        }
+      }
+    },
+    {
+      "key": "f680b0decb6a62264fffaa5d25b89eeb",
+      "contentType": "NerImageTextRow",
+      "displayName": "OpenTelemetry 04 - Easily unify your data with native OpenTelemetry support",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "QUICK INTEGRATION",
+        "Heading": "Easily unify your data with native OpenTelemetry support",
+        "Body": {
+          "html": "<ul><li>Normalize OTel data automatically into the New Relic full APM experience with with APM + OTel Convergence UI (Dashboards, service maps, errors inbox)</li><li>Use the New Relic Distribution of the OpenTelemetry Collector (NRDOT) to simplify setup for hosts, Kubernetes, and hybrid environments</li><li>Choose from OpenTelemetry software development kits (SDKs) or the <a href=\"https://docs.newrelic.com/docs/more-integrations/open-source-telemetry-integrations/opentelemetry/opentelemetry-setup/#review-settings\">OpenTelemetry Collector</a> including OTLP traffic over gRPC HTTP/1.1</li><li>Monitor OTel Collector pipeline health to prevent data loss</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "3e061d99ad5543d805b1f2b24fb328bc",
+      "contentType": "NerImageTextRow",
+      "displayName": "OpenTelemetry 05 - OTel, New Relic agents, or a hybrid",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "FLEXIBLE INSTRUMENTATION",
+        "Heading": "OTel, New Relic agents, or a hybrid",
+        "Body": {
+          "html": "<ul><li>Pick the <a href=\"https://docs.newrelic.com/docs/more-integrations/open-source-telemetry-integrations/opentelemetry/opentelemetry-introduction/\">instrumentation</a> source that fits your workloads—open source, New Relic, or both </li><li>New Relic’s hybrid agents simplify migration and seamlessly avoid the “integration tax” as you embrace OpenTelemetry</li><li>100% backward compatible—no broken dashboards or duplicated alerts as you migrate</li><li>Get insight from all your data quickly with one connected experience, no matter the source</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "3d25154a53a4dee98cbf7b4d22d22af3",
+      "contentType": "NerImageTextRow",
+      "displayName": "OpenTelemetry 06 - Faster debugging, better performance, complete context",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "FASTER ROOT-CAUSE ANALYSIS",
+        "Heading": "Faster debugging, better performance, complete context",
+        "Body": {
+          "html": "<ul><li>Correlate data seamlessly to uncover root causes quickly</li><li>Access tailored data views for precise debugging—from logs and distributed tracing to transactions </li><li>Resolve issues faster and deliver optimal application performance </li></ul>"
+        }
+      }
+    },
+    {
+      "key": "342def0550ece327f42800b00562965d",
+      "contentType": "NerImageTextRow",
+      "displayName": "OpenTelemetry 07 - New Relic’s first-class OpenTelemetry",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "INVESTED IN OPENTELEMETRY",
+        "Heading": "New Relic’s first-class OpenTelemetry",
+        "Body": {
+          "html": "<ul><li>New Relic is a CNCF OpenTelemetry contributor with dedicated engineering expertise</li><li>Stay ahead with continuous and latest OTel innovation and services tailored to your needs such as:<ul><li>Hybrid agents: Native OTel APIs on New Relic Agents, 100% backward compatible</li><li>Infra NRDOT: OTel first host/Kubernetes monitoring with out-of-box infra entities and dashboards</li><li>Collector Observability: Monitor OTel Collector pipeline health to prevent data loss</li></ul></li><li>Join us for an open discussion in our <a href=\"https://cloud-native.slack.com/archives/C024DRQ63UP\">CNCF Slack channel</a> or <a href=\"https://discuss.newrelic.com/tag/opentelemetry\">Explorers Hub</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "c40017b24848a70bf0c1d80bf0e897d9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "OpenTelemetry 08 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/9bacf828b7fa0d3b962b8f99a593bfe3"
+          },
+          {
+            "reference": "cms://content/292a536a1962a3c9c8d10284c9eaf392"
+          },
+          {
+            "reference": "cms://content/b63482cb5e3467d35a1791f964a3f38a"
+          },
+          {
+            "reference": "cms://content/2b88d42c66f67e6961e454ad96a2a5d9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "89650d9c7277ed16b0c88e9e89142f69",
+      "contentType": "NerCtaBand",
+      "displayName": "OpenTelemetry 09 - See how New Relic makes OpenTelemetry adoption easy",
+      "properties": {
+        "Background": "dark",
+        "Heading": "See how New Relic makes OpenTelemetry adoption easy",
+        "PrimaryButton": {
+          "text": "Sign Up",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

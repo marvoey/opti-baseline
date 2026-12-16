@@ -1,0 +1,153 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "3d506577f743ab62c7484ad40d94fd87"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b8c0def13ffd3b42159866d04c785354",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 01 - New Relic Autopilot",
+      "properties": {
+        "Title": "New Relic Autopilot",
+        "Text": "AI agents that detect, investigate, and resolve issues",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/f2534043853b8f9169c5191ac1af319e"
+        }
+      }
+    },
+    {
+      "key": "9f94fc35519da06989e1e3e28bfd6382",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 02 - New Relic Ground Truth",
+      "properties": {
+        "Title": "New Relic Ground Truth",
+        "Text": "Trusted operational context for AI and engineering teams",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/82a38fd4c4707b33a87cc4d7a4f68745"
+        }
+      }
+    },
+    {
+      "key": "c8b5152b136afadc93be80a7b851b69d",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 03 - SRE Agent",
+      "properties": {
+        "Title": "SRE Agent",
+        "Text": "Resolve incidents faster with AI-driven investigation and remediation",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/1a91dd734bdbcb3753ae9f5b22fba24d"
+        }
+      }
+    },
+    {
+      "key": "0ff7c619ec9e2c72155d291776165fad",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 04 - AI Observability",
+      "properties": {
+        "Title": "AI Observability",
+        "Text": "Scale AI with visibility into performance and token usage",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/13d061f08609e5bc291f3e13e30db4d4"
+        }
+      }
+    },
+    {
+      "key": "a3d263d33d0e151aaa876bd4b7c34fe5",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 05 - AIOps",
+      "properties": {
+        "Title": "AIOps",
+        "Text": "Predict and prevent incidents before they impact users",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    },
+    {
+      "key": "f39eca8c7aa16945ad0ea5ee0bbbecf3",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 06 - New Relic AI",
+      "properties": {
+        "Title": "New Relic AI",
+        "Text": "The advanced, context-aware observability assistant",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/a6972dab83ea7bf9ecfc9c4335b626ca"
+        }
+      }
+    },
+    {
+      "key": "1965aa1dd4ae8a146c1a40d3d5a9d80e",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 07 - Autonomous Operations",
+      "properties": {
+        "Title": "Autonomous Operations",
+        "Text": "Turn observability into understanding and guided action",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/5a1ae56b40c7dddc33f24668f30552d4"
+        }
+      }
+    },
+    {
+      "key": "8af297a86873b0d9ade7a1fe2b4e79a3",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 08 - Agentic Ecosystem",
+      "properties": {
+        "Title": "Agentic Ecosystem",
+        "Text": "Connect native, partner, and custom AI agents with operational context",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/085eb9cee3c8be6d7b914ab59aae0298"
+        }
+      }
+    },
+    {
+      "key": "a149b20bc24fb00631b7fbd638815cbd",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 09 - New Relic Intelligence Engine",
+      "properties": {
+        "Title": "New Relic Intelligence Engine",
+        "Text": "Turn data into actions across your stack",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/c36aaa06f60da63779d95a7468173b73"
+        }
+      }
+    },
+    {
+      "key": "001cdbdcf9994502c9df8d97c23694ca",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 10 - Workflow Automation",
+      "properties": {
+        "Title": "Workflow Automation",
+        "Text": "Automate incident response to resolve issues faster",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/4072cf803063109feedd6471ea36f5ac"
+        }
+      }
+    },
+    {
+      "key": "8f3c381ea4c0e57306902cb91dfa6002",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI and Intelligent Automation Card 11 - Integrations Ecosystem",
+      "properties": {
+        "Title": "Integrations Ecosystem",
+        "Text": "Make every layer of your stack observable",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "page": "402b2401c80fde4a2059ec2474f5c7c0",
+  "path": "/platform/security-rx/",
+  "locale": "en",
+  "displayName": "Security Rx",
+  "routeSegment": "security-rx",
+  "properties": {
+    "MetaTitle": "Security RX",
+    "MetaDescription": "New Relic Security RX gives DevOps, SREs, and InfoSec unified security insights to prioritize risk and speed software development.",
+    "Content": [
+      {
+        "reference": "cms://content/6987fd336f90d78581e388ac879340ab"
+      },
+      {
+        "reference": "cms://content/6d87557218291c659dc7d7a23180dd07"
+      },
+      {
+        "reference": "cms://content/858f4a8cb3c9a58c7d5eb0ddafe0509d"
+      },
+      {
+        "reference": "cms://content/af484a6805ca5e7afc015c4782955675"
+      },
+      {
+        "reference": "cms://content/092206a76b68779528deb130e8efb8fe"
+      },
+      {
+        "reference": "cms://content/19e5a4588633031cd7e55d907f64b557"
+      },
+      {
+        "reference": "cms://content/e7d139a8c656ea0686f762ad3c6e5bd2"
+      },
+      {
+        "reference": "cms://content/80bc85c437562b35eb0a913ef2c9f4b3"
+      },
+      {
+        "reference": "cms://content/1d176f16a0e69f37830e2489c6998262"
+      },
+      {
+        "reference": "cms://content/7c30869fdb5f31c5eeee888664d57846"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

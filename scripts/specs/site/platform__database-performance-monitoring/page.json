@@ -1,0 +1,34 @@
+{
+  "page": "c11037cff30bac1ec435de95a3e18edf",
+  "path": "/platform/database-performance-monitoring/",
+  "locale": "en",
+  "displayName": "Database Monitoring",
+  "routeSegment": "database-performance-monitoring",
+  "properties": {
+    "MetaTitle": "Database 360",
+    "MetaDescription": "New Relic provides deep query analysis for MySQL, PostgreSQL, and Microsoft SQL Server databases. Connect app, DB, and infra context with Database 360.",
+    "Content": [
+      {
+        "reference": "cms://content/4d59e730e593705cdc4505b1b22d3517"
+      },
+      {
+        "reference": "cms://content/d6997b079ed4a255240be4cac4418339"
+      },
+      {
+        "reference": "cms://content/283bd9efc9a88d917a97a3de177f6c1a"
+      },
+      {
+        "reference": "cms://content/a8a2243a479590985548fcd31b0f8139"
+      },
+      {
+        "reference": "cms://content/07db62ee72c10d7b746e5684792fa1ab"
+      },
+      {
+        "reference": "cms://content/0a301e8c09115fbb5c592726b982fc28"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

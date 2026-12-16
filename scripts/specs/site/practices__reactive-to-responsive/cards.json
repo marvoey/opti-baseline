@@ -1,0 +1,164 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "5d4d80085b9e911288f4c4affdd49198"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e857ff6dbfa6a5f4b9f7626b614e0260",
+      "contentType": "NerLogo",
+      "displayName": "SRE Logo 02.1 - Postman",
+      "properties": {
+        "CompanyName": "Postman"
+      }
+    },
+    {
+      "key": "8e6e970951d4a81f42bd6bd60d85afac",
+      "contentType": "NerLogo",
+      "displayName": "SRE Logo 02.2 - Zenhub",
+      "properties": {
+        "CompanyName": "Zenhub"
+      }
+    },
+    {
+      "key": "95dabb3758ee78908a73ad4284efd52d",
+      "contentType": "NerLogo",
+      "displayName": "SRE Logo 02.3 - Chegg",
+      "properties": {
+        "CompanyName": "Chegg"
+      }
+    },
+    {
+      "key": "d5acbf36f45856484921c3d0d9cefd9e",
+      "contentType": "NerLogo",
+      "displayName": "SRE Logo 02.4 - World Kinect",
+      "properties": {
+        "CompanyName": "World Kinect"
+      }
+    },
+    {
+      "key": "73ef9f2ac9a4dbe004604f603387bbc6",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 03.1 - Reduce noise with quality alerts.",
+      "properties": {
+        "Title": "Reduce noise with quality alerts.",
+        "Text": "Get clear, focused, incident response to instantly reduce alert volumes and sync them with actual business impact."
+      }
+    },
+    {
+      "key": "7eba0f70dea0951d305a6be8d82d889f",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 03.2 - Power SREs with more targeted alerts.",
+      "properties": {
+        "Title": "Power SREs with more targeted alerts.",
+        "Text": "Correlate related alerts and events from any source to increase context for on-call responders."
+      }
+    },
+    {
+      "key": "f65ab27875b64a41f79a499ae3cdd267",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 03.3 - Have fewer business-interrupting incidents.",
+      "properties": {
+        "Title": "Have fewer business-interrupting incidents.",
+        "Text": "Continuously build out in alert coverage and minimize gaps that lead to outages."
+      }
+    },
+    {
+      "key": "3604eb4c9ca72628ae4124dbde01505f",
+      "contentType": "NerQuote",
+      "displayName": "SRE Quote 07.1 - Richard Bowen",
+      "properties": {
+        "Quote": "I used to spend every waking hour investigating noise. Now, if a New Relic alert comes in, I see the issue straight away. All the information is already there on the incident page. Now I spend 10 minutes investigating and can figure out the issue faster.",
+        "PersonName": "Richard Bowen",
+        "JobTitle": "Data Architect",
+        "Company": "The Access Group"
+      }
+    },
+    {
+      "key": "467c8925f810f52a833ece1f67345ca2",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 08.1 - How The Access Group reduced alert noise 99% to focus on innovation.",
+      "properties": {
+        "Title": "How The Access Group reduced alert noise 99% to focus on innovation.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/the-access-group"
+        }
+      }
+    },
+    {
+      "key": "d98823bf797a62a5b792909cd82a91f7",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 08.2 - How ABS-CBN improved uptime using automated incident alerts.",
+      "properties": {
+        "Title": "How ABS-CBN improved uptime using automated incident alerts.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/abs-cbn"
+        }
+      }
+    },
+    {
+      "key": "ebc26156cc95ca24b0844a50bdccc6b7",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 08.3 - How Benevity magnified their social impact by reducing MTTD and MTTR.",
+      "properties": {
+        "Title": "How Benevity magnified their social impact by reducing MTTD and MTTR.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/benevity"
+        }
+      }
+    },
+    {
+      "key": "ac54f52a61d3bbf405374c92b7cbfaf2",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 08.4 - How Gett reduced MTTR by 50%.",
+      "properties": {
+        "Title": "How Gett reduced MTTR by 50%.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/gett"
+        }
+      }
+    },
+    {
+      "key": "91377ffe84ce3cea42512f1039f1b159",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 09.1 - Alerting fundamentals: Best practices for setting up alerting",
+      "properties": {
+        "Title": "Alerting fundamentals: Best practices for setting up alerting",
+        "Button": {
+          "text": "Alert Docs",
+          "url": "https://docs.newrelic.com/docs/alerts-applied-intelligence/overview/"
+        }
+      }
+    },
+    {
+      "key": "697330927c19b8be5d0e9162b25fa7a8",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 09.2 - Alert quality management overview: Optimize your alerts and reduce al…",
+      "properties": {
+        "Title": "Alert quality management overview: Optimize your alerts and reduce alert fatigue",
+        "Button": {
+          "text": "AQM Guide",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/observability-maturity/uptime-performance-reliability/alert-quality-management-guide/"
+        }
+      }
+    },
+    {
+      "key": "4053f5fb1f0a4b2ea4cd4deafece779d",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Card 09.3 - Instant observability: Alert quality management dashboard",
+      "properties": {
+        "Title": "Instant observability: Alert quality management dashboard",
+        "Button": {
+          "text": "Install Quickstart",
+          "url": "https://newrelic.com/instant-observability/alert-quality-management"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "a904a5bb5a8fb2766a7083c0c798f83f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a36e09373e1c14a39c6b18d10eaca6f0",
+      "contentType": "NerHeroBanner",
+      "displayName": "Logs Intelligence 01 - Log Management",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Log Management",
+        "Subheading": "Shift the burden. Stop the crisis. Slash MTTR.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "b70298aac6f991a138bc6737a5b613fd",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Logs Intelligence 02 - The next evolution in log analysis",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "Introducing Logs Intelligence",
+        "Heading": "The next evolution in log analysis",
+        "Cards": [
+          {
+            "reference": "cms://content/156f35fd61fce0a26c3a73abb033f4c2"
+          },
+          {
+            "reference": "cms://content/bb9efa0e5e5208d3c2e25666ade893fe"
+          },
+          {
+            "reference": "cms://content/5d0291e03794d200bbbfde1ea4756b51"
+          },
+          {
+            "reference": "cms://content/9ccd9277402aa60111bd949879b5b3b9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bd469afd0f685aa07bcf2caed582287a",
+      "contentType": "NerImageTextRow",
+      "displayName": "Logs Intelligence 03 - Pinpoint root causes in one click",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "AI LOG ALERT SUMARIZATION",
+        "Heading": "Pinpoint root causes in one click",
+        "Body": {
+          "html": "<ul><li>Pinpoint root causes swiftly using AI-driven insights for faster resolution</li><li>Resolve incidents effectively with JOINs and lookups, streamlining complex queries</li><li>Dive into log data effortlessly; volumes of logs analyzed with a single click</li><li>Gain clear data summaries that enhance understanding and speed up issue resolution</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/alerts/incident-management/response-intelligence-ai/"
+        }
+      }
+    },
+    {
+      "key": "7de074e9ff09a834c7f88ecb78a20a21",
+      "contentType": "NerImageTextRow",
+      "displayName": "Logs Intelligence 04 - Structure logs instantly, no code required",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "NO-CODE PARSING",
+        "Heading": "Structure logs instantly, no code required",
+        "Body": {
+          "html": "<ul><li>Process unstructured logs faster with a visual interface without needing specialized regex skills or complex code</li><li>Automatically detect formats like JSON and CSV to generate performant parsing rules instantly</li><li>Validate rules with instant previews against real log samples before you save</li><li>Launch parsing rules directly from the Log Detail view with no interruption to your investigation flow</li></ul>"
+        },
+        "Button": {
+          "text": "Compare with Sumo Logic",
+          "url": "https://newrelic.com/competitive-comparison/sumo"
+        }
+      }
+    },
+    {
+      "key": "c204a906abb0b5df704c33c7b1620f50",
+      "contentType": "NerImageTextRow",
+      "displayName": "Logs Intelligence 05 - Simple to set up, easy to use",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "UNIVERSAL DATA INGESTION",
+        "Heading": "Simple to set up, easy to use",
+        "Body": {
+          "html": "<ul><li>Ingest log data easily from anywhere using <a href=\"https://docs.newrelic.com/docs/logs/forward-logs/enable-log-management-new-relic/\">New Relic log forwarder</a></li><li>Configure APM and<a href=\"https://docs.newrelic.com/docs/logs/forward-logs/forward-your-logs-using-infrastructure-agent/\"> infrastructure agents</a> to get <a href=\"https://docs.newrelic.com/docs/logs/logs-context/logs-in-context/\">in-context logs</a> alongside other telemetry data</li><li>Use open source tools from Fluentd, Fluent Bit, and Logstash, and integrations with AWS, Azure, and more</li><li>Go agentless and forward syslog data to New Relic TCP endpoint</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "8416831d49f07a5385bb3556c5a91693",
+      "contentType": "NerImageTextRow",
+      "displayName": "Logs Intelligence 06 - Analyze logs at their source",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "FEDERATED LOGS",
+        "Heading": "Analyze logs at their source",
+        "Body": {
+          "html": "<ul><li>Process and query logs directly in S3 buckets without custom schemas or re-ingestion</li><li>Unify siloed storage with live telemetry in a single view for complete context across your stack</li><li>Keep sensitive logs local to satisfy strict data residency and compliance mandates</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/a815b398b16a832484601a7f4923f7e5"
+        }
+      }
+    },
+    {
+      "key": "4d1b3e808da02906c8fe10204d31ec3c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Logs Intelligence 07 - Eliminate cold storage hassles with compliance queries at 1/4 the cos…",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "LIVE ARCHIVES",
+        "Heading": "Eliminate cold storage hassles with compliance queries at 1/4 the cost of others",
+        "Body": {
+          "html": "<ul><li>Analyze compliance logs swiftly for rapid insights with your other logs</li><li>Avoid rehydrating, reloading, re-indexing, or moving data across tiers</li><li>Forget charges for data handling, formatting, or extra log tools</li><li>Store logs for up to seven years, fully active and enriched</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "fa3b4851dd38efbfd784454ef7b850cc",
+      "contentType": "NerIntroVideo",
+      "displayName": "Logs Intelligence 08 - Only pay for what you need, not a bundle of SKUs.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Only pay for what you need, not a bundle of SKUs.",
+        "Body": {
+          "html": "<ul><li>Transparent user-based pricing</li><li>100 GB/month free data</li><li>$0.40/GB as you grow</li><li>Start now for free</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Pricing",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "3e2f0a19b9fc73ae4ef7867038379ad1",
+      "contentType": "NerImageTextRow",
+      "displayName": "Logs Intelligence 09 - See why customers love New Relic log management.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "See why customers love New Relic log management."
+      }
+    },
+    {
+      "key": "53ad2931839bfe538d0e9f833a02b385",
+      "contentType": "NerTestimonial",
+      "displayName": "Logs Intelligence 10 - Look who has us open.",
+      "properties": {
+        "Background": "tint",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/bd7121ee3e84731f19c4486126dfbf44"
+          }
+        ]
+      }
+    },
+    {
+      "key": "5dce664d997eec57ec55b2dc52825e13",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Logs Intelligence 11 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Cards": [
+          {
+            "reference": "cms://content/29559329926a410f67a2a5bf426a703b"
+          },
+          {
+            "reference": "cms://content/ffedcbcd389a41f3c8d476f0225b2b47"
+          },
+          {
+            "reference": "cms://content/1d620a0686d5393a3e1c6bf732d7500c"
+          }
+        ]
+      }
+    },
+    {
+      "key": "a9e743651c6ec91238180ead933b7024",
+      "contentType": "NerCtaBand",
+      "displayName": "Logs Intelligence 12 - Start New Relic log management fast, and for free.",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Start New Relic log management fast, and for free.",
+        "Text": "Get complete, contextualized log monitoring and analysis with 100 GB/month ingest free, forever. Then it’s only $0.40/GB ingested after that.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/platform/logs/features"
+        }
+      }
+    },
+    {
+      "key": "29f8ab63532a73861c8ebc8d38b766b9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Logs Intelligence 13 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/b8707a2ee37669fe929e8a35a8de3646"
+          },
+          {
+            "reference": "cms://content/86e761660297bbe678e53a4d9e1fcf42"
+          },
+          {
+            "reference": "cms://content/6aa93dfd8550562f9d12a7160869d612"
+          }
+        ]
+      }
+    }
+  ]
+}

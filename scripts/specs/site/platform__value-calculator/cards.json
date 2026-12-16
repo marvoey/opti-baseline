@@ -1,0 +1,109 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "db1c82fd137025019ce5619436106c44"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d0716ad70b6369b57040757e7e855e0a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 02.1 - Shutterstock cut time generating reports by 75%.",
+      "properties": {
+        "Title": "Shutterstock cut time generating reports by 75%.",
+        "Body": {
+          "html": "<p><strong>Optimize Your Business</strong></p><p>By standardizing on New Relic, reduced log spend 60% while increasing monitoring capabilities.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/shutterstock"
+        }
+      }
+    },
+    {
+      "key": "2aa96aa91144af89cbbb3f14a09a15bd",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 02.2 - Skyscanner saved ~15 minutes per merge request.",
+      "properties": {
+        "Title": "Skyscanner saved ~15 minutes per merge request.",
+        "Body": {
+          "html": "<p><strong>Innovate Faster</strong></p><p>Travel search company pairs open standards with observability to scale for millions of travelers.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/skyscanner"
+        }
+      }
+    },
+    {
+      "key": "448160827d24b5d00c5cdb258548f7c1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 02.3 - AB InBev improves MTTR by 80%.",
+      "properties": {
+        "Title": "AB InBev improves MTTR by 80%.",
+        "Body": {
+          "html": "<p><strong>Maximize Uptime</strong></p><p>Global brewer monitors an enormous and complex tech stack to optimize performance.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/abinbev"
+        }
+      }
+    },
+    {
+      "key": "1685d559ed01e0d874de72c7fa43110d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 02.4 - Verizon extends observability to the network edge.",
+      "properties": {
+        "Title": "Verizon extends observability to the network edge.",
+        "Body": {
+          "html": "<p><strong>Innovate Faster</strong></p><p>Carrier improves digital experiences by simplifying how its developers debug at the network edge.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/cb369bdd759d699850ff02a45584a84f"
+        }
+      }
+    },
+    {
+      "key": "4775b666a379ff08a52bdfc69ecab66b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 02.5 - Domino’s UK delivers pizzas quicker.",
+      "properties": {
+        "Title": "Domino’s UK delivers pizzas quicker.",
+        "Body": {
+          "html": "<p><strong>Maximize Uptime</strong></p><p>Pizza chain builds an SRE function to reduce errors and modernize reliability operations.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    },
+    {
+      "key": "66b4cb7c791b78e55a6add6a856e1f5b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 03.1 - New Relic Named a Leader in the 2026 IDC MarketScape for Worldwide AI…",
+      "properties": {
+        "Title": "New Relic Named a Leader in the 2026 IDC MarketScape for Worldwide AIOps",
+        "Button": {
+          "text": "Report",
+          "url": "https://newrelic.com/resources/report/idc-marketscape-worldwide-aiops"
+        }
+      }
+    },
+    {
+      "key": "eae809b53f64cb37de156d14ee934784",
+      "contentType": "NerFeatureCard",
+      "displayName": "Observability Value Calculator Card 03.2 - New Relic is a Leader in IDC’s Worldwide Observability Report",
+      "properties": {
+        "Title": "New Relic is a Leader in IDC’s Worldwide Observability Report",
+        "Button": {
+          "text": "Report",
+          "url": "https://idcdocserv.com/US53004325e_New_Relic"
+        }
+      }
+    }
+  ]
+}

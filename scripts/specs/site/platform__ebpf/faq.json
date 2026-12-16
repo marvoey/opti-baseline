@@ -1,0 +1,65 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "9e8f6a91ccf4210297243bfdb6171659"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "da0f310c11bd3e258996ff95e53e8454",
+      "contentType": "NerFaqItem",
+      "displayName": "eBPF FAQ 07.1 - What is New Relic eBPF?",
+      "properties": {
+        "Question": "What is New Relic eBPF?",
+        "Answer": {
+          "html": "<p>New Relic eBPF (formerly known as eAPM) is a kernel-level observability capability that automatically discovers, and monitors applications, infrastructure, Kubernetes, and network behavior without instrumentation.</p>"
+        }
+      }
+    },
+    {
+      "key": "e19f50d7a0a75769728c2ae90d1304e9",
+      "contentType": "NerFaqItem",
+      "displayName": "eBPF FAQ 07.2 - What is eBPF?",
+      "properties": {
+        "Question": "What is eBPF?",
+        "Answer": {
+          "html": "<p>eBPF (extended Berkeley Packet Filter), is a powerful Linux kernel technology that allows developers to execute custom, sandboxed programs within the kernel space. It is a versatile tool that extends the capabilities safely of the Linux kernel without requiring changes to the kernel source code. eAPM is the native integration of eBPF agent into the New Relic platform.</p>"
+        }
+      }
+    },
+    {
+      "key": "c33828fdccc6295a9d1eee72b242132d",
+      "contentType": "NerFaqItem",
+      "displayName": "eBPF FAQ 07.3 - What is eBPF: Network Metrics?",
+      "properties": {
+        "Question": "What is eBPF: Network Metrics?",
+        "Answer": {
+          "html": "<p><a href=\"https://docs.newrelic.com/docs/ebpf/network-metrics/\">New Relic eBPF: Network Metrics</a> captures kernel-level TCP and DNS behavior and correlates it with APM entities using a network view to pinpoint network-driven performance issues.</p>"
+        }
+      }
+    },
+    {
+      "key": "c77854756a2a25c44e09ace15bb1a514",
+      "contentType": "NerFaqItem",
+      "displayName": "eBPF FAQ 07.4 - What advantages does eBPF provide to power APM?",
+      "properties": {
+        "Question": "What advantages does eBPF provide to power APM?",
+        "Answer": {
+          "html": "<p>New Relic eBPF is a zero-instrumentation solution that automatically discovers all workloads within a Kubernetes (K8s) cluster. It’s an ideal tool for platform teams to monitor deployed applications and services without relying on individual development teams. Perfect for third-party plug-ins—where no internal development team is available—it's completely language-agnostic and eliminates concerns about agent lifecycle management.</p>"
+        }
+      }
+    },
+    {
+      "key": "7dd03dc4b3426285d8c9fc9547b819d2",
+      "contentType": "NerFaqItem",
+      "displayName": "eBPF FAQ 07.5 - When should I choose a full APM agent instead of eBPF, or vice versa?",
+      "properties": {
+        "Question": "When should I choose a full APM agent instead of eBPF, or vice versa?",
+        "Answer": {
+          "html": "<p>It depends on your needs. Opt for a full APM agent if you require distributed tracing, detailed performance insights at the function or method level, or if you need to create custom instrumentation to measure specific aspects of your code.</p>"
+        }
+      }
+    }
+  ]
+}

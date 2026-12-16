@@ -1,0 +1,204 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "c4adb0974baf1d53389c449676abf200"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "9bef44468ef9fc1d42ceabc8f7f2f46c",
+      "contentType": "NerHeroBanner",
+      "displayName": "AI Observability 01 - AI observability for modern applications",
+      "properties": {
+        "Background": "dark",
+        "Heading": "AI observability for modern applications",
+        "Subheading": "Build, run, and optimize AI-powered applications confidently with full-stack observability, performance insights, and cost control across your AI stack.",
+        "PrimaryButton": {
+          "text": "Sign Up",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "f53d2ac269dfabc1c52bafe21ae4e8dc",
+      "contentType": "NerIntroVideo",
+      "displayName": "AI Observability 02 - Observability makes AI your business partner",
+      "properties": {
+        "Background": "white",
+        "Heading": "Observability makes AI your business partner"
+      }
+    },
+    {
+      "key": "a27394965b0029856609184dd1c4c81e",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AI Observability 03 - As AI gains complexity, you stay a step ahead",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "Why New Relic AI Observability?",
+        "Heading": "As AI gains complexity, you stay a step ahead",
+        "Cards": [
+          {
+            "reference": "cms://content/2724d589e1b6b2e7279948458ee011d9"
+          },
+          {
+            "reference": "cms://content/88d654ce15070a01a7d54baa44a1d334"
+          },
+          {
+            "reference": "cms://content/62ebe5f291b4da4963abe5a649f6d8bd"
+          },
+          {
+            "reference": "cms://content/8bdfb95d43bd9c8a8ee87b562f312324"
+          }
+        ]
+      }
+    },
+    {
+      "key": "7ec43bcff438609a338d3ccad978e5e5",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 04 - Bugs can’t hide from Intelligent Observability",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Bugs can’t hide from Intelligent Observability",
+        "Body": {
+          "html": "<ul><li>View a summary of AI metrics, from response time and quality, to tokens, APM golden signals, and infrastructure</li><li>Isolate problems faster with a holistic view of your AI stack on one screen</li><li>Use built-in integrations for models like OpenAI, vector data like Pinecone, and frameworks like LangChain</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/smhgyrlsw8",
+        "VideoTitle": "Bugs can’t hide from Intelligent Observability"
+      }
+    },
+    {
+      "key": "3e56cf534aac46eb5b12338373c8d86e",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 05 - Go beyond the black box with full-stack AI observability",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Go beyond the black box with full-stack AI observability",
+        "Body": {
+          "html": "<ul><li>Visualize clear links between AI agents, mapping every interaction across your multi-agent ecosystem</li><li>Optimize your agentic workflows with deep insights into which tools are called by which AI agents</li><li>Move beyond individual LLM tracking by automatically capturing and visualizing complex call flows</li><li>Gain granular visibility into agent and tool calls within distributed tracing to identify where latency or errors are occurring</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/mu0b5frqap",
+        "VideoTitle": "Go beyond the black box with full-stack AI observability"
+      }
+    },
+    {
+      "key": "d882aed693040b36ea6bf401bd231250",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 06 - Unify your open-source AI telemetry and secure your GenAI stack",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Unify your open-source AI telemetry and secure your GenAI stack",
+        "Body": {
+          "html": "<ul><li>Gain full feature parity with OpenTelemetry AI stacks for full access to advanced AI evaluation</li><li>Visualize telemetry with a normalize-on-read strategy that dynamically adapts to the data source</li><li>Eliminate manual discovery with proactive dashboard segmentations, filtering, and alerting</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "7fdad0cb1ffcb2f389b0e020e01a6cd4",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 07 - Stay confident in your AI app’s quality and reliability",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Stay confident in your AI app’s quality and reliability",
+        "Body": {
+          "html": "<ul><li>Get a consolidated view of all model responses with in-depth insights to quickly identify outliers</li><li>Ensure quality by seeing the entire trace from prompt to response—including user feedback</li><li>Spot and solve issues like bias, hallucination, and toxicity with complete visibility</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/clvx8s66o6",
+        "VideoTitle": "Stay confident in your AI app’s quality and reliability"
+      }
+    },
+    {
+      "key": "31bef4ea630d9d0dfcc97bc803279d49",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 08 - Keep your AI app performance high and costs low",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Keep your AI app performance high and costs low",
+        "Body": {
+          "html": "<ul><li>Monitor and control costs easily by tracking request tokens used and setting custom alerts</li><li>Compare different models for cost, performance, and quality quickly—all in one view</li><li>Analyze the prompts and responses generated by models for speed, accuracy, and cost impact</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/5fgutwz72g",
+        "VideoTitle": "Keep your AI app performance high and costs low"
+      }
+    },
+    {
+      "key": "e4c3aa725218d2c61872e47d7e84823b",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 09 - Gain instant insights across multi-agent MCP environments",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Gain instant insights across multi-agent MCP environments",
+        "Body": {
+          "html": "<ul><li>Accelerate AI troubleshooting and bottleneck resolution by identifying every tool and function engaged in MCP service calls automatically</li><li>Link MCP performance to your broader application environment—including DBs, microservices, and queues</li><li>Keep your AI ecosystem safe from misuse or malicious attacks with New Relic <a href=\"https://newrelic.com/platform/vulnerability-management\">Security RX</a></li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/q89jaqpi8v",
+        "VideoTitle": "Gain instant insights across multi-agent MCP environments"
+      }
+    },
+    {
+      "key": "41eecd59cad722b3432c7cc241ce7721",
+      "contentType": "NerImageTextRow",
+      "displayName": "AI Observability 10 - Upgrade model performance with ML monitoring",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Upgrade model performance with ML monitoring",
+        "Body": {
+          "html": "<ul><li>Get instant visibility into all your models with out-of-the-box performance dashboards</li><li>Track model predictions and drift at a glance</li><li>Reduce alert noise and resolve issues faster with <a href=\"https://docs.newrelic.com/docs/alerts-applied-intelligence/\">New Relic alerts</a> and applied intelligence</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/ptf9wz3ljw",
+        "VideoTitle": "Upgrade model performance with ML monitoring"
+      }
+    },
+    {
+      "key": "368da5ef00bdc40de22d36d72857e497",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AI Observability 11 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/c62a08a5de32b50068c958d7c203adc7"
+          },
+          {
+            "reference": "cms://content/29ec29105e9fbe299ca66af0f837c038"
+          },
+          {
+            "reference": "cms://content/1146d609dc7fbe515a841603c729358f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "56fc4a074ed04f8f6fb427dc10f21554",
+      "contentType": "NerIntroVideo",
+      "displayName": "AI Observability 12 - Demo AI observability now",
+      "properties": {
+        "Background": "white",
+        "Heading": "Demo AI observability now",
+        "Body": {
+          "html": "<p>See how easy it is to control for speed, cost, and quality. Keep your AI aligned with performance benchmarks and business goals.</p>"
+        },
+        "Button": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

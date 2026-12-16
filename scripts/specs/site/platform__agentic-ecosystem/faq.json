@@ -1,0 +1,98 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "6015ffc37c4b2779605542ae0856af7a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4799f2a81da0e67f529eacdfed69f8b2",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.1 - What is the New Relic Agentic Ecosystem?",
+      "properties": {
+        "Question": "What is the New Relic Agentic Ecosystem?",
+        "Answer": {
+          "html": "<p>The New Relic Agentic Ecosystem brings New Relic, customer-built, and third-party AI agents together with trusted operational context through an open ecosystem, helping teams investigate issues, coordinate workflows, and act faster without replacing existing AI investments.</p>"
+        }
+      }
+    },
+    {
+      "key": "c02e5318fcedf233858a24ca220d594e",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.2 - What types of AI agents can use the New Relic Agentic Ecosystem?",
+      "properties": {
+        "Question": "What types of AI agents can use the New Relic Agentic Ecosystem?",
+        "Answer": {
+          "html": "<p>The ecosystem supports New Relic native agents (such as Autopilot), partner agents (like GitHub Copilot or Cursor), and custom customer-built AI agents. Through open standards like Model Context Protocol (MCP) and APIs, any agent can access real-time operational context.</p>"
+        }
+      }
+    },
+    {
+      "key": "8cd9ed03290aa3198b2a062c13c2be35",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.3 - What is the role of New Relic Autopilot?",
+      "properties": {
+        "Question": "What is the role of New Relic Autopilot?",
+        "Answer": {
+          "html": "<p>New Relic Autopilot launches specialized AI agents, beginning with SRE Agent, to investigate complex issues, surface diagnostic evidence, and guide teams toward resolution.</p>"
+        }
+      }
+    },
+    {
+      "key": "1fc3a6914a4b063ccce19bf3ddda0b75",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.4 - What is the role of New Relic Ground Truth?",
+      "properties": {
+        "Question": "What is the role of New Relic Ground Truth?",
+        "Answer": {
+          "html": "<p>New Relic Ground Truth provides trusted operational intelligence that agents can use to better understand applications, infrastructure, services, dependencies, incidents, changes, and business context. It grounds agent reasoning in real-time system state to stop LLM hallucinations and token-burning polling loops.</p>"
+        }
+      }
+    },
+    {
+      "key": "9d782e3b0da1faeea7f0a2e31c2eb83a",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.5 - Do I need Ground Truth to use Autopilot?",
+      "properties": {
+        "Question": "Do I need Ground Truth to use Autopilot?",
+        "Answer": {
+          "html": "<p>No. Ground Truth and Autopilot can deliver value independently. Ground Truth provides trusted operational intelligence for AI, while Autopilot orchestrates specialized operational agents. Together, they provide a more connected experience within the broader Agentic Ecosystem.</p>"
+        }
+      }
+    },
+    {
+      "key": "32c741f371d6660a0623503221bdc5d6",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.6 - Can I connect my own AI agents to New Relic?",
+      "properties": {
+        "Question": "Can I connect my own AI agents to New Relic?",
+        "Answer": {
+          "html": "<p>Yes. The Agentic Ecosystem is built for openness. Through open standards like MCP, integrations, and open APIs, organizations can connect customer-built agents, internal LLMs, and existing AI workflows without replacing their tech stack.</p>"
+        }
+      }
+    },
+    {
+      "key": "6ec02a4df2276f7dbe100c4e371f6694",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.7 - How does MCP fit into the Agentic Ecosystem?",
+      "properties": {
+        "Question": "How does MCP fit into the Agentic Ecosystem?",
+        "Answer": {
+          "html": "<p>Model Context Protocol (MCP) provides a standards-based way for AI agents and tools to access New Relic capabilities and operational context, helping organizations connect existing AI investments without building custom integrations for every use case.</p>"
+        }
+      }
+    },
+    {
+      "key": "43314ec6f7fd5e91c0966fa05d17d12a",
+      "contentType": "NerFaqItem",
+      "displayName": "Agentic Ecosystem FAQ 08.8 - How does the Agentic Ecosystem support Autonomous Operations?",
+      "properties": {
+        "Question": "How does the Agentic Ecosystem support Autonomous Operations?",
+        "Answer": {
+          "html": "<p>The Agentic Ecosystem brings together key building blocks of New Relic Autonomous Operations: native and external agents, trusted operational intelligence, open connectivity, and governed workflows. Together, these capabilities help teams achieve operations that detect, understand, guide, and increasingly coordinate responses with more autonomy.</p>"
+        }
+      }
+    }
+  ]
+}

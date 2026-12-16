@@ -1,10 +1,12 @@
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, getPreviewUtils } from '@optimizely/cms-sdk/react/server';
+import { RichText as RichTextRenderer } from '@optimizely/cms-sdk/react/richText';
 
 import { blockWidth, widthClass } from './blockWidth';
 import {
   EYEBROW,
   HEADING,
+  RICH_TEXT,
   SECTION_SPACING,
   TONES,
   assetUrl,
@@ -70,6 +72,13 @@ export const NerFeatureCardContentType = contentType({
       isLocalized: true,
       sortOrder: 40,
     },
+    Body: {
+      type: 'richText',
+      displayName: 'Text with links',
+      description: 'Optional. Use instead of Text when the card needs links or a list. When filled, it replaces Text.',
+      isLocalized: true,
+      sortOrder: 45,
+    },
     Button: {
       type: 'link',
       displayName: 'Button',
@@ -116,7 +125,14 @@ export function NerFeatureCard({ content }: CardProps) {
           {content.Title}
         </h3>
       ) : null}
-      {content.Text ? (
+      {content.Body?.json ? (
+        <div
+          {...pa('Body')}
+          className={`mt-3 leading-relaxed text-blue-950/75 group-data-[tone=dark]/cards:text-white/75 ${RICH_TEXT}`}
+        >
+          <RichTextRenderer content={content.Body?.json} />
+        </div>
+      ) : content.Text ? (
         <p
           {...pa('Text')}
           className="mt-3 leading-relaxed text-blue-950/75 group-data-[tone=dark]/cards:text-white/75"

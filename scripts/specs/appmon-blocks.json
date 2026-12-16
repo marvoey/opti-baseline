@@ -1,0 +1,240 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "4090a3f27ac3bfd7dd695759a4c60d4d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "76b1591979164ddea1398396c9fe25ca",
+      "contentType": "NerHeroBanner",
+      "displayName": "APM 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Application performance monitoring",
+        "Subheading": "End-to-end visibility across all your applications and services.",
+        "PrimaryButton": {
+          "url": "https://newrelic.com/signup",
+          "text": "Get Started Free"
+        },
+        "SecondaryButton": {
+          "url": "https://newrelic.com/request-demo",
+          "text": "Get Demo"
+        },
+        "ImageAlt": "individual holding a tablet device with layered graphics in the background and foreground",
+        "Image": "cms://content/d64105d4a595463860b88e5d899a9bcd"
+      }
+    },
+    {
+      "key": "12335b5a428bde09f243c39976037291",
+      "contentType": "NerIntroVideo",
+      "displayName": "APM 02 - What is application monitoring",
+      "properties": {
+        "Background": "white",
+        "Heading": "What is application monitoring?",
+        "Body": {
+          "html": "<p>APM stands for \"application performance monitoring.\" It's a set of tools and processes used to monitor and optimize the performance of software applications. APM systems can track various metrics, such as response times, resource usage, and error rates. This provides insights into how to improve the performance of an application.</p>"
+        },
+        "Button": {
+          "url": "https://newrelic.com/blog/best-practices/what-is-apm",
+          "text": "Learn More"
+        }
+      }
+    },
+    {
+      "key": "c6c396d0e63e8d3287829af4900035c3",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "APM 03 - Why New Relic APM 360",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHY NEW RELIC APM 360?",
+        "Heading": "Go from incident response to proactive application monitoring",
+        "Cards": [
+          {
+            "reference": "cms://content/0caf5bac2e203ed479f8ac1325f08a40"
+          },
+          {
+            "reference": "cms://content/0da6d5218c7826f2374f9e64ea1c15fc"
+          },
+          {
+            "reference": "cms://content/1a8259420d185cb5a1f1dc5c6258facf"
+          },
+          {
+            "reference": "cms://content/df1184d33022656eca2983bdd5d7ad35"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d98cd90de7ef4fc080b1ab02b0803f24",
+      "contentType": "NerImageTextRow",
+      "displayName": "APM 04 - Get started fast",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "GET STARTED FAST",
+        "Heading": "Instrument instantly with eAPM, automatic agents, or OTel",
+        "Body": {
+          "html": "<ul><li>Ingest your way—with New Relic agents or full OpenTelemetry support</li><li>Detect and monitor app performance insights for Kubernetes workloads automatically with <a href=\"https://newrelic.com/platform/eapm\">eAPM’</a>s no-code instrumentation</li><li>Choose from 800+ integrations, and observe all your data in one connected experience</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/xinqufoxa2"
+      }
+    },
+    {
+      "key": "c81c9402cf44093d189bf2633d28ed06",
+      "contentType": "NerImageTextRow",
+      "displayName": "APM 05 - Align performance with outcomes",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "ALIGN PERFORMANCE WITH OUTCOMES",
+        "Heading": "Connect technical health to business outcomes",
+        "Body": {
+          "html": "<ul><li>Identify and resolve incidents smarter by understanding how technical degradations correlate to business impact</li><li>Eliminate manual maintenance with intelligent recommendations that automatically map the complex dependencies of your most critical business processes</li><li>Leverage the Transaction 360 integration to monitor every service and infrastructure component involved in a specific business process as a single, cohesive workload</li></ul>"
+        },
+        "ImageAlt": "advanced workloads new relic",
+        "Image": "cms://content/66581a2be99304d9036562a8389f527d"
+      }
+    },
+    {
+      "key": "97b064b200fcba74f129b09d777cab2e",
+      "contentType": "NerImageTextRow",
+      "displayName": "APM 06 - Improve user experience",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "IMPROVE USER EXPERIENCE",
+        "Heading": "See application health at a glance",
+        "Body": {
+          "html": "<ul><li>Monitor golden metrics instantly, visualize dependencies, and spot issues with alerts and error tracking</li><li>See user experience in the APM interface with key transactions, synthetic checks, and browser monitoring</li><li>Track SLOs and business KPIs in real time to spot issues before they impact users or your business</li></ul>"
+        },
+        "ImageAlt": "apm 360 Value",
+        "Image": "cms://content/58615052de6989a548b991f3ae2272aa"
+      }
+    },
+    {
+      "key": "47269880694ba2402bc83c6b1b6ba80e",
+      "contentType": "NerImageTextRow",
+      "displayName": "APM 07 - Visualize your full stack",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "VISUALIZE YOUR FULL STACK",
+        "Heading": "Debug faster with a unified view of stack",
+        "Body": {
+          "html": "<ul><li>View infrastructure metrics, error user impact view, and log patterns within APM to quickly detect root causes</li><li>Resolve business-critical transaction issues faster with <a href=\"https://newrelic.com/platform/transaction-360\">Transaction 360</a></li><li>Simplify complexity by using distributed tracing to visualize the path of any service request</li></ul>"
+        },
+        "Button": {
+          "url": "https://newrelic.com/customers/william-hill",
+          "text": "Read Customer Story"
+        },
+        "ImageAlt": "APM 360 Value 2",
+        "Image": "cms://content/b882406f76437418e0a3fbea051399b6"
+      }
+    },
+    {
+      "key": "e1746a2e0d90f8421906ace8cb53a6af",
+      "contentType": "NerImageTextRow",
+      "displayName": "APM 08 - Share context across teams",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SHARE CONTEXT ACROSS TEAMS",
+        "Heading": "Share insights across an application's lifecycle",
+        "Body": {
+          "html": "<ul><li>Easily track impacts of deployments and changes on application performance</li><li>Gain instant visibility into all application vulnerabilities with no additional configuration</li><li>Improve team efficiency and process by bringing telemetry to engineers in their IDE with CodeStream</li></ul>"
+        },
+        "ImageAlt": "APM 360 Value 4",
+        "Image": "cms://content/cf4a0ae79bed3f3da6a2c0c76337ff62"
+      }
+    },
+    {
+      "key": "3a55fb699e6f2338bc86872faf868d5d",
+      "contentType": "NerImageTextRow",
+      "displayName": "APM 09 - Get more business value",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "GET MORE BUSINESS VALUE",
+        "Heading": "Increase visibility, decrease costs",
+        "Body": {
+          "html": "<ul><li>See everything across your entire stack to quickly discover and fix issues before customers notice</li><li>Spot missing alerts, SLOs, and vulnerabilities quickly for less risk of undetected issues</li><li>Save costs by ditching multiple tools for the all-in-one observability platform</li></ul>"
+        },
+        "Button": {
+          "url": "https://newrelic.com/customers/picpay",
+          "text": "Read Customer Story"
+        },
+        "ImageAlt": "APM 360 Value 3",
+        "Image": "cms://content/2967cb2c912def4a17294f8a3ca1101d"
+      }
+    },
+    {
+      "key": "5935004fcaf894d136c9154951b91820",
+      "contentType": "NerIntroVideo",
+      "displayName": "APM 10 - Discover APM 360 video",
+      "properties": {
+        "Background": "white",
+        "Heading": "Discover true application monitoring: New Relic APM 360",
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/c53719lo18",
+        "ImageAlt": "Video thumbnail"
+      }
+    },
+    {
+      "key": "dedc6ecaeecf12dadac153360ce7782f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "APM 11 - Resources",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/14f313a63674405963aa4802dc73120b"
+          },
+          {
+            "reference": "cms://content/59a9282aaad6344baee615898d3756b9"
+          },
+          {
+            "reference": "cms://content/2d5c4bf91d56ea7e92c5e0ce94570e09"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d8e023d804d69c424e8f0f6d12341172",
+      "contentType": "NerFaqAccordion",
+      "displayName": "APM 13 - FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Application Performance Monitoring FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/1bdd0232716188db2379138352f7c235"
+          },
+          {
+            "reference": "cms://content/1268f947080896e6a9a9b392bf4d29ab"
+          },
+          {
+            "reference": "cms://content/b6240031d1e64a713a4f275c58e1c99c"
+          },
+          {
+            "reference": "cms://content/ed1bc5627878c4e5622ea9f460b2494f"
+          },
+          {
+            "reference": "cms://content/6935f71854d550ee72c69a9925c9433e"
+          },
+          {
+            "reference": "cms://content/c91b462e5a7cf30d2dded9e2ff457652"
+          },
+          {
+            "reference": "cms://content/00a0f59bb921807be5d7ffeb040ee9f5"
+          }
+        ]
+      }
+    }
+  ]
+}

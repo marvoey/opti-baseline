@@ -1,0 +1,79 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "4d880209b3daab0db58958892d8cae14"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c88e9332e72e1285cf40f51280c8d81e",
+      "contentType": "NerHeroBanner",
+      "displayName": "AI and Intelligent Automation 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Eyebrow": "Platform",
+        "Heading": "AI and Intelligent Automation",
+        "Subheading": "AI agents and intelligent automation that detect, investigate and resolve issues with trusted operational context.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "99a90ca8e43493892f0d9c663bafa30c",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AI and Intelligent Automation 02 - Capabilities",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Everything in AI and Intelligent Automation",
+        "HeaderButton": {
+          "text": "View Platform",
+          "url": "cms://content/8759bd782850ba80dfa60e965a4467d8"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/b8c0def13ffd3b42159866d04c785354"
+          },
+          {
+            "reference": "cms://content/9f94fc35519da06989e1e3e28bfd6382"
+          },
+          {
+            "reference": "cms://content/c8b5152b136afadc93be80a7b851b69d"
+          },
+          {
+            "reference": "cms://content/0ff7c619ec9e2c72155d291776165fad"
+          },
+          {
+            "reference": "cms://content/a3d263d33d0e151aaa876bd4b7c34fe5"
+          },
+          {
+            "reference": "cms://content/f39eca8c7aa16945ad0ea5ee0bbbecf3"
+          },
+          {
+            "reference": "cms://content/1965aa1dd4ae8a146c1a40d3d5a9d80e"
+          },
+          {
+            "reference": "cms://content/8af297a86873b0d9ade7a1fe2b4e79a3"
+          },
+          {
+            "reference": "cms://content/a149b20bc24fb00631b7fbd638815cbd"
+          },
+          {
+            "reference": "cms://content/001cdbdcf9994502c9df8d97c23694ca"
+          },
+          {
+            "reference": "cms://content/8f3c381ea4c0e57306902cb91dfa6002"
+          }
+        ]
+      }
+    }
+  ]
+}

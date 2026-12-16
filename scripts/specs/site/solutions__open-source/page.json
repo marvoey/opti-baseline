@@ -1,0 +1,43 @@
+{
+  "page": "e8f42336eaf7fc0b9384793223ce1f31",
+  "path": "/solutions/open-source/",
+  "locale": "en",
+  "displayName": "Open Source",
+  "routeSegment": "open-source",
+  "properties": {
+    "MetaTitle": "New Relic open-standards powered observability",
+    "MetaDescription": "Instrument once. Visualize everything, Discover New Relic’s Open-Source Observability stack powered by OpenTelemetry and open standards.",
+    "Content": [
+      {
+        "reference": "cms://content/39af6d9d4f0081f7d66731ab360671ab"
+      },
+      {
+        "reference": "cms://content/94433f1ef871c2f7fcace5c409b68dbc"
+      },
+      {
+        "reference": "cms://content/efc614ec35a32e11526fcb40058eb92d"
+      },
+      {
+        "reference": "cms://content/92972172db012a3641fea09918025f7b"
+      },
+      {
+        "reference": "cms://content/52896e03c5d602b50232bf99f7c0125d"
+      },
+      {
+        "reference": "cms://content/4b24a57a41b6de29d4d37de0a85f8bfb"
+      },
+      {
+        "reference": "cms://content/0107e3f89f8b6422f5a1ab01d1a3a48f"
+      },
+      {
+        "reference": "cms://content/f06b75bb85efbd1c97d0d69a820a9a6f"
+      },
+      {
+        "reference": "cms://content/2c5eb1f1e85c7eef2eb0466987df1437"
+      },
+      {
+        "reference": "cms://content/24ed73af7f1342a734bd2c577f2b50fa"
+      }
+    ]
+  }
+}

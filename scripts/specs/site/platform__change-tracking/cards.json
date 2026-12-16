@@ -1,0 +1,130 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "43b439a2da0fdab51bc364e41fac8306"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b4015cf634b68fba9a42b0a0addd9553",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 03.1 - Unified change visibility",
+      "properties": {
+        "Title": "Unified change visibility",
+        "Text": "Capture all changes across code, config, infrastructure, and feature flags in one place."
+      }
+    },
+    {
+      "key": "8c419a67a103469bf8204bfdba535e46",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 03.2 - One API, one source of truth",
+      "properties": {
+        "Title": "One API, one source of truth",
+        "Text": "Send any change event through a single API and query it alongside metrics and telemetry."
+      }
+    },
+    {
+      "key": "39b2af60766abcc718b50d74d465925a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 03.3 - Impact analysis in context",
+      "properties": {
+        "Title": "Impact analysis in context",
+        "Text": "Instantly correlate changes to Golden Signals, errors, anomalies, and incidents."
+      }
+    },
+    {
+      "key": "1ba478750b90d130f1d6dba7f37d6ece",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 03.4 - CI/CD and production connected",
+      "properties": {
+        "Title": "CI/CD and production connected",
+        "Text": "Automatically ingest changes from pipelines, scripts, and CI/CD tools."
+      }
+    },
+    {
+      "key": "e2de4777a746f42fab1844ed3a08693c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 07.1 - Jenkins",
+      "properties": {
+        "Title": "Jenkins",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/change-tracking/ci-cd/change-tracking-jenkins/"
+        }
+      }
+    },
+    {
+      "key": "c6efcd2510c189b5183b64d4c911d18a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 07.2 - GitHub Actions",
+      "properties": {
+        "Title": "GitHub Actions",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/change-tracking/ci-cd/change-tracking-github-actions/"
+        }
+      }
+    },
+    {
+      "key": "12db39dba917a2a9326267b281876d0f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 07.3 - JFrog",
+      "properties": {
+        "Title": "JFrog",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://newrelic.com/instant-observability/jfrog-platform"
+        }
+      }
+    },
+    {
+      "key": "d21e02c576fe8fb22dfeb79e7c5d06e9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 07.4 - CircleCI",
+      "properties": {
+        "Title": "CircleCI",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://newrelic.com/instant-observability/circleci"
+        }
+      }
+    },
+    {
+      "key": "65f7181a9ad66b76f60df8aaa04452f8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 10.1 - No more invisible deployments: New Relic Improves Change Tracking",
+      "properties": {
+        "Title": "No more invisible deployments: New Relic Improves Change Tracking",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/every-incident-has-a-timestamp-and-it-usually-points-to-a-change"
+        }
+      }
+    },
+    {
+      "key": "f83ee29635f82298da8d89e987c4417e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 10.2 - 2026 AI Impact Report",
+      "properties": {
+        "Title": "2026 AI Impact Report",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/report/ai-impact-2026"
+        }
+      }
+    },
+    {
+      "key": "ddd5a0ba5189747802327c4c150d2df5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Change Tracking Card 10.3 - 22 Winning Observability Strategies",
+      "properties": {
+        "Title": "22 Winning Observability Strategies",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/winning-observability-strategies"
+        }
+      }
+    }
+  ]
+}

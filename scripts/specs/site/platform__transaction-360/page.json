@@ -1,0 +1,34 @@
+{
+  "page": "136d87863defb05472ffd9783a7760be",
+  "path": "/platform/transaction-360/",
+  "locale": "en",
+  "displayName": "Transaction 360",
+  "routeSegment": "transaction-360",
+  "properties": {
+    "MetaTitle": "Transaction 360",
+    "MetaDescription": "Improve incident response with 360 transaction monitoring. Cut through noise with aggregated data to resolve critical issues faster.",
+    "Content": [
+      {
+        "reference": "cms://content/9e21fc47276b27c3c4635ddc29bdf84b"
+      },
+      {
+        "reference": "cms://content/f3e866d5bb7e207b1f364434d67afb06"
+      },
+      {
+        "reference": "cms://content/06e1ff2a60aa3439322616082246e6b9"
+      },
+      {
+        "reference": "cms://content/05c19c7086a173c8702db56a27f6a114"
+      },
+      {
+        "reference": "cms://content/a7557e44dc733741db371e466a7e743b"
+      },
+      {
+        "reference": "cms://content/b4102e14babbb86f42c5a11f123bc61e"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

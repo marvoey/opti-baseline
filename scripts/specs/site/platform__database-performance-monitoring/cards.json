@@ -1,0 +1,73 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "ea4b83b1dfb35f397a5d9e54e24eead8"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "395a347380e883c6c0e5c8f1e9c359e5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Database Monitoring Card 02.1 - Prevent database issues",
+      "properties": {
+        "Title": "Prevent database issues",
+        "Text": "Proactively address DB performance issues before they impact your applications"
+      }
+    },
+    {
+      "key": "c46ee09a6a8bf5011c9ce9c7e2768eec",
+      "contentType": "NerFeatureCard",
+      "displayName": "Database Monitoring Card 02.2 - Streamline instrumentation",
+      "properties": {
+        "Title": "Streamline instrumentation",
+        "Text": "Start quickly with minimal setup and configuration"
+      }
+    },
+    {
+      "key": "244b8e2e1386376ce3dcaff39054234a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Database Monitoring Card 02.3 - Instantly map DB dependencies",
+      "properties": {
+        "Title": "Instantly map DB dependencies",
+        "Text": "Automatically map and correlate database and application performance"
+      }
+    },
+    {
+      "key": "57e3450da469434908d06c71999aa669",
+      "contentType": "NerFeatureCard",
+      "displayName": "Database Monitoring Card 06.1 - Introducing Database 360: Full-Stack Database RCA in One Place",
+      "properties": {
+        "Title": "Introducing Database 360: Full-Stack Database RCA in One Place",
+        "Button": {
+          "text": "Product News",
+          "url": "https://newrelic.com/blog/news/introducing-database-360-full-stack-db-rca"
+        }
+      }
+    },
+    {
+      "key": "5b9f495f2c068cf09f4e350daee1bd4e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Database Monitoring Card 06.2 - 2026 AI Impact Report",
+      "properties": {
+        "Title": "2026 AI Impact Report",
+        "Button": {
+          "text": "Report",
+          "url": "https://newrelic.com/resources/report/ai-impact-2026"
+        }
+      }
+    },
+    {
+      "key": "e9a848d9e1ea04c926c924e6b967043a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Database Monitoring Card 06.3 - New Relic is a Leader in IDC’s Worldwide Observability Report",
+      "properties": {
+        "Title": "New Relic is a Leader in IDC’s Worldwide Observability Report",
+        "Button": {
+          "text": "Report",
+          "url": "https://idcdocserv.com/US53004325e_New_Relic"
+        }
+      }
+    }
+  ]
+}

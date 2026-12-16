@@ -1,0 +1,55 @@
+{
+  "page": "13d061f08609e5bc291f3e13e30db4d4",
+  "path": "/platform/ai-observability/",
+  "locale": "en",
+  "displayName": "AI Observability",
+  "routeSegment": "ai-observability",
+  "properties": {
+    "MetaTitle": "AI Observability for Modern Applications",
+    "MetaDescription": "Confidently build, run, and optimize AI-powered applications with full-stack observability, performance insights, and cost control across your AI stack.",
+    "Content": [
+      {
+        "reference": "cms://content/9bef44468ef9fc1d42ceabc8f7f2f46c"
+      },
+      {
+        "reference": "cms://content/f53d2ac269dfabc1c52bafe21ae4e8dc"
+      },
+      {
+        "reference": "cms://content/a27394965b0029856609184dd1c4c81e"
+      },
+      {
+        "reference": "cms://content/7ec43bcff438609a338d3ccad978e5e5"
+      },
+      {
+        "reference": "cms://content/3e56cf534aac46eb5b12338373c8d86e"
+      },
+      {
+        "reference": "cms://content/d882aed693040b36ea6bf401bd231250"
+      },
+      {
+        "reference": "cms://content/7fdad0cb1ffcb2f389b0e020e01a6cd4"
+      },
+      {
+        "reference": "cms://content/31bef4ea630d9d0dfcc97bc803279d49"
+      },
+      {
+        "reference": "cms://content/e4c3aa725218d2c61872e47d7e84823b"
+      },
+      {
+        "reference": "cms://content/41eecd59cad722b3432c7cc241ce7721"
+      },
+      {
+        "reference": "cms://content/368da5ef00bdc40de22d36d72857e497"
+      },
+      {
+        "reference": "cms://content/56fc4a074ed04f8f6fb427dc10f21554"
+      },
+      {
+        "reference": "cms://content/249b868a032872d698d68740ee036547"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

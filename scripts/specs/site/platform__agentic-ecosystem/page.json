@@ -1,0 +1,40 @@
+{
+  "page": "085eb9cee3c8be6d7b914ab59aae0298",
+  "path": "/platform/agentic-ecosystem/",
+  "locale": "en",
+  "displayName": "Agentic Ecosystem",
+  "routeSegment": "agentic-ecosystem",
+  "properties": {
+    "MetaTitle": "Agentic Integrations",
+    "MetaDescription": "Build, deploy, and govern AI agents with real-time observability. The New Relic agentic platform powers autonomous operations with confidence.",
+    "Content": [
+      {
+        "reference": "cms://content/50ab4bf4a97ed7cb3b30803f2d9bb38c"
+      },
+      {
+        "reference": "cms://content/d17c95e363f9f5eb26d874022742ff1f"
+      },
+      {
+        "reference": "cms://content/118a2eb69af9a5a44f384d7f2ab1300c"
+      },
+      {
+        "reference": "cms://content/ce614d4650a4a551a62fcfaa9a7976fc"
+      },
+      {
+        "reference": "cms://content/d4f94f5eedc481fb21d51e0614961976"
+      },
+      {
+        "reference": "cms://content/ce3b105199881e557557ab212f167e54"
+      },
+      {
+        "reference": "cms://content/9bfa9308739022d39689a4821d497013"
+      },
+      {
+        "reference": "cms://content/88d117a29d3f4b100e69d0a2f8b7cfcd"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

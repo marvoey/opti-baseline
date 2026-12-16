@@ -1,0 +1,132 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "3ae25dd0a583ae8255615760506d4eff"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d7609b4aef2086d965411fbeb7ba2524",
+      "contentType": "NerLogo",
+      "displayName": "Retail & Ecommerce Logo 02.1 - Tokopedia",
+      "properties": {
+        "CompanyName": "Tokopedia",
+        "Link": {
+          "text": "Tokopedia",
+          "url": "https://newrelic.com/customers/tokopedia"
+        }
+      }
+    },
+    {
+      "key": "bf2610798c86a097554c64a47f159c29",
+      "contentType": "NerLogo",
+      "displayName": "Retail & Ecommerce Logo 02.2 - Paul Smith",
+      "properties": {
+        "CompanyName": "Paul Smith"
+      }
+    },
+    {
+      "key": "6acaa7a1ac6e5aad412b04fdaa3ce62f",
+      "contentType": "NerLogo",
+      "displayName": "Retail & Ecommerce Logo 02.3 - Domino's",
+      "properties": {
+        "CompanyName": "Domino's",
+        "Link": {
+          "text": "Domino's",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    },
+    {
+      "key": "a2a02abae76903ac6cb65ea5c7af93e2",
+      "contentType": "NerLogo",
+      "displayName": "Retail & Ecommerce Logo 02.4 - Kmart",
+      "properties": {
+        "CompanyName": "Kmart",
+        "Link": {
+          "text": "Kmart",
+          "url": "https://newrelic.com/customers/kmart"
+        }
+      }
+    },
+    {
+      "key": "6b88e0e155cd96f4be4cbc8001951544",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 04.1 - Connect performance to revenue impact",
+      "properties": {
+        "Title": "Connect performance to revenue impact",
+        "Text": "Model critical journeys, such as checkout and fulfillment, to see which technical issues impact revenue."
+      }
+    },
+    {
+      "key": "96aa4db577afc57fc745b424a7aa4687",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 04.2 - Maximize checkout conversion rates",
+      "properties": {
+        "Title": "Maximize checkout conversion rates",
+        "Text": "Identify and eliminate friction in your payment flows. Monitor page load times, payment gateway performance, and API reliability to keep customers moving toward purchase."
+      }
+    },
+    {
+      "key": "002323ab62b452c9416e3802c25ee264",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 04.3 - Implement complete digital experience monitoring (DEM)",
+      "properties": {
+        "Title": "Implement complete digital experience monitoring (DEM)",
+        "Text": "Understand every user interaction across web and mobile without blind spots. Catch issues in testing, monitor real experiences, and diagnose problems faster."
+      }
+    },
+    {
+      "key": "b0e87780ca9368d899d8dac565c59232",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 04.4 - Predict issues before customers notice",
+      "properties": {
+        "Title": "Predict issues before customers notice",
+        "Text": "AI-powered anomaly detection analyzes patterns to surface problems before they impact users. Resolve issues during peak sales events proactively."
+      }
+    },
+    {
+      "key": "cf2e8032c57e49b9c36375c5db12fc7a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 04.5 - See through the eyes of your customer",
+      "properties": {
+        "Title": "See through the eyes of your customer",
+        "Text": "Capture every user interaction—whether swipe, tap, or click. Resolve issues faster with visual playback synced to telemetry."
+      }
+    },
+    {
+      "key": "32284bcfe1ef7c93498a97122457e244",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 04.6 - Break down siloes between channels",
+      "properties": {
+        "Title": "Break down siloes between channels",
+        "Text": "Get visibility into what matters in one place — real-time data, customer dashboards, and aggregated views into the health of the business."
+      }
+    },
+    {
+      "key": "5849ff355f15c5aa9273b7c77a92ef97",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 10.1 - 2025 Retail & eCommerce Observability Report",
+      "properties": {
+        "Title": "2025 Retail & eCommerce Observability Report",
+        "Button": {
+          "text": "Report",
+          "url": "https://newrelic.com/resources/report/state-of-observability-for-retail-2025"
+        }
+      }
+    },
+    {
+      "key": "c840d257938195a72e707af9b4540789",
+      "contentType": "NerFeatureCard",
+      "displayName": "Retail & Ecommerce Card 10.2 - Domino’s makes fast pizza delivery even faster",
+      "properties": {
+        "Title": "Domino’s makes fast pizza delivery even faster",
+        "Button": {
+          "text": "Case Study",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    }
+  ]
+}

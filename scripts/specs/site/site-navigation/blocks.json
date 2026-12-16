@@ -1,0 +1,505 @@
+{
+  "folder": {
+    "name": "Navigation",
+    "key": "39c0f9dc56fe549f749679f68e583177"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "fff38366a216efa85edd3ac330adb89a",
+      "contentType": "NerMegaMenu",
+      "displayName": "Menu - Platform",
+      "properties": {
+        "Label": "Platform",
+        "TopLink": {
+          "text": "View Platform",
+          "url": "cms://content/8759bd782850ba80dfa60e965a4467d8"
+        },
+        "Groups": [
+          {
+            "displayName": "Platform links",
+            "contentType": "NerMenuGroup",
+            "properties": {
+              "Links": {
+                "value": [
+                  {
+                    "displayName": "APM",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "APM"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "APM",
+                          "url": "cms://content/c0e59a780ed6390ce6c306dc12f25f4e"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Digital Experience",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Digital Experience"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Digital Experience",
+                          "url": "cms://content/b11a54331964a1148fa758e932221f1e"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "AI & Automation",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "AI & Automation"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "AI & Automation",
+                          "url": "cms://content/a3c7b0327e4ebffd8da749a37d264a0f"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Infrastructure",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Infrastructure"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Infrastructure",
+                          "url": "cms://content/df6bc83fb1304497ae99a3263a675dd2"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Logs & Platform",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Logs & Platform"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Logs & Platform",
+                          "url": "cms://content/55bfd38dc9d7c15bb18f39740eb691f5"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "86adfb23d2424be32ff9c9f287fc718f",
+      "contentType": "NerMegaMenu",
+      "displayName": "Menu - Solutions",
+      "properties": {
+        "Label": "Solutions",
+        "TopLink": {
+          "text": "All Solutions",
+          "url": "cms://content/dbac020d096a78b1067104871f731b13"
+        },
+        "Groups": [
+          {
+            "displayName": "Solutions links",
+            "contentType": "NerMenuGroup",
+            "properties": {
+              "Links": {
+                "value": [
+                  {
+                    "displayName": "Enterprise Solutions",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Enterprise Solutions"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Enterprise Solutions",
+                          "url": "cms://content/07fa1b914834ec5e7d639dcf9c7f53dc"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "AIOps",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "AIOps"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "AIOps",
+                          "url": "cms://content/61551a3a0bd2f16be037f2a35a79ffe5"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "DevOps",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "DevOps"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "DevOps",
+                          "url": "cms://content/b1dccde8cff87c6c56119b70d9fe9a7d"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Security & Reliability",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Security & Reliability"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Security & Reliability",
+                          "url": "cms://content/50381987cacb8a49925f4ed5f889c1c6"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Industries",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Industries"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Industries",
+                          "url": "cms://content/4720af7569d0e6ecb142850fc50c6638"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Technology Partners",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Technology Partners"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Technology Partners",
+                          "url": "cms://content/03b3e9cddcff616a0ad2b80ffa7c8c9d"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "a18bc7ee7903b8f8b1f499eeb9f48f82",
+      "contentType": "NerMegaMenu",
+      "displayName": "Menu - Pricing",
+      "properties": {
+        "Label": "Pricing",
+        "TopLink": {
+          "text": "View All Pricing",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        },
+        "Groups": [
+          {
+            "displayName": "Pricing links",
+            "contentType": "NerMenuGroup",
+            "properties": {
+              "Links": {
+                "value": [
+                  {
+                    "displayName": "Get Standard",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Get Standard"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Get Standard",
+                          "url": "cms://content/6d16461ab2f4f3e8ca6be51b916d1bd8"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Get Pro",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Get Pro"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Get Pro",
+                          "url": "cms://content/e7f8082d44c1d7a7eab44fe09aca13cc"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Get Enterprise",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Get Enterprise"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Get Enterprise",
+                          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Value Calculator",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Value Calculator"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Value Calculator",
+                          "url": "cms://content/d52b9fbe17e74ac34e78b79fb49d5fb6"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "6cc8974453155d002947160b1739b47a",
+      "contentType": "NerMegaMenu",
+      "displayName": "Menu - Customers",
+      "properties": {
+        "Label": "Customers",
+        "TopLink": {
+          "text": "View All Customers",
+          "url": "cms://content/06dd5f27527f74a588ccd4ae0fd49063"
+        },
+        "Groups": [
+          {
+            "displayName": "Customers links",
+            "contentType": "NerMenuGroup",
+            "properties": {
+              "Links": {
+                "value": [
+                  {
+                    "displayName": "Domino's",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Domino's"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Domino's",
+                          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "EveryMatrix",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "EveryMatrix"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "EveryMatrix",
+                          "url": "cms://content/d5a5ddfca65162cd49228464b5074d7b"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Verizon",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Verizon"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Verizon",
+                          "url": "cms://content/cb369bdd759d699850ff02a45584a84f"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "William Hill",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "William Hill"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "William Hill",
+                          "url": "cms://content/e81131cf0b97d9a43635c7947e1423a4"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": "4aba739660b75812baa9f9e5c587d321",
+      "contentType": "NerMegaMenu",
+      "displayName": "Menu - Resources",
+      "properties": {
+        "Label": "Resources",
+        "TopLink": {
+          "text": "Go to Docs",
+          "url": "https://docs.newrelic.com/"
+        },
+        "Groups": [
+          {
+            "displayName": "Resources links",
+            "contentType": "NerMenuGroup",
+            "properties": {
+              "Links": {
+                "value": [
+                  {
+                    "displayName": "All Resources",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "All Resources"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "All Resources",
+                          "url": "cms://content/39b10cc3844b5501fa966b5b1b1ebeed"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "New Relic Blog",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "New Relic Blog"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "New Relic Blog",
+                          "url": "cms://content/bed9f6bd7036d2c46f5fd145b2e26c21"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "Events & Webinars",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "Events & Webinars"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "Events & Webinars",
+                          "url": "cms://content/2918bc6b5276a5d4e777af0147887a24"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "New Relic Advance",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "New Relic Advance"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "New Relic Advance",
+                          "url": "cms://content/14629ef10d56a578534350f8c2ca9f2b"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "New Relic University",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "New Relic University"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "New Relic University",
+                          "url": "https://learn.newrelic.com/"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "displayName": "New Relic for Students",
+                    "contentType": "NerMenuLink",
+                    "properties": {
+                      "Label": {
+                        "value": "New Relic for Students"
+                      },
+                      "Link": {
+                        "value": {
+                          "text": "New Relic for Students",
+                          "url": "cms://content/ced46294c448b67f85efb7e4059bb8fb"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

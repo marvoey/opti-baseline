@@ -1,0 +1,124 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "17f1907219852e5d5f7335c0aba914a6"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "349f26da73bbb2479d46065a4dad6991",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 03.1 - AI-powered insights",
+      "properties": {
+        "Title": "AI-powered insights",
+        "Text": "Get real-time, actionable answers to issues across all your systems—so you can focus on what matters most"
+      }
+    },
+    {
+      "key": "b683bda7b982fc905ea9901b07aa3e4c",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 03.2 - Largest open-source ecosystem",
+      "properties": {
+        "Title": "Largest open-source ecosystem",
+        "Text": "Avoid vendor lock-in, through the platform leading in open-source observability, to deliver exceptional flexibility"
+      }
+    },
+    {
+      "key": "54bf742a296ef326b9a8b6b7f55afd23",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 03.3 - Full-stack visibility",
+      "properties": {
+        "Title": "Full-stack visibility",
+        "Text": "Eliminate silos across data, tools, and teams with 50 plus capabilities in a single, unified experience"
+      }
+    },
+    {
+      "key": "04896336f21a2fda0591a5dcee9e35b6",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 03.4 - Tangible ROI",
+      "properties": {
+        "Title": "Tangible ROI",
+        "Text": "Pay for what you use. Lower per-GB and true consumption-based pricing offers 3x the value over traditional host-based pricing"
+      }
+    },
+    {
+      "key": "c32979bee97c16d9d5670a9a9c545f44",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 03.5 - Unlimited scalability",
+      "properties": {
+        "Title": "Unlimited scalability",
+        "Text": "Ingest limitless amounts of data from all telemetry sources to eliminate blind spots and solve problems faster"
+      }
+    },
+    {
+      "key": "57ed1ab33b6ed36455a1e2145b4d9616",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 03.6 - 780+ quickstart integrations",
+      "properties": {
+        "Title": "780+ quickstart integrations",
+        "Text": "Start immediately—no matter what tools you use—with pre-built observability resources"
+      }
+    },
+    {
+      "key": "0ecb89c5d11d62fa66453e0c440f33bf",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 07.1 - Data Bytes: ServiceNow + New Relic AI integration demo",
+      "properties": {
+        "Title": "Data Bytes: ServiceNow + New Relic AI integration demo",
+        "Button": {
+          "text": "Video",
+          "url": "https://newrelic.com/resources/video/data-bytes-servicenow-new-relic-ai-integration-demo"
+        }
+      }
+    },
+    {
+      "key": "e8cbc44c136d247efb8fd77fd24d8c2e",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 07.2 - Why ServiceNow customers choose New Relic",
+      "properties": {
+        "Title": "Why ServiceNow customers choose New Relic",
+        "Button": {
+          "text": "Data Sheet",
+          "url": "https://newrelic.com/resources/datasheets/why-servicenow-customers-choose-new-relic"
+        }
+      }
+    },
+    {
+      "key": "5bf4ed48e2f500bc682cfc305ebaf3c8",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 07.3 - Using Agentic AI and Intelligent Observability to Reduce MTTR for IT…",
+      "properties": {
+        "Title": "Using Agentic AI and Intelligent Observability to Reduce MTTR for IT Operations",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/using-agentic-ai-and-intelligent-observability-to-reduce-mttr-for-it-operations"
+        }
+      }
+    },
+    {
+      "key": "c1ff54ae6981ecb50590e445dfc98931",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 07.4 - Reuters Momentum AI interview w/Camden",
+      "properties": {
+        "Title": "Reuters Momentum AI interview w/Camden",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://reuters-media.preview.ceros.com/reuters-events-momentum-ai-san-jose-new-relic/page/page-68909194ef073"
+        }
+      }
+    },
+    {
+      "key": "979fca4301722c7828b064a7a4e29506",
+      "contentType": "NerFeatureCard",
+      "displayName": "ServiceNow Card 07.5 - Service Graph Connector for Observability - New Relic",
+      "properties": {
+        "Title": "Service Graph Connector for Observability - New Relic",
+        "Button": {
+          "text": "Doc",
+          "url": "https://www.servicenow.com/docs/bundle/zurich-servicenow-platform/page/product/configuration-management/concept/sgc-cmdb-integration-new-relic.html"
+        }
+      }
+    }
+  ]
+}

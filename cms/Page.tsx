@@ -11,6 +11,12 @@ import { NerFaqAccordionContentType } from './NerFaqAccordion';
 import { NerLogoStripContentType } from './NerLogoStrip';
 import { NerTabbedShowcaseContentType } from './NerTabbedShowcase';
 import { NerComparisonToggleContentType } from './NerComparisonToggle';
+import { NerTestimonialContentType } from './NerTestimonial';
+import { NerStatsBandContentType } from './NerStatsBand';
+import { NerPricingTiersContentType } from './NerPricingTiers';
+import { NerComparisonTableContentType } from './NerComparisonTable';
+import { NerFormEmbedContentType } from './NerFormEmbed';
+import { NerMegaMenuContentType } from './NerMegaMenu';
 
 /**
  * Page — a fixed-layout Page (`_page`). The body is a `Content` area: an ordered
@@ -133,6 +139,13 @@ export const PageContentType = contentType({
           NerLogoStripContentType,
           NerTabbedShowcaseContentType,
           NerComparisonToggleContentType,
+          NerTestimonialContentType,
+          NerStatsBandContentType,
+          NerPricingTiersContentType,
+          NerComparisonTableContentType,
+          NerFormEmbedContentType,
+          // Header menus: placed only on the "Site navigation" page, which the header reads.
+          NerMegaMenuContentType,
         ],
         restrictedTypes: [],
       },

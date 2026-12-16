@@ -1,0 +1,161 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "463450663a17a9777c5981fe2f3a688b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "98a19b2d67cddc788e787d23a8701631",
+      "contentType": "NerHeroBanner",
+      "displayName": "New Relic for Students 01 - New Relic for Students",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for Students",
+        "Subheading": "Jumpstart your software engineering career with the help of the The New Relic platform—students get free access.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "7078d964b98d143e41d8b6c1b99aba29",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic for Students 02 - What’s in your free New Relic student account?",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "What’s in your free New Relic student account?",
+        "Cards": [
+          {
+            "reference": "cms://content/f88bb28a6f6070b97813bdd636f6e2aa"
+          },
+          {
+            "reference": "cms://content/9b280b0187c841e12a430baa677762e2"
+          },
+          {
+            "reference": "cms://content/4bc4b233155905a33b23294a766d6779"
+          },
+          {
+            "reference": "cms://content/841c7852d812b10f0006407790e34eae"
+          },
+          {
+            "reference": "cms://content/faa7bd4fe2fbb315449d54ff43933604"
+          },
+          {
+            "reference": "cms://content/80ec52eebd039700b2fa2f222f272d89"
+          }
+        ]
+      }
+    },
+    {
+      "key": "915e85220bbd2f26ddae3dc366d3b5f0",
+      "contentType": "NerIntroVideo",
+      "displayName": "New Relic for Students 03 - Two ways to access New Relic for Students now.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Two ways to access New Relic for Students now."
+      }
+    },
+    {
+      "key": "ccb22eca9c18fe3549c9b95bfcc8fc58",
+      "contentType": "NerIntroVideo",
+      "displayName": "New Relic for Students 04 - GitHub Student Developer Pack",
+      "properties": {
+        "Background": "white",
+        "Heading": "GitHub Student Developer Pack",
+        "Body": {
+          "html": "<ul><li>Free access to over 80+ software development tools and services</li><li>Experiences to guide your learning on essential technical concepts</li><li>Free GitHub Pro while you're a student</li></ul><ul><li>Spanish and Portuguese courses on New Relic</li><li>Access over 1,000 technology courses in Spanish and Portuguese</li><li>Topics include AI, data science, cybersecurity, and more</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "e9ea26ad9b8bfe84d9329968f4c32b14",
+      "contentType": "NerIntroVideo",
+      "displayName": "New Relic for Students 05 - Let’s get started.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Let’s get started."
+      }
+    },
+    {
+      "key": "6622c69a03a2897b2439d5da166a2955",
+      "contentType": "RichTextBlock",
+      "displayName": "New Relic for Students 06 - RichTextBlock",
+      "properties": {
+        "Body": {
+          "html": "<p>1 <h3>Create a free New Relic account.</h3><ul><li>Create an account to get student benefits. Once we confirm your student status, you'll see additional data and users.</li></ul> <a href=\"cms://content/d06d2ac617f9b26156a3f74303b651f3\">Create account</a>  2 <h3>Choose your learning partner.</h3> <strong>GitHub Education</strong> <ul><li>Available to accredited college, university, or technical school students and select technical bootcamp students</li><li>Free access to Student Developer Pack benefits—as long as you’re a student</li></ul> <a href=\"https://education.github.com/pack\">Join with GitHub</a>  <strong>Platzi</strong> <ul><li>Available to all Spanish and Portuguese-speaking learners in Latin America and beyond</li><li>Monthly subscription required to access courses</li></ul> <a href=\"https://platzi.com/\">Join with Platzi</a>  3 <h3>Link your accounts.</h3> <strong>GitHub Education</strong> <ul><li>First, verify your current student status with GitHub Education.</li><li>Then, sign in and add your student program benefits to your New Relic account:<ul><li>Select the <strong>Help</strong> icon in the top, right corner of your New Relic account</li><li>At the bottom of the window, select <strong>New Relic for Students</strong></li><li>Select <strong>GitHub Education</strong></li><li>Select <strong>Authorize with GitHub </strong>and complete the steps </li></ul></li></ul> <a href=\"https://one.newrelic.com/\">Sign In</a>  <strong>Platzi</strong> <ul><li>Fill out our form with your seven-digit New Relic account number</li><li>Student benefits will be added to your account in 5–10 business days</li></ul> <a href=\"https://newrelic.com/students-verification\">Fill Out Form</a> <h3>Coming from a different partner?</h3><ul><li>Fill out our form with your seven-digit New Relic account number</li><li>Student benefits will be added to your account in 5–10 business days</li></ul> <a href=\"https://newrelic.com/students-verification\">Fill Out Form</a></p>"
+        }
+      }
+    },
+    {
+      "key": "df6f4dcf5d4fba54bbd8936cbeab88d0",
+      "contentType": "NerCtaBand",
+      "displayName": "New Relic for Students 07 - Events: Meet other learners.",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Events: Meet other learners.",
+        "Text": "Ready to learn, grow, and build next-gen software?",
+        "PrimaryButton": {
+          "text": "Student Events",
+          "url": "https://newrelic.com/students/events"
+        }
+      }
+    },
+    {
+      "key": "80bac4351655edcb90e9f69682fbeb21",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic for Students 08 - New to observability? Study up with these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "New to observability? Study up with these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/0d616a6826a9f449ad83030ff3facedc"
+          },
+          {
+            "reference": "cms://content/ab6ae7bb099f67202f6925e2f614dd6e"
+          },
+          {
+            "reference": "cms://content/64f91ca8b0d0c6a58aba61632d2d6c84"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e822d22fc3bedad4ec6d6fef11bbbf11",
+      "contentType": "NerFaqAccordion",
+      "displayName": "New Relic for Students 09 - FAQ",
+      "properties": {
+        "Background": "white",
+        "Heading": "FAQ",
+        "Questions": [
+          {
+            "reference": "cms://content/c4fee880985b34216fc47a334be202cf"
+          },
+          {
+            "reference": "cms://content/9cc563b81f617059339ad578a1009804"
+          },
+          {
+            "reference": "cms://content/fd973a7cac32a8f042c9bda5cae1d443"
+          },
+          {
+            "reference": "cms://content/0564b2eba0930edf002f274d45f6ecbe"
+          },
+          {
+            "reference": "cms://content/a8a6341fc5fe9d34a235eac4cb146c60"
+          }
+        ]
+      }
+    }
+  ]
+}

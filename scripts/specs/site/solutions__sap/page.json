@@ -1,0 +1,37 @@
+{
+  "page": "6373e731b63344be2975b28986e4e67c",
+  "path": "/solutions/sap/",
+  "locale": "en",
+  "displayName": "SAP Monitoring",
+  "routeSegment": "sap",
+  "properties": {
+    "MetaTitle": "New Relic Monitoring for SAP® Solutions",
+    "MetaDescription": "New Relic Monitoring for SAP Solutions gives you a centralized view of SAP and non-SAP systems for infrastructure, application and business processes.",
+    "Content": [
+      {
+        "reference": "cms://content/3e482bb892ddb7cd796a4082ff2838e0"
+      },
+      {
+        "reference": "cms://content/96a3d8def18ad9bd882407c8b5b8febb"
+      },
+      {
+        "reference": "cms://content/050aafe78cab788d3c1fd3cdb7ca58cf"
+      },
+      {
+        "reference": "cms://content/8b9238a415ad32ce2a01228ae34729ea"
+      },
+      {
+        "reference": "cms://content/d6218adfb4a484bf48b4237381e8898c"
+      },
+      {
+        "reference": "cms://content/89bfda3525068695e51fa494e1fd8d13"
+      },
+      {
+        "reference": "cms://content/a626348c14fef5824610b3a5fd367b66"
+      },
+      {
+        "reference": "cms://content/00bba12a1b60e4d298bf8d4b935991d2"
+      }
+    ]
+  }
+}

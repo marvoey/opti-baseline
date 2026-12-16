@@ -1,0 +1,145 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "09585657da4d49ddef45b6496478df8f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b0d7acf394d0b5428eb086f12882a596",
+      "contentType": "NerHeroBanner",
+      "displayName": "DevOps 01 - DevOps",
+      "properties": {
+        "Background": "dark",
+        "Heading": "DevOps",
+        "Subheading": "Improve collaboration across IT teams, accelerate deploy cycles, and deliver better experiences with this modern software development methodology.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Watch Demo",
+          "url": "https://newrelic.com/lp/on-demand-demo"
+        }
+      }
+    },
+    {
+      "key": "9970a6082e1b464363a6b6a65d6491d9",
+      "contentType": "NerImageTextRow",
+      "displayName": "DevOps 02 - Prepare",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Prepare",
+        "Body": {
+          "html": "<p>Set your DevOps team up for measurable success by establishing clear service-level objectives (SLOs) and putting instrumentation in place.</p>"
+        },
+        "Button": {
+          "text": "Prepare for DevOps",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/observability-maturity/uptime-performance-reliability/slm-implementation-guide#determine-in-scope"
+        }
+      }
+    },
+    {
+      "key": "2c9442cdb4af755ef19b896c51b0918d",
+      "contentType": "NerImageTextRow",
+      "displayName": "DevOps 03 - Activate",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Activate",
+        "Body": {
+          "html": "<p>Define and hone your DevOps processes by rallying around team dashboards, orchestrating responses, and measuring the impact of every change.</p>"
+        },
+        "Button": {
+          "text": "Activate your Team",
+          "url": "https://docs.newrelic.com/docs/query-your-data/explore-query-data/dashboards/introduction-dashboards/"
+        }
+      }
+    },
+    {
+      "key": "d94b871f0d7f89e4a4f6050aa7a2b669",
+      "contentType": "NerImageTextRow",
+      "displayName": "DevOps 04 - Optimize",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Optimize",
+        "Body": {
+          "html": "<p>Review your progress, analyze application dependencies and infrastructure resources, and find ways to continually improve your customer experience.</p>"
+        },
+        "Button": {
+          "text": "Optimize your Customer Experience",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-solutions/optimize-cloud-architecture-spend-continuously-improve-your-modern-cloud-environment/"
+        }
+      }
+    },
+    {
+      "key": "b9a09e41cda100f2b6dbf6b0ff89da1e",
+      "contentType": "NerLogoStrip",
+      "displayName": "DevOps 05 - Measure what matters for DevOps",
+      "properties": {
+        "Background": "white",
+        "Heading": "Measure what matters for DevOps",
+        "HeaderButton": {
+          "text": "Sign up now",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "Logos": [
+          {
+            "reference": "cms://content/325ddfc4b9230073ed3ab0d97fd0f118"
+          },
+          {
+            "reference": "cms://content/16bda14bc84b18be9a0ca5ba179423b1"
+          },
+          {
+            "reference": "cms://content/b37fd5ce6866f2334ed298ee81bd47d2"
+          },
+          {
+            "reference": "cms://content/b79627eeaf2dffa0c74469daca3702ec"
+          }
+        ]
+      }
+    },
+    {
+      "key": "3891d5590277c8942ae2711d2daac3e8",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "DevOps 06 - Discover how companies optimized DevOps with New Relic",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Discover how companies optimized DevOps with New Relic",
+        "Cards": [
+          {
+            "reference": "cms://content/f02efa174a953c00bb042cbd52478ff8"
+          },
+          {
+            "reference": "cms://content/cebecd0d05383231cfbb095c2ff4e043"
+          },
+          {
+            "reference": "cms://content/3436248edad071e4472ad40b7e9a8ff6"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bf2ca88f449379667b2594fa3f14519a",
+      "contentType": "NerCtaBand",
+      "displayName": "DevOps 07 - Measure what matters for DevOps with New Relic.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Measure what matters for DevOps with New Relic.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        },
+        "SecondaryButton": {
+          "text": "Contact a DevOps Specialist",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    }
+  ]
+}

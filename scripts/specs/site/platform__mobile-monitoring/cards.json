@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "5907715f08b2532ea1beca6577784d0f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c6369031ea6747723bf636f0242bdd0f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 02.1 - Correlate backend and frontend",
+      "properties": {
+        "Title": "Correlate backend and frontend",
+        "Text": "Get out-of-the-box crash diagnostics and performance tracking across iOS, Android, React Native, and more."
+      }
+    },
+    {
+      "key": "1d4c1acd845f18261cc97a77d9340b55",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 02.2 - Triage crashes in minutes, not days",
+      "properties": {
+        "Title": "Triage crashes in minutes, not days",
+        "Text": "Pinpoint the exact line of code causing crashes with automatic deobfuscation, stack traces, and ANR tracking."
+      }
+    },
+    {
+      "key": "7ceffb310daaa9597c6dce3f137162fa",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 02.3 - Protect critical transaction paths",
+      "properties": {
+        "Title": "Protect critical transaction paths",
+        "Text": "Track how slow API response times or UI freezes directly impact your app's checkouts, sign-ups, and user conversions."
+      }
+    },
+    {
+      "key": "030f07c35adfec892bdd22f7f80c054d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 02.4 - Trace performance from click to container",
+      "properties": {
+        "Title": "Trace performance from click to container",
+        "Text": "Connect frontend latency to backend service and see exactly how server issues impact real-user experience."
+      }
+    },
+    {
+      "key": "4f962af8cee435b53fb406a83d649b56",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 11.1 - Everything you need to get started with mobile monitoring",
+      "properties": {
+        "Title": "Everything you need to get started with mobile monitoring",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/mobile-monitoring/new-relic-mobile/get-started/introduction-mobile-monitoring/"
+        }
+      }
+    },
+    {
+      "key": "93c7824c1d3202806e96d5bcef132428",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 11.2 - Session Replay for Mobile + Browser",
+      "properties": {
+        "Title": "Session Replay for Mobile + Browser",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/sites/default/files/2026-09/New_Relic_SessionReplay_SolutionsBrief.pdf"
+        }
+      }
+    },
+    {
+      "key": "269dd2c053e89af94ac5a9c0ddaec33e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Mobile Monitoring Card 11.3 - Monitor your React Native mobile app",
+      "properties": {
+        "Title": "Monitor your React Native mobile app",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/mobile-monitoring/new-relic-monitoring-react-native/monitor-your-react-native-application/"
+        }
+      }
+    }
+  ]
+}

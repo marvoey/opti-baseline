@@ -1,0 +1,43 @@
+{
+  "page": "a6972dab83ea7bf9ecfc9c4335b626ca",
+  "path": "/platform/new-relic-ai/",
+  "locale": "en",
+  "displayName": "New Relic AI",
+  "routeSegment": "new-relic-ai",
+  "properties": {
+    "MetaTitle": "New Relic AI",
+    "MetaDescription": "New Relic AI unlocks the power of observability for all, allowing anyone to turn heaps of complex data into actionable insights using everyday language and seamlessly integrated platform experiences.",
+    "Content": [
+      {
+        "reference": "cms://content/a2e935ecfe4c8654499945624de0f659"
+      },
+      {
+        "reference": "cms://content/3aa5c88509f2a34e7f7ce8656470e7c9"
+      },
+      {
+        "reference": "cms://content/afb94491506f2837470faaf7326d6682"
+      },
+      {
+        "reference": "cms://content/ec189c0fa3ddab9c0741a2e73a9ee4b8"
+      },
+      {
+        "reference": "cms://content/6f3d76cb0ee8f4d131367531e6d9dfd4"
+      },
+      {
+        "reference": "cms://content/c49e43daa3ab92832e9f000b4ff8a8cd"
+      },
+      {
+        "reference": "cms://content/eb4cb9f0e14ca85f753d40464379b367"
+      },
+      {
+        "reference": "cms://content/f8c36c8f5d6d27c10c930c4201d0760e"
+      },
+      {
+        "reference": "cms://content/f87dd78245d9de446ee19c3416c25bb3"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

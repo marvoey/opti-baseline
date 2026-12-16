@@ -1,0 +1,43 @@
+{
+  "page": "a2048ac038a9028c07ccdc1f5252afce",
+  "path": "/pricing/",
+  "locale": "en",
+  "displayName": "Pricing",
+  "routeSegment": "pricing",
+  "properties": {
+    "MetaTitle": "Transparent Pricing - Start for Free",
+    "MetaDescription": "Simple, transparent pricing. Only pay for what you use.",
+    "Content": [
+      {
+        "reference": "cms://content/4b68f665ee8691f115d6efa5e0404da0"
+      },
+      {
+        "reference": "cms://content/4186feeb2ac804f114e0be2a31b78002"
+      },
+      {
+        "reference": "cms://content/f3eaf13001d72a27df1aaccbff32e6e3"
+      },
+      {
+        "reference": "cms://content/653f32b6b01754335ad137bff55e75ec"
+      },
+      {
+        "reference": "cms://content/def848cc4fd946a1acdc7b68670a7ac3"
+      },
+      {
+        "reference": "cms://content/5a9f82924f583f6bb13ca0b92f3b49e5"
+      },
+      {
+        "reference": "cms://content/9bf817dba03f534c2b567ca228151506"
+      },
+      {
+        "reference": "cms://content/3b60dd46933803c37acbb8430bfbbb9a"
+      },
+      {
+        "reference": "cms://content/804500224539536598cde98353efcf7c"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

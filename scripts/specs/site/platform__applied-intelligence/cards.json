@@ -1,0 +1,92 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "4d103f0eff5ea5fbe0ae554dc1d94500"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4e3d724619587184986097074524cbad",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 02.1 - Detect anomalies",
+      "properties": {
+        "Title": "Detect anomalies",
+        "Text": "Reduce MTTD easily with predictable models for issue detection and abnormal pattern identification."
+      }
+    },
+    {
+      "key": "e624b61adddcf03cca43d4ef84a56b5e",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 02.2 - Correlate incidents",
+      "properties": {
+        "Title": "Correlate incidents",
+        "Text": "Evaluate similar incidents together for faster mean time to investigate (MTTI)."
+      }
+    },
+    {
+      "key": "a9406ff826cb1626e33b017c696cbcf6",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 02.3 - Reduce noise",
+      "properties": {
+        "Title": "Reduce noise",
+        "Text": "Cut your mean time to resolve (MTTR) with precise causal analysis that identifies root cause and relationship ID."
+      }
+    },
+    {
+      "key": "7f4fbe26ce4ca78711a3858cac53ec1f",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 02.4 - Collaborate faster",
+      "properties": {
+        "Title": "Collaborate faster",
+        "Text": "Prevent issues and create cross-team collaboration with contextual notifications from predictive alerts in real time."
+      }
+    },
+    {
+      "key": "421a499a24506de3632fded5b3f616b9",
+      "contentType": "NerQuote",
+      "displayName": "AIOps Quote 10.1 - Lior Avni Global Incident Manager, Gett",
+      "properties": {
+        "Quote": "New Relic is now my No. 1 tool for incident management, both in how it helps manage every service, and creates the notification channels. Fine-tuning alerts minimizes mean time to detect from five to under two minutes.",
+        "PersonName": "Lior Avni Global Incident Manager, Gett",
+        "JobTitle": "Lior Avni"
+      }
+    },
+    {
+      "key": "e387f7262db03f3d89cd8bb064ce1547",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 12.1 - PicPay cuts incidents by 65% with alerts and telemetry data",
+      "properties": {
+        "Title": "PicPay cuts incidents by 65% with alerts and telemetry data",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/picpay"
+        }
+      }
+    },
+    {
+      "key": "d3735396abf88c851f742ccdcfdd3650",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 12.2 - Intelligent RCA accurately pinpoints root cause in seconds",
+      "properties": {
+        "Title": "Intelligent RCA accurately pinpoints root cause in seconds",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/ai/intelligent-rca-accurately-pinpoints-root-cause-in-seconds"
+        }
+      }
+    },
+    {
+      "key": "b0b52534f8a73d09c219cef2390bdb5e",
+      "contentType": "NerFeatureCard",
+      "displayName": "AIOps Card 12.3 - ABS-CBN achieves 98-99.5% uptime with automated incident alerts",
+      "properties": {
+        "Title": "ABS-CBN achieves 98-99.5% uptime with automated incident alerts",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/abs-cbn"
+        }
+      }
+    }
+  ]
+}

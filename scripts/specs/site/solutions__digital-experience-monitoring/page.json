@@ -1,0 +1,46 @@
+{
+  "page": "ef2a7d85e4c924353855a523b9be17f6",
+  "path": "/solutions/digital-experience-monitoring/",
+  "locale": "en",
+  "displayName": "Digital Experience Monitoring",
+  "routeSegment": "digital-experience-monitoring",
+  "properties": {
+    "MetaTitle": "Digital Experience Monitoring",
+    "MetaDescription": "Digital experience monitoring (DEM) combines website performance monitoring, user behavior analytics, engagement intelligence data, real user monitoring (RUM), session replay, and synthetic monitoring.",
+    "Content": [
+      {
+        "reference": "cms://content/72153c138b0818d7124970f396d6078a"
+      },
+      {
+        "reference": "cms://content/c7160c9fcad3a45f6b43fbb180884f2f"
+      },
+      {
+        "reference": "cms://content/0c6b73044e6692fc5e5bbaa331177141"
+      },
+      {
+        "reference": "cms://content/a4ae526a5fad5b3bae007839d57aafb5"
+      },
+      {
+        "reference": "cms://content/6e033b63f8cc347ed7fcefc5dfd874ee"
+      },
+      {
+        "reference": "cms://content/60fad7b34833fd5a20224993588d92ed"
+      },
+      {
+        "reference": "cms://content/e3b131109e8e38a9461a4393f14c29cd"
+      },
+      {
+        "reference": "cms://content/4b2dfee5a41edd3f76055523034faf85"
+      },
+      {
+        "reference": "cms://content/8f0344849549ab1fd7d82e8a7ae0f448"
+      },
+      {
+        "reference": "cms://content/3cd06b7f43441a64fa9c3352f9c465a1"
+      },
+      {
+        "reference": "cms://content/2d3178b9c57dc076c23b622fa6f9728d"
+      }
+    ]
+  }
+}

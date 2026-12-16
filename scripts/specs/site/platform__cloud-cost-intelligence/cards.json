@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "d6d1338c2d1c8619f66e711a6e9b6f04"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "611543f8b5bd6a6ffeb46f6974144268",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 02.1 - Gain deeper visibility",
+      "properties": {
+        "Title": "Gain deeper visibility",
+        "Text": "See cost changes, drivers, and trends across your cloud environment"
+      }
+    },
+    {
+      "key": "f928257d14b379529928495367f873c0",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 02.2 - Get intelligent insights",
+      "properties": {
+        "Title": "Get intelligent insights",
+        "Text": "Right-size cloud spend with recommendations tied to real usage patterns"
+      }
+    },
+    {
+      "key": "69669b820a7af39be502c97a1d06e8b3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 02.3 - Stay within budget",
+      "properties": {
+        "Title": "Stay within budget",
+        "Text": "Set budget guardrails and respond fast when thresholds breach"
+      }
+    },
+    {
+      "key": "3f00ff94c90e581ada2b3fd4b8e7d204",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 02.4 - Collaborate on cloud spend",
+      "properties": {
+        "Title": "Collaborate on cloud spend",
+        "Text": "Align engineering, FinOps, product, and finance on cost optimization and accountability"
+      }
+    },
+    {
+      "key": "66f4abd91c45c3349e3cb41d6bd3e278",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 07.1 - Unlock cloud-cost management with Intelligent Observability and FinOps",
+      "properties": {
+        "Title": "Unlock cloud-cost management with Intelligent Observability and FinOps",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/how-to-relic/unlock-cloud-cost-management-with-intelligent-observability-and-finops"
+        }
+      }
+    },
+    {
+      "key": "2248e228b1fd745a271f3a8aca90d543",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 07.2 - New Relic Now 2025 Innovation Roundup",
+      "properties": {
+        "Title": "New Relic Now 2025 Innovation Roundup",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovation-roundup"
+        }
+      }
+    },
+    {
+      "key": "d66ac288cbafcc92a2d83b20aa86eedd",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Cost Intelligence Card 07.3 - New Relic Now 2025 Innovations Engineering Excellence",
+      "properties": {
+        "Title": "New Relic Now 2025 Innovations Engineering Excellence",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-engineering-excellence"
+        }
+      }
+    }
+  ]
+}

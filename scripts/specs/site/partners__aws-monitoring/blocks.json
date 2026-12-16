@@ -1,0 +1,277 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "378938b1a3dd47f8569c5395f78aa0e1"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a82c57d162747853daf6aae5d0d9d7bf",
+      "contentType": "NerHeroBanner",
+      "displayName": "AWS Cloud Monitoring 01 - AWS Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "AWS Monitoring",
+        "Eyebrow": "SIMPLIFY CLOUD COMPLEXITY",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "1d926d7f0cc924df0477228d7a41608c",
+      "contentType": "NerLogoStrip",
+      "displayName": "AWS Cloud Monitoring 02 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/d26043a820d6824a34eeb046a421acb7"
+          },
+          {
+            "reference": "cms://content/5066a594552a3fdde0ea144097b7aba7"
+          },
+          {
+            "reference": "cms://content/3defd2dcea55de57d366c31bb3236b6e"
+          },
+          {
+            "reference": "cms://content/0cd82ea8a4418dbaa8e229ad4b6286a4"
+          },
+          {
+            "reference": "cms://content/32374a49dac843026e0a6cdbe235bf0d"
+          },
+          {
+            "reference": "cms://content/8942b4537083e378f56bfa468f9b2859"
+          }
+        ]
+      }
+    },
+    {
+      "key": "6a61bcad03688d4143ecf8bec8cd6b83",
+      "contentType": "NerIntroVideo",
+      "displayName": "AWS Cloud Monitoring 03 - Conquer cloud complexity with New Relic and AWS.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Conquer cloud complexity with New Relic and AWS.",
+        "Body": {
+          "html": "<p>Correlate the performance of your entire AWS environment in one place. Solve performance issues faster. Manage cloud resources and costs more effectively.</p>"
+        }
+      }
+    },
+    {
+      "key": "8fd737a5211bf451d3ddc8f562efeeeb",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AWS Cloud Monitoring 04 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/16ddcedd359ee79cfecc195fe5f1ba66"
+          },
+          {
+            "reference": "cms://content/5f5063dc24bb0b38e630e21b8dcc35e8"
+          },
+          {
+            "reference": "cms://content/8555beef41d4603ce68e73ba51097b7e"
+          },
+          {
+            "reference": "cms://content/d4011776a46de72b3e0bb3655753e82d"
+          },
+          {
+            "reference": "cms://content/235b65e81f89b2ef57a8cfdba4b0fe83"
+          },
+          {
+            "reference": "cms://content/97cb25382028f5ea0feab334dd8f7374"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f7605d41f6980fbd68a294873b081bdf",
+      "contentType": "NerImageTextRow",
+      "displayName": "AWS Cloud Monitoring 05 - Faster AWS onboarding, and quicker time to value.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "START FASTER",
+        "Heading": "Faster AWS onboarding, and quicker time to value.",
+        "Body": {
+          "html": "<ul><li>One-step onboarding for all your AWS telemetry using CloudFormation.</li><li>Connect all your AWS accounts to New Relic with <a href=\"https://docs.newrelic.com/docs/infrastructure/amazon-integrations/connect/aws-multi-account/\">multi-account onboarding</a>. </li><li><a href=\"https://newrelic.com/blog/how-to-relic/agentless-monitoring\">Agentless EC2 monitoring</a> provides instant insights without the need for agent installation and configuration.</li></ul>"
+        },
+        "Button": {
+          "text": "Integrate AWS Now",
+          "url": "https://docs.newrelic.com/docs/infrastructure/amazon-integrations/get-started/introduction-aws-integrations/"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/1ebynud9s3",
+        "VideoTitle": "Faster AWS onboarding, and quicker time to value."
+      }
+    },
+    {
+      "key": "f65b6783cfc3ac4e16ed16c726ff964e",
+      "contentType": "NerImageTextRow",
+      "displayName": "AWS Cloud Monitoring 06 - See data in context to resolve issues faster.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "TROUBLESHOOT FASTER",
+        "Heading": "See data in context to resolve issues faster.",
+        "Body": {
+          "html": "<ul><li>Automatically correlate performance data across apps, infra, and services for faster troubleshooting. </li><li>Analyze metrics, traces, logs, and security signals across multiple AWS accounts on one platform.</li><li>Automatically view relationships and dependencies across your AWS environment in a <a href=\"https://docs.newrelic.com/docs/new-relic-solutions/new-relic-one/ui-data/service-maps/service-maps/\">service map</a>. </li><li>Know system-wide health across hosts, cloud resources, containers, logs, services, and applications.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/98126eb1497de0259e6b1379ae925522"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/c8dg8grsx6",
+        "VideoTitle": "See data in context to resolve issues faster."
+      }
+    },
+    {
+      "key": "35431f746dede9f13b484c667400a9f9",
+      "contentType": "NerImageTextRow",
+      "displayName": "AWS Cloud Monitoring 07 - Uncover over-utilized services and save.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "PROVISION SERVICES PRECISELY",
+        "Heading": "Uncover over-utilized services and save.",
+        "Body": {
+          "html": "<ul><li>Analyze performance metrics across apps, infra, and AWS services to optimize resource utilization.</li><li>Track and allocate AWS resources to ensure cost-effective performance under any load. </li><li>Easily pinpoint the best instance type based on real usage.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/best-practices/cloud-computing-costs-strategies-to-consider"
+        }
+      }
+    },
+    {
+      "key": "6413c8602ba2e4e5b32dede3965afa95",
+      "contentType": "NerImageTextRow",
+      "displayName": "AWS Cloud Monitoring 08 - Plan, migrate, modernize. A roadmap for every stage.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "CLOUD MIGRATION",
+        "Heading": "Plan, migrate, modernize. A roadmap for every stage.",
+        "Body": {
+          "html": "<ul><li>Achieve cloud adoption with fewer growing pains using <a href=\"https://aws.amazon.com/about-aws/whats-new/2024/08/aws-application-migration-service-relic-post-launch/\">New Relic AWS Application Migration Service integration</a>.</li><li>Accelerate and de-risk migration by validating progress with before, during, and after measurements.</li><li>Scale quickly and easily while lowering costs using real-time analytics and KPIs. </li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-solutions/create-application-baselines/"
+        }
+      }
+    },
+    {
+      "key": "696ada3c6b8a4c4d721040d2fa829edd",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AWS Cloud Monitoring 09 - The data points to higher ROI.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "The data points to higher ROI.",
+        "Cards": [
+          {
+            "reference": "cms://content/73986b9606b37406be385f5ab187c8ac"
+          },
+          {
+            "reference": "cms://content/49ccf2035a95f4f9e79786a959144cf4"
+          },
+          {
+            "reference": "cms://content/5224b4d5a26a11a7f6a12ce9fdc5aa45"
+          }
+        ]
+      }
+    },
+    {
+      "key": "48c16c62c808f37cbd2bfcf85cc8dcc4",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AWS Cloud Monitoring 10 - 100+ AWS integrations. Start now for free.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "100+ AWS integrations. Start now for free.",
+        "HeaderButton": {
+          "text": "View All Integrations",
+          "url": "https://newrelic.com/instant-observability?category=amazon-web-services"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/9891cfd2ae1bd9958720d582b22415f6"
+          },
+          {
+            "reference": "cms://content/1d0cafaa3cf5faeb5d6d2f3665188b61"
+          },
+          {
+            "reference": "cms://content/43f48227984c0067ed492f69a90dc733"
+          },
+          {
+            "reference": "cms://content/37975651905167fc1c8c3aa28c930441"
+          },
+          {
+            "reference": "cms://content/3a5e25b6367a40a02cb96264e6dc2e45"
+          },
+          {
+            "reference": "cms://content/908552a3701f977bc5591354037176d7"
+          }
+        ]
+      }
+    },
+    {
+      "key": "14a437fbb4f1fc536226d5110ee8d592",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AWS Cloud Monitoring 11 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Intro": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/8d4bb86408aa98b1ec002d6782d06fee"
+          },
+          {
+            "reference": "cms://content/21b237bec1a4568ebaeda06de42428be"
+          },
+          {
+            "reference": "cms://content/1fde5a7c58672ca3e5311f85f34865a6"
+          },
+          {
+            "reference": "cms://content/55d5da616875f0cb36b4f0a0b3f318ee"
+          },
+          {
+            "reference": "cms://content/08fccb340cb47cd71251aeb1d516fbe2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2db8a6b49ddd53f9f998808217547618",
+      "contentType": "NerCtaBand",
+      "displayName": "AWS Cloud Monitoring 12 - Get more from AWS with New Relic.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Get more from AWS with New Relic.",
+        "PrimaryButton": {
+          "text": "Get Started for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

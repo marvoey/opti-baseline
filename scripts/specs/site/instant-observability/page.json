@@ -1,0 +1,16 @@
+{
+  "page": "e275f47567c8bc91b7e0c1b5f5770c4e",
+  "path": "/instant-observability/",
+  "locale": "en",
+  "displayName": "Integrations Ecosystem",
+  "routeSegment": "instant-observability",
+  "properties": {
+    "MetaTitle": "Instant Observability",
+    "MetaDescription": "Instant Observability - Dashboards, alerts, and integrations all in one place! Our quickstarts bundle everything you need to start monitoring like a pro right out of the box.",
+    "Content": [
+      {
+        "reference": "cms://content/60b457a0421299bbc7254e2d0f0ab6a9"
+      }
+    ]
+  }
+}

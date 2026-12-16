@@ -1,0 +1,146 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "c666f2234e5f6af54e8d7a2f1c5d738b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "3e044ff223722ef74e60c37537346620",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 03.1 - Get ahead of the game",
+      "properties": {
+        "Title": "Get ahead of the game",
+        "Text": "Respond to performance risks proactively before they become errors."
+      }
+    },
+    {
+      "key": "3e693cc4e5cfff82e5a7919acde0bb54",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 03.2 - Don’t let errors get away",
+      "properties": {
+        "Title": "Don’t let errors get away",
+        "Text": "Detect, triage, and solve any errors proactively before they impact customers."
+      }
+    },
+    {
+      "key": "3360bc94a46baf58fce6f5d2b95d9c3f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 03.3 - Reduce error impacts",
+      "properties": {
+        "Title": "Reduce error impacts",
+        "Text": "Save time and money by reducing errors and eliminating their impacts."
+      }
+    },
+    {
+      "key": "ce2d0e5535119ae6ef46f22fcbc7865a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 03.4 - Prioritize efficiently",
+      "properties": {
+        "Title": "Prioritize efficiently",
+        "Body": {
+          "html": "<p>Identify key priorities easily using error groups and stay on track <a href=\"https://docs.newrelic.com/docs/alerts-applied-intelligence/new-relic-alerts/alert-notifications/notification-channels-control-where-send-alerts/\">with notifications in email or Slack</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "35f47264126d3311681c6b664a3d1003",
+      "contentType": "NerStat",
+      "displayName": "Risks and Errors Inbox Stat 04.1 - Errors groups detected daily!",
+      "properties": {
+        "Value": "200M+",
+        "Label": "Errors groups detected daily!"
+      }
+    },
+    {
+      "key": "a5b7866ba3233dc6be528147095df30e",
+      "contentType": "NerStat",
+      "displayName": "Risks and Errors Inbox Stat 04.2 - All-time regressions identified.",
+      "properties": {
+        "Value": "2.5k+",
+        "Label": "All-time regressions identified."
+      }
+    },
+    {
+      "key": "3d1d4bc39e303ff62ec315c6c490a50f",
+      "contentType": "NerStat",
+      "displayName": "Risks and Errors Inbox Stat 04.3 - Organizations using errors inbox.",
+      "properties": {
+        "Value": "13k+",
+        "Label": "Organizations using errors inbox."
+      }
+    },
+    {
+      "key": "f9e773a2424957f959ba7753cadac171",
+      "contentType": "NerLogo",
+      "displayName": "Risks and Errors Inbox Logo 10.1 - Postman",
+      "properties": {
+        "CompanyName": "Postman"
+      }
+    },
+    {
+      "key": "3814d233a329a3a656ea535e81461d36",
+      "contentType": "NerLogo",
+      "displayName": "Risks and Errors Inbox Logo 10.2 - Vault Health",
+      "properties": {
+        "CompanyName": "Vault Health"
+      }
+    },
+    {
+      "key": "60c9faba3818912997cbfcf9d314d369",
+      "contentType": "NerLogo",
+      "displayName": "Risks and Errors Inbox Logo 10.3 - Banco Inter",
+      "properties": {
+        "CompanyName": "Banco Inter"
+      }
+    },
+    {
+      "key": "3afc9ef42a69b6ceed9833cfb1056de3",
+      "contentType": "NerQuote",
+      "displayName": "Risks and Errors Inbox Quote 11.1 - Mudit Mehta",
+      "properties": {
+        "Quote": "With Errors Inbox, we are really impressed with how New Relic is offering a single place to track all the errors for the entire stack. This will really help developers to save time instead of looking and jumping through multiple tools, whether it's cloud-based tools or whether it's some external tools for error tracking.",
+        "PersonName": "Mudit Mehta",
+        "JobTitle": "Software Engineer II",
+        "Company": "Postman"
+      }
+    },
+    {
+      "key": "0190e46795002836c0abe664e05ea685",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 13.1 - New Relic Brings Error Tracking into Atlassian Open DevOps Solution",
+      "properties": {
+        "Title": "New Relic Brings Error Tracking into Atlassian Open DevOps Solution",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/press-release/20220809"
+        }
+      }
+    },
+    {
+      "key": "8d6946be630fd5316a026699dc2ae79e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 13.2 - Error tracking with Errors Inbox",
+      "properties": {
+        "Title": "Error tracking with Errors Inbox",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/errors-inbox/errors-inbox/"
+        }
+      }
+    },
+    {
+      "key": "7f56dc5814c9325963051e11df57b4e6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Risks and Errors Inbox Card 13.3 - Introducing Performance Risks Inbox",
+      "properties": {
+        "Title": "Introducing Performance Risks Inbox",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/news/introducing-performance-risks-inbox"
+        }
+      }
+    }
+  ]
+}

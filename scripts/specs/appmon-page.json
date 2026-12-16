@@ -1,0 +1,54 @@
+{
+  "page": "5ccea016aec640e8ada50d29fa5c8426",
+  "locale": "en",
+  "displayName": "Application Monitoring",
+  "routeSegment": "application-monitoring",
+  "properties": {
+    "MetaTitle": "Application Monitoring | New Relic",
+    "MetaDescription": "Application monitoring a set of tools and software used to monitor and optimize the performance of software applications. Detect and diagnose issues quickly.",
+    "Content": [
+      {
+        "reference": "cms://content/76b1591979164ddea1398396c9fe25ca"
+      },
+      {
+        "reference": "cms://content/12335b5a428bde09f243c39976037291"
+      },
+      {
+        "reference": "cms://content/c6c396d0e63e8d3287829af4900035c3"
+      },
+      {
+        "reference": "cms://content/d98cd90de7ef4fc080b1ab02b0803f24"
+      },
+      {
+        "reference": "cms://content/c81c9402cf44093d189bf2633d28ed06"
+      },
+      {
+        "reference": "cms://content/97b064b200fcba74f129b09d777cab2e"
+      },
+      {
+        "reference": "cms://content/47269880694ba2402bc83c6b1b6ba80e"
+      },
+      {
+        "reference": "cms://content/e1746a2e0d90f8421906ace8cb53a6af"
+      },
+      {
+        "reference": "cms://content/3a55fb699e6f2338bc86872faf868d5d"
+      },
+      {
+        "reference": "cms://content/5935004fcaf894d136c9154951b91820"
+      },
+      {
+        "reference": "cms://content/dedc6ecaeecf12dadac153360ce7782f"
+      },
+      {
+        "reference": "cms://content/249b868a032872d698d68740ee036547"
+      },
+      {
+        "reference": "cms://content/d8e023d804d69c424e8f0f6d12341172"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

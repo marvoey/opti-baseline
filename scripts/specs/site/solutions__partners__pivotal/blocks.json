@@ -1,0 +1,159 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "0c59edec800b3978eca44b193ca08009"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a3405409cfcb6c3d1df92d68a23b2733",
+      "contentType": "NerHeroBanner",
+      "displayName": "Pivotal Cloud Foundry 01 - Visibility, Value, Velocity",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Visibility, Value, Velocity",
+        "Subheading": "Get a complete view of your Pivotal Cloud Foundry (PCF) environment, speed up deployments, and get more value from your cloud native initiative.",
+        "PrimaryButton": {
+          "text": "Request a Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        },
+        "SecondaryButton": {
+          "text": "Sign up for New Relic",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    },
+    {
+      "key": "f66c15aeacec13798360310a8dac7f25",
+      "contentType": "NerIntroVideo",
+      "displayName": "Pivotal Cloud Foundry 02 - Advanced capabilities for more effective development and operations",
+      "properties": {
+        "Background": "white",
+        "Heading": "Advanced capabilities for more effective development and operations",
+        "Body": {
+          "html": "<p>Features like distributed tracing, error profiles, alerting, and applied intelligence accelerates root cause analysis and can help you pinpoint thorny issues and fix them fast. And out-of-the-box visualizations can help you manage complex container and application deployments on Pivotal Application Service (PAS) and Pivotal Container Service (PKS).</p>"
+        }
+      }
+    },
+    {
+      "key": "48012a359625a65d3a566ddaf9f6f8f6",
+      "contentType": "NerIntroVideo",
+      "displayName": "Pivotal Cloud Foundry 03 - Simplify container deployments on Pivotal Container Service (PKS)",
+      "properties": {
+        "Background": "white",
+        "Heading": "Simplify container deployments on Pivotal Container Service (PKS)",
+        "Body": {
+          "html": "<p>Kubernetes Cluster Explorer helps visualize complex container and application deployments with pre-built dashboards and help correlate metrics and relationships across all entities - clusters, nodes, pods, containers and applications.</p>"
+        }
+      }
+    },
+    {
+      "key": "b9a02dcd468e3aa27758dbeb9946fb5a",
+      "contentType": "NerIntroVideo",
+      "displayName": "Pivotal Cloud Foundry 04 - Track Pivotal’s “5S” metrics in real time",
+      "properties": {
+        "Background": "white",
+        "Heading": "Track Pivotal’s “5S” metrics in real time",
+        "Body": {
+          "html": "<p>Curated dashboards make it easy to monitor your Speed, Stability, Scalability, Security, and Savings. You can customize by audience and teams, optimize around specific SLAs, showcase ROI, get sponsorship for new initiatives and investments, and demonstrably prove the business value of your PCF transformation.</p>"
+        }
+      }
+    },
+    {
+      "key": "1edc051cfd801d4ec98d441a00a769e1",
+      "contentType": "NerIntroVideo",
+      "displayName": "Pivotal Cloud Foundry 05 - Accelerate and scale your most important initiatives",
+      "properties": {
+        "Background": "white",
+        "Heading": "Accelerate and scale your most important initiatives",
+        "Body": {
+          "html": "<p>Benchmark and optimize performance as you onboard new applications and business services to PCF. With team-specific KPIs and health metrics, you can embrace Agile and DevOps methodologies, accelerate continuous integration and delivery deploys, and ensure success for your business transformation.</p>"
+        }
+      }
+    },
+    {
+      "key": "861d4f0afb79156fb6dfc806c35ced03",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Pivotal Cloud Foundry 06 - Complete visibility for your PCF journey",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Complete visibility for your PCF journey",
+        "Intro": "With detailed metrics and ready-to-go dashboards, New Relic lets you manage and optimize your PCF environment—from the end-user experience to your applications, microservices, containers, and cloud infrastructure. No matter where you are in your cloud native transformation, you can correct issues fast, accelerate deployments, and ensure better business outcomes.",
+        "Cards": [
+          {
+            "reference": "cms://content/36051fd0157100845359065cd80433f9"
+          },
+          {
+            "reference": "cms://content/14abc46b78a16269baa91d83d97a3472"
+          },
+          {
+            "reference": "cms://content/0cfff38f9ebc12cdb8151e7dba3953b0"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f5c32585b88fab0bafd6e484dfb55ea7",
+      "contentType": "NerTestimonial",
+      "displayName": "Pivotal Cloud Foundry 07 - Look who has us open.",
+      "properties": {
+        "Background": "tint",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/87f5bc5de7cf0993896f9faf31ff9dea"
+          },
+          {
+            "reference": "cms://content/cd30ec404b2dc48f5b87997c5a6c14e6"
+          }
+        ]
+      }
+    },
+    {
+      "key": "1dffee5b186e767d2175b9006a6295ac",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Pivotal Cloud Foundry 08 - Getting started with New Relic for PCF",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Getting started with New Relic for PCF",
+        "Cards": [
+          {
+            "reference": "cms://content/609ffa138926b1e5985108499b662fa3"
+          },
+          {
+            "reference": "cms://content/4f8b1c8f4c790239b3b089843cd36596"
+          },
+          {
+            "reference": "cms://content/c16319daa00919772c4bd34a63a68bbb"
+          },
+          {
+            "reference": "cms://content/edb21473d8980da99baaa81dad69b439"
+          }
+        ]
+      }
+    },
+    {
+      "key": "fe19fa0b12153ee9b92f336caa1643be",
+      "contentType": "NerCtaBand",
+      "displayName": "Pivotal Cloud Foundry 09 - Monitor and measure your way to successful digital transformations",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Monitor and measure your way to successful digital transformations",
+        "Text": "Discover how Pivotal and New Relic can help you accelerate application delivery processes, connect overall performance to business outcomes, and understand the impact of your modernization efforts.",
+        "PrimaryButton": {
+          "text": "Read our detailed post",
+          "url": "https://newrelic.com/blog/nerd-life/pivotal-springone-monitoring-digital-transformation"
+        },
+        "SecondaryButton": {
+          "text": "Watch our joint webinar",
+          "url": "https://www.brighttalk.com/webcast/14883/337090"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "11bdf95b25c688028edb511eae43afe1"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "234710b69523ef09cf50adfd0b5e2494",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security & Reliability Card 03.1 - Runtime context, not static guessing",
+      "properties": {
+        "Title": "Runtime context, not static guessing",
+        "Text": "Stop chasing theoretical vulnerabilities that aren't running in production."
+      }
+    },
+    {
+      "key": "8f30198d81e50cf91885635e92b88e60",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security & Reliability Card 03.2 - Automated remediation in your workflow",
+      "properties": {
+        "Title": "Automated remediation in your workflow",
+        "Text": "Eliminate manual research by pushing action-ready fix guidance directly to Jira or GitHub."
+      }
+    },
+    {
+      "key": "848a2ad17f0aae924a773f58c6cf4d41",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security & Reliability Card 03.3 - Continuous monitoring without scan delays",
+      "properties": {
+        "Title": "Continuous monitoring without scan delays",
+        "Text": "Close the exposure gap—surface library risk automatically without slowing down every deploy."
+      }
+    },
+    {
+      "key": "e8f14a2796a343c7a89c9b05b39ac368",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security & Reliability Card 03.4 - Instant fix validation, not assumed confidence",
+      "properties": {
+        "Title": "Instant fix validation, not assumed confidence",
+        "Text": "Verify patches across thousands of hosts live in production without waiting for rescans."
+      }
+    },
+    {
+      "key": "f898e2614714d6eff0e3fc7fe4ff8f2d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security & Reliability Card 03.5 - Unified security across your full stack",
+      "properties": {
+        "Title": "Unified security across your full stack",
+        "Text": "No more context switching—unify app, infra, and cloud findings in a single view."
+      }
+    },
+    {
+      "key": "e2d9043f260972b52a01343864e32195",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security & Reliability Card 03.6 - One-click activation, no new agent to roll out",
+      "properties": {
+        "Title": "One-click activation, no new agent to roll out",
+        "Text": "Leverage existing APM telemetry without extra tool sprawl or engineering overhead."
+      }
+    }
+  ]
+}

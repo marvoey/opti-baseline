@@ -1,0 +1,88 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "b027a6f6e298cf8a55f0a05a89d4a7c3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "2274599f35a6041d6198f75d05f706b8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 03.1 - Onboard with confidence",
+      "properties": {
+        "Title": "Onboard with confidence",
+        "Text": "Satisfy strict InfoSec mandates using Workload Identity Federation (WIF) instead of long-lived static keys."
+      }
+    },
+    {
+      "key": "13967ec0de66427c3adeca962f162da4",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 03.2 - Deploy with consistency",
+      "properties": {
+        "Title": "Deploy with consistency",
+        "Text": "Automate and standardize your monitoring rollout across hundreds of Google Cloud projects using Terraform."
+      }
+    },
+    {
+      "key": "69972ba7d41c87e8e08b1f8c9bb55d7c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 03.3 - See more cloud signals",
+      "properties": {
+        "Title": "See more cloud signals",
+        "Text": "Explore dimensional metrics and native Google Cloud labels as queryable context."
+      }
+    },
+    {
+      "key": "86c82481438b66e6345a0a245ed27b26",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 03.4 - Understand service health",
+      "properties": {
+        "Title": "Understand service health",
+        "Text": "Use entity context, dashboards, and alerts for supported Google Cloud services."
+      }
+    },
+    {
+      "key": "60cd7da54f63af3724ed054dbc1b83df",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 03.5 - Troubleshoot in context",
+      "properties": {
+        "Title": "Troubleshoot in context",
+        "Text": "Connect Google Cloud infrastructure behavior to applications and service health."
+      }
+    },
+    {
+      "key": "0f168dc422251d0a87fd97b716e8a7b2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 03.6 - Detect issues sooner",
+      "properties": {
+        "Title": "Detect issues sooner",
+        "Text": "Use 1-minute polling for supported services."
+      }
+    },
+    {
+      "key": "b75ed909787a0abfd2f5a38a33a403e6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 08.1 - Introduction for Google Cloud Platform Integrations",
+      "properties": {
+        "Title": "Introduction for Google Cloud Platform Integrations",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/google-cloud-platform-integrations/get-started/introduction-google-cloud-platform-integrations/"
+        }
+      }
+    },
+    {
+      "key": "da78d30a47b3552b2f71a3f8e5e25c97",
+      "contentType": "NerFeatureCard",
+      "displayName": "Google Cloud Monitoring Card 08.2 - Google Cloud Platform Observability enhancements now GA",
+      "properties": {
+        "Title": "Google Cloud Platform Observability enhancements now GA",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/google-cloud-platform-observability-ga"
+        }
+      }
+    }
+  ]
+}

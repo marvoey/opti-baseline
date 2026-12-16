@@ -1,0 +1,162 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "3ec22b2de56cce749b7e98302e2311b1"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b593a205d0ac7cc0a06aeeae849fbb9c",
+      "contentType": "NerHeroBanner",
+      "displayName": "New Relic Explorer 01 - New Relic Explorer",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Explorer",
+        "Subheading": "Take applications further, faster by exploring all of your telemetry data across all of your accounts with a single view.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "dec8e2592cfebaead499e4b1ea3c66d0",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Explorer 02 - The one place to see across your entire stack in a glance.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS NEW RELIC EXPLORER?",
+        "Heading": "The one place to see across your entire stack in a glance.",
+        "Cards": [
+          {
+            "reference": "cms://content/13f0731ce38bd3ea56198aa6811aba81"
+          },
+          {
+            "reference": "cms://content/809313c72208ff7db2025cf39de7c2d4"
+          },
+          {
+            "reference": "cms://content/cac47dd1b7fb8ea5aafe39add97951e8"
+          },
+          {
+            "reference": "cms://content/1bb48f963c1432bcb159a97b5f7c2e78"
+          }
+        ]
+      }
+    },
+    {
+      "key": "5f89a33d6a6a3d7ecefb57a39ad45c76",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Explorer 03 - Catch sudden changes with Lookout.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Catch sudden changes with Lookout.",
+        "Body": {
+          "html": "<ul><li>Easily visualize your system and focus attention on issues with an intuitive, color-coded dashboard. </li><li>See changes in all your telemetry, even third party and open source—no configuration needed.</li><li>View abnormal history, correlations, and traces to know how changes impact your whole system.</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started With Lookout",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-one/core-concepts/new-relic-lookout-monitor-your-estate-glance/"
+        }
+      }
+    },
+    {
+      "key": "140d271d9fd883506aac503968722d1d",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Explorer 04 - See system health at a glance with Navigator.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "See system health at a glance with Navigator.",
+        "Body": {
+          "html": "<ul><li>Get an estate-wide view filtered by entities and displayed with traffic-light colors based on alerts. </li><li>Easily filter, group and sort entities organized by tags to instantly zero in on issues.</li><li>Quickly explore all your hosts, containers, and services belonging to all your accounts.</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started With Navigator",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-one/core-concepts/new-relic-explorer-view-performance-across-apps-services-hosts/#view-navigator"
+        }
+      }
+    },
+    {
+      "key": "997efc847a849bed40b81ac9a95ab518",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Explorer 05 - Go deeper and troubleshoot faster with related entities.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Go deeper and troubleshoot faster with related entities.",
+        "Body": {
+          "html": "<ul><li>See all the entities related to a specific host, application, container or integration. </li><li>Quickly understand which upstream or downstream services are related to an issue.</li><li>Pinpoint root causes by tracking relationships and dependencies across your system.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "d76ad38713286fbba01225c9d04b21bf",
+      "contentType": "NerLogoStrip",
+      "displayName": "New Relic Explorer 06 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/e7249866e1e2fb6c4a73a4307a3e0fe5"
+          },
+          {
+            "reference": "cms://content/f19771228ff6df7564e47dfe0b551c83"
+          },
+          {
+            "reference": "cms://content/0445c9641c21f562980673d92ba05e45"
+          },
+          {
+            "reference": "cms://content/01bed3d99d12c67d34b5f5d0926d55d4"
+          },
+          {
+            "reference": "cms://content/4937121ba9ec4c06253f08b423699d64"
+          }
+        ]
+      }
+    },
+    {
+      "key": "a679d10016f07c35ce91b64b42d38286",
+      "contentType": "NerTestimonial",
+      "displayName": "New Relic Explorer 07 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/815f6c3f9f5baaa9eb6bdca3223a2606"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f750f6739deb983716d7078c848bad03",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Explorer 09 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/5f0c284a964538db567380230de6b198"
+          },
+          {
+            "reference": "cms://content/abb3894fe80cd6045bef146f1ec56c4f"
+          },
+          {
+            "reference": "cms://content/e9349b662c0930eb8e5349ace5bc9293"
+          }
+        ]
+      }
+    }
+  ]
+}

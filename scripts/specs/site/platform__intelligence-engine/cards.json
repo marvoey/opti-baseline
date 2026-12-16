@@ -1,0 +1,78 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "1469293168dfb1a4862feee75db4cf2d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "22cdb9809ff0342bdd40076553e88d35",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 02.1 - Learns and understands new situations.",
+      "properties": {
+        "Title": "Learns and understands new situations."
+      }
+    },
+    {
+      "key": "ee77a1189bb980965b3f66d1c97ca0ae",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 02.2 - Dynamically connects, correlates, and prioritizes insights.",
+      "properties": {
+        "Title": "Dynamically connects, correlates, and prioritizes insights."
+      }
+    },
+    {
+      "key": "6138a6e4c8d6329638d3e9ffa6250e66",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 02.3 - Infers actionable insights from vast amounts of data.",
+      "properties": {
+        "Title": "Infers actionable insights from vast amounts of data."
+      }
+    },
+    {
+      "key": "5f6928ad1285816a7a59f6904c2e0180",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 02.4 - Prevents issues, automates complex tasks, and speeds up resolution.",
+      "properties": {
+        "Title": "Prevents issues, automates complex tasks, and speeds up resolution."
+      }
+    },
+    {
+      "key": "26a5096a5006b3b6a3266539d4840586",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 03.1 - Agentic Integrations",
+      "properties": {
+        "Title": "Agentic Integrations",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/085eb9cee3c8be6d7b914ab59aae0298"
+        }
+      }
+    },
+    {
+      "key": "2be14e28e26bc883cb8779334847c802",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 03.2 - New Relic AI",
+      "properties": {
+        "Title": "New Relic AI",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/a6972dab83ea7bf9ecfc9c4335b626ca"
+        }
+      }
+    },
+    {
+      "key": "998d71d95c9591a39ea4bd3752947f8f",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Intelligence Engine Card 03.3 - AIOps and Applied Intelligence",
+      "properties": {
+        "Title": "AIOps and Applied Intelligence",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    }
+  ]
+}

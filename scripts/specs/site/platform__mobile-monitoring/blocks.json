@@ -1,0 +1,192 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "941b23f92d4ed59a032ff2571855014d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "be9ad01c572565afe615db5f1a12c644",
+      "contentType": "NerHeroBanner",
+      "displayName": "Mobile Monitoring 01 - Mobile Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Mobile Monitoring",
+        "Subheading": "See real user journeys in real time. Fix crashes, optimize app performance, and build an incredible UX across iOS, Android, React Native and more.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "e604e984afdcd2a6e71e3223da39620f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Mobile Monitoring 02 - Connect mobile-user insights to backend services for optimal app expe…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS MOBILE MONITORING?",
+        "Heading": "Connect mobile-user insights to backend services for optimal app experiences",
+        "Cards": [
+          {
+            "reference": "cms://content/c6369031ea6747723bf636f0242bdd0f"
+          },
+          {
+            "reference": "cms://content/1d4c1acd845f18261cc97a77d9340b55"
+          },
+          {
+            "reference": "cms://content/7ceffb310daaa9597c6dce3f137162fa"
+          },
+          {
+            "reference": "cms://content/030f07c35adfec892bdd22f7f80c054d"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d396420fb7aea74b8a0430ca87b58427",
+      "contentType": "NerImageTextRow",
+      "displayName": "Mobile Monitoring 03 - Understand real-user experiences with full-stack backend context",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Understand real-user experiences with full-stack backend context",
+        "Body": {
+          "html": "<ul><li>Review <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/mobile-monitoring-ui/mobile-session-replay/introduction/\">session replays</a> alongside detailed telemetry data to debug frontend issues instantly</li><li>Track <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/mobile-monitoring-ui/network-pages/http-requests-page/\">HTTP performance</a> and API response times to optimize your mobile application speed</li><li>Connect mobile-user experience directly to backend metrics to isolate the root cause of latency</li><li>Capture key sessions via error sampling while ensuring privacy with zero default PII collection, custom masking, and server-side configuration</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "3bcbe8907351a6c84466aadd0e664afa",
+      "contentType": "NerImageTextRow",
+      "displayName": "Mobile Monitoring 04 - Session Replay: Stop the bounce by resolving issues faster",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Session Replay: Stop the bounce by resolving issues faster",
+        "Body": {
+          "html": "<ul><li>Troubleshoot faster with full-stack visibility by reviewing replays alongside detailed telemetry data</li><li>Record key sessions via error-session sampling, capturing valuable data with full API control</li><li>Get strong privacy with default no-PII collection and server-side control over masking and configuration</li></ul>"
+        },
+        "Button": {
+          "text": "Solutions Brief",
+          "url": "https://newrelic.com/sites/default/files/2026-09/New_Relic_SessionReplay_SolutionsBrief.pdf"
+        }
+      }
+    },
+    {
+      "key": "c88c691364da1ddbd45a4e66773155a6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Mobile Monitoring 05 - Trace the entire mobile user journey from start to finish",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Trace the entire mobile user journey from start to finish",
+        "Body": {
+          "html": "<ul><li>Quickly fix bugs by pinpointing the exact sequence of user interactions leading to a crash</li><li>Filter journey paths by device, OS, or carrier to isolate fragmented mobile errors</li><li>Track device breadcrumbs, <a href=\"https://docs.newrelic.com/docs/errors-inbox/mobile-tab/\">crashes</a>, <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/mobile-monitoring-ui/crashes/handled-exceptions-analyze-trends-prevent-crashes/\">handled exceptions</a> and network failures out of the box</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "8badd3490d81b501a55b81e12232c8d8",
+      "contentType": "NerImageTextRow",
+      "displayName": "Mobile Monitoring 06 - Unsure what to monitor? Pathpoint is your trusted guide.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Unsure what to monitor? Pathpoint is your trusted guide.",
+        "Body": {
+          "html": "<ul><li>Map your actual customer journey first to easily see which technical signals matter most</li><li>Skip complex custom NRQL queries with an intuitive, no-code setup for your business flows</li><li>Align IT and business teams under a single, easily-readable view of digital process health</li><li>Instantly spot instrumentation gaps to quickly uncover what your system is missing</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "212df76d4adda446bebb0bb3e5445638",
+      "contentType": "NerImageTextRow",
+      "displayName": "Mobile Monitoring 07 - Observability for every device, screen, and game engine",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Observability for every device, screen, and game engine",
+        "Body": {
+          "html": "<ul><li>Optimize gameplay and physics with out-of-the-box <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/new-relic-mobile-unreal-engine/monitor-your-unreal-engine-application/\">Unreal Engine</a> performance metrics</li><li>Track frame rates and memory footprints across platforms using our native <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/new-relic-mobile-unity/monitor-your-unity-application/\">Unity</a> SDK</li><li>Monitor streaming quality on <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/new-relic-mobile-ios/tvos/new-relic-tvos-compatibility-requirements/\">tvOS</a> and background data syncing on <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/new-relic-mobile-ios/watchOS/instrument-watchos/\">watchOS</a></li><li>Monitor hybrid apps in React Native, Flutter, Cordova, Capacitor and .NET MAUI</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "56aea62b4482e2d2a7ed1f94a21c5d17",
+      "contentType": "NerCtaBand",
+      "displayName": "Mobile Monitoring 08 - Report: Doubling down: A 2x DEM Leader",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Report: Doubling down: A 2x DEM Leader",
+        "Text": "New Relic named a Leader in the 2025 Gartner® Magic Quadrant™ for Digital Experience Monitoring (DEM)",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-dem"
+        }
+      }
+    },
+    {
+      "key": "95a51e4000d6935a793d87ef70a8fa95",
+      "contentType": "NerIntroVideo",
+      "displayName": "Mobile Monitoring 09 - 800+ pre-built integrations for every type of project",
+      "properties": {
+        "Background": "white",
+        "Heading": "800+ pre-built integrations for every type of project",
+        "Body": {
+          "html": "<h3>800+ pre-built integrations for every type of project</h3><p>Integrate your mobile apps with your existing cloud services and tech stack in a single step. Supports iOS, Android, React Native, and more.</p>"
+        },
+        "Button": {
+          "text": "View 800+ Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        }
+      }
+    },
+    {
+      "key": "1fcbe4132b919c9d2379aa5f0f853c1f",
+      "contentType": "NerCtaBand",
+      "displayName": "Mobile Monitoring 10 - 30+ tools. One platform. One price.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "30+ tools. One platform. One price.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "bc44f51cd587c8f751d57325d870b95d",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Mobile Monitoring 11 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/4f962af8cee435b53fb406a83d649b56"
+          },
+          {
+            "reference": "cms://content/93c7824c1d3202806e96d5bcef132428"
+          },
+          {
+            "reference": "cms://content/269dd2c053e89af94ac5a9c0ddaec33e"
+          }
+        ]
+      }
+    }
+  ]
+}

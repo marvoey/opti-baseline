@@ -1,0 +1,83 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "280cf31e8ac4370d5f96274d0edf331a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "1cd4118c1a2664bb73b7972d7d512972",
+      "contentType": "NerHeroBanner",
+      "displayName": "Solutions 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Solutions",
+        "Subheading": "Observability solutions for every use case, technology and industry.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "1dc145baad918c0dfc11cf61cdb85703",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Solutions 02 - Explore",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Explore solutions",
+        "Cards": [
+          {
+            "reference": "cms://content/7050cae08147a17fa651bec015b9999b"
+          },
+          {
+            "reference": "cms://content/7c107defad2d00d24c31b4fa3bf707d6"
+          },
+          {
+            "reference": "cms://content/3e49b6327435c35b07e58844beaae1f0"
+          },
+          {
+            "reference": "cms://content/1375b039232fb3b587208d31509f07ce"
+          },
+          {
+            "reference": "cms://content/25f2f353ae5542db8d80eb1c34943ef5"
+          },
+          {
+            "reference": "cms://content/addb8a9b282329d9245a4b9cdaad0ee7"
+          },
+          {
+            "reference": "cms://content/88900f79bdc29d02d4247af64bd3e49a"
+          },
+          {
+            "reference": "cms://content/8a87fd00741c24167ffa15b426ba5065"
+          },
+          {
+            "reference": "cms://content/04f30db956bd2929357ae363523c0f78"
+          },
+          {
+            "reference": "cms://content/99772b6824ba779199556701777a9d4c"
+          },
+          {
+            "reference": "cms://content/a3fa6321f1ca287537658f784ffb8fb7"
+          },
+          {
+            "reference": "cms://content/998be59bdf1c2789b1ca0545fd0de6ca"
+          },
+          {
+            "reference": "cms://content/4fef52f611308cf1e35737e6034af19c"
+          },
+          {
+            "reference": "cms://content/68aef8e4c6f536356252b44c3451559e"
+          }
+        ]
+      }
+    }
+  ]
+}

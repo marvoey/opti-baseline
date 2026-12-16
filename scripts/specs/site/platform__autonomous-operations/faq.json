@@ -1,0 +1,98 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "3a111233a3cad9833d97b9aa3c057ea3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4b790bedde505655abb63fdcd7ec4951",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.1 - What is New Relic Autonomous Operations?",
+      "properties": {
+        "Question": "What is New Relic Autonomous Operations?",
+        "Answer": {
+          "html": "<p>New Relic Autonomous Operations is our approach to moving beyond visibility toward understanding and guided action. It connects observability, intelligent detection, operational understanding, AI-assisted guidance, and continuous learning so humans and AI can understand what matters, why it’s happening, and what to do next.</p>"
+        }
+      }
+    },
+    {
+      "key": "cb1da63d8b498e61716eb7feaceeff66",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.2 - Is New Relic Autonomous Operations a separate product?",
+      "properties": {
+        "Question": "Is New Relic Autonomous Operations a separate product?",
+        "Answer": {
+          "html": "<p>No. Autonomous Operations is a New Relic strategy and operating model enabled by capabilities across the New Relic platform, including New Relic Alerts, Ground Truth, Autopilot, and the Agentic Ecosystem. Customers can adopt individual capabilities while gaining greater value as they work together.</p>"
+        }
+      }
+    },
+    {
+      "key": "be33238f78b7af6fc9a59f47b75e0b2e",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.3 - How is Autonomous Operations different from traditional AIOps?",
+      "properties": {
+        "Question": "How is Autonomous Operations different from traditional AIOps?",
+        "Answer": {
+          "html": "<p>Traditional AIOps applies machine learning to operational data to detect anomalies, correlate events, and reduce noise. Autonomous Operations goes further by turning signals into trusted operational understanding that humans and AI can use to investigate, reason, recommend next steps, and progressively move toward action.</p>"
+        }
+      }
+    },
+    {
+      "key": "d1476ba458d5a20f7a802df046fdb52d",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.4 - Does New Relic Autonomous Operations automatically remediate incident…",
+      "properties": {
+        "Question": "Does New Relic Autonomous Operations automatically remediate incidents?",
+        "Answer": {
+          "html": "<p>Not by default. New Relic is building toward progressively more autonomous operations, with governance and human control at the center. Today, New Relic helps teams detect issues, understand what is happening and why, accelerate investigations, and receive AI-assisted recommendations while keeping people in control of consequential actions.</p>"
+        }
+      }
+    },
+    {
+      "key": "00cb1bd7ccf832066d1f0d6fafb357c3",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.5 - What role does New Relic Ground Truth play in Autonomous Operations?",
+      "properties": {
+        "Question": "What role does New Relic Ground Truth play in Autonomous Operations?",
+        "Answer": {
+          "html": "<p>Ground Truth provides the trusted operational context that helps humans and AI build a shared understanding of what is happening and why. It connects telemetry with dependencies, changes, incidents, ownership, and business context so teams and agents can reason from a richer understanding of the production environment.</p>"
+        }
+      }
+    },
+    {
+      "key": "e928c6ccd7cbd292b5452a20dd8a660e",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.6 - What role does New Relic Autopilot play in Autonomous Operations?",
+      "properties": {
+        "Question": "What role does New Relic Autopilot play in Autonomous Operations?",
+        "Answer": {
+          "html": "<p>Autopilot puts operational understanding to work through agentic AI. It orchestrates specialized agents, including the SRE Agent, to investigate issues, reason over trusted New Relic context, and assist teams with findings, recommendations, and next steps..</p>"
+        }
+      }
+    },
+    {
+      "key": "2b589f05657ca361544af004a9fb8f9b",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.7 - Do I need Ground Truth to use Autopilot?",
+      "properties": {
+        "Question": "Do I need Ground Truth to use Autopilot?",
+        "Answer": {
+          "html": "<p>No. Ground Truth and Autopilot can deliver value independently and are designed to complement one another. Ground Truth enriches the operational understanding available to humans and AI, while Autopilot puts agentic AI to work across operational workflows. Together, they create a stronger foundation for Autonomous Operations.</p>"
+        }
+      }
+    },
+    {
+      "key": "5e1d89c5b590a9e85e0ec53efc953660",
+      "contentType": "NerFaqItem",
+      "displayName": "Autonomous Operations FAQ 10.8 - How does the Agentic Ecosystem fit into Autonomous Operations?",
+      "properties": {
+        "Question": "How does the Agentic Ecosystem fit into Autonomous Operations?",
+        "Answer": {
+          "html": "<p>The Agentic Ecosystem extends New Relic data beyond New Relic. Through open standards and integrations, organizations can bring New Relic operational context into third-party agents, AI assistants, automation platforms, and developer-built experiences.</p>"
+        }
+      }
+    }
+  ]
+}

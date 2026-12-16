@@ -1,0 +1,158 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "e5bec44450833250b0f4a294bfb43ba5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "3e482bb892ddb7cd796a4082ff2838e0",
+      "contentType": "NerHeroBanner",
+      "displayName": "SAP Monitoring 01 - New Relic Observability for SAP Solutions",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Observability for SAP Solutions",
+        "Eyebrow": "Intelligent observability for digital business",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "96a3d8def18ad9bd882407c8b5b8febb",
+      "contentType": "NerIntroVideo",
+      "displayName": "SAP Monitoring 02 - Connect clouds, processes, and experiences.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Connect clouds, processes, and experiences.",
+        "Body": {
+          "html": "<p>Connect SAP and non-SAP systems, clouds, processes, and experiences to deliver superior performance and eliminate interruptions.</p>"
+        }
+      }
+    },
+    {
+      "key": "050aafe78cab788d3c1fd3cdb7ca58cf",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SAP Monitoring 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/ab06af5df81369457dabbfff398b0502"
+          },
+          {
+            "reference": "cms://content/358870e7d9dc334222083f4a5fadeb42"
+          },
+          {
+            "reference": "cms://content/0d2a0377b929e9e92979013688e60a2c"
+          },
+          {
+            "reference": "cms://content/0814a47801b951ae8c8b17de8f4ed205"
+          },
+          {
+            "reference": "cms://content/b483adc927fda29a5faad04809881ae4"
+          },
+          {
+            "reference": "cms://content/9f6e24a023b3916d82a55beb543578f5"
+          }
+        ]
+      }
+    },
+    {
+      "key": "8b9238a415ad32ce2a01228ae34729ea",
+      "contentType": "NerImageTextRow",
+      "displayName": "SAP Monitoring 04 - Connect clouds, processes, and experiences.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Move faster with New Relic",
+        "Heading": "Connect clouds, processes, and experiences.",
+        "Body": {
+          "html": "<ul><li>Connect SAP and non-SAP systems, clouds, processes, and experiences for end-to-end observability.</li><li>Create an autonomous digital nervous system that monitors, anticipates, and eliminates interruptions.</li><li>Unify visibility across your digital estate for complete insights and control.</li><li>Consolidate monitoring tools and telemetry into a unified data store for AI-powered automation.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/mfipjngwul",
+        "VideoTitle": "Connect clouds, processes, and experiences."
+      }
+    },
+    {
+      "key": "d6218adfb4a484bf48b4237381e8898c",
+      "contentType": "NerImageTextRow",
+      "displayName": "SAP Monitoring 05 - Gain deep and complete insights.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "Optimize digital experiences",
+        "Heading": "Gain deep and complete insights.",
+        "Body": {
+          "html": "<ul><li>Understand dependencies, relationships, and impact across your entire application tech stack and SAP.</li><li>Visualize system-wide health at a glance across SAP and non- SAP user experiences, out of the box.</li><li>Build resilience and predictable performance across your entire digital estate.</li><li>Eliminate time-consuming manual analysis and multiple log-ins to various SAP systems.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/9b9u9ofsah",
+        "VideoTitle": "Gain deep and complete insights."
+      }
+    },
+    {
+      "key": "89bfda3525068695e51fa494e1fd8d13",
+      "contentType": "NerImageTextRow",
+      "displayName": "SAP Monitoring 06 - Deploy without agents.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Agentless deployment",
+        "Heading": "Deploy without agents.",
+        "Body": {
+          "html": "<ul><li><strong>Agentless:</strong> Instrument SAP production and non-production systems without agents.</li><li><strong>ABAP certified:</strong> New Relic for SAP Collector is a SAP-certified ABAP add-on.</li><li><strong>BTP certified:</strong> New Relic Observability for SAP—Cloud Edition is SAP certified for integration with SAP BTP and Cloud ALM.</li><li><strong>RISE with SAP support</strong>: New Relic supports RISE with SAP for the digital-first enterprise.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/t4ljdhe9kv",
+        "VideoTitle": "Deploy without agents."
+      }
+    },
+    {
+      "key": "a626348c14fef5824610b3a5fd367b66",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SAP Monitoring 07 - Want to learn more?",
+      "properties": {
+        "Background": "dark",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more?",
+        "Intro": "Dig into these resources for SAP and New Relic.",
+        "Cards": [
+          {
+            "reference": "cms://content/4940dc553cabc0214bf0d680cccde314"
+          },
+          {
+            "reference": "cms://content/07809ebdfe1f74d53f596a64e2fbf176"
+          },
+          {
+            "reference": "cms://content/da3e8eaafe4b22607c3cb57cbc6bd70c"
+          },
+          {
+            "reference": "cms://content/46eae6c1db678c9ae81b7551fa04d6b2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "00bba12a1b60e4d298bf8d4b935991d2",
+      "contentType": "NerImageTextRow",
+      "displayName": "SAP Monitoring 08 - See how SAP customers excel with New Relic.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Heading": "See how SAP customers excel with New Relic.",
+        "Button": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

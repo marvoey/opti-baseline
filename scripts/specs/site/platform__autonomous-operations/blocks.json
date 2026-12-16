@@ -1,0 +1,218 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "d4d072af38fdd9919d619132017d8e33"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "05274307547ae20c7fe60bb69ef60a9b",
+      "contentType": "NerHeroBanner",
+      "displayName": "Autonomous Operations 01 - Autonomous Operations",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Autonomous Operations",
+        "Subheading": "Connects signals, operational context, and AI to find what matters, understand issues faster, coordinate the right response, and continuously improve.",
+        "PrimaryButton": {
+          "text": "Learn more",
+          "url": "https://newrelic.com/blog/ai/observability-built-for-humans-ai-changes-everything"
+        }
+      }
+    },
+    {
+      "key": "82d1b6d371007b1eafaf0a2655b27791",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Autonomous Operations 02 - Turn signals into understanding, action, and continuous improvement",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "AUTONOMOUS OPERATIONS",
+        "Heading": "Turn signals into understanding, action, and continuous improvement",
+        "Cards": [
+          {
+            "reference": "cms://content/181b4e7d882d3ddbf21a8598d8a6e325"
+          },
+          {
+            "reference": "cms://content/1cc493c06d729e4aa91ca5751185c480"
+          },
+          {
+            "reference": "cms://content/1845015ad594da6eb5cc58ba59ae7ceb"
+          },
+          {
+            "reference": "cms://content/43c21bfe7e26368cfd1df587e8b590e3"
+          }
+        ]
+      }
+    },
+    {
+      "key": "99c1b2409434797a94f9b98dc554a93c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Autonomous Operations 03 - Build a complete view of your digital environment",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "OBSERVE",
+        "Heading": "Build a complete view of your digital environment",
+        "Body": {
+          "html": "<p>New Relic brings telemetry, services, dependencies, changes, releases, and business context together—giving teams and AI more complete, live views of digital environments.</p>"
+        },
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/13d061f08609e5bc291f3e13e30db4d4"
+        }
+      }
+    },
+    {
+      "key": "563150e21fdd9735bd2df961ee0da2ef",
+      "contentType": "NerImageTextRow",
+      "displayName": "Autonomous Operations 04 - Separate what matters from the noise",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "DETECT",
+        "Heading": "Separate what matters from the noise",
+        "Body": {
+          "html": "<p>Our platform continuously analyzes operational signals to identify meaningful changes, anomalies, and related incidents to help you reduce noise, prioritize, and stay focussed on what matters most.</p>"
+        },
+        "Button": {
+          "text": "Explore New Relic Alerts",
+          "url": "cms://content/19dde00c57c69d5a595f61167a017940"
+        }
+      }
+    },
+    {
+      "key": "09d36c2f9ce38091dab16434943e87e2",
+      "contentType": "NerImageTextRow",
+      "displayName": "Autonomous Operations 05 - Turn signals into operational understanding",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "EXPLAIN",
+        "Heading": "Turn signals into operational understanding",
+        "Body": {
+          "html": "<p>New Relic Ground Truth connects telemetry with dependencies, changes, incidents, ownership, and business context to help humans and AI understand what happened, why it happened, and what contributed to an issue.</p>"
+        },
+        "Button": {
+          "text": "Explore Ground Truth",
+          "url": "cms://content/82a38fd4c4707b33a87cc4d7a4f68745"
+        }
+      }
+    },
+    {
+      "key": "d2178332052d0690d501b5157d5967f8",
+      "contentType": "NerImageTextRow",
+      "displayName": "Autonomous Operations 06 - Turn understanding into guided action",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "GUIDE",
+        "Heading": "Turn understanding into guided action",
+        "Body": {
+          "html": "<p>New Relic Autopilot uses its operational understanding of your environment to investigate issues, recommend evidence-backed next steps, and help teams coordinate approved workflows while keeping people in control.</p>"
+        },
+        "Button": {
+          "text": "Explore Autopilot",
+          "url": "cms://content/f2534043853b8f9169c5191ac1af319e"
+        }
+      }
+    },
+    {
+      "key": "396d13b79582cb6436684c7c3a566dc6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Autonomous Operations 07 - Turn every response into better operations",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "LEARN",
+        "Heading": "Turn every response into better operations",
+        "Body": {
+          "html": "<p>By learning from operational patterns, incidents, outcomes, and prior responses, New Relic continuously improves its detection, investigation, and guidance to teams on incident response.</p>"
+        },
+        "Button": {
+          "text": "Learn more",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    },
+    {
+      "key": "617c6fe6f0c366eb76bab664301343ad",
+      "contentType": "NerImageTextRow",
+      "displayName": "Autonomous Operations 08 - Connect understanding, action, and learning",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "ONE CONNECTED OPERATING MODEL",
+        "Heading": "Connect understanding, action, and learning",
+        "Body": {
+          "html": "<p>New Relic Autonomous Operations connects intelligent detection, operational understanding, AI-assisted action, and continuous learning in one operating model. Shared context, governance, and human oversight help teams move from raw signals to guided action with complete trust.</p>"
+        },
+        "Button": {
+          "text": "See how it works",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    },
+    {
+      "key": "3f7eb229bc55d8138d935c3270501d63",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Autonomous Operations 09 - Explore New Relic Autonomous Operations",
+      "properties": {
+        "Background": "dark",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Explore New Relic Autonomous Operations",
+        "Cards": [
+          {
+            "reference": "cms://content/58aee988604b0912b2873335ede39a89"
+          },
+          {
+            "reference": "cms://content/aa71a1baf6c91de1ce596a3a4eaefc75"
+          },
+          {
+            "reference": "cms://content/66eea05ed8a53aaef2bf3af86f505396"
+          },
+          {
+            "reference": "cms://content/3019d3a1b8eca0e89714204b57fb67cc"
+          }
+        ]
+      }
+    },
+    {
+      "key": "fa14b309e418d955c03cf808135d18d8",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Autonomous Operations 10 - Autonomous Operations FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Autonomous Operations FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/4b790bedde505655abb63fdcd7ec4951"
+          },
+          {
+            "reference": "cms://content/cb1da63d8b498e61716eb7feaceeff66"
+          },
+          {
+            "reference": "cms://content/be33238f78b7af6fc9a59f47b75e0b2e"
+          },
+          {
+            "reference": "cms://content/d1476ba458d5a20f7a802df046fdb52d"
+          },
+          {
+            "reference": "cms://content/00cb1bd7ccf832066d1f0d6fafb357c3"
+          },
+          {
+            "reference": "cms://content/e928c6ccd7cbd292b5452a20dd8a660e"
+          },
+          {
+            "reference": "cms://content/2b589f05657ca361544af004a9fb8f9b"
+          },
+          {
+            "reference": "cms://content/5e1d89c5b590a9e85e0ec53efc953660"
+          }
+        ]
+      }
+    }
+  ]
+}

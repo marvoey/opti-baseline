@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "0101d29d906b502cf1e9db620ca67b83"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e232e91bf0e8dc93a0d4dc37e531e850",
+      "contentType": "NerHeroBanner",
+      "displayName": "Events & Webinars 01 - Events for engineers, by engineers.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Events for engineers, by engineers.",
+        "Subheading": "We sponsor and host events worldwide that are designed to help engineers like you plan, build, deploy, and run great software. Take a look, then join us for an event soon.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "83311eab881af986e006f53d242c2d68",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Events & Webinars 02 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/e48170f4525c7fd35c2673379e9fbdf7"
+          },
+          {
+            "reference": "cms://content/72764d8f995b6ba8d579e7f2d966a7bc"
+          }
+        ]
+      }
+    },
+    {
+      "key": "b83d27d12fb225cccf511d1ae9d262d1",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Events & Webinars 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/3703a6a4d4e493eac1ba069b841f3cfb"
+          },
+          {
+            "reference": "cms://content/71e04025fd84e4c121934d1e3d0c0f8d"
+          },
+          {
+            "reference": "cms://content/33de2e30c27b324f836c4888577b724f"
+          },
+          {
+            "reference": "cms://content/27747b95a057629bd7a9a504e0e5eb81"
+          },
+          {
+            "reference": "cms://content/40b1dbd266a95ddb5490940d7652bcaa"
+          },
+          {
+            "reference": "cms://content/79529980114d569a29dcf6271dac919a"
+          },
+          {
+            "reference": "cms://content/7cc700ead1de9099771854a73829fa3d"
+          },
+          {
+            "reference": "cms://content/f3384bb66c9b6ee003a833a52c3f3e1c"
+          },
+          {
+            "reference": "cms://content/8a01885cad34be99362f19f53ca6bc6c"
+          },
+          {
+            "reference": "cms://content/e30c979d2b698f36031258dd8db37936"
+          },
+          {
+            "reference": "cms://content/bed5e96348c3dfe5e4d231a87de3a6a5"
+          },
+          {
+            "reference": "cms://content/78a27d35faf23c1edf15b0d18879b54b"
+          }
+        ]
+      }
+    }
+  ]
+}

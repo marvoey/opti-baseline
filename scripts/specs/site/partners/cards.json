@@ -1,0 +1,36 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "23b44cc70c8f15b44e79983920fe323e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "163b3320ed6d2eddc93ee24dfd48d196",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Partners Card 1 - AWS Cloud Monitoring",
+      "properties": {
+        "Title": "AWS Cloud Monitoring",
+        "Text": "Monitor and analyze performance across AWS services",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/1cc75e87b914455ed44b48582012f987"
+        }
+      }
+    },
+    {
+      "key": "1a7ba5a9e8333b6700510956bd3f4910",
+      "contentType": "NerFeatureCard",
+      "displayName": "Cloud Partners Card 2 - Google Cloud Monitoring",
+      "properties": {
+        "Title": "Google Cloud Monitoring",
+        "Text": "Unified visibility across applications and GCP services",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/d3aef1d75b7cd2d756e0041f10bf798e"
+        }
+      }
+    }
+  ]
+}

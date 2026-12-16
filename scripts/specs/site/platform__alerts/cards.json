@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "cd6cdc34cf86b5669548709d9d9ba149"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "97536f12ee7f858fca941c162bfca7d4",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 02.1 - Zero configuration",
+      "properties": {
+        "Title": "Zero configuration",
+        "Text": "Automatically discover high-value alert conditions from your telemetry without manual configuration."
+      }
+    },
+    {
+      "key": "c3804bd94144ab8583420a5eec176071",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 02.2 - Adaptive thresholds",
+      "properties": {
+        "Title": "Adaptive thresholds",
+        "Text": "Continuously tune alert thresholds using historical behavior to reduce false positives."
+      }
+    },
+    {
+      "key": "74b10a33e2195d30ad4e00e3dd07206d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 02.3 - Close coverage gaps",
+      "properties": {
+        "Title": "Close coverage gaps",
+        "Text": "Identify monitoring gaps and “silent” services before they become production incidents."
+      }
+    },
+    {
+      "key": "7f7804751c30f9954bb6dedc5a613bf6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 02.4 - Explainable recommendations",
+      "properties": {
+        "Title": "Explainable recommendations",
+        "Text": "Maintain transparency with explainable AI recommendations that engineers can confidently adopt."
+      }
+    },
+    {
+      "key": "09072f7fdbe992e9e70cebd12a5c6ff9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 08.1 - New Relic Smart Alerts blog",
+      "properties": {
+        "Title": "New Relic Smart Alerts blog",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/smart-alerts-for-reliable-detection-at-scale"
+        }
+      }
+    },
+    {
+      "key": "cc7a0222187d525d3df675621533c6e5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 08.2 - New Relic Compound Alerts Introduction blog",
+      "properties": {
+        "Title": "New Relic Compound Alerts Introduction blog",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/introducing-new-relic-compound-alerts"
+        }
+      }
+    },
+    {
+      "key": "de220286e489628447a41853253268ab",
+      "contentType": "NerFeatureCard",
+      "displayName": "Alerts Card 08.3 - New Relic alerts Documentation",
+      "properties": {
+        "Title": "New Relic alerts Documentation",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/alerts/overview/"
+        }
+      }
+    }
+  ]
+}

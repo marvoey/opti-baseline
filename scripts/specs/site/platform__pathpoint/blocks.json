@@ -1,0 +1,146 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "338a132144461e8357912808cfad0378"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e6205011ce21765161012b874d9117ae",
+      "contentType": "NerHeroBanner",
+      "displayName": "Business Observability 01 - Business observability mapped to your customer journeys",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Business observability mapped to your customer journeys",
+        "Subheading": "Visually map end-to-end customer journeys and measure real-time business impact the moment technical issues occur.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "143a61054424d8735513fcdb8d225c36",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Business Observability 02 - Connect customer experience, app health, and business outcomes in one…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "What is Pathpoint?",
+        "Heading": "Connect customer experience, app health, and business outcomes in one view",
+        "Cards": [
+          {
+            "reference": "cms://content/fcd379fddb62c470a587cdca4f1ce430"
+          },
+          {
+            "reference": "cms://content/92aa3db05e429a9173c47ca69c0de378"
+          },
+          {
+            "reference": "cms://content/5e020d411333bb0a07a8e021e031bd10"
+          },
+          {
+            "reference": "cms://content/1bc3bcab60c5fda433d4555014b368e8"
+          }
+        ]
+      }
+    },
+    {
+      "key": "8012a7253bce951937ab60d175727932",
+      "contentType": "NerImageTextRow",
+      "displayName": "Business Observability 03 - Connect every step from promo click to delivery",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Retail and Digital Commerce",
+        "Heading": "Connect every step from promo click to delivery",
+        "Body": {
+          "html": "<ul><li>View browsing, cart additions, checkout, and fulfillment in real time</li><li>Quantify immediate revenue loss caused by latency and payment errors</li><li>Monitor applications, APIs, and services supporting each journey step</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "826a221a43d8b119b56f9011d6136987",
+      "contentType": "NerImageTextRow",
+      "displayName": "Business Observability 04 - Ensure seamless playback from click to stream",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Streaming Media",
+        "Heading": "Ensure seamless playback from click to stream",
+        "Body": {
+          "html": "<ul><li>Track playback quality across device types, OS versions, and apps</li><li>Monitor CDN response times, cache hits, and stream throughput</li><li>Link technical buffering metrics to user retention and engagement</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "c091fcff9baabdbf8f0e5ad31eac77c6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Business Observability 05 - Isolate root causes across complex financial flows",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Fintech and Banking",
+        "Heading": "Isolate root causes across complex financial flows",
+        "Body": {
+          "html": "<ul><li>Monitor account opening, document verification, and activation steps</li><li>Isolate latency points across payment gateways and banking APIs</li><li>Detect drop-offs and friction before revenue and trust are lost</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "333ff9bfc86c0070f7111a492e991be6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Business Observability 06 - Align player experience with in-game monetization",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Gaming",
+        "Heading": "Align player experience with in-game monetization",
+        "Body": {
+          "html": "<ul><li>Track game telemetry alongside real-time business and revenue KPIs</li><li>Monitor matchmakers, multiplayer servers, and store transactions</li><li>Identify friction points causing churn or abandoned microtransactions</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "3de470901a73ecedcdf0ceba0d257388",
+      "contentType": "NerTestimonial",
+      "displayName": "Business Observability 07 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/49d920bfc5b734b9c68c75898956551a"
+          }
+        ]
+      }
+    },
+    {
+      "key": "9db666b89f31b71db6d94529d6b5cf83",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Business Observability 08 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/637d530ea55f18697ad209d9f424c77b"
+          },
+          {
+            "reference": "cms://content/07a9369f6b3b8260feb6d543d2644efc"
+          },
+          {
+            "reference": "cms://content/c0f7f79986911a5f711c6160108a4f07"
+          }
+        ]
+      }
+    }
+  ]
+}

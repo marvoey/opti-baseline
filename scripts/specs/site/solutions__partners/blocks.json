@@ -1,0 +1,47 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "e191a104ad777db84f2c9710bd2ea796"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e54a99fa1487cce5f9bacaeea5303a25",
+      "contentType": "NerHeroBanner",
+      "displayName": "Partner Solutions 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Partner Solutions",
+        "Subheading": "New Relic with the cloud platforms and tools you already use.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "4611588d04f81c16a284b265bcdf9216",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Partner Solutions 02 - Explore",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Explore partner solutions",
+        "Cards": [
+          {
+            "reference": "cms://content/267b92ae9340f66ff000c1697947eb32"
+          },
+          {
+            "reference": "cms://content/316c93245c5f7c147b6cb7cae3c51b8e"
+          }
+        ]
+      }
+    }
+  ]
+}

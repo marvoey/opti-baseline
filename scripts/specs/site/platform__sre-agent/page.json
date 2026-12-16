@@ -1,0 +1,40 @@
+{
+  "page": "1a91dd734bdbcb3753ae9f5b22fba24d",
+  "path": "/platform/sre-agent/",
+  "locale": "en",
+  "displayName": "SRE Agent",
+  "routeSegment": "sre-agent",
+  "properties": {
+    "MetaTitle": "SRE Agent",
+    "MetaDescription": "New Relic SRE Agent uses AI-driven automation to detect issues, explain incidents, and guide remediation. Reduce MTTR and improve reliability with intelligent SRE workflows.",
+    "Content": [
+      {
+        "reference": "cms://content/2ff6cfd8256077b0159aa4f03367f6fe"
+      },
+      {
+        "reference": "cms://content/f9f500ff34e5089bfcfdc18a431e7f72"
+      },
+      {
+        "reference": "cms://content/bd0bdccd4c0f1792ec36d8cc45ad97df"
+      },
+      {
+        "reference": "cms://content/9e9d6f260036df159aea5d1226012c27"
+      },
+      {
+        "reference": "cms://content/b05c4394c26d4bab3cc90fb82562f99d"
+      },
+      {
+        "reference": "cms://content/a39cdc11ef65f8d263ac5f772939d174"
+      },
+      {
+        "reference": "cms://content/8201ce9287054da0839dfbfd4c96b18b"
+      },
+      {
+        "reference": "cms://content/3239b4188b0f43ad28a4d1446822ba4d"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

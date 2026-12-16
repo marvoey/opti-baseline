@@ -1,0 +1,317 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "d3c6a66c6476d531521bcd748fc785df"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d26043a820d6824a34eeb046a421acb7",
+      "contentType": "NerLogo",
+      "displayName": "AWS Cloud Monitoring Logo 02.1 - AB Inbev",
+      "properties": {
+        "CompanyName": "AB Inbev",
+        "Link": {
+          "text": "AB Inbev",
+          "url": "https://newrelic.com/customers/abinbev"
+        }
+      }
+    },
+    {
+      "key": "5066a594552a3fdde0ea144097b7aba7",
+      "contentType": "NerLogo",
+      "displayName": "AWS Cloud Monitoring Logo 02.2 - Skyscanner",
+      "properties": {
+        "CompanyName": "Skyscanner",
+        "Link": {
+          "text": "Skyscanner",
+          "url": "https://newrelic.com/customers/skyscanner"
+        }
+      }
+    },
+    {
+      "key": "3defd2dcea55de57d366c31bb3236b6e",
+      "contentType": "NerLogo",
+      "displayName": "AWS Cloud Monitoring Logo 02.3 - Ocado",
+      "properties": {
+        "CompanyName": "Ocado",
+        "Link": {
+          "text": "Ocado",
+          "url": "https://newrelic.com/customers/ocado"
+        }
+      }
+    },
+    {
+      "key": "0cd82ea8a4418dbaa8e229ad4b6286a4",
+      "contentType": "NerLogo",
+      "displayName": "AWS Cloud Monitoring Logo 02.4 - Infomedia",
+      "properties": {
+        "CompanyName": "Infomedia",
+        "Link": {
+          "text": "Infomedia",
+          "url": "https://newrelic.com/customers/infomedia"
+        }
+      }
+    },
+    {
+      "key": "32374a49dac843026e0a6cdbe235bf0d",
+      "contentType": "NerLogo",
+      "displayName": "AWS Cloud Monitoring Logo 02.5 - Entrada",
+      "properties": {
+        "CompanyName": "Entrada",
+        "Link": {
+          "text": "Entrada",
+          "url": "https://newrelic.com/customers/entrata"
+        }
+      }
+    },
+    {
+      "key": "8942b4537083e378f56bfa468f9b2859",
+      "contentType": "NerLogo",
+      "displayName": "AWS Cloud Monitoring Logo 02.6 - 10x Banking",
+      "properties": {
+        "CompanyName": "10x Banking",
+        "Link": {
+          "text": "10x Banking",
+          "url": "https://www.youtube.com/watch?v=ePFijHv4IKQ"
+        }
+      }
+    },
+    {
+      "key": "16ddcedd359ee79cfecc195fe5f1ba66",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 04.1 - Accelerate cloud migration.",
+      "properties": {
+        "Title": "Accelerate cloud migration.",
+        "Text": "Speed cloud migration with observability to reduce risks at every step."
+      }
+    },
+    {
+      "key": "5f5063dc24bb0b38e630e21b8dcc35e8",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 04.2 - Get in touch.",
+      "properties": {
+        "Title": "Get in touch.",
+        "Text": "Explore how to monitor your AWS environment with New Relic.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    },
+    {
+      "key": "8555beef41d4603ce68e73ba51097b7e",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 04.3 - Easily fix cloud issues.",
+      "properties": {
+        "Title": "Easily fix cloud issues.",
+        "Text": "Understand dependencies across infrastructure, apps, and end users to fix issues faster."
+      }
+    },
+    {
+      "key": "d4011776a46de72b3e0bb3655753e82d",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 04.4 - Quickstart integrations.",
+      "properties": {
+        "Title": "Quickstart integrations.",
+        "Text": "Launch integrations, including SageMaker, EC2, ECS, EKS, Lambda, Fargate, and more."
+      }
+    },
+    {
+      "key": "235b65e81f89b2ef57a8cfdba4b0fe83",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 04.5 - Rightsize your services.",
+      "properties": {
+        "Title": "Rightsize your services.",
+        "Text": "Fine-tune resources based on key performance indicators with minimal effort."
+      }
+    },
+    {
+      "key": "97cb25382028f5ea0feab334dd8f7374",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 04.6 - Gain instant insights.",
+      "properties": {
+        "Title": "Gain instant insights.",
+        "Text": "Instantly see all your AWS telemetry on a single UI for more efficient workflows."
+      }
+    },
+    {
+      "key": "73986b9606b37406be385f5ab187c8ac",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 09.1 - Credit Sense slashed MTTD by 80%.",
+      "properties": {
+        "Title": "Credit Sense slashed MTTD by 80%.",
+        "Body": {
+          "html": "<p><strong>Reduced MTTD</strong></p><p>Platform company used New Relic to quickly achieve full visibility across its AWS environment.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/credit-sense-observability-critical-business-infrastructure"
+        }
+      }
+    },
+    {
+      "key": "49ccf2035a95f4f9e79786a959144cf4",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 09.2 - Infomedia decreases AWS costs by 40%.",
+      "properties": {
+        "Title": "Infomedia decreases AWS costs by 40%.",
+        "Body": {
+          "html": "<p><strong>Reduced Cloud Costs</strong></p><p>SaaS company uses New Relic for insights to improve their products and retain customer satisfaction.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/infomedia"
+        }
+      }
+    },
+    {
+      "key": "5224b4d5a26a11a7f6a12ce9fdc5aa45",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 09.3 - Entrata reduces severe incidents to 0.",
+      "properties": {
+        "Title": "Entrata reduces severe incidents to 0.",
+        "Body": {
+          "html": "<p><strong>Reduced Error Rate</strong></p><p>Property management software company chose New Relic to help them migrate to AWS.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/entrata"
+        }
+      }
+    },
+    {
+      "key": "9891cfd2ae1bd9958720d582b22415f6",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 10.1 - Amazon CloudWatch Metric Streams",
+      "properties": {
+        "Title": "Amazon CloudWatch Metric Streams",
+        "Button": {
+          "text": "Install",
+          "url": "https://newrelic.com/instant-observability/amazon-cloudwatch-metric-streams"
+        }
+      }
+    },
+    {
+      "key": "1d0cafaa3cf5faeb5d6d2f3665188b61",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 10.2 - Amazon EC2",
+      "properties": {
+        "Title": "Amazon EC2",
+        "Button": {
+          "text": "Install",
+          "url": "https://newrelic.com/instant-observability/aws-ec2"
+        }
+      }
+    },
+    {
+      "key": "43f48227984c0067ed492f69a90dc733",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 10.3 - Amazon RDS",
+      "properties": {
+        "Title": "Amazon RDS",
+        "Button": {
+          "text": "Install",
+          "url": "https://newrelic.com/instant-observability/aws-rds"
+        }
+      }
+    },
+    {
+      "key": "37975651905167fc1c8c3aa28c930441",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 10.4 - Amazon ECS",
+      "properties": {
+        "Title": "Amazon ECS",
+        "Button": {
+          "text": "Install",
+          "url": "https://newrelic.com/instant-observability/aws-ecs-ecr"
+        }
+      }
+    },
+    {
+      "key": "3a5e25b6367a40a02cb96264e6dc2e45",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 10.5 - Amazon EKS on Fargate",
+      "properties": {
+        "Title": "Amazon EKS on Fargate",
+        "Button": {
+          "text": "Install",
+          "url": "https://newrelic.com/instant-observability/amazon-eks-on-aws-fargate"
+        }
+      }
+    },
+    {
+      "key": "908552a3701f977bc5591354037176d7",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 10.6 - Amazon Sagemaker",
+      "properties": {
+        "Title": "Amazon Sagemaker",
+        "Button": {
+          "text": "Install",
+          "url": "https://newrelic.com/instant-observability/amazon-sagemaker"
+        }
+      }
+    },
+    {
+      "key": "8d4bb86408aa98b1ec002d6782d06fee",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 11.1 - New Relic on AWS Marketplace",
+      "properties": {
+        "Title": "New Relic on AWS Marketplace",
+        "Button": {
+          "text": "AWS",
+          "url": "https://aws.amazon.com/marketplace/pp/prodview-yg3ykwh5tmolg"
+        }
+      }
+    },
+    {
+      "key": "21b237bec1a4568ebaeda06de42428be",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 11.2 - A Billion Dollars Transacted: A Partnership Built for What's Next",
+      "properties": {
+        "Title": "A Billion Dollars Transacted: A Partnership Built for What's Next",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/news/aws-partnership-milestone"
+        }
+      }
+    },
+    {
+      "key": "1fde5a7c58672ca3e5311f85f34865a6",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 11.3 - Autonomous AI Ops with AWS DevOps Agent and New Relic",
+      "properties": {
+        "Title": "Autonomous AI Ops with AWS DevOps Agent and New Relic",
+        "Button": {
+          "text": "Webinar",
+          "url": "https://newrelic.com/events/2026-06-08/autonomous-ai-ops-with-aws-devops-agent-and-new-relic-on-demand"
+        }
+      }
+    },
+    {
+      "key": "55d5da616875f0cb36b4f0a0b3f318ee",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 11.4 - Supercharge SAP on AWS: Intelligent Observability for the hybrid ente…",
+      "properties": {
+        "Title": "Supercharge SAP on AWS: Intelligent Observability for the hybrid enterprise",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/news/supercharge-sap-on-aws-intelligent-observability-for-the-hybrid-enterprise"
+        }
+      }
+    },
+    {
+      "key": "08fccb340cb47cd71251aeb1d516fbe2",
+      "contentType": "NerFeatureCard",
+      "displayName": "AWS Cloud Monitoring Card 11.5 - How New Relic uses AWS GameDay to accelerate its pipeline",
+      "properties": {
+        "Title": "How New Relic uses AWS GameDay to accelerate its pipeline",
+        "Button": {
+          "text": "Case Study",
+          "url": "https://aws.amazon.com/partners/success/new-relic-gameday/"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "page": "55bfd38dc9d7c15bb18f39740eb691f5",
+  "path": "/platform/logs-platform/",
+  "locale": "en",
+  "displayName": "Logs and Platform Capabilities",
+  "routeSegment": "logs-platform",
+  "properties": {
+    "MetaTitle": "Logs and Platform Capabilities",
+    "MetaDescription": "Logs, dashboards, alerts and the platform capabilities that tie all of your telemetry together.",
+    "Content": [
+      {
+        "reference": "cms://content/bb64306e0a8c7a1e7e3e6a34d449ba54"
+      },
+      {
+        "reference": "cms://content/baf83bc98a03a497ddc7bb640d5033bb"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

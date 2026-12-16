@@ -1,0 +1,22 @@
+{
+  "page": "dbac020d096a78b1067104871f731b13",
+  "path": "/solutions/",
+  "locale": "en",
+  "displayName": "Solutions",
+  "routeSegment": "solutions",
+  "properties": {
+    "MetaTitle": "Solutions",
+    "MetaDescription": "Observability solutions for every use case, technology and industry.",
+    "Content": [
+      {
+        "reference": "cms://content/1cd4118c1a2664bb73b7972d7d512972"
+      },
+      {
+        "reference": "cms://content/1dc145baad918c0dfc11cf61cdb85703"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

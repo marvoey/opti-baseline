@@ -1,0 +1,46 @@
+{
+  "page": "5a1ae56b40c7dddc33f24668f30552d4",
+  "path": "/platform/autonomous-operations/",
+  "locale": "en",
+  "displayName": "Autonomous Operations",
+  "routeSegment": "autonomous-operations",
+  "properties": {
+    "MetaTitle": "Autonomous Operations",
+    "MetaDescription": "Turn observability into understanding and guided action with New Relic Autonomous Operations, helping you detect, explain, respond, and improve.",
+    "Content": [
+      {
+        "reference": "cms://content/05274307547ae20c7fe60bb69ef60a9b"
+      },
+      {
+        "reference": "cms://content/82d1b6d371007b1eafaf0a2655b27791"
+      },
+      {
+        "reference": "cms://content/99c1b2409434797a94f9b98dc554a93c"
+      },
+      {
+        "reference": "cms://content/563150e21fdd9735bd2df961ee0da2ef"
+      },
+      {
+        "reference": "cms://content/09d36c2f9ce38091dab16434943e87e2"
+      },
+      {
+        "reference": "cms://content/d2178332052d0690d501b5157d5967f8"
+      },
+      {
+        "reference": "cms://content/396d13b79582cb6436684c7c3a566dc6"
+      },
+      {
+        "reference": "cms://content/617c6fe6f0c366eb76bab664301343ad"
+      },
+      {
+        "reference": "cms://content/3f7eb229bc55d8138d935c3270501d63"
+      },
+      {
+        "reference": "cms://content/fa14b309e418d955c03cf808135d18d8"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

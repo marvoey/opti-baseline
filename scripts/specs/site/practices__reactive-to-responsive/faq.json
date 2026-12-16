@@ -1,0 +1,54 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "3cbea4edebdeebc5edca69ee164deaf8"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "385b385dcf76bc7ebbc33f1fdabe2a4f",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE FAQ 10.1 - What are some symptoms of poor alert quality?",
+      "properties": {
+        "Question": "What are some symptoms of poor alert quality?",
+        "Answer": {
+          "html": "<p>There are a few:</p><ol><li>If you hear about business-impacting issues from your customers instead of from your observability platform. </li><li>Urgent alerts are missed due to noise. </li><li>Issues recur and are never fixed.</li></ol>"
+        }
+      }
+    },
+    {
+      "key": "9b81baa3fbbacfb835d4c385f41788a7",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE FAQ 10.2 - What causes alert fatigue? What is the effect of alert fatigue?",
+      "properties": {
+        "Question": "What causes alert fatigue? What is the effect of alert fatigue?",
+        "Answer": {
+          "html": "<p>A: Having too many open alerts and notifications. This conditions teams to distrust and, therefore, ignore alerts, so important issues get lost in the noise.</p>"
+        }
+      }
+    },
+    {
+      "key": "d44249618cecaea38d1f65d577586758",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE FAQ 10.3 - What are some examples of alerts that contribute to noise and alert f…",
+      "properties": {
+        "Question": "What are some examples of alerts that contribute to noise and alert fatigue?",
+        "Answer": {
+          "html": "<p>Alerts that fire and stay open for a long time (a day, week, etc.). Also, flapping alerts that fire and resolve within 5 minutes.</p>"
+        }
+      }
+    },
+    {
+      "key": "a6767c9b4162653866b120806de6e18b",
+      "contentType": "NerFaqItem",
+      "displayName": "SRE FAQ 10.4 - What’s a “quality alert”?",
+      "properties": {
+        "Question": "What’s a “quality alert”?",
+        "Answer": {
+          "html": "<p>A quality alert motivates action and engagement.</p>"
+        }
+      }
+    }
+  ]
+}

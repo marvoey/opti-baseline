@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "e794d2b1e3134023d95e77d9847c727a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "181b4e7d882d3ddbf21a8598d8a6e325",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 02.1 - Observe everything",
+      "properties": {
+        "Title": "Observe everything",
+        "Text": "Bring telemetry, services, dependencies, changes, and business context together."
+      }
+    },
+    {
+      "key": "1cc493c06d729e4aa91ca5751185c480",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 02.2 - Detect what matters",
+      "properties": {
+        "Title": "Detect what matters",
+        "Text": "Identify meaningful signals and reduce noise before issues become larger incidents."
+      }
+    },
+    {
+      "key": "1845015ad594da6eb5cc58ba59ae7ceb",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 02.3 - Understand and guide",
+      "properties": {
+        "Title": "Understand and guide",
+        "Text": "Connect signals with context to understand issues and guide the next step."
+      }
+    },
+    {
+      "key": "43c21bfe7e26368cfd1df587e8b590e3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 02.4 - Learn and improve",
+      "properties": {
+        "Title": "Learn and improve",
+        "Text": "Turn operational patterns and outcomes into continuously better operations."
+      }
+    },
+    {
+      "key": "58aee988604b0912b2873335ede39a89",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 09.1 - Smart alerts: your AI doesn’t need more intelligence. It needs more c…",
+      "properties": {
+        "Title": "Smart alerts: your AI doesn’t need more intelligence. It needs more context.",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    },
+    {
+      "key": "aa71a1baf6c91de1ce596a3a4eaefc75",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 09.2 - New Relic Autopilot brings Autonomous Operations to life",
+      "properties": {
+        "Title": "New Relic Autopilot brings Autonomous Operations to life",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-autopilot-autonomous-operations"
+        }
+      }
+    },
+    {
+      "key": "66eea05ed8a53aaef2bf3af86f505396",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 09.3 - New Relic Ground Truth: Your AI needs operational context",
+      "properties": {
+        "Title": "New Relic Ground Truth: Your AI needs operational context",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-ground-truth"
+        }
+      }
+    },
+    {
+      "key": "3019d3a1b8eca0e89714204b57fb67cc",
+      "contentType": "NerFeatureCard",
+      "displayName": "Autonomous Operations Card 09.4 - New Relic Smart Alerts: Intelligent recommendations powered by histor…",
+      "properties": {
+        "Title": "New Relic Smart Alerts: Intelligent recommendations powered by historical telemetry",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-smart-alerts"
+        }
+      }
+    }
+  ]
+}

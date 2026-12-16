@@ -1,0 +1,130 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "fb4c962e710600c146a4d24b08a9c704"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "6b97c3e8314a00f870571c7a678dca72",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 02.1 - Easily benchmark web vitals.",
+      "properties": {
+        "Title": "Easily benchmark web vitals.",
+        "Text": "Check performance metrics against industry standards to spot underperforming pages in a snap."
+      }
+    },
+    {
+      "key": "ae51753d5b4faa9cac2ad4054d1f44a5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 02.2 - See every user experience, everywhere.",
+      "properties": {
+        "Title": "See every user experience, everywhere.",
+        "Text": "Track page performance across all regions with filterable maps of global usage."
+      }
+    },
+    {
+      "key": "2814b933a65efaf395d983dc1be2e322",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 02.3 - Track how error rates affect new deploys.",
+      "properties": {
+        "Title": "Track how error rates affect new deploys.",
+        "Text": "See immediately if error rates spike after a change to quickly roll back the deployment."
+      }
+    },
+    {
+      "key": "6298160f2be3ac13bd2e6c7c5b919a91",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 02.4 - Know how browsers or devices affect UX.",
+      "properties": {
+        "Title": "Know how browsers or devices affect UX.",
+        "Text": "Pinpoint how users with different systems perceive your site, and quickly identify negative experiences."
+      }
+    },
+    {
+      "key": "3cc18b168aa2def68169b00ae851a8cc",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 09.1 - Core Web Vitals",
+      "properties": {
+        "Title": "Core Web Vitals",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://one.newrelic.com/launcher/catalog-pack-details.launcher/?pane=eyJuZXJkbGV0SWQiOiJjYXRhbG9nLXBhY2stZGV0YWlscy5jYXRhbG9nLXBhY2stY29udGVudHMiLCJxdWlja3N0YXJ0SWQiOiI1Y2YzMzExNS0xZTk5LTRkN2EtYTg0ZS1mZDk4ZGY4MTQwOWEifQ=="
+        }
+      }
+    },
+    {
+      "key": "291ff758b2c7a819d2cd24fd73636cca",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 09.2 - Browser Segment Investigation",
+      "properties": {
+        "Title": "Browser Segment Investigation",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://one.newrelic.com/launcher/catalog-pack-details.launcher/?pane=eyJuZXJkbGV0SWQiOiJjYXRhbG9nLXBhY2stZGV0YWlscy5jYXRhbG9nLXBhY2stY29udGVudHMiLCJxdWlja3N0YXJ0SWQiOiJlYjI0ZTIzNC05MGFhLTQ5MDgtOTcyZC02NGQ2ZDU2YjU1N2UifQ=="
+        }
+      }
+    },
+    {
+      "key": "2d63c794b26213f3594f6a29e6b6e18b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 09.3 - Customer Experience Bottom-of-the-Funnel Analysis",
+      "properties": {
+        "Title": "Customer Experience Bottom-of-the-Funnel Analysis",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://one.newrelic.com/launcher/catalog-pack-details.launcher/?pane=eyJuZXJkbGV0SWQiOiJjYXRhbG9nLXBhY2stZGV0YWlscy5jYXRhbG9nLXBhY2stY29udGVudHMiLCJxdWlja3N0YXJ0SWQiOiI4ZDMzOWFhNy02OWUzLTRlZmEtYWJjMi05ZWJhNjAwZGI5MWMifQ=="
+        }
+      }
+    },
+    {
+      "key": "71560602c78ad27d0a0d967a4e891fb9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 09.4 - Browser Examples",
+      "properties": {
+        "Title": "Browser Examples",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://one.newrelic.com/launcher/catalog-pack-details.launcher/?pane=eyJuZXJkbGV0SWQiOiJjYXRhbG9nLXBhY2stZGV0YWlscy5jYXRhbG9nLXBhY2stY29udGVudHMiLCJxdWlja3N0YXJ0SWQiOiI3MjFmZDI1OC0zMjZkLTQxZjQtOGY1ZC0wZDU1MzhhYzc0ODcifQ=="
+        }
+      }
+    },
+    {
+      "key": "70c7cc1558b870702e450cdcf04f58b7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 11.1 - Browser monitoring, refreshed: Troubleshoot web page performance quic…",
+      "properties": {
+        "Title": "Browser monitoring, refreshed: Troubleshoot web page performance quickly",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/nerdlog/updates-to-browser-monitoring"
+        }
+      }
+    },
+    {
+      "key": "ef65f33bd982df842e1692bf7b60c076",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 11.2 - Browser monitoring for social impact: New Relic for social good",
+      "properties": {
+        "Title": "Browser monitoring for social impact: New Relic for social good",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/nerd-life/browser-monitoring-nonprofits"
+        }
+      }
+    },
+    {
+      "key": "9d2b36f7a22f8e873b6b8a12da3bcecf",
+      "contentType": "NerFeatureCard",
+      "displayName": "Browser Monitoring Card 11.3 - Tips for troubleshooting distributed tracing for browser monitoring",
+      "properties": {
+        "Title": "Tips for troubleshooting distributed tracing for browser monitoring",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/how-to-relic/distributed-trace-browser-monitoring"
+        }
+      }
+    }
+  ]
+}

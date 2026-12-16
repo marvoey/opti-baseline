@@ -1,0 +1,100 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "8daa9fe379f2bda88e77d62b85bff56c"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "f88bb28a6f6070b97813bdd636f6e2aa",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 02.1 - All-in-one observability",
+      "properties": {
+        "Title": "All-in-one observability",
+        "Text": "Access to over 30+ capabilities so you can monitor your applications and infrastructure"
+      }
+    },
+    {
+      "key": "9b280b0187c841e12a430baa677762e2",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 02.2 - Generous free tier",
+      "properties": {
+        "Title": "Generous free tier",
+        "Text": "500 GB per month and three full platform users for collaborative projects"
+      }
+    },
+    {
+      "key": "4bc4b233155905a33b23294a766d6779",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 02.3 - Student-centered content",
+      "properties": {
+        "Title": "Student-centered content",
+        "Text": "Monthly newsletter with the latest news and resources for students"
+      }
+    },
+    {
+      "key": "841c7852d812b10f0006407790e34eae",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 02.4 - Certifications and training",
+      "properties": {
+        "Title": "Certifications and training",
+        "Text": "Exclusive training and workshop opportunities to become New Relic certified"
+      }
+    },
+    {
+      "key": "faa7bd4fe2fbb315449d54ff43933604",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 02.5 - Potential sponsorships",
+      "properties": {
+        "Title": "Potential sponsorships",
+        "Text": "Programs to support students who are leaders in their developer communities"
+      }
+    },
+    {
+      "key": "80ec52eebd039700b2fa2f222f272d89",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 02.6 - Human guidance",
+      "properties": {
+        "Title": "Human guidance",
+        "Text": "Office hours sessions to help you understand your data in the platform"
+      }
+    },
+    {
+      "key": "0d616a6826a9f449ad83030ff3facedc",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 08.1 - Your guide to Node.js monitoring",
+      "properties": {
+        "Title": "Your guide to Node.js monitoring",
+        "Button": {
+          "text": "Read Resource",
+          "url": "https://newrelic.com/blog/best-practices/nodejs-application-monitoring"
+        }
+      }
+    },
+    {
+      "key": "ab6ae7bb099f67202f6925e2f614dd6e",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 08.2 - What is observability?",
+      "properties": {
+        "Title": "What is observability?",
+        "Button": {
+          "text": "Read Resource",
+          "url": "https://newrelic.com/blog/best-practices/what-is-observability#toc-observability-vs-monitoring"
+        }
+      }
+    },
+    {
+      "key": "64f91ca8b0d0c6a58aba61632d2d6c84",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic for Students Card 08.3 - How to monitor a Next.js application",
+      "properties": {
+        "Title": "How to monitor a Next.js application",
+        "Button": {
+          "text": "Read Resource",
+          "url": "https://newrelic.com/blog/how-to-relic/nextjs-monitor-application-data"
+        }
+      }
+    }
+  ]
+}

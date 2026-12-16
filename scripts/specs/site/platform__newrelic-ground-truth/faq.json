@@ -1,0 +1,87 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "8041a7aa6aca04b2c3e28fc1bd5630f8"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "195c127d8e8cc9dee432c99a48a7d842",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.1 - What is New Relic Ground Truth?",
+      "properties": {
+        "Question": "What is New Relic Ground Truth?",
+        "Answer": {
+          "html": "<p>Ground Truth the trusted operational intelligence layer for autonomous operations. It continuously connects telemetry, dependencies, incidents, changes, services, and business context into unified operational understanding that AI systems and engineering teams can trust. By grounding AI in real operational context, New Relic Ground Truth enables more accurate recommendations, safer automation, and faster operational decisions.</p>"
+        }
+      }
+    },
+    {
+      "key": "2bf4dd420c0b0b4e74094fb72dc46979",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.2 - Why do AI agents need New Relic Ground Truth?",
+      "properties": {
+        "Question": "Why do AI agents need New Relic Ground Truth?",
+        "Answer": {
+          "html": "<p>AI is only as reliable as the operational context it receives. Without complete and trusted context, AI recommendations can be incomplete, inaccurate, or difficult to explain. New Relic Ground Truth enriches telemetry with operational relationships, historical changes, ownership data, dependencies, and business context, giving AI agents the information they need to make accurate, explainable, and trustworthy recommendations and actions.</p>"
+        }
+      }
+    },
+    {
+      "key": "e08288ad443a42254e39be75021b7c4e",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.3 - How does New Relic Ground Truth enable autonomous operations?",
+      "properties": {
+        "Question": "How does New Relic Ground Truth enable autonomous operations?",
+        "Answer": {
+          "html": "<p>New Relic Ground Truth provides the trusted operational foundation required for autonomous operations. By giving AI systems a unified understanding of applications, infrastructure, services, incidents, and business dependencies, organizations can automate investigations, recommendations, workflows, and operational actions with greater confidence, governance, and control.</p>"
+        }
+      }
+    },
+    {
+      "key": "3105582fc7b8d8f3110bc9d4d20f078e",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.4 - How is New Relic Ground Truth different from a CMDB or knowledge grap…",
+      "properties": {
+        "Question": "How is New Relic Ground Truth different from a CMDB or knowledge graph?",
+        "Answer": {
+          "html": "<p>Traditional CMDBs and knowledge graphs provide static inventories or manually maintained relationships that can quickly become outdated. New Relic Ground Truth continuously builds and updates a real-time operational understanding using live telemetry, dependencies, incidents, changes, and business context. Instead of documenting your environment, it reflects how your systems actually operate, giving AI and engineering teams trusted operational intelligence they can act on.</p>"
+        }
+      }
+    },
+    {
+      "key": "d63886f4c492da3131004864adc50091",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.5 - What operational data does New Relic Ground Truth unify?",
+      "properties": {
+        "Question": "What operational data does New Relic Ground Truth unify?",
+        "Answer": {
+          "html": "<p>New Relic Ground Truth continuously connects telemetry, application and infrastructure dependencies, incidents, deployments, configuration changes, ownership information, and business context into a single operational model. This unified understanding helps teams and AI systems see how changes in one part of the environment affect the rest of the business.</p>"
+        }
+      }
+    },
+    {
+      "key": "26e9ce22528b69f3fa1a1103f29d85fb",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.6 - How does New Relic Ground Truth improve AI accuracy?",
+      "properties": {
+        "Question": "How does New Relic Ground Truth improve AI accuracy?",
+        "Answer": {
+          "html": "<p>New Relic Ground Truth enriches AI with trusted operational context rather than isolated telemetry. By understanding relationships between services, infrastructure, recent changes, historical behavior, ownership, and business impact, AI can generate more accurate recommendations, provide explainable reasoning, reduce hallucinations, and automate with greater confidence.</p>"
+        }
+      }
+    },
+    {
+      "key": "9837949c38d8f2acbcff844869592786",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Ground Truth FAQ 07.7 - How does New Relic Ground Truth work with my existing tools and AI ec…",
+      "properties": {
+        "Question": "How does New Relic Ground Truth work with my existing tools and AI ecosystem?",
+        "Answer": {
+          "html": "<p>New Relic Ground Truth is designed to work across your existing technology stack. Through open standards, including MCP, it provides trusted operational intelligence to New Relic AI, third-party AI assistants, automation platforms, and engineering workflows. This allows organizations to extend operational context across their AI ecosystem without replacing existing tools.</p>"
+        }
+      }
+    }
+  ]
+}

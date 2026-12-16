@@ -1,0 +1,87 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "f63043137072cb318d288dbe2fc67180"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c965dae08cafc3151ae0549ee908eade",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.1 - What is New Relic alerts?",
+      "properties": {
+        "Question": "What is New Relic alerts?",
+        "Answer": {
+          "html": "<p>New Relic alerts is an intelligent alerting platform that helps engineering teams detect issues sooner, reduce alert noise, and respond faster. It combines AI-powered Smart Alerts, compound alerts, anomaly detection, predictive intelligence, and change context to surface the signals that matter most.</p>"
+        }
+      }
+    },
+    {
+      "key": "0cea1236cbc046d2acfd36ac0ed9d2b9",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.2 - How are Smart Alerts different from traditional threshold alerts?",
+      "properties": {
+        "Question": "How are Smart Alerts different from traditional threshold alerts?",
+        "Answer": {
+          "html": "<p>Smart Alerts use AI and historical behavior to automatically tune thresholds and identify meaningful issues without constant manual adjustment. This reduces false positives while ensuring critical incidents are detected quickly.</p>"
+        }
+      }
+    },
+    {
+      "key": "a587a29cc3bb630b271ee1d24daef6ea",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.3 - What are compound alerts?",
+      "properties": {
+        "Question": "What are compound alerts?",
+        "Answer": {
+          "html": "<p>Compound alerts correlate multiple alert conditions into a single high-confidence incident. Instead of generating several independent alerts for the same issue, they create one actionable signal that better represents the underlying operational problem.</p>"
+        }
+      }
+    },
+    {
+      "key": "09f3fb29c457ff94ece3a75a01bb6fd9",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.4 - How do Smart Alerts and compound alerts work together?",
+      "properties": {
+        "Question": "How do Smart Alerts and compound alerts work together?",
+        "Answer": {
+          "html": "<p>Smart Alerts identify the right operational signals, while compound alerts combine related signals into a single incident. Together they reduce alert fatigue, improve detection accuracy, and give responders better context for faster investigations.</p>"
+        }
+      }
+    },
+    {
+      "key": "8dada3fea09752bc035cfc79e4c17090",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.5 - What other detection capabilities are included?",
+      "properties": {
+        "Question": "What other detection capabilities are included?",
+        "Answer": {
+          "html": "<p>New Relic alerts also includes anomaly detection, outlier detection, predictive alerts, and change tracking. Together these capabilities detect abnormal behavior, forecast potential issues, identify unusual entities, and connect incidents to recent deployments or configuration changes.</p>"
+        }
+      }
+    },
+    {
+      "key": "112f91cfe11a97b30e3b6e8d25ef420a",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.6 - How does New Relic alerts support AI and autonomous operations?",
+      "properties": {
+        "Question": "How does New Relic alerts support AI and autonomous operations?",
+        "Answer": {
+          "html": "<p>Trusted alerts provide the high-confidence operational signals AI systems need. Smart Alerts and compound alerts help power Ground Truth, Autopilot, and future AI agents by replacing noisy telemetry with accurate, explainable operational intelligence.</p>"
+        }
+      }
+    },
+    {
+      "key": "1ee4f90ae80ff8ec1a51c5fdaa9c00ff",
+      "contentType": "NerFaqItem",
+      "displayName": "Alerts FAQ 09.7 - Can New Relic alerts scale across large organizations?",
+      "properties": {
+        "Question": "Can New Relic alerts scale across large organizations?",
+        "Answer": {
+          "html": "<p>Yes. New Relic alerts is designed for enterprise-scale environments, supporting thousands of services with centralized alert policies, automated routing, AI-powered detection, and consistent alerting practices across teams.</p>"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "d3cce2be5e9aca623e960034d73159c9"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "eb9937f9c3f14bcee3711b5446b94a49",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 02.1 - Track cluster resources.",
+      "properties": {
+        "Title": "Track cluster resources.",
+        "Text": "See it all—memory, CPU, storage, and networking across nodes and pods."
+      }
+    },
+    {
+      "key": "4129e5431a094ea2ad1a0190d2cd2ed7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 02.2 - Analyze cluster services.",
+      "properties": {
+        "Title": "Analyze cluster services.",
+        "Text": "Understand the performance of services such as ArgoCD, CoreDNS, Redis, and more."
+      }
+    },
+    {
+      "key": "9f4a0c25130ee12c8894a673cdc27d90",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 02.3 - Know resource health at a glance.",
+      "properties": {
+        "Title": "Know resource health at a glance.",
+        "Text": "Monitor right out of the box with pre-built dashboards and alerting."
+      }
+    },
+    {
+      "key": "5d29371474d997be5a7dcf3f9969c143",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 02.4 - Visualize data in Grafana.",
+      "properties": {
+        "Title": "Visualize data in Grafana.",
+        "Text": "Use open source charts, graphs, and alerts for Prometheus metrics."
+      }
+    },
+    {
+      "key": "29011f7d019746c5dc261f270eda46a7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 06.1 - Installing and Configuring New Relic’s Agent",
+      "properties": {
+        "Title": "Installing and Configuring New Relic’s Agent",
+        "Button": {
+          "text": "Start Now",
+          "url": "https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/install-configure-prometheus-agent/install-prometheus-agent/"
+        }
+      }
+    },
+    {
+      "key": "11dae71a07d731cd3c6b6fa4e1d8050e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 06.2 - Setting up Cluster Quickstart",
+      "properties": {
+        "Title": "Setting up Cluster Quickstart",
+        "Button": {
+          "text": "Start Now",
+          "url": "https://newrelic.com/instant-observability/kubernetes-prometheus"
+        }
+      }
+    },
+    {
+      "key": "c36ff17a82d1bf9f20f76f743b206387",
+      "contentType": "NerFeatureCard",
+      "displayName": "Prometheus Monitoring Card 06.3 - Setting up Cluster Services Quickstarts",
+      "properties": {
+        "Title": "Setting up Cluster Services Quickstarts",
+        "Button": {
+          "text": "Start Now",
+          "url": "https://newrelic.com/instant-observability/?search=prometheus"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "page": "2918bc6b5276a5d4e777af0147887a24",
+  "path": "/events/",
+  "locale": "en",
+  "displayName": "Events & Webinars",
+  "routeSegment": "events",
+  "properties": {
+    "MetaTitle": "Events",
+    "MetaDescription": "The global virtual event for engineers making the next generation of modern software. Master Observability & level up your game.",
+    "Content": [
+      {
+        "reference": "cms://content/e232e91bf0e8dc93a0d4dc37e531e850"
+      },
+      {
+        "reference": "cms://content/83311eab881af986e006f53d242c2d68"
+      },
+      {
+        "reference": "cms://content/b83d27d12fb225cccf511d1ae9d262d1"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

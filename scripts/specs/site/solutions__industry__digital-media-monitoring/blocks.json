@@ -1,0 +1,231 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "be8e6528dac4e8c00e66164e62a06953"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a850239d8bc0f8478707074f49403d10",
+      "contentType": "NerHeroBanner",
+      "displayName": "Media & Entertainment 01 - New Relic for Media and Entertainment",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for Media and Entertainment",
+        "Subheading": "Monitor streaming quality, ad performance, and infrastructure with the industry's first intelligent video-observability solution.",
+        "PrimaryButton": {
+          "text": "View eBook",
+          "url": "https://newrelic.com/sites/default/files/2026-04/new-relic-5-winning-strategies-M-E-ebook-2026.pdf"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "bdf31cd6e36b9cddd46d704af9eec61d",
+      "contentType": "NerLogoStrip",
+      "displayName": "Media & Entertainment 02 - LogoStrip",
+      "properties": {
+        "Background": "dark",
+        "Logos": [
+          {
+            "reference": "cms://content/41fad35c419b74dcd2b680376344733e"
+          },
+          {
+            "reference": "cms://content/de7decadca8b1653edc830ea34a31963"
+          },
+          {
+            "reference": "cms://content/9c57c2caab5d535dd2b56027d349f136"
+          },
+          {
+            "reference": "cms://content/5cf0aeaec627100effe7704ee3a11db1"
+          },
+          {
+            "reference": "cms://content/3bd43d9ca52cd50e76908c1538fe0922"
+          },
+          {
+            "reference": "cms://content/6d617abbdd58134e40507effb21ee72c"
+          }
+        ]
+      }
+    },
+    {
+      "key": "b0f75c4334b91e7a33f86529f0b3d576",
+      "contentType": "NerIntroVideo",
+      "displayName": "Media & Entertainment 03 - Keep content streaming, ad revenue flowing, and audiences watching",
+      "properties": {
+        "Background": "white",
+        "Heading": "Keep content streaming, ad revenue flowing, and audiences watching"
+      }
+    },
+    {
+      "key": "ce95e7143d4e5660399348808d02c3f2",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Media & Entertainment 04 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/208612663fa449e0cf7894e1d447c18b"
+          },
+          {
+            "reference": "cms://content/2bf1f402721815a5925edd44eabf1a9f"
+          },
+          {
+            "reference": "cms://content/62ed8706302594b47a721c4246a2b991"
+          },
+          {
+            "reference": "cms://content/c45c3e45d66d6e44ec9fb8c08646c917"
+          }
+        ]
+      }
+    },
+    {
+      "key": "08130dfc02a84aaaefa1ee52ac0547a3",
+      "contentType": "NerCtaBand",
+      "displayName": "Media & Entertainment 05 - Report: Observability Forecast 2025 | Media & Entertainment",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Report: Observability Forecast 2025 | Media & Entertainment",
+        "Text": "57% of M&E companies report 2–3x ROI on observability, plus the leading causes of downtime, AI adoption trends, and strategies for tool consolidation.",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/report/state-of-observability-for-media-and-entertainment"
+        }
+      }
+    },
+    {
+      "key": "45a937f0feb180f2b3ca3b5cf2a49bce",
+      "contentType": "NerImageTextRow",
+      "displayName": "Media & Entertainment 06 - Deliver exceptional streaming quality at scale",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "STREAMING INTELLIGENCE",
+        "Heading": "Deliver exceptional streaming quality at scale",
+        "Body": {
+          "html": "<ul><li>Track start failures, buffering rates, and video attempts across all devices and sessions</li><li>Correlate playback issues with backend infrastructure for faster troubleshooting during live events</li><li>Monitor CDN performance by geography—analyze hit rates, latency, and errors in real time</li></ul>"
+        },
+        "Button": {
+          "text": "Monitor Streaming at Scale",
+          "url": "cms://content/f6ffc1f2e6eded4472c5e40c6bc427e5"
+        }
+      }
+    },
+    {
+      "key": "23adc4ddf6d63298d5b6e2da91b935d2",
+      "contentType": "NerImageTextRow",
+      "displayName": "Media & Entertainment 07 - Ensure flawless experience during live events",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SCALE WITH CONFIDENCE",
+        "Heading": "Ensure flawless experience during live events",
+        "Body": {
+          "html": "<ul><li>Handle traffic spikes during live events with real-time visibility into which services need scaling </li><li>Monitor Roku and over-the-top (OTT) streaming with complete visibility from network to viewer experience</li><li>Resolve streaming issues faster with AI-driven root cause analysis during live broadcasts</li></ul>"
+        },
+        "Button": {
+          "text": "Install Roku Agent",
+          "url": "https://newrelic.com/instant-observability/roku"
+        }
+      }
+    },
+    {
+      "key": "725edd1f5e3e113cd6df360984d5fa0d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Media & Entertainment 08 - Gain visibility across your entire content workflow",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "CONTENT PIPELINE",
+        "Heading": "Gain visibility across your entire content workflow",
+        "Body": {
+          "html": "<ul><li>Monitor end-to-end content pipeline from ingest and transcoding through distribution and delivery</li><li>Unify CDN (content delivery network) monitoring across leading providers with prebuilt dashboards</li><li>Identify delays or failures at any step to prevent content unavailability or quality issues</li></ul>"
+        },
+        "Button": {
+          "text": "Web Monitoring",
+          "url": "cms://content/25354fcd8096ca405e9deebdeffdbfe8"
+        }
+      }
+    },
+    {
+      "key": "ca539a3adbe1b946fad2e901a98d4f97",
+      "contentType": "NerImageTextRow",
+      "displayName": "Media & Entertainment 09 - Prevent churn with engagement intelligence",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "PROTECT REVENUE",
+        "Heading": "Prevent churn with engagement intelligence",
+        "Body": {
+          "html": "<ul><li>See your complete audience journey, from API calls during app launches to playlist selection and first frame</li><li>Track concurrent viewers, completion rates, and ad revenue alongside technical metrics</li><li>Identify churn indicators by correlating technical experience with user behavior patterns</li><li>Monitor AI-driven recommendation and personalization services, so the models powering viewer engagement perform reliably</li></ul>"
+        },
+        "Button": {
+          "text": "Digital Experience Monitoring",
+          "url": "cms://content/ef2a7d85e4c924353855a523b9be17f6"
+        }
+      }
+    },
+    {
+      "key": "b7be2e0a03f805f509b8e52861193300",
+      "contentType": "NerTestimonial",
+      "displayName": "Media & Entertainment 10 - Why this media leader chose New Relic.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Why this media leader chose New Relic.",
+        "Quotes": [
+          {
+            "reference": "cms://content/320dfc83765c07bd39b6865b2089ed2d"
+          },
+          {
+            "reference": "cms://content/200ba5e64e8b4f21163a7bf3d638f53b"
+          }
+        ]
+      }
+    },
+    {
+      "key": "3ab507ebc5bed880e5e9817c9e0cfc9c",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Media & Entertainment 11 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/4778fce4e5e287faa77e0dfa4bbe060e"
+          },
+          {
+            "reference": "cms://content/900f43c4e6f16eeeb6becf35027cd28f"
+          },
+          {
+            "reference": "cms://content/f7f0c1956615b731c35b1538c724da82"
+          }
+        ]
+      }
+    },
+    {
+      "key": "cf1b9ad4a7d60f0634c97e910e5c229f",
+      "contentType": "NerCtaBand",
+      "displayName": "Media & Entertainment 12 - Grab a free account to see how New Relic works with media",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Grab a free account to see how New Relic works with media",
+        "PrimaryButton": {
+          "text": "Sign Up",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

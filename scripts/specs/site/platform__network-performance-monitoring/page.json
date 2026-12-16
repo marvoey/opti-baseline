@@ -1,0 +1,31 @@
+{
+  "page": "7200e4e1b980a82b5f4b95b8eed6ed06",
+  "path": "/platform/network-performance-monitoring/",
+  "locale": "en",
+  "displayName": "Network Monitoring",
+  "routeSegment": "network-performance-monitoring",
+  "properties": {
+    "MetaTitle": "Network Performance Monitoring",
+    "MetaDescription": "See all your data in one place with New Relic + Kentik. You can focus your troubleshooting at the right layer, with the right team to speed up detection, and slash MTTR.",
+    "Content": [
+      {
+        "reference": "cms://content/405547447ea58130d850c4aaeeb34e7c"
+      },
+      {
+        "reference": "cms://content/ea9360b7c017de1e8bcfdc40642fed53"
+      },
+      {
+        "reference": "cms://content/199e58c6435ae1632d5ee995d9cb4c1f"
+      },
+      {
+        "reference": "cms://content/dd28fe36125a5c7cdc7b0399ed05d3ca"
+      },
+      {
+        "reference": "cms://content/22229942dd31e5bf8bd9b061894acb48"
+      },
+      {
+        "reference": "cms://content/fc459ddb36217b27f29ad683f13d4abf"
+      }
+    ]
+  }
+}

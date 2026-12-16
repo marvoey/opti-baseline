@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "caa4149e468f989b2ff376f2153f4af6"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "861de814bc10f5f8f1da7d951664f376",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 02.1 - Manage all data types.",
+      "properties": {
+        "Title": "Manage all data types.",
+        "Text": "Filter events, metrics, logs, and traces without the need for new technology or work streams."
+      }
+    },
+    {
+      "key": "8e082e1561fbab641a9c32a533596fbd",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 02.2 - Consolidate your pipeline tools.",
+      "properties": {
+        "Title": "Consolidate your pipeline tools.",
+        "Text": "Manage telemetry data at scale, without adding a separate vendor to your workflow."
+      }
+    },
+    {
+      "key": "9f0860f4385a66c2245bcc74b0dffe5d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 02.3 - Optimize data value.",
+      "properties": {
+        "Title": "Optimize data value.",
+        "Text": "Reduce the noise-to-signal ratio by keeping only the data valuable to you."
+      }
+    },
+    {
+      "key": "ec1a546dcc8f324a135dc033d3bc6c20",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 02.4 - Place controls where you want.",
+      "properties": {
+        "Title": "Place controls where you want.",
+        "Text": "Set up rules in your own environment and/or New Relic’s cloud."
+      }
+    },
+    {
+      "key": "bee083e4725e91daee291b0212d770f8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 06.1 - Get started with Pipeline Control",
+      "properties": {
+        "Title": "Get started with Pipeline Control",
+        "Button": {
+          "text": "Documentation",
+          "url": "https://docs.newrelic.com/docs/new-relic-control/pipeline-control/overview/"
+        }
+      }
+    },
+    {
+      "key": "06e5b61af9c711d7012b8b8a9dd090e2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 06.2 - New Relic Now+ 2025: Guide to innovation announcements for engineerin…",
+      "properties": {
+        "Title": "New Relic Now+ 2025: Guide to innovation announcements for engineering excellence",
+        "Button": {
+          "text": "Blog Post",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-engineering-excellence"
+        }
+      }
+    },
+    {
+      "key": "a4f41a8381ac487a12febbb6812dc992",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pipeline Control Card 06.3 - Simplify agent lifecycle management at any scale with Fleet Control",
+      "properties": {
+        "Title": "Simplify agent lifecycle management at any scale with Fleet Control",
+        "Button": {
+          "text": "Capability",
+          "url": "cms://content/17c62e8e963b1ece648e21b89772862d"
+        }
+      }
+    }
+  ]
+}

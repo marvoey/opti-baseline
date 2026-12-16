@@ -1,0 +1,125 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "cb9d7d8fb70619d5e1849352aa0ff912"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "9e21fc47276b27c3c4635ddc29bdf84b",
+      "contentType": "NerHeroBanner",
+      "displayName": "Transaction 360 01 - Transaction 360",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Transaction 360",
+        "Subheading": "Resolve issues 5x faster with intelligent transaction observability. Correlate MELT data across all transaction resources in a single view.",
+        "PrimaryButton": {
+          "text": "Contact Sales",
+          "url": "https://newrelic.com/contact-sales"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "f3e866d5bb7e207b1f364434d67afb06",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Transaction 360 02 - Instant, dynamic views of business transactions span every part of mo…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS TRANSACTION 360?",
+        "Heading": "Instant, dynamic views of business transactions span every part of modern applications",
+        "Cards": [
+          {
+            "reference": "cms://content/c137ff58d206d1974de1b78891f1b35c"
+          },
+          {
+            "reference": "cms://content/d6e7072db29a546a3081350df0469261"
+          },
+          {
+            "reference": "cms://content/5f560d0eb84bca5101a271b6bd687d60"
+          },
+          {
+            "reference": "cms://content/85f3bce9fa63cad93342f46406ab681f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "06e1ff2a60aa3439322616082246e6b9",
+      "contentType": "NerImageTextRow",
+      "displayName": "Transaction 360 03 - See what’s impacting your transaction with a single click",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "TAILORED VIEWS AUTOMATICALLY",
+        "Heading": "See what’s impacting your transaction with a single click",
+        "Body": {
+          "html": "<ul><li>Instantly gain a unified view of all entities in business-critical transactions—no setup required. </li><li>Understand the health of services and components, alongside alerts and changes, for any single transaction at a glance. </li><li>Combine transaction tracing and distributed tracing to eliminate context loss across service hops. </li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/p05pledmwd",
+        "VideoTitle": "See what’s impacting your transaction with a single click"
+      }
+    },
+    {
+      "key": "05c19c7086a173c8702db56a27f6a114",
+      "contentType": "NerImageTextRow",
+      "displayName": "Transaction 360 04 - Reach root cause faster with a 360° dynamic view of the transaction s…",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "INTELLIGENT FULL-STACK VIEW",
+        "Heading": "Reach root cause faster with a 360° dynamic view of the transaction stack",
+        "Body": {
+          "html": "<ul><li>Analyze <a href=\"cms://content/5ccea016aec640e8ada50d29fa5c8426\">APM</a>, <a href=\"cms://content/98126eb1497de0259e6b1379ae925522\">infra</a>,<a href=\"cms://content/5d68817c19af5c614f16a56cac2c8e3a\"> browser</a>, <a href=\"cms://content/8489aeea552f37248a02896205f5246c\">mobile</a>, serverless, message queues, and databases in one view.</li><li>Drill down to the root cause with detailed views—including transaction traces—with one click.</li><li>Cut noise by seeing only essential telemetry for services, infrastructure, changes, and alerts.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/zasav4y30g",
+        "VideoTitle": "Reach root cause faster with a 360° dynamic view of the transaction stack"
+      }
+    },
+    {
+      "key": "a7557e44dc733741db371e466a7e743b",
+      "contentType": "NerImageTextRow",
+      "displayName": "Transaction 360 05 - Proactively prevent issues with intelligently aggregated data",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "EARLY DETECTION",
+        "Heading": "Proactively prevent issues with intelligently aggregated data",
+        "Body": {
+          "html": "<ul><li>Spot problems early with automated anomaly detection that spans relevant services and components.</li><li>Track the impact of changes with one view of deployments and configurations for all transaction components.</li><li>Stay ahead of issues with customized SLOs, Apdex scoring, and alerts for transactions.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/atcgtj4myv",
+        "VideoTitle": "Proactively prevent issues with intelligently aggregated data"
+      }
+    },
+    {
+      "key": "b4102e14babbb86f42c5a11f123bc61e",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Transaction 360 06 - Want to learn more?",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more?",
+        "Intro": "Check out these resources on intelligent monitoring.",
+        "Cards": [
+          {
+            "reference": "cms://content/f9d4aabdfb6cd6bb4bd8e836be549eb9"
+          },
+          {
+            "reference": "cms://content/f79c417cd8fd917a61408d2ab6cf511c"
+          },
+          {
+            "reference": "cms://content/abcba43002729404b726b00b1897e94e"
+          }
+        ]
+      }
+    }
+  ]
+}

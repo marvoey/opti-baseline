@@ -1,0 +1,199 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "ea832a12780aacab3211b590f1052379"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b0628e99fd65298e7846177a56a2892e",
+      "contentType": "NerHeroBanner",
+      "displayName": "Change Tracking 01 - Change Tracking",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Change Tracking",
+        "Subheading": "Capture and compare all changes across your stack—then analyze their impact alongside performance, errors, and incidents.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "868cc8260da1cae3173b8025930f81af",
+      "contentType": "NerImageTextRow",
+      "displayName": "Change Tracking 02 - Get the full picture of every change across your stack.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "What is Change Tracking?",
+        "Heading": "Get the full picture of every change across your stack."
+      }
+    },
+    {
+      "key": "fb2e53fc78038aa228b06617b89fd4c1",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Change Tracking 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/b4015cf634b68fba9a42b0a0addd9553"
+          },
+          {
+            "reference": "cms://content/8c419a67a103469bf8204bfdba535e46"
+          },
+          {
+            "reference": "cms://content/39b2af60766abcc718b50d74d465925a"
+          },
+          {
+            "reference": "cms://content/1ba478750b90d130f1d6dba7f37d6ece"
+          }
+        ]
+      }
+    },
+    {
+      "key": "540246d92fe9186a42ae438f87c58515",
+      "contentType": "NerImageTextRow",
+      "displayName": "Change Tracking 04 - Know changes at every stage of development",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SHARING CONTEXT ACROSS TEAMS",
+        "Heading": "Know changes at every stage of development",
+        "Body": {
+          "html": "<ul><li>See all recorded changes across APM, infrastructure, browser, and custom dashboards</li><li>Instantly understand what changed, why it changed, and who made the change</li><li>Automate change tracking by integrating directly into CI/CD and deploy workflows</li></ul>"
+        },
+        "Button": {
+          "text": "Sign Up",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    },
+    {
+      "key": "ffc906fc0188692695d883ac1d2e7426",
+      "contentType": "NerImageTextRow",
+      "displayName": "Change Tracking 05 - Deploy, validate, improve—and deliver faster",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "DEEP PERFORMANCE ANALYSIS",
+        "Heading": "Deploy, validate, improve—and deliver faster",
+        "Body": {
+          "html": "<ul><li>Correlate errors, logs, anomalies, and incidents to identify high-risk changes quickly</li><li>View changes in full context with deep links, CI/CD metadata, and Golden Signal deltas</li><li>Compare deployments over time to identify trends and improve release quality</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/platform/change-tracking#get-the-full-picture-of-changes-across-your-stack"
+        }
+      }
+    },
+    {
+      "key": "dd9afe47150bfe34cd8abaeb8173e4c0",
+      "contentType": "NerImageTextRow",
+      "displayName": "Change Tracking 06 - Capture events across your CI/CD workflows",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "FLEXIBLE DATA MODEL AND INTEGRATIONS",
+        "Heading": "Capture events across your CI/CD workflows",
+        "Body": {
+          "html": "<ul><li>Capture metadata including timestamps, versions, commit IDs, and change descriptions</li><li>Automatically record deployments from Jenkins and GitHub pipelines</li><li>Apply change tracking events to any entity using custom events and 800+ integrations</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        }
+      }
+    },
+    {
+      "key": "5ff1fe351bfff1829c20813b996ff26f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Change Tracking 07 - Ready to integrate your current tools?",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Ready to integrate your current tools?",
+        "Intro": "Ready to integrate your current tools? Get started quickly with out-of-the-box integrations for CI/CD, cloud platforms, and developer tools. Unify change data across your existing stack in minutes.",
+        "Cards": [
+          {
+            "reference": "cms://content/e2de4777a746f42fab1844ed3a08693c"
+          },
+          {
+            "reference": "cms://content/c6efcd2510c189b5183b64d4c911d18a"
+          },
+          {
+            "reference": "cms://content/12db39dba917a2a9326267b281876d0f"
+          },
+          {
+            "reference": "cms://content/d21e02c576fe8fb22dfeb79e7c5d06e9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "268aa9ca7ab4fae5de8e1ea83077be45",
+      "contentType": "NerIntroVideo",
+      "displayName": "Change Tracking 08 - Only pay for what you need, not a bundle of SKUs.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Only pay for what you need, not a bundle of SKUs.",
+        "Body": {
+          "html": "<ul><li>Transparent user-based pricing</li><li>100 GB/month free data</li><li>$0.40/GB as you grow</li><li>Start now for free</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Pricing",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "b28019a09b77510f13bd7107705b6032",
+      "contentType": "NerImageTextRow",
+      "displayName": "Change Tracking 09 - When things go wrong, restore service fast",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "TAKING ACTION",
+        "Heading": "When things go wrong, restore service fast",
+        "Body": {
+          "html": "<ul><li>Notify teams of deploy and config changes in real time to monitor impact</li><li>Quickly identify next steps by connecting changes to incidents and workflows</li><li>Track performance trends over time to identify best deployment practices</li></ul>"
+        },
+        "Button": {
+          "text": "Start Now",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    },
+    {
+      "key": "11baf94a313c9d1ce4f26dc4cdcaee16",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Change Tracking 10 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/65f7181a9ad66b76f60df8aaa04452f8"
+          },
+          {
+            "reference": "cms://content/f83ee29635f82298da8d89e987c4417e"
+          },
+          {
+            "reference": "cms://content/ddd5a0ba5189747802327c4c150d2df5"
+          }
+        ]
+      }
+    }
+  ]
+}

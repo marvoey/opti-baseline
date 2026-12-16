@@ -1,0 +1,49 @@
+{
+  "page": "1cc75e87b914455ed44b48582012f987",
+  "path": "/partners/aws-monitoring/",
+  "locale": "en",
+  "displayName": "AWS Cloud Monitoring",
+  "routeSegment": "aws-monitoring",
+  "properties": {
+    "MetaTitle": "Partners - AWS Monitoring",
+    "MetaDescription": "Monitor, troubleshoot, and optimize your AWS services, apps, and infrastructure for a successful cloud adoption journey.",
+    "Content": [
+      {
+        "reference": "cms://content/a82c57d162747853daf6aae5d0d9d7bf"
+      },
+      {
+        "reference": "cms://content/1d926d7f0cc924df0477228d7a41608c"
+      },
+      {
+        "reference": "cms://content/6a61bcad03688d4143ecf8bec8cd6b83"
+      },
+      {
+        "reference": "cms://content/8fd737a5211bf451d3ddc8f562efeeeb"
+      },
+      {
+        "reference": "cms://content/f7605d41f6980fbd68a294873b081bdf"
+      },
+      {
+        "reference": "cms://content/f65b6783cfc3ac4e16ed16c726ff964e"
+      },
+      {
+        "reference": "cms://content/35431f746dede9f13b484c667400a9f9"
+      },
+      {
+        "reference": "cms://content/6413c8602ba2e4e5b32dede3965afa95"
+      },
+      {
+        "reference": "cms://content/696ada3c6b8a4c4d721040d2fa829edd"
+      },
+      {
+        "reference": "cms://content/48c16c62c808f37cbd2bfcf85cc8dcc4"
+      },
+      {
+        "reference": "cms://content/14a437fbb4f1fc536226d5110ee8d592"
+      },
+      {
+        "reference": "cms://content/2db8a6b49ddd53f9f998808217547618"
+      }
+    ]
+  }
+}

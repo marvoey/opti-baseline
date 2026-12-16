@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "94022c5917b01636b6ae534faa91bf4f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "da18c3b65b4845aea47af86a98c5a2b1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Tool Consolidation Card 05.1 - Open Financial Technologies consolidates on New Relic to cut errors b…",
+      "properties": {
+        "Title": "Open Financial Technologies consolidates on New Relic to cut errors by 90%",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/openfinancialtechnologies"
+        }
+      }
+    },
+    {
+      "key": "01f0e50f066a96e7c5a1f444fd9f9c87",
+      "contentType": "NerFeatureCard",
+      "displayName": "Tool Consolidation Card 05.2 - BlackLine automates accounting with predictable pricing.",
+      "properties": {
+        "Title": "BlackLine automates accounting with predictable pricing.",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/blackline"
+        }
+      }
+    },
+    {
+      "key": "e36ba604fda12f65b5bb0b5aff6083cf",
+      "contentType": "NerFeatureCard",
+      "displayName": "Tool Consolidation Card 05.3 - Elsevier consolidates tools and moves to the cloud",
+      "properties": {
+        "Title": "Elsevier consolidates tools and moves to the cloud",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/elsevier"
+        }
+      }
+    },
+    {
+      "key": "9ceb024fef6ece5d107fa54949dee1be",
+      "contentType": "NerFeatureCard",
+      "displayName": "Tool Consolidation Card 06.1 - Why You Need a Single Tool for Infrastructure Monitoring and APM",
+      "properties": {
+        "Title": "Why You Need a Single Tool for Infrastructure Monitoring and APM",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/ebooks/single-platform-infrastructure-monitoring-apm"
+        }
+      }
+    },
+    {
+      "key": "1d24c2ad6f26a7e472d952ed8ba99a27",
+      "contentType": "NerFeatureCard",
+      "displayName": "Tool Consolidation Card 06.2 - Navigating tool fragmentation to consolidate your observability tools",
+      "properties": {
+        "Title": "Navigating tool fragmentation to consolidate your observability tools",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/best-practices/tool-consolidation"
+        }
+      }
+    },
+    {
+      "key": "4a490b1430593db84e2eca460cc68027",
+      "contentType": "NerFeatureCard",
+      "displayName": "Tool Consolidation Card 06.3 - AI and Observability: A Game Changer for Digital Enterprises",
+      "properties": {
+        "Title": "AI and Observability: A Game Changer for Digital Enterprises",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/report/ai-and-observability"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "30a9d0f06ce7a1cfe9579d53501980ad"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c85814413b8f3d17be95f3585aad7cc4",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 02.1 - Agent-optimized insights",
+      "properties": {
+        "Title": "Agent-optimized insights",
+        "Text": "Improved automation from connected system and business data."
+      }
+    },
+    {
+      "key": "111c9b0cede83a21d4ff2e4a3322c85c",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 02.2 - Save tokens, avoid complexity",
+      "properties": {
+        "Title": "Save tokens, avoid complexity",
+        "Text": "Eliminate repetitive queries so agents reach answers with fewer round trips."
+      }
+    },
+    {
+      "key": "0b00eea3f573687ffcd6a01b8a22e3ad",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 02.3 - Smarter agents, sharper answers",
+      "properties": {
+        "Title": "Smarter agents, sharper answers",
+        "Text": "Reveal all dependencies across applications, services, and teams."
+      }
+    },
+    {
+      "key": "f4b178c55e3c21fa3b8308bfe1d3e158",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 02.4 - Trusted AI decisions",
+      "properties": {
+        "Title": "Trusted AI decisions",
+        "Text": "See the reasoning behind AI recommendations."
+      }
+    },
+    {
+      "key": "de491830087dfdc3f7d83be19be2abab",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 06.1 - New Relic Ground Truth: The Missing Layer Between Observability and A…",
+      "properties": {
+        "Title": "New Relic Ground Truth: The Missing Layer Between Observability and Autonomous Operations",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-ground-truth"
+        }
+      }
+    },
+    {
+      "key": "ceafe1f411b834393c9c1d0cf690bf1b",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 06.2 - From Insight to Action: How AutoPilot Accelerates Incident Resolution…",
+      "properties": {
+        "Title": "From Insight to Action: How AutoPilot Accelerates Incident Resolution with AI",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-autopilot-autonomous-operations"
+        }
+      }
+    },
+    {
+      "key": "6e4d810d6e548a7a4453ab8574d8d7ee",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Ground Truth Card 06.3 - AI Doesn’t Need More Intelligence. It Needs your operational context",
+      "properties": {
+        "Title": "AI Doesn’t Need More Intelligence. It Needs your operational context",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    }
+  ]
+}

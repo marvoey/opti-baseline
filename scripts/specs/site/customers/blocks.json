@@ -1,0 +1,178 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "988fbb72c4f3361c34601c05339af9fe"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0beb6e41d103fbc73449ba4b08abac2a",
+      "contentType": "NerHeroBanner",
+      "displayName": "Customers 01 - Powering world class engineering teams.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Powering world class engineering teams.",
+        "Subheading": "Join 75,000+ businesses that run on the all-in-one observability platform.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "9b61ef646d592a1546e1ea5b3c41f6c3",
+      "contentType": "NerLogoStrip",
+      "displayName": "Customers 02 - LogoStrip",
+      "properties": {
+        "Background": "dark",
+        "Logos": [
+          {
+            "reference": "cms://content/56756101eee57ad676603262d804746b"
+          },
+          {
+            "reference": "cms://content/779b38542f24b5eb79e2fdc37ee9f40f"
+          },
+          {
+            "reference": "cms://content/d34fd3d2da5bc7fba7c463f5f452014e"
+          },
+          {
+            "reference": "cms://content/536652648574ebd0e3c1dfd577114ccb"
+          },
+          {
+            "reference": "cms://content/6478382a42b9e08956cffc87dbe08b28"
+          },
+          {
+            "reference": "cms://content/1b70d7d72d03271e5a71d9343643759b"
+          },
+          {
+            "reference": "cms://content/2542965264a240fe5b798902785ee2bf"
+          },
+          {
+            "reference": "cms://content/d540ae0c9918354b2ab4a0b4842a1512"
+          },
+          {
+            "reference": "cms://content/3bce4f84e1f77abc2b9d21bbfca84914"
+          }
+        ]
+      }
+    },
+    {
+      "key": "baa984f34318e62b19d9b1a9ca3a9dac",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Customers 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/c73639563d9aadca4c6ffc805d3d0374"
+          },
+          {
+            "reference": "cms://content/0a63e7ad12c3b1a435089f404691ba02"
+          },
+          {
+            "reference": "cms://content/782ce780131f5f2ed18eb346cd41ab9f"
+          },
+          {
+            "reference": "cms://content/53ae2d25e53b74c2f271778ab6cc2a64"
+          },
+          {
+            "reference": "cms://content/77e94580ccf0fa713446d12f5091123d"
+          }
+        ]
+      }
+    },
+    {
+      "key": "0a69c9ad4004b4c305e643f76a3c9294",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Customers 04 - The data points to a higher ROI.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "The data points to a higher ROI.",
+        "Cards": [
+          {
+            "reference": "cms://content/fc46aaf800c29655e438734a07f4dfad"
+          },
+          {
+            "reference": "cms://content/2c86c9648c59a7d3a3fcaf275e353063"
+          },
+          {
+            "reference": "cms://content/b85e2d4d2651aeea38b9bf4e7659cb3f"
+          },
+          {
+            "reference": "cms://content/5747423db37a2eeefa16131b7a919056"
+          },
+          {
+            "reference": "cms://content/51aa465df175da272acc7226b0759a87"
+          },
+          {
+            "reference": "cms://content/053997b1dc4bc4c46ef3269bddd32535"
+          }
+        ]
+      }
+    },
+    {
+      "key": "1a9e0b5d888c6368e61e130d2e9b48a7",
+      "contentType": "NerIntroVideo",
+      "displayName": "Customers 05 - See why the world’s leading brands run on New Relic.",
+      "properties": {
+        "Background": "white",
+        "Eyebrow": "Case Studies",
+        "Heading": "See why the world’s leading brands run on New Relic."
+      }
+    },
+    {
+      "key": "afb9406dcb50d198c98194425bdac339",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Customers 06 - See what our customers are saying.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "Blogs",
+        "Heading": "See what our customers are saying.",
+        "Cards": [
+          {
+            "reference": "cms://content/8223eea15fc7e8079c9db08916079841"
+          },
+          {
+            "reference": "cms://content/9e67f5cadf8485868a5181cb647f94ef"
+          },
+          {
+            "reference": "cms://content/04596700c4c84addf7fdf05a927135b8"
+          },
+          {
+            "reference": "cms://content/78cc1d840ecb402baabbca3caff292c2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "b52a3bc779868a9a22f11c16c522b1a9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Customers 07 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/62088d7205482c5167e35e4d2c5f1a2d"
+          },
+          {
+            "reference": "cms://content/0b8868671b496aef14c3c601efd5916d"
+          }
+        ]
+      }
+    }
+  ]
+}

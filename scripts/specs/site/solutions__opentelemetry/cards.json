@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "992d8de3401ffed8a16af49f78b9ec8b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "893555f903d5d7a0a79088411473b0ee",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 02.1 - Get flexible instrumentation",
+      "properties": {
+        "Title": "Get flexible instrumentation",
+        "Text": "Mix and match New Relic agents and OpenTelemetry SDKs. Maintain your dashboards, alerts, and workflows even as you migrate."
+      }
+    },
+    {
+      "key": "cdead6a0f6e95d9b560ee0c08f4fb638",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 02.2 - Secure, scalable, and open platform",
+      "properties": {
+        "Title": "Secure, scalable, and open platform",
+        "Text": "A unified backend that ingests metrics, logs, traces, and events at scale—fully aligned to open standards."
+      }
+    },
+    {
+      "key": "b512f989cc546458ae42f6f9859a2b68",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 02.3 - See across apps and services",
+      "properties": {
+        "Title": "See across apps and services",
+        "Text": "Make cluster health visible in minutes with automatic metadata enrichment and built-in Kubernetes dashboards."
+      }
+    },
+    {
+      "key": "f96ec366323578c6ddf1916d76e09cc8",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 02.4 - Pay only for what you use",
+      "properties": {
+        "Title": "Pay only for what you use",
+        "Text": "Get full access to all tools with simple, transparent pricing and our industry-leading free tier."
+      }
+    },
+    {
+      "key": "9bacf828b7fa0d3b962b8f99a593bfe3",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 08.1 - OpenTelemetry Get Started Guide",
+      "properties": {
+        "Title": "OpenTelemetry Get Started Guide",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/more-integrations/open-source-telemetry-integrations/opentelemetry/get-started/opentelemetry-get-started-intro/"
+        }
+      }
+    },
+    {
+      "key": "292a536a1962a3c9c8d10284c9eaf392",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 08.2 - Skyscanner pairs open standards with observability",
+      "properties": {
+        "Title": "Skyscanner pairs open standards with observability",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/skyscanner"
+        }
+      }
+    },
+    {
+      "key": "b63482cb5e3467d35a1791f964a3f38a",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 08.3 - Kubernetes Observability Made Easy with New Relic’s OpenTelemetry",
+      "properties": {
+        "Title": "Kubernetes Observability Made Easy with New Relic’s OpenTelemetry",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/how-to-relic/kubernetes-observability-made-easy-with-new-relics-opentelemetry"
+        }
+      }
+    },
+    {
+      "key": "2b88d42c66f67e6961e454ad96a2a5d9",
+      "contentType": "NerFeatureCard",
+      "displayName": "OpenTelemetry Card 08.4 - First-Class OpenTelemetry: Break free without breaking workflows",
+      "properties": {
+        "Title": "First-Class OpenTelemetry: Break free without breaking workflows",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/first-class-opentelemetry-break-free-without-breaking-workflows"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "page": "a3c7b0327e4ebffd8da749a37d264a0f",
+  "path": "/platform/ai-automation/",
+  "locale": "en",
+  "displayName": "AI and Intelligent Automation",
+  "routeSegment": "ai-automation",
+  "properties": {
+    "MetaTitle": "AI and Intelligent Automation",
+    "MetaDescription": "AI agents and intelligent automation that detect, investigate and resolve issues with trusted operational context.",
+    "Content": [
+      {
+        "reference": "cms://content/c88e9332e72e1285cf40f51280c8d81e"
+      },
+      {
+        "reference": "cms://content/99a90ca8e43493892f0d9c663bafa30c"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

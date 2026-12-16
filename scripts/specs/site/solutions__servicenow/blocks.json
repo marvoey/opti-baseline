@@ -1,0 +1,151 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "80f39c24ae00935fafcef0be3faa814f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "5bf5b45f0b714fd2d6ccdc95b6cf0365",
+      "contentType": "NerHeroBanner",
+      "displayName": "ServiceNow 01 - New Relic for ServiceNow",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for ServiceNow",
+        "Eyebrow": "Intelligent Observability for AIOps and ITOps",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "eb880f6c14c39cdd25daad1462e31b54",
+      "contentType": "NerIntroVideo",
+      "displayName": "ServiceNow 02 - Boost business uptime for AIOps and ITOps organizations",
+      "properties": {
+        "Background": "white",
+        "Heading": "Boost business uptime for AIOps and ITOps organizations",
+        "Body": {
+          "html": "<p>Create a unified experience where observability insights—powered by agentic AI and mapped to entity data— improves business uptime in your organizations.</p>"
+        }
+      }
+    },
+    {
+      "key": "dd7db92141ffadc3d7017d08c1b547c5",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "ServiceNow 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/349f26da73bbb2479d46065a4dad6991"
+          },
+          {
+            "reference": "cms://content/b683bda7b982fc905ea9901b07aa3e4c"
+          },
+          {
+            "reference": "cms://content/54bf742a296ef326b9a8b6b7f55afd23"
+          },
+          {
+            "reference": "cms://content/04896336f21a2fda0591a5dcee9e35b6"
+          },
+          {
+            "reference": "cms://content/c32979bee97c16d9d5670a9a9c545f44"
+          },
+          {
+            "reference": "cms://content/57ed1ab33b6ed36455a1e2145b4d9616"
+          }
+        ]
+      }
+    },
+    {
+      "key": "dae85f297b76d5872755eba995d724eb",
+      "contentType": "NerImageTextRow",
+      "displayName": "ServiceNow 04 - Bring New Relic into Now Assist with agentic AI",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Heading": "Bring New Relic into Now Assist with agentic AI",
+        "Body": {
+          "html": "<ul><li>Get insights without leaving ServiceNow</li><li>Unlock observability—learning a new tool not required</li><li>Consolidate tools through additional visibility and context</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "413393c4832af6164835bc5920c2551d",
+      "contentType": "NerImageTextRow",
+      "displayName": "ServiceNow 05 - Get agentic insights, alerts, and prioritization",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Heading": "Get agentic insights, alerts, and prioritization",
+        "Body": {
+          "html": "<ul><li>Use simple queries</li><li>Generate key observability findings in real time</li><li>Rapidly understand alert severity, blast radius, and more </li></ul>"
+        }
+      }
+    },
+    {
+      "key": "79d9c5e6deb6f593f5854ff9c90b6a9f",
+      "contentType": "NerImageTextRow",
+      "displayName": "ServiceNow 06 - Accelerate MTTR with instant clarity and visibility",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Heading": "Accelerate MTTR with instant clarity and visibility",
+        "Body": {
+          "html": "<ul><li>Reach incident resolution faster with AI-generated insights </li><li>Uncover the full context of system notifications </li><li>Answer key incident questions, like: “Can this incident be resolved without additional investigation?”</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "88149a4aeb9cc800798ef35ec89820b9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "ServiceNow 07 - Want to learn more?",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more?",
+        "Intro": "Dig into these resources for ServiceNow and New Relic.",
+        "Cards": [
+          {
+            "reference": "cms://content/0ecb89c5d11d62fa66453e0c440f33bf"
+          },
+          {
+            "reference": "cms://content/e8cbc44c136d247efb8fd77fd24d8c2e"
+          },
+          {
+            "reference": "cms://content/5bf4ed48e2f500bc682cfc305ebaf3c8"
+          },
+          {
+            "reference": "cms://content/c1ff54ae6981ecb50590e445dfc98931"
+          },
+          {
+            "reference": "cms://content/979fca4301722c7828b064a7a4e29506"
+          }
+        ]
+      }
+    },
+    {
+      "key": "4571feeb43aff39de36f41ca40a6e6c3",
+      "contentType": "NerHeroBanner",
+      "displayName": "ServiceNow 08 - See how ServiceNow customers excel with New Relic",
+      "properties": {
+        "Background": "dark",
+        "Heading": "See how ServiceNow customers excel with New Relic",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

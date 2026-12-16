@@ -1,0 +1,89 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "75084d177fe5aef6d3028ef208197b5e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "bcd0c74b33beb2d90e21a5ff0e80a127",
+      "contentType": "NerHeroBanner",
+      "displayName": "Observability Value Calculator 01 - Quantify benefits of observability to your business.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Quantify benefits of observability to your business.",
+        "Eyebrow": "Business Value Calculator",
+        "Subheading": "Use this calculator to learn how much New Relic will benefit your uptime, day-to-day business, and speed of innovation.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "3ede1f8f2a9e8491ee4aebaca45de158",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Observability Value Calculator 02 - The world runs on New Relic.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "The world runs on New Relic.",
+        "Cards": [
+          {
+            "reference": "cms://content/d0716ad70b6369b57040757e7e855e0a"
+          },
+          {
+            "reference": "cms://content/2aa96aa91144af89cbbb3f14a09a15bd"
+          },
+          {
+            "reference": "cms://content/448160827d24b5d00c5cdb258548f7c1"
+          },
+          {
+            "reference": "cms://content/1685d559ed01e0d874de72c7fa43110d"
+          },
+          {
+            "reference": "cms://content/4775b666a379ff08a52bdfc69ecab66b"
+          }
+        ]
+      }
+    },
+    {
+      "key": "642dd4cda3f446b06db309b2647caa08",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Observability Value Calculator 03 - Value based resources",
+      "properties": {
+        "Background": "dark",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Value based resources",
+        "Cards": [
+          {
+            "reference": "cms://content/66b4cb7c791b78e55a6add6a856e1f5b"
+          },
+          {
+            "reference": "cms://content/eae809b53f64cb37de156d14ee934784"
+          }
+        ]
+      }
+    },
+    {
+      "key": "5666a4f41b309f50ba667180a5faea51",
+      "contentType": "NerCtaBand",
+      "displayName": "Observability Value Calculator 04 - Talk to New Relic: Find out how you can achieve your calculated savin…",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Talk to New Relic: Find out how you can achieve your calculated savings.",
+        "PrimaryButton": {
+          "text": "Contact Sales",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    }
+  ]
+}

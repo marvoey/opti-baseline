@@ -1,0 +1,46 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "f1d298e924403f7c5de2b1327d35736b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "64c525bbbfcb333b2d0a087549c580db",
+      "contentType": "NerFeatureCard",
+      "displayName": "Queues and Streams Card 02.1 - Set up quickly.",
+      "properties": {
+        "Title": "Set up quickly.",
+        "Text": "Monitor your queues and streams right away with guided installation."
+      }
+    },
+    {
+      "key": "4de5439e54bab348e506b1bbadfc3fa3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Queues and Streams Card 02.2 - Gain granular insights.",
+      "properties": {
+        "Title": "Gain granular insights.",
+        "Text": "Track key metrics to monitor Kafka-cluster health in real time."
+      }
+    },
+    {
+      "key": "b7d46f9a2ebfa84ba40b097ef9820192",
+      "contentType": "NerFeatureCard",
+      "displayName": "Queues and Streams Card 02.3 - Troubleshoot faster.",
+      "properties": {
+        "Title": "Troubleshoot faster.",
+        "Text": "Bi-directional analysis of relationship flows quickly show root-cause."
+      }
+    },
+    {
+      "key": "fd0bd2cc14a6cfa111bd4c8f6734c792",
+      "contentType": "NerFeatureCard",
+      "displayName": "Queues and Streams Card 02.4 - Detect issues proactively.",
+      "properties": {
+        "Title": "Detect issues proactively.",
+        "Text": "Prevent issues with prebuilt alert conditions and anomaly detection."
+      }
+    }
+  ]
+}

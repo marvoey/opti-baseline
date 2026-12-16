@@ -1,0 +1,99 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "f02f3cd52502f116542e3ca82d350203"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "36051fd0157100845359065cd80433f9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 06.1 - Plan better",
+      "properties": {
+        "Title": "Plan better",
+        "Text": "Get more intel during assessments, proofs of concept, and Dojo courses."
+      }
+    },
+    {
+      "key": "14abc46b78a16269baa91d83d97a3472",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 06.2 - Deploy faster and more often",
+      "properties": {
+        "Title": "Deploy faster and more often",
+        "Text": "Deliver more successful apps more frequently with better automation."
+      }
+    },
+    {
+      "key": "0cfff38f9ebc12cdb8151e7dba3953b0",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 06.3 - Run smarter ops",
+      "properties": {
+        "Title": "Run smarter ops",
+        "Text": "Ensure more stable, reliable systems and better customer experiences."
+      }
+    },
+    {
+      "key": "87f5bc5de7cf0993896f9faf31ff9dea",
+      "contentType": "NerQuote",
+      "displayName": "Pivotal Cloud Foundry Quote 07.1 - THOMAS SQUEO, SVP OF DIGITAL TRANSFORMATION, WEST CORP",
+      "properties": {
+        "Quote": "“New Relic and Pivotal Cloud Foundry are central to the digital transformation initiative at West. The dramatic shift to more modular, portable application delivery with PCF are not without risks. New Relic provides the safety net required to dramatically reduce risk and speed our transformation with confidence. ”",
+        "PersonName": "THOMAS SQUEO, SVP OF DIGITAL TRANSFORMATION, WEST CORP"
+      }
+    },
+    {
+      "key": "cd30ec404b2dc48f5b87997c5a6c14e6",
+      "contentType": "NerQuote",
+      "displayName": "Pivotal Cloud Foundry Quote 07.2 - NIMA BADIEY, HEAD OF BUSINESS DEVELOPMENT FOR CLOUD FOUNDRY AT PIVOTAL",
+      "properties": {
+        "Quote": "“At Pivotal, we're all big fans of using New Relic to monitor our applications. And that's one of the reasons we wanted our customers to also be able to use New Relic. ”",
+        "PersonName": "NIMA BADIEY, HEAD OF BUSINESS DEVELOPMENT FOR CLOUD FOUNDRY AT PIVOTAL"
+      }
+    },
+    {
+      "key": "609ffa138926b1e5985108499b662fa3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 08.1 - Sign up for New Relic",
+      "properties": {
+        "Title": "Sign up for New Relic",
+        "Body": {
+          "html": "<p><a href=\"https://newrelic.com/signup?funnel=pivotal-cloud-foundry&partner=Pivotal+Cloud+Foundry\">Create your free account.</a></p>"
+        }
+      }
+    },
+    {
+      "key": "4f8b1c8f4c790239b3b089843cd36596",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 08.2 - Install the New Relic Firehouse Nozzle",
+      "properties": {
+        "Title": "Install the New Relic Firehouse Nozzle",
+        "Body": {
+          "html": "<p>Start piping data by installing the <a href=\"https://network.pivotal.io/products/nr-firehose-nozzle\">New Relic Nozzle for PCF</a>. <a href=\"https://network.pivotal.io/products/nr-firehose-nozzle\"></a></p>"
+        }
+      }
+    },
+    {
+      "key": "c16319daa00919772c4bd34a63a68bbb",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 08.3 - Deploy the New Relic Service Broker",
+      "properties": {
+        "Title": "Deploy the New Relic Service Broker",
+        "Body": {
+          "html": "<p>Bind everything together with the <a href=\"https://network.pivotal.io/products/p-new-relic\">New Relic Service Broker for PCF</a>.<a href=\"https://network.pivotal.io/products/p-new-relic\"></a></p>"
+        }
+      }
+    },
+    {
+      "key": "edb21473d8980da99baaa81dad69b439",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pivotal Cloud Foundry Card 08.4 - More information",
+      "properties": {
+        "Title": "More information",
+        "Body": {
+          "html": "<p><a href=\"https://pivotal.io/platform/services-marketplace/monitoring-metrics-and-logging/new-relic\">Visit New Relic on Pivotal Marketplace</a></p><p><a href=\"https://docs.pivotal.io/partners/new-relic-nozzle/index.html\">Documentation</a></p>"
+        }
+      }
+    }
+  ]
+}

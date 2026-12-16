@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "349f7f323dd18e97618fefb90f51743f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "725daba60c8ec299343f252aa69bcf66",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 02.1 - Reduce MTTR",
+      "properties": {
+        "Title": "Reduce MTTR",
+        "Text": "Automatically resolve issues before customers notice or revenue is impacted"
+      }
+    },
+    {
+      "key": "8b0995288df6df914b6f6d6d764e8ce2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 02.2 - Eliminate operational toil",
+      "properties": {
+        "Title": "Eliminate operational toil",
+        "Text": "Free engineers from repetitive manual tasks to focus on innovation"
+      }
+    },
+    {
+      "key": "fe43795de8c31d9f1d8f109b53bd3047",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 02.3 - No-code + AI-powered",
+      "properties": {
+        "Title": "No-code + AI-powered",
+        "Text": "Build workflows with drag-and-drop or natural-language prompts"
+      }
+    },
+    {
+      "key": "b774c82b68a40fd4529370b44c023396",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 02.4 - True closed-loop observability",
+      "properties": {
+        "Title": "True closed-loop observability",
+        "Text": "Detection to remediation in one unified platform"
+      }
+    },
+    {
+      "key": "d2c541d8731155c55ff502e3322ac4d9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 07.1 - Workflow Automation Docs",
+      "properties": {
+        "Title": "Workflow Automation Docs",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/workflow-automation/introduction-to-workflow/"
+        }
+      }
+    },
+    {
+      "key": "0506d880f7d4c5ef999ef754b9d26077",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 07.2 - New Relic AI",
+      "properties": {
+        "Title": "New Relic AI",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/a6972dab83ea7bf9ecfc9c4335b626ca"
+        }
+      }
+    },
+    {
+      "key": "91f5d51d84cda76a9b9707b45839db55",
+      "contentType": "NerFeatureCard",
+      "displayName": "Workflow Automation Card 07.3 - New Relic Workflow Automation Is Now Generally Available",
+      "properties": {
+        "Title": "New Relic Workflow Automation Is Now Generally Available",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/news/workflow-automation-ga"
+        }
+      }
+    }
+  ]
+}

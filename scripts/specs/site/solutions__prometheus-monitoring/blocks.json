@@ -1,0 +1,147 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "70d35c1f7ae4ef05ccd0beb28c2ff3ed"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "cd71451c3d70970d9ae4c2438867eb89",
+      "contentType": "NerHeroBanner",
+      "displayName": "Prometheus Monitoring 01 - New Relic Prometheus Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Prometheus Monitoring",
+        "Subheading": "Skip the burden of managing Prometheus storage, availability, and scale. With built-in support and prebuilt UIs, we’ll manage the data—you focus on innovation.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "aea101b33510d526ccd7833da85207af",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Prometheus Monitoring 02 - Instant visibility into clusters, infrastructure, and workloads.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS PROMETHEUS MONITORING?",
+        "Heading": "Instant visibility into clusters, infrastructure, and workloads.",
+        "Cards": [
+          {
+            "reference": "cms://content/eb9937f9c3f14bcee3711b5446b94a49"
+          },
+          {
+            "reference": "cms://content/4129e5431a094ea2ad1a0190d2cd2ed7"
+          },
+          {
+            "reference": "cms://content/9f4a0c25130ee12c8894a673cdc27d90"
+          },
+          {
+            "reference": "cms://content/5d29371474d997be5a7dcf3f9969c143"
+          }
+        ]
+      }
+    },
+    {
+      "key": "0dc83b469684fa0dc70d35ee4bc8b53c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Prometheus Monitoring 03 - Start fast, get insights even faster.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "PROMETHEUS SETUP",
+        "Heading": "Start fast, get insights even faster.",
+        "Body": {
+          "html": "<ul><li>Automatically collect Kubernetes performance metrics from ArgoCD, CoreDNS, NGINX, Redis, Calico, and more. </li><li>Use pre-built dashboards and alerting policies to analyze clusters and services—no manual setup. </li><li>Delete data silos—analyze, collaborate, and alert on Prometheus data and telemetry in one view. </li><li>See and alert on all your Prometheus data, even if you prefer to work in Grafana.</li></ul>"
+        },
+        "Button": {
+          "text": "Deploy Agent",
+          "url": "https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/install-configure-prometheus-agent/install-prometheus-agent/"
+        }
+      }
+    },
+    {
+      "key": "711a1c2513ace984927b72181729b086",
+      "contentType": "NerImageTextRow",
+      "displayName": "Prometheus Monitoring 04 - Get long-term data storage, all in one place.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "SCALE AND PERFORMANCE",
+        "Heading": "Get long-term data storage, all in one place.",
+        "Body": {
+          "html": "<ul><li>Combine data from all of your Prometheus servers on a single observability platform. </li><li>Dial down local resources with 13 months of retention in New Relic. </li><li>Easily send Prometheus metrics to Grafana to view using your existing dashboards.</li></ul>"
+        },
+        "Button": {
+          "text": "Get Grafana Support",
+          "url": "https://docs.newrelic.com/docs/more-integrations/grafana-integrations/get-started/grafana-support-prometheus-promql/"
+        }
+      }
+    },
+    {
+      "key": "b127c97708badffd5faec66b9564bfd0",
+      "contentType": "NerImageTextRow",
+      "displayName": "Prometheus Monitoring 05 - Take control of every byte of your Prometheus data.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SIMPLIFIED CONFIGURATION",
+        "Heading": "Take control of every byte of your Prometheus data.",
+        "Body": {
+          "html": "<ul><li>Readily adjust per-target scraping intervals to suit your observability needs. </li><li>Effortlessly reduce ingest by filtering metrics or removing labels. </li><li>Monitor services more efficiently using service discovery or static targets. </li><li>Scale vertically and horizontally using Prometheus agent mode with agent sharding.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn How",
+          "url": "https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/install-configure-prometheus-agent/setup-prometheus-agent/"
+        }
+      }
+    },
+    {
+      "key": "c8fed6e2edda31ad782cece51c7cd3cd",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Prometheus Monitoring 06 - Want to learn more? Dig into Prometheus resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into Prometheus resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/29011f7d019746c5dc261f270eda46a7"
+          },
+          {
+            "reference": "cms://content/11dae71a07d731cd3c6b6fa4e1d8050e"
+          },
+          {
+            "reference": "cms://content/c36ff17a82d1bf9f20f76f743b206387"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e2bf7493ff930f72e5a8ead0e62205b4",
+      "contentType": "NerCtaBand",
+      "displayName": "Prometheus Monitoring 07 - Grab a free account to see how New Relic works with Prometheus.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Grab a free account to see how New Relic works with Prometheus.",
+        "PrimaryButton": {
+          "text": "Sign Up",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Request Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

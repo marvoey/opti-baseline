@@ -1,0 +1,108 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "8f5ac14842752e9466648be58a0655f5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "405547447ea58130d850c4aaeeb34e7c",
+      "contentType": "NerHeroBanner",
+      "displayName": "Network Monitoring 01 - Stop guessing where performance issues start.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Stop guessing where performance issues start.",
+        "Eyebrow": "Network Performance Monitoring",
+        "Subheading": "Code? Infrastructure? Underlying network? We’ve partnered with Kentik so you can see all your data in one place to know exactly how the network and overall system performance impact each other. So you can focus your troubleshooting at the right layer, with the right team to speed up detection, and slash MTTR.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "ea9360b7c017de1e8bcfdc40642fed53",
+      "contentType": "NerImageTextRow",
+      "displayName": "Network Monitoring 02 - Ditch data silos for a system-wide, correlated view",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Ditch data silos for a system-wide, correlated view",
+        "Body": {
+          "html": "<p>Analyze all of your network, app, infrastructure, and digital experiences on a single platform. Connect your <a href=\"https://onenr.io/0LkjnOJm6Qo\">network flow</a> and <a href=\"https://onenr.io/0LZQW2d4xjW\">SNMP</a> data to harness the power of the New Relic platform, and quickly correlate and fix issues faster—throughout your entire stack.</p>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/ip9w9dulc4",
+        "VideoTitle": "Ditch data silos for a system-wide, correlated view"
+      }
+    },
+    {
+      "key": "199e58c6435ae1632d5ee995d9cb4c1f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Network Monitoring 03 - Know if it’s the network—before waking up NetOps",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Know if it’s the network—before waking up NetOps",
+        "Body": {
+          "html": "<p>Analyze your <a href=\"https://docs.newrelic.com/docs/network-performance-monitoring/get-started/npm-introduction/\">network performance data</a> to understand the root cause of issues fast. If it’s a <a href=\"https://newrelic.com/blog/nerd-life/network-performance-monitoring\">network issue</a>, you’ll know the context before you make that wake-up call. If it’s not the network, you can quickly put the right resources on the job at the right layer of the stack.</p>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/jmu84z2wqf",
+        "VideoTitle": "Know if it’s the network—before waking up NetOps"
+      }
+    },
+    {
+      "key": "dd28fe36125a5c7cdc7b0399ed05d3ca",
+      "contentType": "NerImageTextRow",
+      "displayName": "Network Monitoring 04 - Find network anomalies automatically with AI",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Find network anomalies automatically with AI",
+        "Body": {
+          "html": "<p>Automatically discover anomalies based on your network’s golden signals—before they become problems. When your system’s performance begins to degrade, you’ll be alerted instantly, so you can take immediate, proactive action, whether it’s network-related or not.</p>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/irexea8d7d",
+        "VideoTitle": "Find network anomalies automatically with AI"
+      }
+    },
+    {
+      "key": "22229942dd31e5bf8bd9b061894acb48",
+      "contentType": "NerIntroVideo",
+      "displayName": "Network Monitoring 05 - Only pay for what you need, not a bundle of SKUs.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Only pay for what you need, not a bundle of SKUs.",
+        "Body": {
+          "html": "<ul><li>Transparent user-based pricing</li><li>100 GB/month free data</li><li>$0.40/GB as you grow</li><li>Start now for free</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Pricing",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "fc459ddb36217b27f29ad683f13d4abf",
+      "contentType": "NerCtaBand",
+      "displayName": "Network Monitoring 06 - Get full access to New Relic for free",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Get full access to New Relic for free",
+        "Text": "Monitor your stack for free with full platform access and 100GB of ingest per month. No credit card required.",
+        "PrimaryButton": {
+          "text": "Sign up for free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Request a demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

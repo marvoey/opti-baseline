@@ -1,0 +1,135 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "45e01d95998b9ff4c90786f456844989"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d502730fe06525ef147cccf701b5bb94",
+      "contentType": "NerHeroBanner",
+      "displayName": "Healthcare 01 - New Relic for Healthcare",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for Healthcare",
+        "Eyebrow": "PROTECT AND MONITOR",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Watch Demo",
+          "url": "https://newrelic.com/lp/on-demand-demo"
+        }
+      }
+    },
+    {
+      "key": "3f7e98105157c90f1f0e656f042f64dc",
+      "contentType": "NerImageTextRow",
+      "displayName": "Healthcare 02 - Observability—and HIPAA compliance—made simple.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Observability—and HIPAA compliance—made simple.",
+        "Body": {
+          "html": "<p>Deliver top patient, provider, and partner experiences with the HIPAA-compliant observability platform for metrics, events, logs, and traces.</p>"
+        }
+      }
+    },
+    {
+      "key": "2eb74f0fad679c03ee3529bf10ef03a1",
+      "contentType": "NerImageTextRow",
+      "displayName": "Healthcare 03 - Cut the need for patience from patients.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Cut the need for patience from patients.",
+        "Body": {
+          "html": "<p>Reduce page load times, application latency, and errors with visibility across your entire portal—so providers and partners can always connect with patients. You’ll also see which services and apps are used the most, to know exactly where and when to invest in development upgrades.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/8759bd782850ba80dfa60e965a4467d8"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/ta3biwmaq9",
+        "VideoTitle": "Cut the need for patience from patients."
+      }
+    },
+    {
+      "key": "b484680fef0d54693acb68c9919a9535",
+      "contentType": "NerImageTextRow",
+      "displayName": "Healthcare 04 - Make your systems as innovative as your care.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Make your systems as innovative as your care.",
+        "Body": {
+          "html": "<p>New Relic makes it easy to move from legacy systems to modern architectures. Now you can detect and resolve performance issues immediately, and constantly improve the experience for patients, employees, and partners.</p>"
+        },
+        "Button": {
+          "text": "Business Observability",
+          "url": "https://newrelic.com/resources/ebooks/six-steps-to-achieve-business-observability"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/6k59o90hne",
+        "VideoTitle": "Make your systems as innovative as your care."
+      }
+    },
+    {
+      "key": "fcc39a7de5fa7bb8378637f1113add13",
+      "contentType": "NerImageTextRow",
+      "displayName": "Healthcare 05 - Monitor system-wide health with surgical precision.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Monitor system-wide health with surgical precision.",
+        "Body": {
+          "html": "<p>We give you one place to analyze all your telemetry data from every environment, including any Protected Health Information. Correlate performance data across your entire stack to diagnose errors and irregularities before they become critical problems.</p>"
+        },
+        "Button": {
+          "text": "Why New Relic",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-observability"
+        }
+      }
+    },
+    {
+      "key": "f28ab0aa84f89391019725128cb6c37a",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Healthcare 06 - Discover how healthcare companies thrive with New Relic.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Discover how healthcare companies thrive with New Relic.",
+        "Cards": [
+          {
+            "reference": "cms://content/2279450a43761559d66abe9d05439fff"
+          },
+          {
+            "reference": "cms://content/036e5a3450c7469ea9d3123841c5b094"
+          },
+          {
+            "reference": "cms://content/0de8de8c96485e16e14d1d18f852caa4"
+          }
+        ]
+      }
+    },
+    {
+      "key": "58040763cd87de91b72d1867123075d8",
+      "contentType": "NerCtaBand",
+      "displayName": "Healthcare 07 - Get started with New Relic.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Get started with New Relic.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        },
+        "SecondaryButton": {
+          "text": "Get Pricing",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    }
+  ]
+}

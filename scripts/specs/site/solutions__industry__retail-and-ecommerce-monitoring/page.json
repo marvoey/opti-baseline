@@ -1,0 +1,46 @@
+{
+  "page": "4a6774add8293738e62567699f35dd7f",
+  "path": "/solutions/industry/retail-and-ecommerce-monitoring/",
+  "locale": "en",
+  "displayName": "Retail & Ecommerce",
+  "routeSegment": "retail-and-ecommerce-monitoring",
+  "properties": {
+    "MetaTitle": "Retail and e-commerce monitoring",
+    "MetaDescription": "Predict issues before they impact revenue. Monitor every touchpoint from mobile apps to checkout with AI-powered observability for retail.",
+    "Content": [
+      {
+        "reference": "cms://content/bbcdad0150059cece3781a5b70a7f4c2"
+      },
+      {
+        "reference": "cms://content/381dce0ab9bde9d774cf1c453383d33b"
+      },
+      {
+        "reference": "cms://content/4c80efd6d2a319e9d4f3cab06a88e87f"
+      },
+      {
+        "reference": "cms://content/1d2333dafd71e61907bd75de9fd13d36"
+      },
+      {
+        "reference": "cms://content/0148e9e8a3444f473767b9535ed66aff"
+      },
+      {
+        "reference": "cms://content/59b1b21c2dd4a0089753191cfeac0bd1"
+      },
+      {
+        "reference": "cms://content/3341f6d61afea248057e21a69d66c737"
+      },
+      {
+        "reference": "cms://content/0b4db48e7ec4a3293fc406718d67f4a1"
+      },
+      {
+        "reference": "cms://content/a525d88a671bc73ddc38aa45dfc9f51f"
+      },
+      {
+        "reference": "cms://content/66897921e5dd7e7c865617a432ddffdd"
+      },
+      {
+        "reference": "cms://content/06da63e48c3494b5fce22e86526b1e9e"
+      }
+    ]
+  }
+}

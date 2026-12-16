@@ -1,0 +1,90 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "7fca2e61d004206a5624c5989e0d4e3e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "947e8c1c1bd30d431efa2c63dfbc628c",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 03.1 - Instrument and onboard.",
+      "properties": {
+        "Title": "Instrument and onboard.",
+        "Body": {
+          "html": "<ul><li>What does Apdex mean?</li><li>Identify alert coverage gaps.</li><li>Help me integrate with AWS. </li><li>What are the most important metrics for infra monitoring?</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "da613c1b739530f048b2b07ccf38536d",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 03.2 - Find and fix issues.",
+      "properties": {
+        "Title": "Find and fix issues.",
+        "Body": {
+          "html": "<ul><li>Explain this stack trace.</li><li>Did this app stop sending data?</li><li>Analyze this error log.</li><li>How do I fix this error?</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "9bd01160bd17d248daccdbc89826fe1a",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 03.3 - Get insights fast.",
+      "properties": {
+        "Title": "Get insights fast.",
+        "Body": {
+          "html": "<ul><li>Summarize recent performance issues.</li><li>Explain this dashboard.</li><li>How many active users did we have last week? </li><li>How did the last deployment go?</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "e4c9646be2d9ecfd2d1e832364eb4f9c",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 03.4 - Translate and collaborate.",
+      "properties": {
+        "Title": "Translate and collaborate.",
+        "Body": {
+          "html": "<ul><li>Explain this NRQL query.</li><li>Rewrite this query to include more error types.</li><li>Create an exec summary based on query results. </li><li>Explain this dashboard in Spanish.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "5090795cc42a96a64d5adc24414021df",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 09.1 - Meet the first GenAI assistant for observability",
+      "properties": {
+        "Title": "Meet the first GenAI assistant for observability",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-ai-assistant"
+        }
+      }
+    },
+    {
+      "key": "0f2922a2a1aec60f16a3bbbd148478b1",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 09.2 - Protecting data privacy and security while building with generative AI",
+      "properties": {
+        "Title": "Protecting data privacy and security while building with generative AI",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/how-to-relic/protecting-data-privacy-and-security-with-generative-ai"
+        }
+      }
+    },
+    {
+      "key": "fe379e1ae8f62a97726ca2f910e6c946",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic AI Card 09.3 - How generative AI changes everything about the observability industry",
+      "properties": {
+        "Title": "How generative AI changes everything about the observability industry",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/nerdlog/observability-for-all"
+        }
+      }
+    }
+  ]
+}

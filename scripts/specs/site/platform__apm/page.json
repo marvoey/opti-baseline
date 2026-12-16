@@ -1,0 +1,22 @@
+{
+  "page": "c0e59a780ed6390ce6c306dc12f25f4e",
+  "path": "/platform/apm/",
+  "locale": "en",
+  "displayName": "Application Performance Monitoring",
+  "routeSegment": "apm",
+  "properties": {
+    "MetaTitle": "Application Performance Monitoring",
+    "MetaDescription": "End-to-end visibility across your applications, services and the business transactions they power.",
+    "Content": [
+      {
+        "reference": "cms://content/bd0a9c5d4c8ee10ececd899af29ae0db"
+      },
+      {
+        "reference": "cms://content/a54e1e64d13041d55f2ac8d212d52791"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

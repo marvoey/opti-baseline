@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "4c4dce409fab752743b963b4e38b9f85"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "2724d589e1b6b2e7279948458ee011d9",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 03.1 - Set up fast and easily",
+      "properties": {
+        "Title": "Set up fast and easily",
+        "Text": "Take advantage of New Relic AI observability capabilities. No new instrumentation needed."
+      }
+    },
+    {
+      "key": "88d654ce15070a01a7d54baa44a1d334",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 03.2 - Find and fix issues faster",
+      "properties": {
+        "Title": "Find and fix issues faster",
+        "Text": "Visualize your entire AI stack instantly—from apps, to infra, to AI layer—in one place."
+      }
+    },
+    {
+      "key": "62ebe5f291b4da4963abe5a649f6d8bd",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 03.3 - Optimize your AI workloads",
+      "properties": {
+        "Title": "Optimize your AI workloads",
+        "Text": "Gain instant insights into LLMs to troubleshoot performance, error, or cost issues."
+      }
+    },
+    {
+      "key": "8bdfb95d43bd9c8a8ee87b562f312324",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 03.4 - See details of every MCP server call",
+      "properties": {
+        "Title": "See details of every MCP server call",
+        "Text": "Monitor the entire Model Context Protocol (MCP) request lifecycle automatically."
+      }
+    },
+    {
+      "key": "c62a08a5de32b50068c958d7c203adc7",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 11.1 - Transform AI Complexity into Strategic Clarity",
+      "properties": {
+        "Title": "Transform AI Complexity into Strategic Clarity",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/ai/transform-ai-complexity-into-strategic-clarity"
+        }
+      }
+    },
+    {
+      "key": "29ec29105e9fbe299ca66af0f837c038",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 11.2 - Beyond the Black Box: Next-Gen AI Agent Monitoring",
+      "properties": {
+        "Title": "Beyond the Black Box: Next-Gen AI Agent Monitoring",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/ai/beyond-the-black-box-next-gen-agentic-ai-monitoring"
+        }
+      }
+    },
+    {
+      "key": "1146d609dc7fbe515a841603c729358f",
+      "contentType": "NerFeatureCard",
+      "displayName": "AI Observability Card 11.3 - The Duality of AI-Powered Observability",
+      "properties": {
+        "Title": "The Duality of AI-Powered Observability",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/ai/the-duality-of-ai-powered-observability"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "1141a7dc9da12afd3cd25206812cdab3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "87b3062c8b94a9250e690a660b0a9e87",
+      "contentType": "NerHeroBanner",
+      "displayName": "Streaming Video and Ads Intelligence 01 - Streaming Video & Ads Intelligence",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Streaming Video & Ads Intelligence",
+        "Subheading": "Industry’s first fully-integrated, streaming-media observability to boost quality of experience (QoE) and viewer engagement.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "c649a179789d16fdba3dfe9a56a4579c",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Streaming Video and Ads Intelligence 02 - Unify client-side and backend analytics for fewer interruptions.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHY STREAMING INTELLIGENCE?",
+        "Heading": "Unify client-side and backend analytics for fewer interruptions.",
+        "Cards": [
+          {
+            "reference": "cms://content/9d33b1ebc6b1972705ac2fd44c341264"
+          },
+          {
+            "reference": "cms://content/d5ffd5ccbc18af4c78beaf1887385ada"
+          },
+          {
+            "reference": "cms://content/cfa599acdc31b1f5ce42afe7340595da"
+          },
+          {
+            "reference": "cms://content/9c0c4d325651bcf2cd8cd0fedd73176f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "8d9f3fce152757ebcf8f29b40ab12441",
+      "contentType": "NerImageTextRow",
+      "displayName": "Streaming Video and Ads Intelligence 03 - Stream with confidence as you track everything in one place.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "RESOLVE ISSUES",
+        "Heading": "Stream with confidence as you track everything in one place.",
+        "Body": {
+          "html": "<ul><li>Configure instrumentation easily with a guided installation flow for streaming video and ad monitoring. </li><li>Discover system and viewer impacts quickly with one service map of all ad and video entities. </li><li>Correlate data across clients, backend services, and infrastructure to pinpoint root causes faster. </li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/f730avqnah",
+        "VideoTitle": "Stream with confidence as you track everything in one place."
+      }
+    },
+    {
+      "key": "9be33ea7b7bfbfab35638d9053eb2209",
+      "contentType": "NerImageTextRow",
+      "displayName": "Streaming Video and Ads Intelligence 04 - Keep viewers watching and clicking with minimal interruptions.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "STREAM ANALYTICS",
+        "Heading": "Keep viewers watching and clicking with minimal interruptions.",
+        "Body": {
+          "html": "<ul><li>Control quality by tracking plays, completions, failures, attempts, and abandonments.</li><li>Improve reliability by measuring rebuffering, start failures, and playback failures.</li><li>Boost engagement and ad performance with insights on completion rates, errors, and user interactions.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/9zwlh1aesd",
+        "VideoTitle": "Keep viewers watching and clicking with minimal interruptions."
+      }
+    },
+    {
+      "key": "2242f771fde8ef49c8ba9561ad1518c1",
+      "contentType": "NerImageTextRow",
+      "displayName": "Streaming Video and Ads Intelligence 05 - Stop churn with session analysis.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "VIEWER EXPERIENCE",
+        "Heading": "Stop churn with session analysis.",
+        "Body": {
+          "html": "<ul><li>Use timelines of user actions with video playback, ad interactions, and seek behavior to close support tickets faster.</li><li>Detect playback errors associated with specific content or delivery methods.</li><li>Delve into data by region, platform, and other metadata to identify areas of concern and root causes.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/i72u9dfeir",
+        "VideoTitle": "Stop churn with session analysis."
+      }
+    },
+    {
+      "key": "7720a53108cc5f8b52057966e1f152d1",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Streaming Video and Ads Intelligence 06 - Want to learn more?",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more?",
+        "Intro": "Check out these resources to optimize streaming.",
+        "Cards": [
+          {
+            "reference": "cms://content/56cb826221d7293e365ea531e06a80b4"
+          },
+          {
+            "reference": "cms://content/2c393c7775291c53ad0755a3ef53b4c0"
+          },
+          {
+            "reference": "cms://content/7a59ea75cdafaf00f762962b5a55933a"
+          }
+        ]
+      }
+    }
+  ]
+}

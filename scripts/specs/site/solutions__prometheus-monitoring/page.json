@@ -1,0 +1,34 @@
+{
+  "page": "948b92ca6abeace3934ebf4ef227bd7c",
+  "path": "/solutions/prometheus-monitoring/",
+  "locale": "en",
+  "displayName": "Prometheus Monitoring",
+  "routeSegment": "prometheus-monitoring",
+  "properties": {
+    "MetaTitle": "Prometheus Monitoring | Telemetry Data in One Place",
+    "MetaDescription": "New Relic helps you store, manage, and analyze Prometheus metrics to easily monitor your Kubernetes clusters and services running in them.",
+    "Content": [
+      {
+        "reference": "cms://content/cd71451c3d70970d9ae4c2438867eb89"
+      },
+      {
+        "reference": "cms://content/aea101b33510d526ccd7833da85207af"
+      },
+      {
+        "reference": "cms://content/0dc83b469684fa0dc70d35ee4bc8b53c"
+      },
+      {
+        "reference": "cms://content/711a1c2513ace984927b72181729b086"
+      },
+      {
+        "reference": "cms://content/b127c97708badffd5faec66b9564bfd0"
+      },
+      {
+        "reference": "cms://content/c8fed6e2edda31ad782cece51c7cd3cd"
+      },
+      {
+        "reference": "cms://content/e2bf7493ff930f72e5a8ead0e62205b4"
+      }
+    ]
+  }
+}

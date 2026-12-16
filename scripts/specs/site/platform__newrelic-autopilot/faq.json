@@ -1,0 +1,98 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "c3884da93ec1d3c91ec5fe505f9fe873"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "810944e81c4587ac9e60fd10e0cd04b9",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.1 - What is New Relic Autopilot?",
+      "properties": {
+        "Question": "What is New Relic Autopilot?",
+        "Answer": {
+          "html": "<p>New Relic Autopilot is the execution layer for autonomous operations. It investigates incidents, identifies likely root causes, recommends next best actions, and automates operational tasks using trusted intelligence.</p>"
+        }
+      }
+    },
+    {
+      "key": "e3e41513488d524d9da94fbffc960755",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.2 - How is New Relic Autopilot different from traditional AIOps?",
+      "properties": {
+        "Question": "How is New Relic Autopilot different from traditional AIOps?",
+        "Answer": {
+          "html": "<p>Traditional AIOps tools focus on detecting anomalies and generating alerts. Autopilot goes further by understanding operational context, recommending actions, orchestrating workflows, and helping teams resolve incidents faster with explainable AI.</p>"
+        }
+      }
+    },
+    {
+      "key": "db1cb45904e061d8deefc51410694b0a",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.3 - How does New Relic Autopilot investigate incidents faster?",
+      "properties": {
+        "Question": "How does New Relic Autopilot investigate incidents faster?",
+        "Answer": {
+          "html": "<p>New Relic Autopilot automatically correlates telemetry, dependencies, infrastructure changes, historical incidents, deployments, ownership, and service relationships to identify likely root causes and prioritize investigation paths.</p>"
+        }
+      }
+    },
+    {
+      "key": "877496e9f85a9f5dcf0cccab8962491e",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.4 - What kinds of recommendations does New Relic Autopilot provide?",
+      "properties": {
+        "Question": "What kinds of recommendations does New Relic Autopilot provide?",
+        "Answer": {
+          "html": "<p>New Relic Autopilot recommends likely root causes, remediation actions, investigative next steps, workflow automation opportunities, and operational guidance tailored to your environment.</p>"
+        }
+      }
+    },
+    {
+      "key": "85da4da4f6cde3271eb717ca7aa5bbdd",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.5 - Why are New Relic Autopilot recommendations more trustworthy?",
+      "properties": {
+        "Question": "Why are New Relic Autopilot recommendations more trustworthy?",
+        "Answer": {
+          "html": "<p>New Relic Autopilot is powered by New Relic Ground Truth, the trusted operational intelligence layer. By analyzing your full operational context—including services, infrastructure, and past changes—we provide recommendations that are grounded in reality, not generic AI.</p>"
+        }
+      }
+    },
+    {
+      "key": "f1ad757a3c6139e354a71de65520ddee",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.6 - Can New Relic Autopilot automate operational workflows?",
+      "properties": {
+        "Question": "Can New Relic Autopilot automate operational workflows?",
+        "Answer": {
+          "html": "<p>Yes. New Relic Autopilot can automate investigation, incident triage, remediation workflows, and repetitive operational tasks while allowing organizations to define governance, approvals, and human oversight.</p>"
+        }
+      }
+    },
+    {
+      "key": "b77b68940d9532ceb3dc5467bc65eb47",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.7 - Does New Relic Autopilot replace engineers?",
+      "properties": {
+        "Question": "Does New Relic Autopilot replace engineers?",
+        "Answer": {
+          "html": "<p>No. New Relic Autopilot is designed to augment engineering teams, not replace them. It reduces repetitive work, accelerates investigations, and recommends actions so engineers can focus on higher-value problem solving and innovation.</p>"
+        }
+      }
+    },
+    {
+      "key": "9c0980b80645c9ed43dd2fb50424856a",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic Autopilot FAQ 07.8 - What business outcomes can New Relic Autopilot deliver?",
+      "properties": {
+        "Question": "What business outcomes can New Relic Autopilot deliver?",
+        "Answer": {
+          "html": "<p>Organizations use New Relic Autopilot to reduce MTTR, decrease operational toil, improve engineering productivity, standardize operational best practices, increase AI confidence, and scale operations without proportionally increasing headcount.</p>"
+        }
+      }
+    }
+  ]
+}

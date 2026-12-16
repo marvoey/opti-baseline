@@ -1,0 +1,118 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "08bc04cc951540fe8f1ca192feabb9c4"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "157f93cf85178a9cb848389bc2f17e4d",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 02.1 - Achieve no-code instrumentation",
+      "properties": {
+        "Title": "Achieve no-code instrumentation",
+        "Text": "Track workloads across Kubernetes cluster with a single eBPF agent."
+      }
+    },
+    {
+      "key": "0c3e73372012e9c8d1651202e4b349ec",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 02.2 - Close monitoring gaps quickly",
+      "properties": {
+        "Title": "Close monitoring gaps quickly",
+        "Text": "Discover and monitor all first- and third-party apps in Kubernetes automatically, in any language."
+      }
+    },
+    {
+      "key": "37b9499075e3a863d44c4076a4627904",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 02.3 - Get automatic insights in APM",
+      "properties": {
+        "Title": "Get automatic insights in APM",
+        "Text": "Correlate application, Kubernetes, and network metrics in the New Relic APM UI for instant clarity."
+      }
+    },
+    {
+      "key": "a035419116d14e210f9e9c5375215336",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 02.4 - Solve issues faster",
+      "properties": {
+        "Title": "Solve issues faster",
+        "Text": "Highlight critical span issues across eBPF and APM entities for streamlined workflows."
+      }
+    },
+    {
+      "key": "4fc6ceebf8b94ae1cd94aa5422a7354e",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 06.1 - New Relic eBPF documentation",
+      "properties": {
+        "Title": "New Relic eBPF documentation",
+        "Button": {
+          "text": "Docs",
+          "url": "https://docs.newrelic.com/docs/ebpf/k8s-installation/"
+        }
+      }
+    },
+    {
+      "key": "3d6a8f5ffccfcb049d81d2e18f28969e",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 06.2 - Monitoring Kubernetes with New Relic",
+      "properties": {
+        "Title": "Monitoring Kubernetes with New Relic",
+        "Button": {
+          "text": "Docs",
+          "url": "https://docs.newrelic.com/docs/kubernetes-pixie/kubernetes-integration/get-started/introduction-kubernetes-integration/"
+        }
+      }
+    },
+    {
+      "key": "9263d010aaab9ed3a494e8c52d2d087d",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 06.3 - eBPF Network Metrics",
+      "properties": {
+        "Title": "eBPF Network Metrics",
+        "Button": {
+          "text": "Article",
+          "url": "https://newrelic.com/blog/infrastructure-monitoring/ebpf-network-metrics-kernel-network-view-apm-infra"
+        }
+      }
+    },
+    {
+      "key": "3281fdb96f23437ad31ec289482ffff7",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 06.4 - Kubernetes Monitoring",
+      "properties": {
+        "Title": "Kubernetes Monitoring",
+        "Button": {
+          "text": "Platform",
+          "url": "cms://content/d815f2b7367e7a7040cd83f68aa30b30"
+        }
+      }
+    },
+    {
+      "key": "f79ff8d6f88c3558ce1802979ef52bdd",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 06.5 - APM 360",
+      "properties": {
+        "Title": "APM 360",
+        "Button": {
+          "text": "Platform",
+          "url": "cms://content/5ccea016aec640e8ada50d29fa5c8426"
+        }
+      }
+    },
+    {
+      "key": "d7f056345d7af52f9120e4dc85e732ba",
+      "contentType": "NerFeatureCard",
+      "displayName": "eBPF Card 06.6 - OpenTelemetry Observability",
+      "properties": {
+        "Title": "OpenTelemetry Observability",
+        "Button": {
+          "text": "Platform",
+          "url": "cms://content/cef7da5334afed12ac2d12998622db22"
+        }
+      }
+    }
+  ]
+}

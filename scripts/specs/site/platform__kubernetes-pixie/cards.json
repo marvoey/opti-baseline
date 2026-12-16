@@ -1,0 +1,82 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "9e84092666b30eebcf8dce2524cf916b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "57473befd2174380e3149b71dc204927",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 02.1 - Track cluster resources.",
+      "properties": {
+        "Title": "Track cluster resources.",
+        "Text": "See memory, CPU, storage, and networking across nodes and pods."
+      }
+    },
+    {
+      "key": "47b03a87e41bb372f5429fc6f872489c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 02.2 - Monitor at enterprise scale.",
+      "properties": {
+        "Title": "Monitor at enterprise scale.",
+        "Text": "Analyze your data in one place: our secure, hyper-scalable data platform."
+      }
+    },
+    {
+      "key": "a68e64b4802642632b4f89a12f04f32c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 02.3 - Easily detect and triage issues.",
+      "properties": {
+        "Title": "Easily detect and triage issues.",
+        "Text": "Identify and resolve errors such as CrashLoopBackOff and OOMKilled."
+      }
+    },
+    {
+      "key": "2e885a72bfe44dae35aa35c7475349f9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 02.4 - Know resource health at a glance.",
+      "properties": {
+        "Title": "Know resource health at a glance.",
+        "Text": "Get color-coded UIs and preconfigured alerting."
+      }
+    },
+    {
+      "key": "2b979fa9730daa1ab7812d18ef525856",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 09.1 - Pixie Continuous Application Profiling",
+      "properties": {
+        "Title": "Pixie Continuous Application Profiling",
+        "Button": {
+          "text": "Read Tutorial",
+          "url": "https://docs.pixielabs.ai/tutorials/pixie-101/profiler/"
+        }
+      }
+    },
+    {
+      "key": "bf4cde0d23acc1f6fcd15b148fb8b46f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 09.2 - Pixie 101 Tutorials",
+      "properties": {
+        "Title": "Pixie 101 Tutorials",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.px.dev/tutorials/pixie-101/"
+        }
+      }
+    },
+    {
+      "key": "4950b0bcc65b02915bd472218e9a8876",
+      "contentType": "NerFeatureCard",
+      "displayName": "Kubernetes Monitoring Card 09.3 - What is eBPF, and why does it matter for observability?",
+      "properties": {
+        "Title": "What is eBPF, and why does it matter for observability?",
+        "Button": {
+          "text": "Find Out Now",
+          "url": "https://newrelic.com/blog/best-practices/what-is-ebpf"
+        }
+      }
+    }
+  ]
+}

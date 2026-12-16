@@ -1,0 +1,40 @@
+{
+  "page": "50381987cacb8a49925f4ed5f889c1c6",
+  "path": "/solutions/security-and-reliability/",
+  "locale": "en",
+  "displayName": "Security & Reliability",
+  "routeSegment": "security-and-reliability",
+  "properties": {
+    "MetaTitle": "Operational Reliability",
+    "MetaDescription": "Turn observability into continuous security. Find, prioritize, and fix active runtime vulnerabilities without pipeline friction.",
+    "Content": [
+      {
+        "reference": "cms://content/e449c48e8d6c921fd174a5d733032f88"
+      },
+      {
+        "reference": "cms://content/6c32f17c2052779e78d1d258034a1c64"
+      },
+      {
+        "reference": "cms://content/9ee66967464c13becec090a6ac3b9283"
+      },
+      {
+        "reference": "cms://content/bbe0e454a98af6f3a766d033e65f3005"
+      },
+      {
+        "reference": "cms://content/2874e48a4b25e8b87039e930f6398e51"
+      },
+      {
+        "reference": "cms://content/84ef583dad6bee20edbc861c6045dd5a"
+      },
+      {
+        "reference": "cms://content/0524e36fab38d9f34af46f465089fff5"
+      },
+      {
+        "reference": "cms://content/afd0efc18d43dcba80b15d4fef0e4a9c"
+      },
+      {
+        "reference": "cms://content/81a54160e04ac69b16b350a77a206aa8"
+      }
+    ]
+  }
+}

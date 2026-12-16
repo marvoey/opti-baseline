@@ -1,0 +1,144 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "e9e7e714db5c5f047374d2d2290ccfc4"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "66429e23a6454af9b4d93889f2e1ffeb",
+      "contentType": "NerHeroBanner",
+      "displayName": "Service Architecture Intelligence 01 - Service Architecture Intelligence",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Service Architecture Intelligence",
+        "Subheading": "Increase developer velocity with searchable catalogs, scorecards, maps, and team directories—all built automatically from observability data.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "fd429cc29c1b59fa7e8f44d8212e0321",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Service Architecture Intelligence 02 - Crush tasks faster with catalogs, maps, scorecards, and team director…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "OPERATIONAL EFFICIENCY",
+        "Heading": "Crush tasks faster with catalogs, maps, scorecards, and team directories",
+        "Cards": [
+          {
+            "reference": "cms://content/a73f4ea44b84daab7d994291139fa196"
+          },
+          {
+            "reference": "cms://content/05bef237a785241c4b9f4ebd368b6435"
+          },
+          {
+            "reference": "cms://content/aef6f8478a056e23291628131a3170a8"
+          },
+          {
+            "reference": "cms://content/e3d4e2662edbc5fcf62866ec1b0aadb1"
+          }
+        ]
+      }
+    },
+    {
+      "key": "a3ce73b994d2b93bd41d05f01198529b",
+      "contentType": "NerImageTextRow",
+      "displayName": "Service Architecture Intelligence 03 - Your company’s software knowledge in one searchable catalog",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "CATALOGS: ELIMINATE SILOS",
+        "Heading": "Your company’s software knowledge in one searchable catalog",
+        "Body": {
+          "html": "<ul><li>Centralize ownership, dependencies, documentation, change history, and service status information</li><li>Automatically discover new services, security vulnerabilities, AI usage, and metadata for every entity and service</li><li>Eliminate coverage gaps and orphan entities with complete inventory and visibility into your digital estate</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/13bq4kkfch",
+        "VideoTitle": "Your company’s software knowledge in one searchable catalog"
+      }
+    },
+    {
+      "key": "f4bb698fdd6afb7a21ee8f66f12d39aa",
+      "contentType": "NerImageTextRow",
+      "displayName": "Service Architecture Intelligence 04 - Keep releases on track with real-time system maps",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "MAPS: SEE SYSTEMS QUICKLY",
+        "Heading": "Keep releases on track with real-time system maps",
+        "Body": {
+          "html": "<ul><li>Visualize complex architectures using maps with content-control filters for faster iterations</li><li>Replace static spreadsheets and diagrams with dynamic topology views of application-to-cloud ecosystems</li><li>Reduce guesswork, inconsistencies, and errors with automatically standardized updates</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/3zj3apawm3",
+        "VideoTitle": "Keep releases on track with real-time system maps"
+      }
+    },
+    {
+      "key": "d7bab473f9682a13d35b5859ba2c969f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Service Architecture Intelligence 05 - Clarify ownership within complex workflows to resolve issues faster",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "TEAMS: ALIGN EFFECTIVELY",
+        "Heading": "Clarify ownership within complex workflows to resolve issues faster",
+        "Body": {
+          "html": "<ul><li>Identify dependencies and service ownership to improve coordination and resolve issues faster</li><li>Simplify management of complex stacks by clarifying team hierarchies and governance</li><li>Connect developers in team hubs—a central space for shared productivity insights and best practices</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/d9wsn29zu1",
+        "VideoTitle": "Clarify ownership within complex workflows to resolve issues faster"
+      }
+    },
+    {
+      "key": "50f99f7e6457bd9562ff0cb6b979cbda",
+      "contentType": "NerImageTextRow",
+      "displayName": "Service Architecture Intelligence 06 - Scale production readiness with automated reviews",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "SCORECARDS: TRACK RESULTS",
+        "Heading": "Scale production readiness with automated reviews",
+        "Body": {
+          "html": "<ul><li>Track observability gaps, performance deviations, and critical processes with automated scoring</li><li>Define rules and enforce standards like production readiness and software quality using gamification without building scripts</li><li>Achieve excellence with immediate and continuous insights on infrastructure, services, and code quality</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/caj3yrg2n5",
+        "VideoTitle": "Scale production readiness with automated reviews"
+      }
+    },
+    {
+      "key": "523127947f847701f9b31a52b3ec4f90",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Service Architecture Intelligence 07 - Want to learn more?",
+      "properties": {
+        "Background": "dark",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more?",
+        "Intro": "Check out these resources for greater productivity.",
+        "Cards": [
+          {
+            "reference": "cms://content/0d5468dd388c4a148f9484f5b5324b4b"
+          },
+          {
+            "reference": "cms://content/df803a37cf81dc1f2af27f04e5bf9476"
+          },
+          {
+            "reference": "cms://content/51fe5c3aabd2f19ccacf44f012a7fbd9"
+          },
+          {
+            "reference": "cms://content/c1fa8b8518085b3690608da009de6215"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "24910e66ec7955753cdb6c6fa5c214f3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "d879cdd5fed33498e7b8511310834924",
+      "contentType": "NerHeroBanner",
+      "displayName": "AIOps 01 - Proactive AIOps",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Proactive AIOps",
+        "Subheading": "Prevent service disruptions with predictive AIOps, proactive alerts, and advanced ML for instant causal analysis.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "573ba283c016e0db5e6d991c39ed4c5c",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AIOps 02 - Predict incidents and automate insights",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "DRIVE RELIABILITY AND UPTIME",
+        "Heading": "Predict incidents and automate insights",
+        "Cards": [
+          {
+            "reference": "cms://content/4e3d724619587184986097074524cbad"
+          },
+          {
+            "reference": "cms://content/e624b61adddcf03cca43d4ef84a56b5e"
+          },
+          {
+            "reference": "cms://content/a9406ff826cb1626e33b017c696cbcf6"
+          },
+          {
+            "reference": "cms://content/7f4fbe26ce4ca78711a3858cac53ec1f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "3b61b4856dcce79e9c9fb758e466d981",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 03 - Understand root cause in business context",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "CONTEXTUAL ROOT CAUSE ANALYSIS",
+        "Heading": "Understand root cause in business context",
+        "Body": {
+          "html": "<ul><li>Identify root cause in seconds by correlating logs, metrics, traces, and changes across your entire stack</li><li>Ground every insight in business context including: the affected transaction, service ownership, and revenue impact</li><li>Follow proven runbooks and similar past incidents to implement recommended next steps </li></ul>"
+        },
+        "Button": {
+          "text": "Learn How",
+          "url": "https://docs.newrelic.com/docs/alerts/incident-management/response-intelligence-ai/"
+        }
+      }
+    },
+    {
+      "key": "c6dd3db4de14280f1ee9cd0b3667c158",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 04 - Activate outlier detection",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Proactive Anomaly Detection",
+        "Heading": "Activate outlier detection",
+        "Body": {
+          "html": "<ul><li>Surface the highest-urgency signal rather than chase noise</li><li>Identify emerging issues or system drifts using adaptive models to connect symptoms across your stack</li><li>Reduce false positives and cut mean time to detection (MTTD) dramatically with advanced AI analysis</li></ul>"
+        },
+        "Button": {
+          "text": "Join Preview",
+          "url": "https://docs.newrelic.com/docs/alerts/create-alert/set-thresholds/outlier-detection/"
+        }
+      }
+    },
+    {
+      "key": "a6859b914502a8dcc3d48e7c132993ed",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 05 - Manage incident lifecycle seamlessly",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Incident Lifecycle",
+        "Heading": "Manage incident lifecycle seamlessly",
+        "Body": {
+          "html": "<ul><li>Resolve issues faster with a workflow that’s an overlay on your telemetry, providing access to traces, logs, and metrics</li><li>Identify and page the right experts based on service telemetry using integrated on-call scheduling and escalation policies</li><li>Create incident timelines and postmortems instantly to reduce hours of manual documentation effort to minutes</li></ul>"
+        },
+        "Button": {
+          "text": "Join Preview",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    },
+    {
+      "key": "1dad172e7f15c5cdf8161a69fdb1d11a",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 06 - Correlate alert events easily",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Incident Correlation",
+        "Heading": "Correlate alert events easily",
+        "Body": {
+          "html": "<ul><li>Connect similar alert events into a single issue for simpler troubleshooting</li><li>Customize automatic alert event correlation with our decision engine</li><li>Identify affected services across the full stack and take action easily</li></ul>"
+        },
+        "Button": {
+          "text": "Learn How",
+          "url": "https://docs.newrelic.com/docs/alerts-applied-intelligence/applied-intelligence/incident-intelligence/change-applied-intelligence-correlation-logic-decisions/"
+        }
+      }
+    },
+    {
+      "key": "f625bc65456fd4db2d1b6ba1e2764545",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 07 - Understand every alert with knowledge, not guesswork",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "AI-POWERED KNOWLEDGE",
+        "Heading": "Understand every alert with knowledge, not guesswork",
+        "Body": {
+          "html": "<ul><li>Surface relevant system knowledge including services, dependencies, and past incidents</li><li>Connect alerts to historical insights and telemetry to eliminate manual investigation</li><li>Accelerate root cause analysis with AI-powered knowledge built from your entire stack</li></ul>"
+        },
+        "Button": {
+          "text": "Learn How",
+          "url": "https://docs.newrelic.com/docs/alerts-applied-intelligence/applied-intelligence/incident-intelligence/change-applied-intelligence-correlation-logic-decisions/"
+        }
+      }
+    },
+    {
+      "key": "bddafd87b41c87a0ee4a10658aab1e3a",
+      "contentType": "NerImageTextRow",
+      "displayName": "AIOps 08 - Prioritize critical alerts",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "In Context",
+        "Heading": "Prioritize critical alerts",
+        "Body": {
+          "html": "<ul><li>Configure alert policies that prioritize what to work on first with specific notifications from New Relic workflows</li><li>Collaborate in real time with email, SMS, Microsoft Teams, and more</li><li>Auto-update incident response in context in ServiceNow and Jira</li></ul>"
+        },
+        "Button": {
+          "text": "Learn About Workflows",
+          "url": "https://docs.newrelic.com/docs/alerts/get-notified/alert-event-workflows/"
+        }
+      }
+    },
+    {
+      "key": "699e580edfa65053fc756b772a05cf8a",
+      "contentType": "NerIntroVideo",
+      "displayName": "AIOps 09 - Gett reduces MTTR by 50%",
+      "properties": {
+        "Background": "white",
+        "Heading": "Gett reduces MTTR by 50%"
+      }
+    },
+    {
+      "key": "2a62f9355819662db5dd5f868fcad0ce",
+      "contentType": "NerTestimonial",
+      "displayName": "AIOps 10 - Testimonial",
+      "properties": {
+        "Background": "tint",
+        "Quotes": [
+          {
+            "reference": "cms://content/421a499a24506de3632fded5b3f616b9"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d5f3ac9fa39a921e79b9a98ba058cca9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "AIOps 12 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/e387f7262db03f3d89cd8bb064ce1547"
+          },
+          {
+            "reference": "cms://content/d3735396abf88c851f742ccdcfdd3650"
+          },
+          {
+            "reference": "cms://content/b0b52534f8a73d09c219cef2390bdb5e"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "page": "72693eb5cc83bdb13f7811ae923d8fb3",
+  "path": "/practices/",
+  "locale": "en",
+  "displayName": "Practices",
+  "routeSegment": "practices",
+  "properties": {
+    "MetaTitle": "Practices",
+    "MetaDescription": "Guides to modern engineering practices with New Relic.",
+    "Content": [
+      {
+        "reference": "cms://content/3a85b4b51859f46321892f79821c0e29"
+      },
+      {
+        "reference": "cms://content/9f4ed98c4aa638a980af2f1106eee5e5"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

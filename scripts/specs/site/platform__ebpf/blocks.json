@@ -1,0 +1,164 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "9e497ede214985b15cbc737985bd90b4"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0bb0d014933c3a91b5bdf42b3e09213e",
+      "contentType": "NerHeroBanner",
+      "displayName": "eBPF 01 - New Relic eBPF",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic eBPF",
+        "Subheading": "Kernel-level observability, delivers real-time visibility across applications, Kubernetes, infrastructure, and network. No code changes or manual instrumentation required.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "95fb23842eacdce128e61b8c1bcbea9d",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "eBPF 02 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Intro": "WHAT IS NEW RELIC eBPF? Gain faster insights through effortless visibility",
+        "Cards": [
+          {
+            "reference": "cms://content/157f93cf85178a9cb848389bc2f17e4d"
+          },
+          {
+            "reference": "cms://content/0c3e73372012e9c8d1651202e4b349ec"
+          },
+          {
+            "reference": "cms://content/37b9499075e3a863d44c4076a4627904"
+          },
+          {
+            "reference": "cms://content/a035419116d14e210f9e9c5375215336"
+          }
+        ]
+      }
+    },
+    {
+      "key": "c699c0665a47767d56be7c5fee7b65be",
+      "contentType": "NerImageTextRow",
+      "displayName": "eBPF 03 - Get automatic instrumentation with eBPF, no code changes required",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "NO-CODE INSTRUMENTATION",
+        "Heading": "Get automatic instrumentation with eBPF, no code changes required",
+        "Body": {
+          "html": "<ul><li><p>Deploy a single eBPF agent with one Helm command for real-time monitoring across Kubernetes workloads</p></li><li><p>Detect all first- and third-party services in your system without manual instrumentation</p></li><li><p>Get real-time insights across all runtimes, frameworks, and languages</p></li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/kubernetes-pixie/kubernetes-integration/installation/eapm"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/cflts4qe4r",
+        "VideoTitle": "Get automatic instrumentation with eBPF, no code changes required"
+      }
+    },
+    {
+      "key": "dff6dc4d85ee8230139c646ed35ca833",
+      "contentType": "NerImageTextRow",
+      "displayName": "eBPF 04 - Debug faster with cross-layer network metrics, APM and AI-powered ins…",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "TROUBLESHOOT FASTER",
+        "Heading": "Debug faster with cross-layer network metrics, APM and AI-powered insights",
+        "Body": {
+          "html": "<ul><li>Monitor network metrics, transactions, and application performance in one place</li><li>Correlate applications, infrastructure, and Kubernetes performance automatically with service maps</li><li>Detect performance bottlenecks automatically with intelligent span sampling</li><li>Pinpoint TCP/DNS latency, retransmits, and failure to app impact through easy to link Network View</li><li>Support key protocols, including Cassandra, gRPC, HTTP, HTTP/2, MongoDB, MySQL, PostgreSQL, and Redis</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/d815f2b7367e7a7040cd83f68aa30b30"
+        }
+      }
+    },
+    {
+      "key": "fb26a9ee46f4a9ca767d95e410ead7a7",
+      "contentType": "NerImageTextRow",
+      "displayName": "eBPF 05 - Transition easily to New Relic agents for deeper insights",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SWITCH TO AGENTS",
+        "Heading": "Transition easily to New Relic agents for deeper insights",
+        "Body": {
+          "html": "<ul><li>Switch from New Relic eBPF to full APM agents easily for function-level details and distributed tracing</li><li>Use the Kubernetes APM auto-attach to instrument selected application agents</li><li>Avoid duplicate billing as telemetry sources transition automatically</li><li>Maintain dashboards, alerts, and monitoring continuity</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/khgphn464z",
+        "VideoTitle": "Transition easily to New Relic agents for deeper insights"
+      }
+    },
+    {
+      "key": "743968727b4410e4d8912977c20692fe",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "eBPF 06 - Learn more and get started with New Relic eBPF",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Learn more and get started with New Relic eBPF",
+        "Cards": [
+          {
+            "reference": "cms://content/4fc6ceebf8b94ae1cd94aa5422a7354e"
+          },
+          {
+            "reference": "cms://content/3d6a8f5ffccfcb049d81d2e18f28969e"
+          },
+          {
+            "reference": "cms://content/9263d010aaab9ed3a494e8c52d2d087d"
+          },
+          {
+            "reference": "cms://content/3281fdb96f23437ad31ec289482ffff7"
+          },
+          {
+            "reference": "cms://content/f79ff8d6f88c3558ce1802979ef52bdd"
+          },
+          {
+            "reference": "cms://content/d7f056345d7af52f9120e4dc85e732ba"
+          }
+        ]
+      }
+    },
+    {
+      "key": "71ae64e277dc8c86d20bf3b1a0783cf3",
+      "contentType": "NerFaqAccordion",
+      "displayName": "eBPF 07 - Capability FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Capability FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/da0f310c11bd3e258996ff95e53e8454"
+          },
+          {
+            "reference": "cms://content/e19f50d7a0a75769728c2ae90d1304e9"
+          },
+          {
+            "reference": "cms://content/c33828fdccc6295a9d1eee72b242132d"
+          },
+          {
+            "reference": "cms://content/c77854756a2a25c44e09ace15bb1a514"
+          },
+          {
+            "reference": "cms://content/7dd03dc4b3426285d8c9fc9547b819d2"
+          }
+        ]
+      }
+    }
+  ]
+}

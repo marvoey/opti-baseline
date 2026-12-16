@@ -1,0 +1,70 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "bc1b05b62a8eec2bd19101a81b2cbaf5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "ccec0fdaf9aefcb5aed06f93c89d1ee8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Agentic Ecosystem Card 02.1 - New Relic native agents",
+      "properties": {
+        "Title": "New Relic native agents",
+        "Text": "Deploy native AI SRE agents to accelerate root-cause investigation and guided remediation steps."
+      }
+    },
+    {
+      "key": "79b21a7dbdf53f7d4730fd361a21b99c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Agentic Ecosystem Card 02.2 - Your agents",
+      "properties": {
+        "Title": "Your agents",
+        "Text": "Connect customer-built and third-party agents without replacing your existing AI investments."
+      }
+    },
+    {
+      "key": "3794c2ec6fb41942eb714861dd863c08",
+      "contentType": "NerFeatureCard",
+      "displayName": "Agentic Ecosystem Card 02.3 - Shared operational intelligence",
+      "properties": {
+        "Title": "Shared operational intelligence",
+        "Text": "Deliver pre-correlated system context in a single call instead of forcing agents into repetitive polling loops."
+      }
+    },
+    {
+      "key": "4ca82653f65e5b4812d6dd1431a60b96",
+      "contentType": "NerFeatureCard",
+      "displayName": "Agentic Ecosystem Card 02.4 - Open connectivity",
+      "properties": {
+        "Title": "Open connectivity",
+        "Text": "Extend your ecosystem using open standards like Model Context Protocol (MCP) and open APIs."
+      }
+    },
+    {
+      "key": "39ab38ab35142fdf0768fda08cf72bb7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Agentic Ecosystem Card 07.1 - Your AI Doesn’t Need More Intelligence. It Needs More Context.",
+      "properties": {
+        "Title": "Your AI Doesn’t Need More Intelligence. It Needs More Context.",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    },
+    {
+      "key": "08493ba50111864b42d508fef35b046b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Agentic Ecosystem Card 07.2 - Building Future-Proof Observability with OpenTelemetry APIs and New R…",
+      "properties": {
+        "Title": "Building Future-Proof Observability with OpenTelemetry APIs and New Relic Agents",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/apm/building-future-proof-observability-with-opentelemetry-apis-and-new-relic-agents"
+        }
+      }
+    }
+  ]
+}

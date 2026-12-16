@@ -1,0 +1,34 @@
+{
+  "page": "86b60183806c5e0466ca2c223ace533e",
+  "path": "/solutions/industry/healthcare/",
+  "locale": "en",
+  "displayName": "Healthcare",
+  "routeSegment": "healthcare",
+  "properties": {
+    "MetaTitle": "Solutions - HIPAA Compliant Healthcare Observability",
+    "MetaDescription": "New Relic for healthcare | The only HIPAA-enabled observability platform for metrics, events, logs, and traces.",
+    "Content": [
+      {
+        "reference": "cms://content/d502730fe06525ef147cccf701b5bb94"
+      },
+      {
+        "reference": "cms://content/3f7e98105157c90f1f0e656f042f64dc"
+      },
+      {
+        "reference": "cms://content/2eb74f0fad679c03ee3529bf10ef03a1"
+      },
+      {
+        "reference": "cms://content/b484680fef0d54693acb68c9919a9535"
+      },
+      {
+        "reference": "cms://content/fcc39a7de5fa7bb8378637f1113add13"
+      },
+      {
+        "reference": "cms://content/f28ab0aa84f89391019725128cb6c37a"
+      },
+      {
+        "reference": "cms://content/58040763cd87de91b72d1867123075d8"
+      }
+    ]
+  }
+}

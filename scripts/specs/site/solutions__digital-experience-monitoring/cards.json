@@ -1,0 +1,192 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "9a25854e64648fe09bcaaf8b9be783b0"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "cc8675195a611a96e642dc363859cbfe",
+      "contentType": "NerLogo",
+      "displayName": "Digital Experience Monitoring Logo 02.1 - AB Inbev",
+      "properties": {
+        "CompanyName": "AB Inbev",
+        "Link": {
+          "text": "AB Inbev",
+          "url": "https://newrelic.com/customers/abinbev"
+        }
+      }
+    },
+    {
+      "key": "f443e2ec82cd1aecb44fd3bf0200b4d8",
+      "contentType": "NerLogo",
+      "displayName": "Digital Experience Monitoring Logo 02.2 - Chegg",
+      "properties": {
+        "CompanyName": "Chegg",
+        "Link": {
+          "text": "Chegg",
+          "url": "https://newrelic.com/customers/chegg"
+        }
+      }
+    },
+    {
+      "key": "65d6fc6a3dfb30e5ad96a12ac65b4a36",
+      "contentType": "NerLogo",
+      "displayName": "Digital Experience Monitoring Logo 02.3 - Ryanair",
+      "properties": {
+        "CompanyName": "Ryanair",
+        "Link": {
+          "text": "Ryanair",
+          "url": "https://newrelic.com/customers/ryanair"
+        }
+      }
+    },
+    {
+      "key": "057d6ccf631e24660ad95ffb3a370db3",
+      "contentType": "NerLogo",
+      "displayName": "Digital Experience Monitoring Logo 02.4 - Verizon",
+      "properties": {
+        "CompanyName": "Verizon",
+        "Link": {
+          "text": "Verizon",
+          "url": "cms://content/cb369bdd759d699850ff02a45584a84f"
+        }
+      }
+    },
+    {
+      "key": "ec7345b325000e8fb68405f970b432b8",
+      "contentType": "NerLogo",
+      "displayName": "Digital Experience Monitoring Logo 02.5 - Dominos",
+      "properties": {
+        "CompanyName": "Dominos",
+        "Link": {
+          "text": "Dominos",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    },
+    {
+      "key": "e5e3f9f79d3ec231638498a0d8e37240",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05.1 - Say goodbye to 3AM calls",
+      "properties": {
+        "Title": "Say goodbye to 3AM calls",
+        "Text": "Proactively monitor to catch anomalies, prevent issues, and reduce downtime."
+      }
+    },
+    {
+      "key": "0f139ae63b03ff0c9a03f9c65745ea2f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05.2 - Get in touch",
+      "properties": {
+        "Title": "Get in touch",
+        "Text": "Learn how to improve your customers’ experiences with New Relic.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    },
+    {
+      "key": "4a245102b72f1c7f28bce1c61a590339",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05.3 - Be seamless and boost your brand",
+      "properties": {
+        "Title": "Be seamless and boost your brand",
+        "Text": "Take action on consolidated web and mobile data for faster troubleshooting."
+      }
+    },
+    {
+      "key": "ea40ee2ea82986a28da98526550bd769",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05.4 - Skyrocket customer satisfaction",
+      "properties": {
+        "Title": "Skyrocket customer satisfaction",
+        "Text": "Proactively resolve issues in less time—and improve experiences—with AI session summaries that take you directly to where the problem is for quick resolution."
+      }
+    },
+    {
+      "key": "df0fb1e5e4ebb189f1d70b9be5b8b983",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05.5 - Keep your customers coming back",
+      "properties": {
+        "Title": "Keep your customers coming back",
+        "Text": "Automatically capture and analyze user actions to find and resolve customer issues."
+      }
+    },
+    {
+      "key": "15c0322d7dfdeac19a00752d2acfef59",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 05.6 - Get the facts on DEM",
+      "properties": {
+        "Title": "Get the facts on DEM",
+        "Text": "Learn more about how New Relic eliminates interruptions in digital experiences.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/datasheets/new-relic-digital-experience-monitoring"
+        }
+      }
+    },
+    {
+      "key": "99f4fc5a0e1f1e9c01a4684527fa9603",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 10.1 - Improving real-user experience with observability",
+      "properties": {
+        "Title": "Improving real-user experience with observability",
+        "Button": {
+          "text": "Digital Experience Monitoring",
+          "url": "https://newrelic.com/blog/dem/improving-real-user-experience-with-observability"
+        }
+      }
+    },
+    {
+      "key": "6c29aa1b8320af70fb9da435c1247938",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 10.2 - Charting a course for mobile app success with New Relic Mobile User J…",
+      "properties": {
+        "Title": "Charting a course for mobile app success with New Relic Mobile User Journeys",
+        "Button": {
+          "text": "Mobile",
+          "url": "https://newrelic.com/blog/news/charting-a-course-for-mobile-app-success-with-new-relic-mobile-user-journeys"
+        }
+      }
+    },
+    {
+      "key": "27768cb34afc7a27e72c3562d24679bf",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 10.3 - How APM ensures seamless digital experiences",
+      "properties": {
+        "Title": "How APM ensures seamless digital experiences",
+        "Button": {
+          "text": "APM",
+          "url": "https://newrelic.com/blog/dem/how-apm-ensures-seamless-digital-experiences"
+        }
+      }
+    },
+    {
+      "key": "3ec0ffe323e85b43161b38ceba245e58",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 10.4 - Debugging frontend issues in real time with New Relic session replay",
+      "properties": {
+        "Title": "Debugging frontend issues in real time with New Relic session replay",
+        "Button": {
+          "text": "Browser Monitoring",
+          "url": "https://newrelic.com/blog/dem/debugging-front-end-issues-with-session-replay"
+        }
+      }
+    },
+    {
+      "key": "1044fbfe00676cd4352264b2c3578d74",
+      "contentType": "NerFeatureCard",
+      "displayName": "Digital Experience Monitoring Card 10.5 - Digital Experience Monitoring",
+      "properties": {
+        "Title": "Digital Experience Monitoring",
+        "Button": {
+          "text": "blog",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-now-2025-innovations-digital-experience-monitoring"
+        }
+      }
+    }
+  ]
+}

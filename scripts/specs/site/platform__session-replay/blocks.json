@@ -1,0 +1,164 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "95dce41747ea462adf6aedfa36bb0450"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "27798eca1733e50c171703d54ac9fd61",
+      "contentType": "NerHeroBanner",
+      "displayName": "Session Replay 01 - Session Replay",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Session Replay",
+        "Subheading": "See what your users see, wherever they see it. Auto-detect every hurdle before it becomes a headache—and build the ultimate user experience on web and mobile.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "5d01301c49dc01d5986369ac382e1339",
+      "contentType": "NerIntroVideo",
+      "displayName": "Session Replay 02 - Check out New Relic session replay in action:",
+      "properties": {
+        "Background": "white",
+        "Heading": "Check out New Relic session replay in action:"
+      }
+    },
+    {
+      "key": "f818e3f3d813038b4c04d190f370858f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Session Replay 03 - Insight from every click, tap, scroll, and swipe",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS SESSION REPLAY?",
+        "Heading": "Insight from every click, tap, scroll, and swipe",
+        "Cards": [
+          {
+            "reference": "cms://content/6b60aa5614c79d8e007928ccac7e8a80"
+          },
+          {
+            "reference": "cms://content/8f826211c60a573fd0a79fe14e4956f1"
+          },
+          {
+            "reference": "cms://content/b2784463e7caae5110caf6febb828ee7"
+          },
+          {
+            "reference": "cms://content/35ed25cacf2bb0dc891d4a2d4e918cbd"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e4de0a5a7838e438057732307a9df4cc",
+      "contentType": "NerImageTextRow",
+      "displayName": "Session Replay 04 - Understand your customers wherever they are",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Understand your customers wherever they are",
+        "Body": {
+          "html": "<ul><li>Easily toggle formats with a shared UI experience across web and mobile</li><li>Track every device and touchpoint for seamless journeys from desktop to in-app checkout</li><li>Access detailed stack traces to pinpoint the exact code responsible for performance issues</li><li>Boost conversion rates using synced session data to eliminate friction in real time</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "7d1b57663c1cd8f047006d488f99c0e3",
+      "contentType": "NerImageTextRow",
+      "displayName": "Session Replay 05 - Privacy by design, security by default",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Privacy by design, security by default",
+        "Body": {
+          "html": "<ul><li>Protect user privacy with default PII blocking, custom masking, and server-side config updates</li><li>Guard sensitive data by fine-tuning access to replayed sessions</li><li>Maintain confidentiality of all captured sessions through encryption and secure protocols</li></ul>"
+        },
+        "Button": {
+          "text": "Read Documentation",
+          "url": "https://docs.newrelic.com/docs/browser/browser-monitoring/browser-pro-features/session-replay/"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/4q40r5ktpa",
+        "VideoTitle": "Privacy by design, security by default"
+      }
+    },
+    {
+      "key": "207ba0ae27eb0136dcb072652c8841a9",
+      "contentType": "NerImageTextRow",
+      "displayName": "Session Replay 06 - Dynamic user journeys meet engineering simplicity",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Dynamic user journeys meet engineering simplicity",
+        "Body": {
+          "html": "<ul><li>Enable session replay for web or mobile with a few clicks on the New Relic platform—that’s it</li><li>Connect user behavior to full-stack telemetry for complete context in a single view</li><li>Engineers, product managers, UX designers, SREs—session replay takes anyone to the insight they need</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/mobile-monitoring/mobile-monitoring-ui/mobile-session-replay/"
+        }
+      }
+    },
+    {
+      "key": "7b700b19f9286e996b9e2affcaff50da",
+      "contentType": "NerCtaBand",
+      "displayName": "Session Replay 07 - Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025…",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025 Gartner® Magic Quadrant™ for Digital Experience Monitoring (DEM)",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-dem"
+        }
+      }
+    },
+    {
+      "key": "b0a5c03a2b96525b8ae06c99bd8ae767",
+      "contentType": "NerCtaBand",
+      "displayName": "Session Replay 08 - 50+capabilities. One platform. One price.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "50+capabilities. One platform. One price.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "af897a6559438488d9a38b2a055439b0",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Session Replay 09 - Discover digital experience monitoring with New Relic",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Discover digital experience monitoring with New Relic",
+        "Cards": [
+          {
+            "reference": "cms://content/534592d01cfd6193e6ac49b7f15367f2"
+          },
+          {
+            "reference": "cms://content/13794719ec68b400cbe97be93b1eb5ef"
+          },
+          {
+            "reference": "cms://content/3565a1eee9b555eb8922d6d8eb8a865d"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "page": "29f0116491136724b259e1d92fc9c8d5",
+  "path": "/platform/explorer/",
+  "locale": "en",
+  "displayName": "New Relic Explorer",
+  "routeSegment": "explorer",
+  "properties": {
+    "MetaTitle": "New Relic Explorer | Modern Performance Monitoring",
+    "MetaDescription": "With New Relic Explorer, view relationships and dependencies across your entire system so you can track down issues, pinpoint root causes, and get answers faster.",
+    "Content": [
+      {
+        "reference": "cms://content/b593a205d0ac7cc0a06aeeae849fbb9c"
+      },
+      {
+        "reference": "cms://content/dec8e2592cfebaead499e4b1ea3c66d0"
+      },
+      {
+        "reference": "cms://content/5f89a33d6a6a3d7ecefb57a39ad45c76"
+      },
+      {
+        "reference": "cms://content/140d271d9fd883506aac503968722d1d"
+      },
+      {
+        "reference": "cms://content/997efc847a849bed40b81ac9a95ab518"
+      },
+      {
+        "reference": "cms://content/d76ad38713286fbba01225c9d04b21bf"
+      },
+      {
+        "reference": "cms://content/a679d10016f07c35ce91b64b42d38286"
+      },
+      {
+        "reference": "cms://content/71acdec3544eb23e90aa9b08304232f3"
+      },
+      {
+        "reference": "cms://content/f750f6739deb983716d7078c848bad03"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "1d7714ca8cbf495cf3f8432594a0f66e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "9a1c1c748b188751240f937866450d09",
+      "contentType": "NerFeatureCard",
+      "displayName": "Events Card 1 - New Relic Advance",
+      "properties": {
+        "Title": "New Relic Advance",
+        "Text": "Attend the flagship event",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/14629ef10d56a578534350f8c2ca9f2b"
+        }
+      }
+    }
+  ]
+}

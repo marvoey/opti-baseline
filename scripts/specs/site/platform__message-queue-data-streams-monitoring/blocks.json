@@ -1,0 +1,102 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "c1fcf8a00ede564fb312f4bfa515d7aa"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "8f82157682fb1850bab81caaa4d22252",
+      "contentType": "NerHeroBanner",
+      "displayName": "Queues and Streams 01 - Queues and Streams",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Queues and Streams",
+        "Subheading": "Proactively monitor and optimize message queues and data streams with instant bi-directional insights.",
+        "PrimaryButton": {
+          "text": "Sign up for Public Preview",
+          "url": "https://one.newrelic.com/admin-portal/promotion-management/home"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "267e0fba9a8f7b91af394e4780e82f00",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Queues and Streams 02 - Identify elusive issues with instant end-to-end analysis of queues an…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHY QUEUES AND STREAMS",
+        "Heading": "Identify elusive issues with instant end-to-end analysis of queues and data streams.",
+        "Cards": [
+          {
+            "reference": "cms://content/64c525bbbfcb333b2d0a087549c580db"
+          },
+          {
+            "reference": "cms://content/4de5439e54bab348e506b1bbadfc3fa3"
+          },
+          {
+            "reference": "cms://content/b7d46f9a2ebfa84ba40b097ef9820192"
+          },
+          {
+            "reference": "cms://content/fd0bd2cc14a6cfa111bd4c8f6734c792"
+          }
+        ]
+      }
+    },
+    {
+      "key": "3ffcb89682b62939851c7cbbe8204150",
+      "contentType": "NerImageTextRow",
+      "displayName": "Queues and Streams 03 - Install with minimal effort for comprehensive views.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "FAST UNDERSTANDING",
+        "Heading": "Install with minimal effort for comprehensive views.",
+        "Body": {
+          "html": "<ul><li>Streamline installation with guided onboarding for Kafka, Amazon MSK, Confluent Cloud and others.</li><li>Gain a consolidated view of your cluster health and critical metrics, including throughput.</li><li>Visualize cluster health intuitively using a honeycomb format ideal for Kafka analysis.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/a1pz01a7a2",
+        "VideoTitle": "Install with minimal effort for comprehensive views."
+      }
+    },
+    {
+      "key": "3f464d1ad32b99b06db693e232dc133c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Queues and Streams 04 - Resolve issues faster with end-to-end monitoring for queues.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "ROOT CAUSE ANALYSIS",
+        "Heading": "Resolve issues faster with end-to-end monitoring for queues.",
+        "Body": {
+          "html": "<ul><li>Access detailed KPIs for all clusters, topics, partitions, and brokers.</li><li>View KPIs directly in APM, unifying producer, consumer, and broker metrics.</li><li>Visualize connections between topics and data-producing services.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/3m4fga1ijs",
+        "VideoTitle": "Resolve issues faster with end-to-end monitoring for queues."
+      }
+    },
+    {
+      "key": "f012475e1d57c314d1814a2f197d0c94",
+      "contentType": "NerImageTextRow",
+      "displayName": "Queues and Streams 05 - Prevent issues proactively with intelligent monitoring.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "PREVENT IMPACT",
+        "Heading": "Prevent issues proactively with intelligent monitoring.",
+        "Body": {
+          "html": "<ul><li>Built-in alerts help identify and address issues before they impact operations.</li><li>Advanced flow maps of complex queue and stream requests provide a clear picture of your system architecture.</li><li>Filter data by account, queue provider, cluster, topic, and broker for focused analysis.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/lgpiv441uc",
+        "VideoTitle": "Prevent issues proactively with intelligent monitoring."
+      }
+    }
+  ]
+}

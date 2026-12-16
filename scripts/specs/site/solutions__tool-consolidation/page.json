@@ -1,0 +1,34 @@
+{
+  "page": "bf211a44cf3142b8ec8173b21f05bba4",
+  "path": "/solutions/tool-consolidation/",
+  "locale": "en",
+  "displayName": "Tool Consolidation",
+  "routeSegment": "tool-consolidation",
+  "properties": {
+    "MetaTitle": "IT Tool Consolidation",
+    "MetaDescription": "Simplify your DevOps with New Relic's tool consolidation. Reduce complexity, improve team collaboration, and get full-stack visibility in a single, unified platform.",
+    "Content": [
+      {
+        "reference": "cms://content/a2c57b3579202f80b7f0f4c9aa43ab6c"
+      },
+      {
+        "reference": "cms://content/de7b10fda2c206f51e91ddcd2e6e149e"
+      },
+      {
+        "reference": "cms://content/955c6770fa495a4f7c6e10e9d229e627"
+      },
+      {
+        "reference": "cms://content/3d9885619aeb677198ef8d4d6ad2ae26"
+      },
+      {
+        "reference": "cms://content/4fb70db99a6c61d6abb762f91d21fd00"
+      },
+      {
+        "reference": "cms://content/6c76cddb21c477554d28b4635e0a3852"
+      },
+      {
+        "reference": "cms://content/8c2e77d6c8c4523bbf029859ffbc9f1e"
+      }
+    ]
+  }
+}

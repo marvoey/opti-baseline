@@ -1,0 +1,44 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "322cc9d26dc6f2d18dc47a01885a80c3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "7655bcd44327439e39a1e9763304bb85",
+      "contentType": "NerHeroBanner",
+      "displayName": "Social Impact 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Social Impact",
+        "Subheading": "Observability for Good: New Relic for nonprofits and social impact.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "53ec03465c3e22fddc73016c356ffbdc",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Social Impact 02 - Explore",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Explore social impact",
+        "Cards": [
+          {
+            "reference": "cms://content/0e7e88522bc2f79132c1ee445701d129"
+          }
+        ]
+      }
+    }
+  ]
+}

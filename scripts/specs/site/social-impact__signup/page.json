@@ -1,0 +1,31 @@
+{
+  "page": "ab3e350475de89c842a24b7e16707fc0",
+  "path": "/social-impact/signup/",
+  "locale": "en",
+  "displayName": "Nonprofit",
+  "routeSegment": "signup",
+  "properties": {
+    "MetaTitle": "New Relic for Nonprofits",
+    "MetaDescription": "Get powerful tech without the high cost. New Relic for nonprofits provides free and discounted access to help mission-driven organizations optimize performance and maximize impact.",
+    "Content": [
+      {
+        "reference": "cms://content/87afc7004a889a6f48ba8b4e0609f4d3"
+      },
+      {
+        "reference": "cms://content/4336e657e7893ece84f7cea956e3ad7c"
+      },
+      {
+        "reference": "cms://content/8e411571710bf4e09a931c81e8415cc0"
+      },
+      {
+        "reference": "cms://content/e31bfbd6ed25d2a48366f6da2e2288d6"
+      },
+      {
+        "reference": "cms://content/ebf50947d6bf15e2a360e4a204fbed1f"
+      },
+      {
+        "reference": "cms://content/9c0bf269e722843588dd0e75a4b24eca"
+      }
+    ]
+  }
+}

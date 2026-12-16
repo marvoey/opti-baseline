@@ -1,0 +1,40 @@
+{
+  "page": "ced46294c448b67f85efb7e4059bb8fb",
+  "path": "/students/",
+  "locale": "en",
+  "displayName": "New Relic for Students",
+  "routeSegment": "students",
+  "properties": {
+    "MetaTitle": "New Relic for Students",
+    "MetaDescription": "Software development, SRE, and DevOps career students will be better placed for jobs and internships after taking courses on observability and New Relic.",
+    "Content": [
+      {
+        "reference": "cms://content/98a19b2d67cddc788e787d23a8701631"
+      },
+      {
+        "reference": "cms://content/7078d964b98d143e41d8b6c1b99aba29"
+      },
+      {
+        "reference": "cms://content/915e85220bbd2f26ddae3dc366d3b5f0"
+      },
+      {
+        "reference": "cms://content/ccb22eca9c18fe3549c9b95bfcc8fc58"
+      },
+      {
+        "reference": "cms://content/e9ea26ad9b8bfe84d9329968f4c32b14"
+      },
+      {
+        "reference": "cms://content/6622c69a03a2897b2439d5da166a2955"
+      },
+      {
+        "reference": "cms://content/df6f4dcf5d4fba54bbd8936cbeab88d0"
+      },
+      {
+        "reference": "cms://content/80bac4351655edcb90e9f69682fbeb21"
+      },
+      {
+        "reference": "cms://content/e822d22fc3bedad4ec6d6fef11bbbf11"
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "a30a915c23d5884c3a24757f4702886b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "39af6d9d4f0081f7d66731ab360671ab",
+      "contentType": "NerHeroBanner",
+      "displayName": "Open Source 01 - Open Source Observability",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Open Source Observability",
+        "Eyebrow": "Built on Open Standards",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Download OTel Collector",
+          "url": "https://github.com/newrelic/nrdot-collector-releases"
+        }
+      }
+    },
+    {
+      "key": "94433f1ef871c2f7fcace5c409b68dbc",
+      "contentType": "NerLogoStrip",
+      "displayName": "Open Source 02 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/2686f1ad7433cc0991071f49ea8dacfc"
+          },
+          {
+            "reference": "cms://content/7363cbbac062d7e6212d52b741ee7f89"
+          },
+          {
+            "reference": "cms://content/008e145d5b20a2cc602df1e30e4e376d"
+          },
+          {
+            "reference": "cms://content/3ef559d26b277282b3aadfce67371deb"
+          },
+          {
+            "reference": "cms://content/1c2d1a7865b8098e24c3bbf287bbf485"
+          }
+        ]
+      }
+    },
+    {
+      "key": "efc614ec35a32e11526fcb40058eb92d",
+      "contentType": "NerIntroVideo",
+      "displayName": "Open Source 03 - One platform for every signal. Open by design.",
+      "properties": {
+        "Background": "white",
+        "Heading": "One platform for every signal. Open by design.",
+        "Body": {
+          "html": "<p>New Relic is built for open standards with first-class OpenTelemetry for agents and collectors—plus support for tools like <a href=\"https://newrelic.com/blog/how-to-relic/prometheus-and-opentelemetry-better-together\">Prometheus</a>, and <a href=\"https://newrelic.com/instant-observability/fluent-bit-plugin-for-logs\">Fluent Bit</a>. Ingest, analyze, and act on any telemetry all in one platform.</p>"
+        }
+      }
+    },
+    {
+      "key": "92972172db012a3641fea09918025f7b",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Open Source 04 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/0bd8d53b475c6154dffd647a9caaeef1"
+          },
+          {
+            "reference": "cms://content/e4c7683521ecbf671f98ea4934534a99"
+          },
+          {
+            "reference": "cms://content/00be9b7a7702d0bbd04803ebafe70213"
+          },
+          {
+            "reference": "cms://content/c5944e6635e2041e32a1e814b218cf7f"
+          },
+          {
+            "reference": "cms://content/bec08248207f66cb36e21fd7285f6d35"
+          },
+          {
+            "reference": "cms://content/175e699a5e81e8a848ab4ecfbff5d5f7"
+          }
+        ]
+      }
+    },
+    {
+      "key": "52896e03c5d602b50232bf99f7c0125d",
+      "contentType": "NerCtaBand",
+      "displayName": "Open Source 05 - 2025 Gartner® Magic Quadrant™: 13x a Leader",
+      "properties": {
+        "Background": "brand",
+        "Heading": "2025 Gartner® Magic Quadrant™: 13x a Leader",
+        "Text": "The momentum continues. New Relic named a Leader for Observability once more.",
+        "PrimaryButton": {
+          "text": "Read More",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-observability"
+        }
+      }
+    },
+    {
+      "key": "4b24a57a41b6de29d4d37de0a85f8bfb",
+      "contentType": "NerImageTextRow",
+      "displayName": "Open Source 06 - Gain seamless observability across APM and OTel",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "OTel + APM made easy",
+        "Heading": "Gain seamless observability across APM and OTel",
+        "Body": {
+          "html": "<ul><li>Automatically normalize OTel data across sources to see all your telemetry in one place</li><li>Track dependencies and trace requests seamlessly, with one view of all data from OTel or New Relic agents</li><li>New Relic hybrid agents allow you to avoid the “integration tax” as you embrace OpenTelemetry</li><li>Use vendor-neutral OTel SDKs and language-agnostic support for custom instrumentation</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "0107e3f89f8b6422f5a1ab01d1a3a48f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Open Source 07 - Monitor containerized workloads instantly",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "Effortless Kubernetes Observability",
+        "Heading": "Monitor containerized workloads instantly",
+        "Body": {
+          "html": "<ul><li>Utilize zero-code collector setup and dashboards</li><li>Auto-discover clusters and workloads</li><li>Alerting and service maps are powered by OTel</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "f06b75bb85efbd1c97d0d69a820a9a6f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Open Source 08 - Distributed tracing easily analyzes every architecture",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Serverless + Distributed Tracing",
+        "Heading": "Distributed tracing easily analyzes every architecture",
+        "Body": {
+          "html": "<ul><li><p>OTel Lambda agents simplify AWS/Azure observability</p></li><li><p>Trace serverless functions alongside backend services</p></li><li><p>Perform root cause analysis for cold starts and invocation errors</p></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "2c5eb1f1e85c7eef2eb0466987df1437",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Open Source 09 - Build with Open Standards",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Build with Open Standards",
+        "Cards": [
+          {
+            "reference": "cms://content/48a8b55948b931444845060acaa3545a"
+          },
+          {
+            "reference": "cms://content/120bbd0439f953d59c9563e966ecd510"
+          },
+          {
+            "reference": "cms://content/28d3c25132baa3ba905d6f602e89cc02"
+          },
+          {
+            "reference": "cms://content/e466a5821a39f06b635a1c45a42e7fbe"
+          },
+          {
+            "reference": "cms://content/b982c5c8aa32c74dd13378714bbfef40"
+          }
+        ]
+      }
+    },
+    {
+      "key": "24ed73af7f1342a734bd2c577f2b50fa",
+      "contentType": "NerCtaBand",
+      "displayName": "Open Source 10 - Ready to go open source with confidence?",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Ready to go open source with confidence?",
+        "PrimaryButton": {
+          "text": "Contact Sales",
+          "url": "https://newrelic.com/contact-sales"
+        },
+        "SecondaryButton": {
+          "text": "Learn more about OTel",
+          "url": "cms://content/cef7da5334afed12ac2d12998622db22"
+        }
+      }
+    }
+  ]
+}

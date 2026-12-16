@@ -1,0 +1,112 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "f0964654275e2248f695440f16803376"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "dd18198dcbf17600044aa8c0de38a650",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 03.1 - Azure-native and ready to go.",
+      "properties": {
+        "Title": "Azure-native and ready to go.",
+        "Text": "Effortlessly onboard and manage New Relic using the Azure portal, and store all your telemetry data on Azure.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/nerdlog/azure-native-new-relic-service"
+        }
+      }
+    },
+    {
+      "key": "44f47b7d0eb2aa7979264b9761ecce4c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 03.2 - Subscribe in the Azure Marketplace.",
+      "properties": {
+        "Title": "Subscribe in the Azure Marketplace.",
+        "Text": "Retire Azure committed contract spend and consolidate billing.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://azuremarketplace.microsoft.com/en-us/marketplace/apps/newrelicinc1635200720692.newrelic_liftr_payg?tab=overview"
+        }
+      }
+    },
+    {
+      "key": "21b7093cdf4fc99666f0688b887d7ef5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 03.3 - See your Azure environment in one UI.",
+      "properties": {
+        "Title": "See your Azure environment in one UI.",
+        "Text": "View Azure entities on a single page, removing blind spots across your Azure environment."
+      }
+    },
+    {
+      "key": "cb0d2ba9013379c24489a31d0a74002c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 03.4 - Access over 100+ quickstarts.",
+      "properties": {
+        "Title": "Access over 100+ quickstarts.",
+        "Text": "Access pre-built integrations, dashboards, and alerts for quick setup and monitoring across services like Azure VMs, Azure SQL DB, Azure Cosmos DB, and Azure Kubernetes Service.",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/instant-observability?category=azure"
+        }
+      }
+    },
+    {
+      "key": "7a047a0f3bab53224757789931006bbd",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 03.5 - De-bug faster with AI-powered insights.",
+      "properties": {
+        "Title": "De-bug faster with AI-powered insights.",
+        "Text": "FInd fixes faster with automatic relationship discovery and mapping, with instant anomaly detection."
+      }
+    },
+    {
+      "key": "b608691316696df33e51e7d90f6fe459",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 03.6 - Rightsize your services.",
+      "properties": {
+        "Title": "Rightsize your services.",
+        "Text": "Effortlessly optimize resources by analyzing CPU capacity, memory usage, error rates, and latency."
+      }
+    },
+    {
+      "key": "c3db29faa9a9d578923da6f06074bb6f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 10.1 - Using Azure Native New Relic Service",
+      "properties": {
+        "Title": "Using Azure Native New Relic Service",
+        "Button": {
+          "text": "Video",
+          "url": "https://www.youtube.com/watch?v=48LHdqOMAsQ"
+        }
+      }
+    },
+    {
+      "key": "b8fd256f905309c8a510e3843eef1de1",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 10.2 - Achieving AI-readiness",
+      "properties": {
+        "Title": "Achieving AI-readiness",
+        "Button": {
+          "text": "Artificial Intelligence",
+          "url": "https://newrelic.com/blog/ai/achieving-ai-readiness"
+        }
+      }
+    },
+    {
+      "key": "5e1f2b9db7159e4fa486f86aab8db007",
+      "contentType": "NerFeatureCard",
+      "displayName": "Azure Cloud Monitoring Card 10.3 - Introduction to Azure monitoring solutions",
+      "properties": {
+        "Title": "Introduction to Azure monitoring solutions",
+        "Button": {
+          "text": "Quickstarts",
+          "url": "https://docs.newrelic.com/docs/infrastructure/microsoft-azure-integrations/get-started/introduction-azure-monitoring-integrations/"
+        }
+      }
+    }
+  ]
+}

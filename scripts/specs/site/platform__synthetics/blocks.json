@@ -1,0 +1,160 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "2734851113ef5a5ef335974305faf9e8"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "b54b49e184bf95ae6e5b95d844c611bb",
+      "contentType": "NerHeroBanner",
+      "displayName": "Synthetic Monitoring 01 - Synthetic Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Synthetic Monitoring",
+        "Subheading": "Simulate user journeys on your web application across devices and throughout the application lifecycle—and protect your customers from an imperfect UX.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "2ddf6b118077e454dcc6a858260a4718",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Synthetic Monitoring 02 - Test apps for real-user errors before they happen.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS SYNTHETIC MONITORING?",
+        "Heading": "Test apps for real-user errors before they happen.",
+        "Cards": [
+          {
+            "reference": "cms://content/db967deccd9b2090875add9fe590646a"
+          },
+          {
+            "reference": "cms://content/ec49261218853abe45d275ebc39b38d6"
+          },
+          {
+            "reference": "cms://content/6b42e0e1bdb09c3d85ca6e00081f7afe"
+          },
+          {
+            "reference": "cms://content/e231ba0bc3c9430d0df897b7f3bd4356"
+          }
+        ]
+      }
+    },
+    {
+      "key": "1752964a2af40888d245a6a589922523",
+      "contentType": "NerImageTextRow",
+      "displayName": "Synthetic Monitoring 03 - Simulate the entire user journey.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Simulate the entire user journey.",
+        "Body": {
+          "html": "<ul><li>Test for traffic across thousands of public and private locations to solve issues before you ship. </li><li><a href=\"https://docs.newrelic.com/whats-new/2023/02/whats-new-2-28-device-emulation/\">Simulate</a> different device, browser, and OS users to know which are underperforming. </li><li>Build for peak performance by adding synthetic monitoring to build automation and CI/CD pipelines.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/zgpofyzzaa",
+        "VideoTitle": "Simulate the entire user journey."
+      }
+    },
+    {
+      "key": "622ad5cd94e8e86534448e086b4c8f78",
+      "contentType": "NerImageTextRow",
+      "displayName": "Synthetic Monitoring 04 - Instantly troubleshoot across your stack.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Instantly troubleshoot across your stack.",
+        "Body": {
+          "html": "<ul><li>Pinpoint how <a href=\"https://docs.newrelic.com/docs/synthetics/synthetic-monitoring/scripting-monitors/write-synthetic-api-tests/\">endpoint failures</a> affect the health of your apps, services, and Kubernetes environments.</li><li>Know if issues stem from AWS outages, third-party resources, or backend services and infrastructure. </li><li>See all dependencies affecting a synthetic test, and quickly pivot to browser monitoring for resolution.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "183d2f3661b579df0b5b444ed92c6588",
+      "contentType": "NerImageTextRow",
+      "displayName": "Synthetic Monitoring 05 - Build peak performance into your entire production lifecycle.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Build peak performance into your entire production lifecycle.",
+        "Body": {
+          "html": "<ul><li>Use <a href=\"cms://content/19dde00c57c69d5a595f61167a017940\">alerts and AI</a> to easily pivot from a synthetic check to auto-generated tickets across AIOps. </li><li>Fly through synthetic tests on the latest browsers with our next-gen runtime. </li><li>Catch uptime and functionality issues faster in post-production with scheduled routine checks.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "1015c42c2949d30cc04c99cd7dac244c",
+      "contentType": "NerCtaBand",
+      "displayName": "Synthetic Monitoring 06 - Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025…",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025 Gartner® Magic Quadrant™ for Digital Experience Monitoring (DEM)",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-dem"
+        }
+      }
+    },
+    {
+      "key": "800b986b99afe1c732791609dc2da1e3",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Synthetic Monitoring 07 - Ready to start testing apps quickly?",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Ready to start testing apps quickly?",
+        "Intro": "Our instant integrations for cloud services, tools, and services make it easy.",
+        "HeaderButton": {
+          "text": "View 800+ Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/dc5f0e53041d8a2e4e658f231b1f2a9a"
+          },
+          {
+            "reference": "cms://content/c893e08c87d5a57ce39b1ace7f5f5171"
+          },
+          {
+            "reference": "cms://content/8e5dd5a6522829befff6872479d1c8ea"
+          },
+          {
+            "reference": "cms://content/af6902ab0951a420a4a2887852f56ea0"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e995ecca445ccf854b0799835b125c81",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Synthetic Monitoring 09 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/b20a83b74363d405eabc7f458de905e1"
+          },
+          {
+            "reference": "cms://content/ac82abf421f34f9439874ad8ecd8c9d1"
+          },
+          {
+            "reference": "cms://content/1881ad0f4433672fd5e4ad24ce7a0c49"
+          }
+        ]
+      }
+    }
+  ]
+}

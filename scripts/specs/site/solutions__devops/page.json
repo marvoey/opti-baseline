@@ -1,0 +1,34 @@
+{
+  "page": "b1dccde8cff87c6c56119b70d9fe9a7d",
+  "path": "/solutions/devops/",
+  "locale": "en",
+  "displayName": "DevOps",
+  "routeSegment": "devops",
+  "properties": {
+    "MetaTitle": "DevOps Monitoring Tool",
+    "MetaDescription": "Supercharge your DevOps with AI. New Relic's intelligent observability platform uses AI to help you proactively resolve issues and reduce your mean time to resolution.",
+    "Content": [
+      {
+        "reference": "cms://content/b0d7acf394d0b5428eb086f12882a596"
+      },
+      {
+        "reference": "cms://content/9970a6082e1b464363a6b6a65d6491d9"
+      },
+      {
+        "reference": "cms://content/2c9442cdb4af755ef19b896c51b0918d"
+      },
+      {
+        "reference": "cms://content/d94b871f0d7f89e4a4f6050aa7a2b669"
+      },
+      {
+        "reference": "cms://content/b9a09e41cda100f2b6dbf6b0ff89da1e"
+      },
+      {
+        "reference": "cms://content/3891d5590277c8942ae2711d2daac3e8"
+      },
+      {
+        "reference": "cms://content/bf2ca88f449379667b2594fa3f14519a"
+      }
+    ]
+  }
+}

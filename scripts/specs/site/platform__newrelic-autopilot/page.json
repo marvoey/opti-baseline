@@ -1,0 +1,37 @@
+{
+  "page": "f2534043853b8f9169c5191ac1af319e",
+  "path": "/platform/newrelic-autopilot/",
+  "locale": "en",
+  "displayName": "New Relic Autopilot",
+  "routeSegment": "newrelic-autopilot",
+  "properties": {
+    "MetaTitle": "New Relic Autopilot",
+    "MetaDescription": "Stop 3 AM guesswork. New Relic Autopilot triages incidents, finds root cause, and recommends fixes in minutes using real-time telemetry.",
+    "Content": [
+      {
+        "reference": "cms://content/76d7f9e775ca6415011ae993d048e05d"
+      },
+      {
+        "reference": "cms://content/0ca7f42c6f1e9fdb4d7fc029f8bf239a"
+      },
+      {
+        "reference": "cms://content/d77f3c0c9e35f4bfd3388cbfbe7d17d1"
+      },
+      {
+        "reference": "cms://content/c37533563a7d893abce68153281727dd"
+      },
+      {
+        "reference": "cms://content/018a05a0f011e5d8121a1b22f6b58600"
+      },
+      {
+        "reference": "cms://content/fa8c2bacfe71efade2221c8c242badad"
+      },
+      {
+        "reference": "cms://content/8809253066489bf3ea5c1f9555ef03af"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "bc192dfec01fb3916822ace4030e842d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "fcd379fddb62c470a587cdca4f1ce430",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 02.1 - Map",
+      "properties": {
+        "Title": "Map",
+        "Text": "Model customer journeys and process flows with no code."
+      }
+    },
+    {
+      "key": "92aa3db05e429a9173c47ca69c0de378",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 02.2 - Navigate",
+      "properties": {
+        "Title": "Navigate",
+        "Text": "Track performance stage-by-stage across complex systems."
+      }
+    },
+    {
+      "key": "5e020d411333bb0a07a8e021e031bd10",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 02.3 - Contextualize",
+      "properties": {
+        "Title": "Contextualize",
+        "Text": "Surface real-time business KPIs next to system signals."
+      }
+    },
+    {
+      "key": "1bc3bcab60c5fda433d4555014b368e8",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 02.4 - Locate",
+      "properties": {
+        "Title": "Locate",
+        "Text": "Pinpoint the exact service causing revenue drop-offs."
+      }
+    },
+    {
+      "key": "49d920bfc5b734b9c68c75898956551a",
+      "contentType": "NerQuote",
+      "displayName": "Business Observability Quote 07.1 - Peter Tanton",
+      "properties": {
+        "Quote": "Pathpoint allowed DAZN to take a pan-organization approach to understand the customer experience, ingesting data coming from different sources into New Relic.",
+        "PersonName": "Peter Tanton",
+        "JobTitle": "Principal Site Reliability Engineer",
+        "Company": "DAZN"
+      }
+    },
+    {
+      "key": "637d530ea55f18697ad209d9f424c77b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 08.1 - See how DAZN uses New Relic as its one-stop shop for observability.",
+      "properties": {
+        "Title": "See how DAZN uses New Relic as its one-stop shop for observability.",
+        "Button": {
+          "text": "Watch Video",
+          "url": "https://www.youtube.com/watch?v=SRvhWjfHkU4"
+        }
+      }
+    },
+    {
+      "key": "07a9369f6b3b8260feb6d543d2644efc",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 08.2 - Pathpoint is available as an open-source project on GitHub",
+      "properties": {
+        "Title": "Pathpoint is available as an open-source project on GitHub",
+        "Button": {
+          "text": "Download App",
+          "url": "https://github.com/newrelic/nr1-pathpoint"
+        }
+      }
+    },
+    {
+      "key": "c0f7f79986911a5f711c6160108a4f07",
+      "contentType": "NerFeatureCard",
+      "displayName": "Business Observability Card 08.3 - Learn how to turn your telemetry data into business value.",
+      "properties": {
+        "Title": "Learn how to turn your telemetry data into business value.",
+        "Button": {
+          "text": "View Ebook",
+          "url": "https://newrelic.com/resources/ebooks/six-steps-to-achieve-business-observability"
+        }
+      }
+    }
+  ]
+}

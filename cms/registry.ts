@@ -31,6 +31,23 @@ import NerTabbedShowcase, {
   NerTabbedShowcaseContentType,
 } from './NerTabbedShowcase';
 import NerComparisonToggle, { NerComparisonToggleContentType } from './NerComparisonToggle';
+import NerTestimonial, { NerQuote, NerQuoteContentType, NerTestimonialContentType } from './NerTestimonial';
+import NerStatsBand, { NerStat, NerStatContentType, NerStatsBandContentType } from './NerStatsBand';
+import NerPricingTiers, { NerPricingTier, NerPricingTierContentType, NerPricingTiersContentType } from './NerPricingTiers';
+import NerComparisonTable, {
+  NerTableRow,
+  NerTableRowContentType,
+  NerComparisonTableContentType,
+} from './NerComparisonTable';
+import NerFormEmbed, { NerFormField, NerFormFieldContentType, NerFormEmbedContentType } from './NerFormEmbed';
+import NerMegaMenu, {
+  NerMenuGroup,
+  NerMenuGroupContentType,
+  NerMenuLink,
+  NerMenuLinkContentType,
+  NerMegaMenuContentType,
+} from './NerMegaMenu';
+import NerCustomerStory, { NerCustomerStoryContentType } from './NerCustomerStory';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -78,11 +95,26 @@ export const registeredContentTypes = [
   NerLogoStripContentType,
   NerTabbedShowcaseContentType,
   NerComparisonToggleContentType,
+  NerTestimonialContentType,
+  NerStatsBandContentType,
+  NerPricingTiersContentType,
+  NerComparisonTableContentType,
+  NerFormEmbedContentType,
+  NerMegaMenuContentType,
+  // New Relic ([NER]) page types
+  NerCustomerStoryContentType,
   // New Relic ([NER]) list items, used inside the blocks above
   NerFeatureCardContentType,
   NerFaqItemContentType,
   NerLogoContentType,
   NerShowcaseTabContentType,
+  NerQuoteContentType,
+  NerStatContentType,
+  NerPricingTierContentType,
+  NerTableRowContentType,
+  NerFormFieldContentType,
+  NerMenuGroupContentType,
+  NerMenuLinkContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -106,10 +138,25 @@ initReactComponentRegistry({
     NerLogoStrip,
     NerTabbedShowcase,
     NerComparisonToggle,
+    NerTestimonial,
+    NerStatsBand,
+    NerPricingTiers,
+    NerComparisonTable,
+    NerFormEmbed,
+    NerMegaMenu,
+    // New Relic ([NER]) page types
+    NerCustomerStory,
     // New Relic ([NER]) list items
     NerFeatureCard,
     NerFaqItem,
     NerLogo,
     NerShowcaseTab,
+    NerQuote,
+    NerStat,
+    NerPricingTier,
+    NerTableRow,
+    NerFormField,
+    NerMenuGroup,
+    NerMenuLink,
   },
 });

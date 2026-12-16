@@ -1,0 +1,146 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "905dd3a2c120d5485e0b239bdd79897c"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4caaa260f452120948faf447acb9b72c",
+      "contentType": "NerHeroBanner",
+      "displayName": "New Relic Ground Truth 01 - New Relic Ground Truth",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Ground Truth",
+        "Subheading": "Stop burning tokens on raw telemetry—give your AI agents direct access to deep New Relic insights and curated answers in a single call.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "6da97679b3e7a623d87a410963761c6f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Ground Truth 02 - The ground truth from production software, unlocked for your AI agents",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "OPERATIONAL INTELLIGENCE",
+        "Heading": "The ground truth from production software, unlocked for your AI agents",
+        "Cards": [
+          {
+            "reference": "cms://content/c85814413b8f3d17be95f3585aad7cc4"
+          },
+          {
+            "reference": "cms://content/111c9b0cede83a21d4ff2e4a3322c85c"
+          },
+          {
+            "reference": "cms://content/0b00eea3f573687ffcd6a01b8a22e3ad"
+          },
+          {
+            "reference": "cms://content/f4b178c55e3c21fa3b8308bfe1d3e158"
+          }
+        ]
+      }
+    },
+    {
+      "key": "69cc55341f283ea9507433c72c5d3961",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Ground Truth 03 - End-to-end operational context for AI",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "CONNECTED OPERATIONS",
+        "Heading": "End-to-end operational context for AI",
+        "Body": {
+          "html": "<p>Skip raw telemetry, New Relic Ground Truth is a unified operational substrate for your agents:</p><ul><li>Gain single-call context for telemetry, dependencies, and changes </li><li>Stop triangulating—replace multiple queries with one curated insight </li><li>Enable agents to assess the business impact of incidents and remediation paths</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "ccd0d7503b766707d5cf0cf162466ce8",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Ground Truth 04 - Reduce AI cost and complexity",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "AI TOKEN EFFICIENCY",
+        "Heading": "Reduce AI cost and complexity",
+        "Body": {
+          "html": "<p>Stop burning tokens. Shift the heavy lifting to New Relic and give your agents battle-tested answers in fewer calls:</p><ul><li>Stop endless agent round trips, eliminate repetitive basic queries</li><li>Slash token and API costs by delivering a single curated insight instead of half baked answers </li><li>Accelerate AI investigations using pre-correlated live system data to lower MTTx</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "bd2898386f84b79d8f0435682e25a942",
+      "contentType": "NerImageTextRow",
+      "displayName": "New Relic Ground Truth 05 - The trust layer for agentic automation and AI",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "AUTONOMOUS OPERATIONS",
+        "Heading": "The trust layer for agentic automation and AI",
+        "Body": {
+          "html": "<p>Give your AI agents a governed foundation to confidently automate workflows at enterprise scale:</p><ul><li>Run agents through your existing auth and RBAC to block new attack surfaces</li><li>Surface the reasoning behind AI recommendations to build trust in autonomous decisions</li><li>Deliver analyzed conclusions instead of raw telemetry to stop conflicting actions</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "3c73ff9da1af0297f3203d12a6d27f7a",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "New Relic Ground Truth 06 - Learn more about New Relic Ground Truth, Autopilot, and New Relic Aut…",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Learn more about New Relic Ground Truth, Autopilot, and New Relic Autonomous Operations",
+        "Cards": [
+          {
+            "reference": "cms://content/de491830087dfdc3f7d83be19be2abab"
+          },
+          {
+            "reference": "cms://content/ceafe1f411b834393c9c1d0cf690bf1b"
+          },
+          {
+            "reference": "cms://content/6e4d810d6e548a7a4453ab8574d8d7ee"
+          }
+        ]
+      }
+    },
+    {
+      "key": "0b324edac6f6604efb64e066fb2e8cc2",
+      "contentType": "NerFaqAccordion",
+      "displayName": "New Relic Ground Truth 07 - New Relic Ground Truth FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "New Relic Ground Truth FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/195c127d8e8cc9dee432c99a48a7d842"
+          },
+          {
+            "reference": "cms://content/2bf4dd420c0b0b4e74094fb72dc46979"
+          },
+          {
+            "reference": "cms://content/e08288ad443a42254e39be75021b7c4e"
+          },
+          {
+            "reference": "cms://content/3105582fc7b8d8f3110bc9d4d20f078e"
+          },
+          {
+            "reference": "cms://content/d63886f4c492da3131004864adc50091"
+          },
+          {
+            "reference": "cms://content/26e9ce22528b69f3fa1a1103f29d85fb"
+          },
+          {
+            "reference": "cms://content/9837949c38d8f2acbcff844869592786"
+          }
+        ]
+      }
+    }
+  ]
+}

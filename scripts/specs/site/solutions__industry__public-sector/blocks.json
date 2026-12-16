@@ -1,0 +1,152 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "fd4ab89837d4ce754a1e929bc34a7502"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "82cd447e3374f159b47317149dc3a2eb",
+      "contentType": "NerHeroBanner",
+      "displayName": "Public Sector 01 - New Relic for Public Sector",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for Public Sector",
+        "Subheading": "Drive mission success with FedRAMP-authorized observability. Get full visibility into critical government workloads while maintaining strict compliance.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "275573b778fbeb4333356d1d8f406b0e",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Public Sector 02 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/082265f3f564329a0d8307abacb9c788"
+          },
+          {
+            "reference": "cms://content/929f38ad07bc6dcb2467e6dbd2e8112a"
+          },
+          {
+            "reference": "cms://content/5b4591dbf845f0f22d9ceccd68aeff51"
+          }
+        ]
+      }
+    },
+    {
+      "key": "40687cd73f2901e2f9adee5301dac32f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Public Sector 03 - New Relic FedRAMP authorized platform",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "New Relic FedRAMP authorized platform",
+        "Body": {
+          "html": "<ul><li>FedRAMP Moderate-authorized platform ensures maximum uptime and compliance for government workloads</li><li>One standardized observability platform to maintain confidentiality, integrity, and availability of your data</li><li><strong>Coming soon</strong>: FedRAMP High and Department of Defense IL4 on AWS GovCloud</li></ul>"
+        },
+        "Button": {
+          "text": "Read More",
+          "url": "https://newrelic.com/blog/news/fedramp"
+        }
+      }
+    },
+    {
+      "key": "e7e4b6f0264a77885e4dab6aa210a594",
+      "contentType": "NerImageTextRow",
+      "displayName": "Public Sector 04 - Minimize cost and risk for cloud migrations",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Minimize cost and risk for cloud migrations",
+        "Body": {
+          "html": "<ul><li>Reduce risk during transitions from legacy systems to modern architectures</li><li>Receive critical information on application dependencies and cloud-preparedness</li><li>Ensure reliable service by monitoring real-time performance during cloud transitions </li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/1cc75e87b914455ed44b48582012f987"
+        }
+      }
+    },
+    {
+      "key": "f21c50bbc221d739013d46e4f8beac85",
+      "contentType": "NerImageTextRow",
+      "displayName": "Public Sector 05 - Data-driven insights for DevOps success",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Data-driven insights for DevOps success",
+        "Body": {
+          "html": "<ul><li>Use Intelligent Observability to drive mission success for public services or national defense</li><li>Access detailed metrics across applications, infrastructure, and user experience on one platform</li><li>Development, operations, and program teams measure success and monitor real-time changes to fix problems faster</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/b1dccde8cff87c6c56119b70d9fe9a7d"
+        }
+      }
+    },
+    {
+      "key": "4522afea0836f3c7801ad4a2bd95497c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Public Sector 06 - Tactical precision for mission success",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Tactical precision for mission success",
+        "Body": {
+          "html": "<ul><li>Provide a single, shared view across your agency’s interactions, channels, and products</li><li>Monitor features used via real user monitoring (RUM)</li><li>Analyze performance differences by geography, browser, or device</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://trust.newrelic.com/"
+        }
+      }
+    },
+    {
+      "key": "f469a8c63373e4d285b2ace850595536",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Public Sector 07 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/3d1c231a9238354b4a4f1edc920bd5d5"
+          },
+          {
+            "reference": "cms://content/50c6c24540caa07e7d6282781c77338b"
+          },
+          {
+            "reference": "cms://content/7ffb630a5e14d20bdb177e8dd7c7edd6"
+          }
+        ]
+      }
+    },
+    {
+      "key": "3c6087e569c32e9d3b46ea911db296bc",
+      "contentType": "NerCtaBand",
+      "displayName": "Public Sector 08 - Get started with New Relic.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Get started with New Relic.",
+        "PrimaryButton": {
+          "text": "Contact Public Sector Sales",
+          "url": "https://newrelic.com/contact-sales?ref=publicsector"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

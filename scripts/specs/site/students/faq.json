@@ -1,0 +1,65 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "2db94c0b343a3c33203094f0ca64cddf"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c4fee880985b34216fc47a334be202cf",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic for Students FAQ 09.1 - Do I need a New Relic account first?",
+      "properties": {
+        "Question": "Do I need a New Relic account first?",
+        "Answer": {
+          "html": "<p>Yes. If you don’t have a free account already, you can <a href=\"cms://content/d06d2ac617f9b26156a3f74303b651f3\">sign up here</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "9cc563b81f617059339ad578a1009804",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic for Students FAQ 09.2 - What if I don’t have a student account with any partners?",
+      "properties": {
+        "Question": "What if I don’t have a student account with any partners?",
+        "Answer": {
+          "html": "<p>You must have an account with one of our education partners in order to access New Relic for Students. If you are a current college, university, or technical school student, you are eligible to access the student account through GitHub Education.* Through our other partners, you must meet their requirements in order to access New Relic for Students.</p><p>*Proof of current student status is required.</p>"
+        }
+      }
+    },
+    {
+      "key": "fd973a7cac32a8f042c9bda5cae1d443",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic for Students FAQ 09.3 - How long does it take to get verified?",
+      "properties": {
+        "Question": "How long does it take to get verified?",
+        "Answer": {
+          "html": "<p>For questions about student verification, please visit the Student Verification FAQs on the <a href=\"https://newrelic.com/social-impact/students-verification\">Student Account Verification Page</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "0564b2eba0930edf002f274d45f6ecbe",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic for Students FAQ 09.4 - I’m a university or other technical education school looking to becom…",
+      "properties": {
+        "Question": "I’m a university or other technical education school looking to become a partner. How do I get more information?",
+        "Answer": {
+          "html": "<p>Great! Please send an email to <a href=\"mailto:students@newrelic.com\">students@newrelic.com</a> to learn more about becoming a partner.</p>"
+        }
+      }
+    },
+    {
+      "key": "a8a6341fc5fe9d34a235eac4cb146c60",
+      "contentType": "NerFaqItem",
+      "displayName": "New Relic for Students FAQ 09.5 - I’m currently a technical bootcamp student. Do I qualify for New Reli…",
+      "properties": {
+        "Question": "I’m currently a technical bootcamp student. Do I qualify for New Relic for Students?",
+        "Answer": {
+          "html": "<p>Students from select technical bootcamps will be eligible for New Relic for Students. For more information, please email <a href=\"mailto:students@newrelic.com\">students@newrelic.com</a>.</p><p>If you would like access now, please visit the websites of our other partners listed and see if you qualify for their programs.</p>"
+        }
+      }
+    }
+  ]
+}

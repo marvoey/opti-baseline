@@ -1,0 +1,87 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "44c71d1dabad29f3a5b7369b327927e5"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "1bdd0232716188db2379138352f7c235",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 1 - What is APM?",
+      "properties": {
+        "Question": "What is APM?",
+        "Answer": {
+          "html": "<p>APM stands for \"application performance monitoring.\" It's a set of tools and processes used to monitor and optimize the performance of software applications. APM systems can track various metrics, such as response times, resource usage, and error rates. This provides insights into how to improve the performance of an application.</p><p>The aim is to help organizations detect anomalies, reduce latency, and optimize the customer experience. <a href=\"https://newrelic.com/blog/best-practices/what-is-apm\">APM can also be used to detect and diagnose problems</a>, such as bottlenecks or bugs, that may be impacting the performance of an application.</p>"
+        }
+      }
+    },
+    {
+      "key": "1268f947080896e6a9a9b392bf4d29ab",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 2 - How do you assess application performance?",
+      "properties": {
+        "Question": "How do you assess application performance?",
+        "Answer": {
+          "html": "<p>There are several ways to assess the performance of an application. APM strategies and tools alert your dev teams to errors and issues before customers experience them.</p><p>With APM software, you can assess your application’s performance from one dashboard. Here are the most common assessment methods:</p><p>1. <strong>Monitoring:</strong> Collect data on various performance metrics, such as response times, resource usage, and error rates, and then analyze that data to identify trends and potential issues.</p><p>2. <strong>Load testing:</strong> Simulate real-world usage scenarios, such as a large number of users accessing the application at the same time, to see how the application performs under stress.</p><p>3. <strong>Performance profiling:</strong> Analyze the application's code to identify bottlenecks or areas that could be optimized for better performance.</p><p>4. <strong>User feedback:</strong> Collect feedback from users about their experiences using the application, including any issues they may have encountered.</p><p>5. <strong>A/B testing:</strong> Compare two versions of an application to see which one performs better.</p><p>6. <strong>Synthetic monitoring:</strong> Monitor an application's performance by simulating user interactions with the application in a controlled environment.</p>"
+        }
+      }
+    },
+    {
+      "key": "b6240031d1e64a713a4f275c58e1c99c",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 3 - What should I monitor in APM?",
+      "properties": {
+        "Question": "What should I monitor in APM?",
+        "Answer": {
+          "html": "<p>There are several key metrics that you should monitor when using APM tools:</p><p>1. <strong>Response time:</strong> How long it takes for a request to be processed and a response to be returned.</p><p>2. <strong>Error rate:</strong> The number of errors that occur in the application, such as failed requests or unhandled exceptions.</p><p>3. <strong>Resource usage:</strong> The amount of system resources, such as CPU and memory, that the application is using.</p><p>4. <strong>Throughput:</strong> The number of requests that the application can handle within a certain time period.</p><p>5. <strong>Latency:</strong> The time it takes for data to travel from the client to the server and back.</p><p>6. <strong>User experience:</strong> The overall satisfaction of the users with the application.</p><p>7. <strong>Business metric:</strong> The impact the application has on the business, such as the number of transactions, revenue, conversion rate, etc.</p><p>It's important to monitor these metrics over time to detect trends and patterns, and to be able to identify when and where performance issues occur in the application.</p><p>Also, it's important to note that depending on the specific requirements of your application, you may need to monitor additional or different metrics.</p>"
+        }
+      }
+    },
+    {
+      "key": "ed1bc5627878c4e5622ea9f460b2494f",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 4 - How do you assess application security risk in production?",
+      "properties": {
+        "Question": "How do you assess application security risk in production?",
+        "Answer": {
+          "html": "<p>Zero-day vulnerabilities are previously unknown risks that can allow threat actors to exploit production applications and services for data theft, extortion, or disruption of your business.</p><p>To continuously assess application risks, use New Relic Security RX (formerly New Relic Vulnerability Management) to identify and prioritize vulnerabilities by application or service, and then test if these vulnerabilities are actually exploitable using New Relic interactive application security testing (IAST).</p><ol><li><strong>Vulnerability assessment:</strong> Monitor open source libraries within applications and services for common vulnerability exposures (CVEs).</li><li><strong>Impact analysis:</strong> Filter vulnerabilities by severity, count, scope, source, and steps to remediation in order to prioritize efforts.</li><li><strong>Vulnerability surface area audit</strong>: Monitor the vulnerability of all your entities, libraries, number of services using a vulnerable library, active vulnerabilities, and when they were first and last seen.</li><li><strong>Proof of exploit testing:</strong> Simulate a real-world attack to test if an application’s vulnerabilities are actually exploitable by a threat actor.</li></ol>"
+        }
+      }
+    },
+    {
+      "key": "6935f71854d550ee72c69a9925c9433e",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 5 - What are the benefits of APM software?",
+      "properties": {
+        "Question": "What are the benefits of APM software?",
+        "Answer": {
+          "html": "<p>There are several benefits to using APM software, including:</p><p>1. Your users will have a better experience. By monitoring the performance of an application, APM software can provide insights into how to improve the user experience. This can help organizations ensure their applications are running smoothly and providing a good user experience.</p><p>2. Your app will have increased reliability. APM software can detect and diagnose problems, such as slow response times or high error rates, that may be impacting the reliability of an application. By addressing these issues, the reliability of the application can be increased.</p><p>3. APM software can save money by helping organizations identify and address performance issues before they cause major problems, such as system downtime or lost revenue.</p><p>4. You can create better business performance. APM software can provide detailed information on how the application is impacting the business, such as the number of transactions, revenue, conversion rate, and other key business metrics. This information can be used to optimize the application and improve the overall business performance.</p><p>APM software can help organizations ensure that their applications are running smoothly, providing a good user experience, and impacting the business positively.</p>"
+        }
+      }
+    },
+    {
+      "key": "c91b462e5a7cf30d2dded9e2ff457652",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 6 - How do you monitor application performance in production?",
+      "properties": {
+        "Question": "How do you monitor application performance in production?",
+        "Answer": {
+          "html": "<p>There are several ways to monitor application performance in production. Application performance in production combines several factors, including:</p><p>1. <strong>Browser monitoring:</strong> Collect data on the performance of the application as it's being used by actual users. This can be done by using JavaScript tags that are embedded in the application's code to collect data on the client side, or by using proxy servers to collect data on the server side.</p><p>2. <strong>Synthetic monitoring:</strong> Simulate user interactions with the application in a controlled environment, such as a test server, to measure performance.</p><p>3. <strong>Log analysis:</strong> Analyze log files generated by the application to identify performance issues, such as slow response times or high error rates.</p><p>4. <strong>Application instrumentation:</strong> Add code to the application to collect data on performance metrics, such as response times and resource usage, that can be used for monitoring.</p><p>5. <strong>Infrastructure monitoring:</strong> Collect data on the performance of the underlying infrastructure, such as servers and network devices, that the application is running on.</p><p>6. <strong>Third-party tools:</strong> There are several third-party tools that can be used for monitoring application performance in production, such as APM tools.</p><p>APM software can help monitor all of these factors in one dashboard so you don’t have to run various different tests to get a holistic view of the app environment.</p>"
+        }
+      }
+    },
+    {
+      "key": "00a0f59bb921807be5d7ffeb040ee9f5",
+      "contentType": "NerFaqItem",
+      "displayName": "APM FAQ 7 - How do you measure application performance?",
+      "properties": {
+        "Question": "How do you measure application performance?",
+        "Answer": {
+          "html": "<p>There are several ways to measure application performance:</p><p>1. <strong>Response time:</strong> How long it takes for a request to be processed and a response to be returned. It's typically measured in milliseconds.</p><p>2. <strong>Error rate:</strong> The number of errors that occur in the application, such as failed requests or unhandled exceptions. It's typically measured as a percentage of total requests.</p><p>3. <strong>Resource usage:</strong> The amount of system resources, such as CPU and memory, that the application is using. It's typically measured in bytes or percentages.</p><p>4. <strong>Throughput:</strong> The number of requests that the application can handle within a certain time period. It's typically measured in requests per second or transactions per minute.</p><p>5. <strong>Latency:</strong> The time it takes for data to travel from the client to the server and back. It's typically measured in milliseconds.</p><p>6. <strong>User experience:</strong> The overall satisfaction of the users with the application. It can be measured through surveys, user feedback, and other user-centered metrics.</p><p>Your IT and DevOps teams can measure app performance by using data gathered on abnormalities and performance issues. This data is easily rendered in APM software that's already monitoring performance factors like this. Using this data, you can comprehend trends, optimize resource use, and resolve performance issues before they impact end users.</p>"
+        }
+      }
+    }
+  ]
+}

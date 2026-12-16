@@ -1,0 +1,49 @@
+{
+  "page": "86864c14871bbd2b9bbeb89b5084504a",
+  "path": "/solutions/industry/digital-media-monitoring/",
+  "locale": "en",
+  "displayName": "Media & Entertainment",
+  "routeSegment": "digital-media-monitoring",
+  "properties": {
+    "MetaTitle": "Media and entertainment observability and monitoring",
+    "MetaDescription": "Deliver flawless streaming experiences. Monitor video quality, ad performance, and infrastructure with AI-based observability for media companies.",
+    "Content": [
+      {
+        "reference": "cms://content/a850239d8bc0f8478707074f49403d10"
+      },
+      {
+        "reference": "cms://content/bdf31cd6e36b9cddd46d704af9eec61d"
+      },
+      {
+        "reference": "cms://content/b0f75c4334b91e7a33f86529f0b3d576"
+      },
+      {
+        "reference": "cms://content/ce95e7143d4e5660399348808d02c3f2"
+      },
+      {
+        "reference": "cms://content/08130dfc02a84aaaefa1ee52ac0547a3"
+      },
+      {
+        "reference": "cms://content/45a937f0feb180f2b3ca3b5cf2a49bce"
+      },
+      {
+        "reference": "cms://content/23adc4ddf6d63298d5b6e2da91b935d2"
+      },
+      {
+        "reference": "cms://content/725edd1f5e3e113cd6df360984d5fa0d"
+      },
+      {
+        "reference": "cms://content/ca539a3adbe1b946fad2e901a98d4f97"
+      },
+      {
+        "reference": "cms://content/b7be2e0a03f805f509b8e52861193300"
+      },
+      {
+        "reference": "cms://content/3ab507ebc5bed880e5e9817c9e0cfc9c"
+      },
+      {
+        "reference": "cms://content/cf1b9ad4a7d60f0634c97e910e5c229f"
+      }
+    ]
+  }
+}

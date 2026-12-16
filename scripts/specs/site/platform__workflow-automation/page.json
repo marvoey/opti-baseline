@@ -1,0 +1,34 @@
+{
+  "page": "4072cf803063109feedd6471ea36f5ac",
+  "path": "/platform/workflow-automation/",
+  "locale": "en",
+  "displayName": "Workflow Automation",
+  "routeSegment": "workflow-automation",
+  "properties": {
+    "MetaTitle": "Application Monitoring",
+    "MetaDescription": "Automate incident response and operational tasks with New Relic Workflow Automation. Turn observability data into intelligent, automated actions.",
+    "Content": [
+      {
+        "reference": "cms://content/c7f63899b71fb1bd3e41963fa91434e3"
+      },
+      {
+        "reference": "cms://content/d673675231a614259901729f48975c10"
+      },
+      {
+        "reference": "cms://content/d949c5623b2823311b4f0923d1107e2d"
+      },
+      {
+        "reference": "cms://content/9ef26e7cea48666a3e02f689af890997"
+      },
+      {
+        "reference": "cms://content/6fd9ffc3ab68c01244ea47b050c43e67"
+      },
+      {
+        "reference": "cms://content/299199446b58632741f9e541b6d4d103"
+      },
+      {
+        "reference": "cms://content/acaddfa572b947e57ccf9519b658688e"
+      }
+    ]
+  }
+}

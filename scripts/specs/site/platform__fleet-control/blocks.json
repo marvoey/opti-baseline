@@ -1,0 +1,124 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "853780bacbf7c91f643966a76b3a790a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0df543c067b960581c4b6481a71bbbfc",
+      "contentType": "NerHeroBanner",
+      "displayName": "Fleet Control 01 - Fleet Control",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Fleet Control",
+        "Subheading": "Cut manual update time by 90% and automate agent management at scale, including Kubernetes.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "ecb1b211c4afdc20684f5b70b4b7497c",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Fleet Control 02 - Slash operational overhead with unified instrumentation control",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "INTELLIGENT CONTROL",
+        "Heading": "Slash operational overhead with unified instrumentation control",
+        "Cards": [
+          {
+            "reference": "cms://content/4b73e822c0d8bf365de0059c3a322005"
+          },
+          {
+            "reference": "cms://content/5b0197fbf69048d15bfad5f761140c9d"
+          },
+          {
+            "reference": "cms://content/f6cbedcce10885d1b7b0ff672e6a1e0e"
+          },
+          {
+            "reference": "cms://content/61dd95b62bc42875bbecf30923ce31ec"
+          }
+        ]
+      }
+    },
+    {
+      "key": "94a0a423f67da05c3a80045314fa2880",
+      "contentType": "NerImageTextRow",
+      "displayName": "Fleet Control 03 - Centralize agent operations. Reduce manual toil.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "UNIFIED CONTROL PLANE",
+        "Heading": "Centralize agent operations. Reduce manual toil.",
+        "Body": {
+          "html": "<ul><li>Manage agent lifecycles across fleets using one control plane</li><li>Deploy upgrades and configuration changes using phased and repeatable rollouts</li><li>Maintain continuous visibility into observability health across environments for any team </li></ul>"
+        }
+      }
+    },
+    {
+      "key": "79ce69576521965f2fda3ffb8c56c32e",
+      "contentType": "NerImageTextRow",
+      "displayName": "Fleet Control 04 - Eliminate observability blind spots at scale",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "VISIBILITY AND COVERAGE",
+        "Heading": "Eliminate observability blind spots at scale",
+        "Body": {
+          "html": "<ul><li>Ensure consistent instrumentation across hosts, clusters, and services</li><li>Centrally manage OpenTelemetry and third-party agents alongside New Relic agents</li><li>Detect gaps, drift, and unhealthy agents before they impact monitoring fidelity</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/2uetijl6t3",
+        "VideoTitle": "Eliminate observability blind spots at scale"
+      }
+    },
+    {
+      "key": "d9fcfd2111566f6933388dc0d3918340",
+      "contentType": "NerImageTextRow",
+      "displayName": "Fleet Control 05 - Make observability changes safe by default",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SAFE CHANGE MANAGEMENT",
+        "Heading": "Make observability changes safe by default",
+        "Body": {
+          "html": "<ul><li>Roll out instrumentation updates progressively to reduce risk</li><li>Audit changes across environments for compliance and troubleshooting</li><li>Prevent configuration drift that leads to outages and data loss</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "51ee5aa73c8f3368062639b6b4fbe4a0",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Fleet Control 06 - Learn more about gaining full control of your observability.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "Learn more about gaining full control of your observability.",
+        "Intro": "Check out these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/95c2fa1306931999790cfe67f5eaa92b"
+          },
+          {
+            "reference": "cms://content/90eb1e4e8b806e986a9304b75f5a1ff9"
+          },
+          {
+            "reference": "cms://content/190b837b3131ca0fe6a2ebfbc08f06c7"
+          },
+          {
+            "reference": "cms://content/22614ec5b3305a34ad05ae2816de10cb"
+          }
+        ]
+      }
+    }
+  ]
+}

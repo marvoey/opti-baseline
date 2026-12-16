@@ -1,0 +1,43 @@
+{
+  "page": "8759bd782850ba80dfa60e965a4467d8",
+  "path": "/platform/",
+  "locale": "en",
+  "displayName": "Platform",
+  "routeSegment": "platform",
+  "properties": {
+    "MetaTitle": "New Relic Observability Platform",
+    "MetaDescription": "New Relic is an intelligent observability platform brings telemetry, operational context, AI, and business data together for better, faster decisions.",
+    "Content": [
+      {
+        "reference": "cms://content/055a6176f55a52b5fcb66f8cb486252e"
+      },
+      {
+        "reference": "cms://content/963502cc011f1c9737c4a954d3025b51"
+      },
+      {
+        "reference": "cms://content/e46793ca0b19ab0f9f02780ac0e453aa"
+      },
+      {
+        "reference": "cms://content/65a7281e288ad01c9f3f165257022d56"
+      },
+      {
+        "reference": "cms://content/7fa68359ddc899d2c7018e445991d57d"
+      },
+      {
+        "reference": "cms://content/15ef72caf23fcc62cf1c64d8eff20d5b"
+      },
+      {
+        "reference": "cms://content/07c94f699642513b16f10bbb98b1cec3"
+      },
+      {
+        "reference": "cms://content/47d4d82bd62eca4d8f296f37e070e3f0"
+      },
+      {
+        "reference": "cms://content/372254873b73e2e3c05133730e5dd8f9"
+      },
+      {
+        "reference": "cms://content/6fa0c5a872c6553813b4d9613bd1a518"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "page": "4cf32126cb19680ba92f046e8e523afa",
+  "path": "/platform/session-replay/",
+  "locale": "en",
+  "displayName": "Session Replay",
+  "routeSegment": "session-replay",
+  "properties": {
+    "MetaTitle": "Session Replay",
+    "MetaDescription": "Optimize UX with New Relic Session Replay. Watch every tap synced with telemetry to resolve issues faster, boost engagement, and eliminate guesswork.",
+    "Content": [
+      {
+        "reference": "cms://content/27798eca1733e50c171703d54ac9fd61"
+      },
+      {
+        "reference": "cms://content/5d01301c49dc01d5986369ac382e1339"
+      },
+      {
+        "reference": "cms://content/f818e3f3d813038b4c04d190f370858f"
+      },
+      {
+        "reference": "cms://content/e4de0a5a7838e438057732307a9df4cc"
+      },
+      {
+        "reference": "cms://content/7d1b57663c1cd8f047006d488f99c0e3"
+      },
+      {
+        "reference": "cms://content/207ba0ae27eb0136dcb072652c8841a9"
+      },
+      {
+        "reference": "cms://content/7b700b19f9286e996b9e2affcaff50da"
+      },
+      {
+        "reference": "cms://content/b0a5c03a2b96525b8ae06c99bd8ae767"
+      },
+      {
+        "reference": "cms://content/af897a6559438488d9a38b2a055439b0"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

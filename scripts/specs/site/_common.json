@@ -1,0 +1,95 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "0677fe597925dea7014005e074e5642e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "73ddb1df5f0eb79efa205f70b465e0b3",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - 50+ capabilities. One platform. One price.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "50+ capabilities. One platform. One price.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plans",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "464661d4e9b2d3c393dadaa03dd711bb",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - 50+ capabilities for the price of one. Even our cost is simplified.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "50+ capabilities for the price of one. Even our cost is simplified.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "4fa3c22619e906923c7a0bceec6dd94a",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - 30+ capabilities for the price of one.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "30+ capabilities for the price of one.",
+        "PrimaryButton": {
+          "text": "Start For Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "71acdec3544eb23e90aa9b08304232f3",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - 50+ capabilities. One Platform. One price.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "50+ capabilities. One Platform. One price.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "c5df9ad240b783cde2619b32b8fce36b",
+      "contentType": "NerCtaBand",
+      "displayName": "CTA - 30+ capabilities for the price of one. Even our cost is simplified.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "30+ capabilities for the price of one. Even our cost is simplified.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    }
+  ]
+}

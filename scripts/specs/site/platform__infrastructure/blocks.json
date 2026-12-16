@@ -1,0 +1,258 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "519dc00bc7310d216dfe42544f08e0a2"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "efb2b067a6c64f93d546ccb0381ece30",
+      "contentType": "NerHeroBanner",
+      "displayName": "Infrastructure Monitoring 01 - Infrastructure Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Infrastructure Monitoring",
+        "Subheading": "Pinpoint issues across cloud, on-prem, infra, network, and APM in one unified view, delivering 3x the value of competitors.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "cde960ef621c5b4a856bae01cc5a7a89",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Infrastructure Monitoring 02 - Integrate infrastructure and application monitoring for faster troubl…",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHY INFRASTRUCTURE MONITORING?",
+        "Heading": "Integrate infrastructure and application monitoring for faster troubleshooting",
+        "Cards": [
+          {
+            "reference": "cms://content/83b56e4b32ef82baa60358674563c69f"
+          },
+          {
+            "reference": "cms://content/6057bb4cbbc86273abba03b1415a6860"
+          },
+          {
+            "reference": "cms://content/0a3441965712cd54dde39d2daabee0a9"
+          },
+          {
+            "reference": "cms://content/04901a60790dba6621be011c0d186937"
+          }
+        ]
+      }
+    },
+    {
+      "key": "9ea1aebec5b84a86c9147e1f55aeb3de",
+      "contentType": "NerImageTextRow",
+      "displayName": "Infrastructure Monitoring 03 - One spot for infra and APM. No place for downtime.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Unified Observability",
+        "Heading": "One spot for infra and APM. No place for downtime.",
+        "Body": {
+          "html": "<ul><li>View CPU and memory for hosts, containers, and VMs within APM to easily detect under-provisioned resources </li><li>Quickly correlate drops in performance with dynamic charts showing host and APM metrics</li><li>Surface kernel-level TCP and DNS metrics (handshake latency, retransmissions, DNS failures) essential to pinpointing root cause </li><li>Visualize relationships and dependencies across infra and apps to detect root cause faster</li><li>Eliminate siloed teams, tools, and data and ensure higher application uptime</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started",
+          "url": "https://docs.newrelic.com/docs/infrastructure/infrastructure-monitoring/get-started/get-started-infrastructure-monitoring/"
+        }
+      }
+    },
+    {
+      "key": "1193787c6023d9d3e2a64c2b6b726eb5",
+      "contentType": "NerImageTextRow",
+      "displayName": "Infrastructure Monitoring 04 - Proactively monitor your entire estate",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Early warning system",
+        "Heading": "Proactively monitor your entire estate",
+        "Body": {
+          "html": "<ul><li>See status of all hosts, apps, events, and alert activity to understand overall system health</li><li>Detect health patterns at a glance with a high density overview of all your entities </li><li>Easily track deviations across throughput, response time, and errors </li><li>Quickly assess current software and uncover outdated software or problematic settings</li></ul>"
+        },
+        "Button": {
+          "text": "Analyze System Health",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-one/core-concepts/new-relic-explorer-view-performance-across-apps-services-hosts/"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/nipwphnjwg",
+        "VideoTitle": "Proactively monitor your entire estate"
+      }
+    },
+    {
+      "key": "3a860ed87f11a039ebce95bf4cb89794",
+      "contentType": "NerImageTextRow",
+      "displayName": "Infrastructure Monitoring 05 - Quantify the impact radius of every incident",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Change tracking",
+        "Heading": "Quantify the impact radius of every incident",
+        "Body": {
+          "html": "<ul><li>Analyze impacts of app deployments on hosts with change tracking embedded directly in infra </li><li>Monitor host and config changes to reduce the impacts to the health and behavior of your applications </li><li>Filter and compare host performance with software change events to determine root causes fast</li><li>Uncover entity relationships to pinpoint issue sources using automap</li></ul>"
+        },
+        "Button": {
+          "text": "Troubleshoot with Automap",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-one/ui-data/automaps/"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/otib1vtidl",
+        "VideoTitle": "Quantify the impact radius of every incident"
+      }
+    },
+    {
+      "key": "2378af6b82816d3ed7094022f63906fe",
+      "contentType": "NerImageTextRow",
+      "displayName": "Infrastructure Monitoring 06 - Get 3x the value, with no peak billing",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Infrastructure pricing",
+        "Heading": "Get 3x the value, with no peak billing",
+        "Body": {
+          "html": "<ul><li>Only pay for what you use, with our customer-centric, consumption-based pricing</li><li>Never pay additional charges for custom metrics and third-party data</li><li>Pay one-third the cost of competitors and monitor 100% of your stack</li><li>Start viewing all your telemetry in one place, quickly and affordably with <a href=\"https://newrelic.com/instant-observability/?category=infrastructure-and-os&search=infrastructure\">250+ infra quickstarts</a></li></ul>"
+        },
+        "Button": {
+          "text": "New Relic Pricing Advantages",
+          "url": "https://newrelic.com/blog/nerdlog/new-relic-pricing-advantages"
+        }
+      }
+    },
+    {
+      "key": "1810be180acb975e7dac60a8db13a76a",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Infrastructure Monitoring 07 - Ready to start? Deploy agents and set up integrations.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Ready to start? Deploy agents and set up integrations.",
+        "Intro": "Ready to start? Deploy agents and set up integrations. Instrument everything in a few clicks using New Relic Instant Observability quickstarts.",
+        "HeaderButton": {
+          "text": "View all 800+ Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        },
+        "Cards": [
+          {
+            "reference": "cms://content/46a638233d2d1553c2b29e376fac3b77"
+          },
+          {
+            "reference": "cms://content/96770645503b0926de690fa68a669d77"
+          },
+          {
+            "reference": "cms://content/a49196c9876406b00cfebc5dc6a324d7"
+          },
+          {
+            "reference": "cms://content/14ea6d50437dcd0c12ea3ea5d7bb1da6"
+          }
+        ]
+      }
+    },
+    {
+      "key": "a6100cacf70bb8f435feb0f85d35df86",
+      "contentType": "NerLogoStrip",
+      "displayName": "Infrastructure Monitoring 08 - LogoStrip",
+      "properties": {
+        "Background": "dark",
+        "Logos": [
+          {
+            "reference": "cms://content/87b795c4e964f2426ca7c632cc3422d4"
+          },
+          {
+            "reference": "cms://content/3526dc438e1e650b45be946e933e773f"
+          },
+          {
+            "reference": "cms://content/a72f0c2bdeda5dc5715cf275aaceb44b"
+          },
+          {
+            "reference": "cms://content/f77699e4da7b4b57e384d4f06c2805b5"
+          },
+          {
+            "reference": "cms://content/365f7fc46586f62188c143cd49fd10d7"
+          }
+        ]
+      }
+    },
+    {
+      "key": "62063432925657a1ccc7990a135081d9",
+      "contentType": "NerTestimonial",
+      "displayName": "Infrastructure Monitoring 09 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/7e5dd74c54c57f3fb721dd0490789e11"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f907d775ae861df80a8974c74e8a2d78",
+      "contentType": "NerCtaBand",
+      "displayName": "Infrastructure Monitoring 10 - 50+ tools. One platform. One price.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "50+ tools. One platform. One price.",
+        "PrimaryButton": {
+          "text": "Start for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plan",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    },
+    {
+      "key": "289f66db72958d983ef48c6bab168c92",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Infrastructure Monitoring 11 - Customer Stories",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "photo",
+        "Heading": "Customer Stories",
+        "Cards": [
+          {
+            "reference": "cms://content/c6e2040ca78bbe84fce07737a229d8ff"
+          },
+          {
+            "reference": "cms://content/d864d175a21c0c02b0db0139a275a9be"
+          }
+        ]
+      }
+    },
+    {
+      "key": "7b9e5b543ed588bd1194346b0663f44f",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Infrastructure Monitoring 12 - Infrastructure Monitoring FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Infrastructure Monitoring FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/1279859b02848cb6e8fe6f0fd74197bd"
+          },
+          {
+            "reference": "cms://content/855e5751c04034e53e5a8b64a6213323"
+          },
+          {
+            "reference": "cms://content/4a2021fbdfbaa96e57b0163b15ebdd86"
+          },
+          {
+            "reference": "cms://content/177c0404be828e451830cda5abe29ee9"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "page": "8489aeea552f37248a02896205f5246c",
+  "path": "/platform/mobile-monitoring/",
+  "locale": "en",
+  "displayName": "Mobile Monitoring",
+  "routeSegment": "mobile-monitoring",
+  "properties": {
+    "MetaTitle": "Mobile Monitoring",
+    "MetaDescription": "Fix crashes and optimize UX across iOS, Android, and React Native with New Relic real-time mobile monitoring.",
+    "Content": [
+      {
+        "reference": "cms://content/be9ad01c572565afe615db5f1a12c644"
+      },
+      {
+        "reference": "cms://content/e604e984afdcd2a6e71e3223da39620f"
+      },
+      {
+        "reference": "cms://content/d396420fb7aea74b8a0430ca87b58427"
+      },
+      {
+        "reference": "cms://content/3bcbe8907351a6c84466aadd0e664afa"
+      },
+      {
+        "reference": "cms://content/c88c691364da1ddbd45a4e66773155a6"
+      },
+      {
+        "reference": "cms://content/8badd3490d81b501a55b81e12232c8d8"
+      },
+      {
+        "reference": "cms://content/212df76d4adda446bebb0bb3e5445638"
+      },
+      {
+        "reference": "cms://content/56aea62b4482e2d2a7ed1f94a21c5d17"
+      },
+      {
+        "reference": "cms://content/95a51e4000d6935a793d87ef70a8fa95"
+      },
+      {
+        "reference": "cms://content/1fcbe4132b919c9d2379aa5f0f853c1f"
+      },
+      {
+        "reference": "cms://content/bc44f51cd587c8f751d57325d870b95d"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

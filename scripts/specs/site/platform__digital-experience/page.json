@@ -1,0 +1,22 @@
+{
+  "page": "b11a54331964a1148fa758e932221f1e",
+  "path": "/platform/digital-experience/",
+  "locale": "en",
+  "displayName": "Digital Experience Monitoring",
+  "routeSegment": "digital-experience",
+  "properties": {
+    "MetaTitle": "Digital Experience Monitoring",
+    "MetaDescription": "See every user's experience across web, mobile and streaming, and fix friction before it costs you.",
+    "Content": [
+      {
+        "reference": "cms://content/6fad915841f892748cf3027f4394d62f"
+      },
+      {
+        "reference": "cms://content/0e6ddbaed3013fdbfb3bc641682eb87a"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

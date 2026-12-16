@@ -1,0 +1,142 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "6503444c1bc9737a4de594cbe2e609a7"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "a2c57b3579202f80b7f0f4c9aa43ab6c",
+      "contentType": "NerHeroBanner",
+      "displayName": "Tool Consolidation 01 - Tool Consolidation",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Tool Consolidation",
+        "Eyebrow": "A single-source of truth for all your data",
+        "Subheading": "Streamline monitoring with New Relic's tool consolidation. One source of truth, no more fragmentation, reduced costs - simplify your digital landscape.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Watch Demo",
+          "url": "https://newrelic.com/lp/on-demand-demo"
+        }
+      }
+    },
+    {
+      "key": "de7b10fda2c206f51e91ddcd2e6e149e",
+      "contentType": "NerImageTextRow",
+      "displayName": "Tool Consolidation 02 - Your entire stack on one screen.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Your entire stack on one screen.",
+        "Body": {
+          "html": "<p>Query data collected from your entire stack to quickly filter, analyze, and get a response immediately. Dashboards visualize all performance together to understand context, and resolve issues faster. You can then save search results for detailed root-cause analysis later.</p>"
+        },
+        "Button": {
+          "text": "Single Tool Monitoring",
+          "url": "https://newrelic.com/resources/ebooks/single-platform-infrastructure-monitoring-apm"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/xinqufoxa2",
+        "VideoTitle": "Your entire stack on one screen."
+      }
+    },
+    {
+      "key": "955c6770fa495a4f7c6e10e9d229e627",
+      "contentType": "NerImageTextRow",
+      "displayName": "Tool Consolidation 03 - Reduce complexity. Improve collaboration.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Reduce complexity. Improve collaboration.",
+        "Body": {
+          "html": "<p>Teams are building and deploying software faster than ever before thanks to microservices, containers, and cloud technologies. But using fragmented monitoring tools makes problem solving more siloed and complex, while increasing costs. Break down those silos so your team can easily know end-to-end system health across all your interconnected systems.</p>"
+        },
+        "Button": {
+          "text": "Consolidate Observability Tools",
+          "url": "https://newrelic.com/blog/best-practices/tool-consolidation"
+        }
+      }
+    },
+    {
+      "key": "3d9885619aeb677198ef8d4d6ad2ae26",
+      "contentType": "NerImageTextRow",
+      "displayName": "Tool Consolidation 04 - How to get started.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "How to get started.",
+        "Body": {
+          "html": "<p>We’ll give you a proven approach to plan, prepare, and execute your tool consolidation strategy. From best practices to creating standardized alerts and event management , to consolidating your data for a single source of truth , our expert support can help you reduce complexity with full-stack observability to work smarter and resolve issues faster.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/8759bd782850ba80dfa60e965a4467d8"
+        }
+      }
+    },
+    {
+      "key": "4fb70db99a6c61d6abb762f91d21fd00",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Tool Consolidation 05 - Discover how companies consolidated with New Relic.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Discover how companies consolidated with New Relic.",
+        "Cards": [
+          {
+            "reference": "cms://content/da18c3b65b4845aea47af86a98c5a2b1"
+          },
+          {
+            "reference": "cms://content/01f0e50f066a96e7c5a1f444fd9f9c87"
+          },
+          {
+            "reference": "cms://content/e36ba604fda12f65b5bb0b5aff6083cf"
+          }
+        ]
+      }
+    },
+    {
+      "key": "6c76cddb21c477554d28b4635e0a3852",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Tool Consolidation 06 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Cards": [
+          {
+            "reference": "cms://content/9ceb024fef6ece5d107fa54949dee1be"
+          },
+          {
+            "reference": "cms://content/1d24c2ad6f26a7e472d952ed8ba99a27"
+          },
+          {
+            "reference": "cms://content/4a490b1430593db84e2eca460cc68027"
+          }
+        ]
+      }
+    },
+    {
+      "key": "8c2e77d6c8c4523bbf029859ffbc9f1e",
+      "contentType": "NerImageTextRow",
+      "displayName": "Tool Consolidation 07 - Get full access to New Relic for free",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Heading": "Get full access to New Relic for free",
+        "Body": {
+          "html": "<p>Monitor your stack for free with full platform access and 100GB of ingest per month. No credit card required.</p>"
+        },
+        "Button": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "page": "df6bc83fb1304497ae99a3263a675dd2",
+  "path": "/platform/infrastructure-cloud/",
+  "locale": "en",
+  "displayName": "Infrastructure and Cloud Monitoring",
+  "routeSegment": "infrastructure-cloud",
+  "properties": {
+    "MetaTitle": "Infrastructure and Cloud Monitoring",
+    "MetaDescription": "Monitor hybrid and cloud infrastructure, Kubernetes, databases and networks in one connected view.",
+    "Content": [
+      {
+        "reference": "cms://content/e2546879b43f76795c25b3346fef5364"
+      },
+      {
+        "reference": "cms://content/bed0792eb4297dd4cbe390a6929689ce"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

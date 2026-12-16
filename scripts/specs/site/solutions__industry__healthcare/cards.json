@@ -1,0 +1,46 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "16015bb285627063002463eae3736455"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "2279450a43761559d66abe9d05439fff",
+      "contentType": "NerFeatureCard",
+      "displayName": "Healthcare Card 06.1 - HealthifyMe improves app performance, decreases cost by 10%",
+      "properties": {
+        "Title": "HealthifyMe improves app performance, decreases cost by 10%",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/healthifyme"
+        }
+      }
+    },
+    {
+      "key": "036e5a3450c7469ea9d3123841c5b094",
+      "contentType": "NerFeatureCard",
+      "displayName": "Healthcare Card 06.2 - Koneksa fuels medical research with observability",
+      "properties": {
+        "Title": "Koneksa fuels medical research with observability",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/koneksa"
+        }
+      }
+    },
+    {
+      "key": "0de8de8c96485e16e14d1d18f852caa4",
+      "contentType": "NerFeatureCard",
+      "displayName": "Healthcare Card 06.3 - Pharmacy2U responds to surges with quality customer experience",
+      "properties": {
+        "Title": "Pharmacy2U responds to surges with quality customer experience",
+        "Button": {
+          "text": "Read Customer Story",
+          "url": "https://newrelic.com/customers/pharmacy2u"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "8e20f04910a9ccea57f334a96bd41053"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "1279859b02848cb6e8fe6f0fd74197bd",
+      "contentType": "NerFaqItem",
+      "displayName": "Infrastructure Monitoring FAQ 12.1 - What is infrastructure monitoring and how can I do this successfully?",
+      "properties": {
+        "Question": "What is infrastructure monitoring and how can I do this successfully?",
+        "Answer": {
+          "html": "<p>Infrastructure monitoring offers flexible, dynamic observability of your entire infrastructure, from services running in the cloud or on dedicated hosts to containers running in Kubernetes. Correlate the health and performance of all your hosts to application context, logs, and configuration changes for successful observability.</p><p>Operations teams need easier ways to troubleshoot complex systems, prioritize where to focus, and identify root causes faster.</p>"
+        }
+      }
+    },
+    {
+      "key": "855e5751c04034e53e5a8b64a6213323",
+      "contentType": "NerFaqItem",
+      "displayName": "Infrastructure Monitoring FAQ 12.2 - What are the five best first steps to get started with infrastructure…",
+      "properties": {
+        "Question": "What are the five best first steps to get started with infrastructure monitoring?",
+        "Answer": {
+          "html": "<p>The first five tasks to get you started are:</p><ol><li><a href=\"https://docs.newrelic.com/docs/infrastructure/install-infrastructure-agent/get-started/install-infrastructure-agent\">Install the infrastructure agent</a> for Linux, macOS, and Windows operating systems.</li><li>Establish cloud integrations for <a href=\"https://docs.newrelic.com/docs/infrastructure/amazon-integrations/get-started/introduction-aws-integrations\">Amazon Web Services (AWS)</a>, <a href=\"https://docs.newrelic.com/docs/infrastructure/microsoft-azure-integrations/get-started/introduction-azure-monitoring-integrations\">Azure</a>, and <a href=\"https://docs.newrelic.com/docs/infrastructure/google-cloud-platform-integrations/get-started/introduction-google-cloud-platform-integrations\">Google Cloud Platform</a>.</li><li>Check out our <a href=\"https://docs.newrelic.com/docs/infrastructure/host-integrations/installation/install-infrastructure-host-integrations/\">on-host integrations</a> for MySQL, NGINX, Cassandra, and Kafka. Include <a href=\"cms://content/d815f2b7367e7a7040cd83f68aa30b30\">Kubernetes and Prometheus</a> integrations.</li><li><a href=\"https://docs.newrelic.com/docs/logs/forward-logs/forward-your-logs-using-infrastructure-agent/\">Integrate host logs</a> with the infrastructure agent.</li><li>Create custom <a href=\"https://docs.newrelic.com/docs/query-your-data/explore-query-data/dashboards/introduction-dashboards/\">dashboards</a> to bring all related telemetry together.</li></ol>"
+        }
+      }
+    },
+    {
+      "key": "4a2021fbdfbaa96e57b0163b15ebdd86",
+      "contentType": "NerFaqItem",
+      "displayName": "Infrastructure Monitoring FAQ 12.3 - Does New Relic infrastructure monitoring work on premises and with my…",
+      "properties": {
+        "Question": "Does New Relic infrastructure monitoring work on premises and with my cloud vendor?",
+        "Answer": {
+          "html": "<p>Yes. With New Relic infrastructure monitoring, you get deep visibility across your on-premises, cloud, hybrid, and even in multi-cloud environments.</p><p>New Relic infrastructure monitoring supports integrations to AWS, Microsoft Azure, and Google Cloud Platform cloud vendors.</p><p>Our infrastructure agent supports <a href=\"https://docs.newrelic.com/docs/infrastructure/install-infrastructure-agent/get-started/requirements-infrastructure-agent\">many operating systems</a> and can be deployed anywhere with internet visibility to New Relic.</p>"
+        }
+      }
+    },
+    {
+      "key": "177c0404be828e451830cda5abe29ee9",
+      "contentType": "NerFaqItem",
+      "displayName": "Infrastructure Monitoring FAQ 12.4 - What are golden metrics and signals?",
+      "properties": {
+        "Question": "What are golden metrics and signals?",
+        "Answer": {
+          "html": "<p>Golden metrics and signals are bits of information about an entity that we consider to be the most important for that entity. Our infrastructure monitoring experience helps you analyze related entities, logs, alerts, golden signals, network metrics (e.g., TCP handshake latency, retransmissions, DNS failures), processes, and storage in context on one unified platform to identify root causes and resolve issues faster.</p>"
+        }
+      }
+    }
+  ]
+}

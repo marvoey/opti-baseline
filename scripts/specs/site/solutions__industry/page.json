@@ -1,0 +1,22 @@
+{
+  "page": "4720af7569d0e6ecb142850fc50c6638",
+  "path": "/solutions/industry/",
+  "locale": "en",
+  "displayName": "Industries",
+  "routeSegment": "industry",
+  "properties": {
+    "MetaTitle": "Industries",
+    "MetaDescription": "Observability built for the way your industry works.",
+    "Content": [
+      {
+        "reference": "cms://content/e6795dcad96046ab69c6c63936ee761d"
+      },
+      {
+        "reference": "cms://content/cbcc727635e756e68f1facce3918daeb"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

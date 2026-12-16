@@ -1,0 +1,176 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "0775c7d3058abbd3f10c9cb6ceab2e33"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "50ab4bf4a97ed7cb3b30803f2d9bb38c",
+      "contentType": "NerHeroBanner",
+      "displayName": "Agentic Ecosystem 01 - Agentic Ecosystem",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Agentic Ecosystem",
+        "Subheading": "Bring New Relic, partner, and custom AI agents together with trusted operational context to investigate issues and help teams act faster.",
+        "PrimaryButton": {
+          "text": "Explore the Ecosystem",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/agentic-integration/introduction-agentic-ai/"
+        }
+      }
+    },
+    {
+      "key": "d17c95e363f9f5eb26d874022742ff1f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Agentic Ecosystem 02 - Your agents. Our agents. One operational ecosystem.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "OPEN AGENTIC ECOSYSTEM",
+        "Heading": "Your agents. Our agents. One operational ecosystem.",
+        "Cards": [
+          {
+            "reference": "cms://content/ccec0fdaf9aefcb5aed06f93c89d1ee8"
+          },
+          {
+            "reference": "cms://content/79b21a7dbdf53f7d4730fd361a21b99c"
+          },
+          {
+            "reference": "cms://content/3794c2ec6fb41942eb714861dd863c08"
+          },
+          {
+            "reference": "cms://content/4ca82653f65e5b4812d6dd1431a60b96"
+          }
+        ]
+      }
+    },
+    {
+      "key": "118a2eb69af9a5a44f384d7f2ab1300c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Agentic Ecosystem 03 - Put native AI agents to work across operations",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "NEW RELIC AGENTS",
+        "Heading": "Put native AI agents to work across operations",
+        "Body": {
+          "html": "<ul><li>Deploy native AI SRE agents to investigate complex root-cause investigations across your stack</li><li>Receive explainable diagnostic evidence and step-by-step remediation plans for human review</li><li>Accelerate resolution while keeping engineers in full control</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Autopilot",
+          "url": "cms://content/f2534043853b8f9169c5191ac1af319e"
+        }
+      }
+    },
+    {
+      "key": "ce614d4650a4a551a62fcfaa9a7976fc",
+      "contentType": "NerImageTextRow",
+      "displayName": "Agentic Ecosystem 04 - Bring the agents and AI workflows you already use",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "YOUR AI ECOSYSTEM",
+        "Heading": "Bring the agents and AI workflows you already use",
+        "Body": {
+          "html": "<ul><li>Connect customer-built and third-party agents without re-architecting your existing tech stack</li><li>Extend production context into tools like Cursor, Copilot, or custom LLMs via open interfaces</li><li>Preserve existing AI investments, prompts, and developer workflows</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Agentic Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        }
+      }
+    },
+    {
+      "key": "d4f94f5eedc481fb21d51e0614961976",
+      "contentType": "NerImageTextRow",
+      "displayName": "Agentic Ecosystem 05 - Give every agent a deeper understanding of your operations",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SHARED OPERATIONAL CONTEXT",
+        "Heading": "Give every agent a deeper understanding of your operations",
+        "Body": {
+          "html": "<ul><li>Connect telemetry, topology, dependencies, and changes into a shared operational context</li><li>Deliver pre-correlated payloads in one round-trip to eliminate repeated raw-data queries</li><li>Ground agent reasoning in validated system state to stop hallucinations and speed resolution</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Ground Truth",
+          "url": "cms://content/82a38fd4c4707b33a87cc4d7a4f68745"
+        }
+      }
+    },
+    {
+      "key": "ce3b105199881e557557ab212f167e54",
+      "contentType": "NerImageTextRow",
+      "displayName": "Agentic Ecosystem 06 - Connect agents, tools, and intelligence across your stack",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "OPEN AND EXTENSIBLE",
+        "Heading": "Connect agents, tools, and intelligence across your stack",
+        "Body": {
+          "html": "<ul><li>Extend your agentic ecosystem by connecting New Relic intelligence with external agents and tools</li><li>Expose operational context through open standards including Model Context Protocol (MCP) and open APIs</li><li>Apply role-based access controls and policy limits to keep all agent interactions secure</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Agentic Integrations",
+          "url": "cms://content/e275f47567c8bc91b7e0c1b5f5770c4e"
+        }
+      }
+    },
+    {
+      "key": "9bfa9308739022d39689a4821d497013",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Agentic Ecosystem 07 - Explore the New Relic Agentic Ecosystem",
+      "properties": {
+        "Background": "dark",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Explore the New Relic Agentic Ecosystem",
+        "Cards": [
+          {
+            "reference": "cms://content/39ab38ab35142fdf0768fda08cf72bb7"
+          },
+          {
+            "reference": "cms://content/08493ba50111864b42d508fef35b046b"
+          }
+        ]
+      }
+    },
+    {
+      "key": "88d117a29d3f4b100e69d0a2f8b7cfcd",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Agentic Ecosystem 08 - Agentic Ecosystem FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Agentic Ecosystem FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/4799f2a81da0e67f529eacdfed69f8b2"
+          },
+          {
+            "reference": "cms://content/c02e5318fcedf233858a24ca220d594e"
+          },
+          {
+            "reference": "cms://content/8cd9ed03290aa3198b2a062c13c2be35"
+          },
+          {
+            "reference": "cms://content/1fc3a6914a4b063ccce19bf3ddda0b75"
+          },
+          {
+            "reference": "cms://content/9d782e3b0da1faeea7f0a2e31c2eb83a"
+          },
+          {
+            "reference": "cms://content/32c741f371d6660a0623503221bdc5d6"
+          },
+          {
+            "reference": "cms://content/6ec02a4df2276f7dbe100c4e371f6694"
+          },
+          {
+            "reference": "cms://content/43314ec6f7fd5e91c0966fa05d17d12a"
+          }
+        ]
+      }
+    }
+  ]
+}

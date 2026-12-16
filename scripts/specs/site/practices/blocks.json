@@ -1,0 +1,44 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "59669a12897dffbf863654a89c677a4d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "3a85b4b51859f46321892f79821c0e29",
+      "contentType": "NerHeroBanner",
+      "displayName": "Practices 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Practices",
+        "Subheading": "Guides to modern engineering practices with New Relic.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "9f4ed98c4aa638a980af2f1106eee5e5",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Practices 02 - Explore",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Explore practices",
+        "Cards": [
+          {
+            "reference": "cms://content/97cc7d17697269b851a24c21329cb3c7"
+          }
+        ]
+      }
+    }
+  ]
+}

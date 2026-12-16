@@ -1,0 +1,166 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "232f450874953ff9559c8f843ff457ad"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e5053fa4dbc222e5d87a690e5daced15",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 01 - Logs Intelligence",
+      "properties": {
+        "Title": "Logs Intelligence",
+        "Text": "Analyze logs faster with AI assistance",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/87c50e205d2d68211c36398996a39500"
+        }
+      }
+    },
+    {
+      "key": "24ce52705abedf4b2e8b93e04d19a702",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 02 - Federated Logs",
+      "properties": {
+        "Title": "Federated Logs",
+        "Text": "Query logs across sources without moving data",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/a815b398b16a832484601a7f4923f7e5"
+        }
+      }
+    },
+    {
+      "key": "4ab29ba932c552308a480dd92f67a0a3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 03 - Homepage and Dashboards",
+      "properties": {
+        "Title": "Homepage and Dashboards",
+        "Text": "Visualize and explore data across your stack",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/b93c7cebd9125c561a2c280085df6c58"
+        }
+      }
+    },
+    {
+      "key": "640ff239d137798451d95b35d6f3de1e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 04 - Alerts",
+      "properties": {
+        "Title": "Alerts",
+        "Text": "Detect meaningful issues sooner with intelligent alerting and correlation",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/19dde00c57c69d5a595f61167a017940"
+        }
+      }
+    },
+    {
+      "key": "f0af3ae26732f445d6ba9b60a94e56f9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 05 - OpenTelemetry",
+      "properties": {
+        "Title": "OpenTelemetry",
+        "Text": "Collect metrics, logs, and traces from any source",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/cef7da5334afed12ac2d12998622db22"
+        }
+      }
+    },
+    {
+      "key": "e09b0038008cdbaf79eb3e9fe555e6ef",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 06 - Change Tracking",
+      "properties": {
+        "Title": "Change Tracking",
+        "Text": "Link changes to performance issues instantly",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/b569127e7389e59cc1f5956ca89414ad"
+        }
+      }
+    },
+    {
+      "key": "5b485a83c4c7f19442dfbc038fca1148",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 07 - Fleet Control",
+      "properties": {
+        "Title": "Fleet Control",
+        "Text": "Manage and update data-collection agents at scale",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/17c62e8e963b1ece648e21b89772862d"
+        }
+      }
+    },
+    {
+      "key": "31401dcc623a7f4d5d6436a02cc02c25",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 08 - New Relic Explorer",
+      "properties": {
+        "Title": "New Relic Explorer",
+        "Text": "Explore all telemetry in one unified view",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/29f0116491136724b259e1d92fc9c8d5"
+        }
+      }
+    },
+    {
+      "key": "b5360505c173836ade83c3614dfd2406",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 09 - Pipeline Control",
+      "properties": {
+        "Title": "Pipeline Control",
+        "Text": "Control telemetry ingestion and optimize data usage",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/61dcb8403f999b3e19a8f8b0ec21b0fe"
+        }
+      }
+    },
+    {
+      "key": "eb7889acad698a6ad2bb7ce4a4a43c98",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 10 - Service Architecture Intelligence",
+      "properties": {
+        "Title": "Service Architecture Intelligence",
+        "Text": "Track application dependencies and the teams that own th",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/d9f508a424d949a3d36660bbf02fe5a1"
+        }
+      }
+    },
+    {
+      "key": "7a98fe531556ef1785001db94d8854c9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 11 - Queues and Streams",
+      "properties": {
+        "Title": "Queues and Streams",
+        "Text": "Monitor message queues and data streams in real time",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/8ccdcaa58477f0985e6ffe89c0a5674c"
+        }
+      }
+    },
+    {
+      "key": "cc7aea47622dc28bd5338a8943fa696b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Logs and Platform Capabilities Card 12 - Observability Value Calculator",
+      "properties": {
+        "Title": "Observability Value Calculator",
+        "Text": "Learn the value of New Relic to your business",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/d52b9fbe17e74ac34e78b79fb49d5fb6"
+        }
+      }
+    }
+  ]
+}

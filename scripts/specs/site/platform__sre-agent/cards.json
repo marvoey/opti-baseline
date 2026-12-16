@@ -1,0 +1,70 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "03e9e7b3a5f198a2a14ec38cb3ca34c6"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "ded8c698dd7e2caa4327469c89f1daf5",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Agent Card 02.1 - Detect incidents sooner",
+      "properties": {
+        "Title": "Detect incidents sooner",
+        "Text": "Analyze telemetry across services and infrastructure to identify abnormal behavior before it becomes an outage."
+      }
+    },
+    {
+      "key": "b1b8d982d956e00e7b2341e5dc029989",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Agent Card 02.2 - Understand issues faster",
+      "properties": {
+        "Title": "Understand issues faster",
+        "Text": "Correlate logs, metrics, traces, and changes to get a full picture of what happened and why."
+      }
+    },
+    {
+      "key": "6a119b63a7572a81377bd63e361ce54e",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Agent Card 02.3 - Accelerate resolution",
+      "properties": {
+        "Title": "Accelerate resolution",
+        "Text": "Resolve incidents faster with guided investigation workflows support engineers."
+      }
+    },
+    {
+      "key": "44b12de34e3e378d6c951636c355028c",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Agent Card 02.4 - Reduce operational toil",
+      "properties": {
+        "Title": "Reduce operational toil",
+        "Text": "Automate repetitive troubleshooting tasks so engineers can focus on improving systems."
+      }
+    },
+    {
+      "key": "af21a54ca2ac23a91b72f5849718eacd",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Agent Card 07.1 - Agentic AI meets operational reality: Introducing New Relic SRE Agent",
+      "properties": {
+        "Title": "Agentic AI meets operational reality: Introducing New Relic SRE Agent",
+        "Button": {
+          "text": "AI Assistant",
+          "url": "https://newrelic.com/blog/observability/sre-agent-agentic-ai-built-for-operational-reality"
+        }
+      }
+    },
+    {
+      "key": "47b7684539d3077a6f33624d033b4efc",
+      "contentType": "NerFeatureCard",
+      "displayName": "SRE Agent Card 07.2 - SRE Agent Product Page",
+      "properties": {
+        "Title": "SRE Agent Product Page",
+        "Button": {
+          "text": "New Relic Docs",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/sre-agent/overview/"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "page": "b967c008c65da2969242dc74cc5fc099",
+  "path": "/solutions/servicenow/",
+  "locale": "en",
+  "displayName": "ServiceNow",
+  "routeSegment": "servicenow",
+  "properties": {
+    "MetaTitle": "New Relic for ServiceNow",
+    "MetaDescription": "New Relic for ServiceNow brings observability insights into workstreams, helps you resolve tickets faster with agentic AI, and automate business-impact analysis.",
+    "Content": [
+      {
+        "reference": "cms://content/5bf5b45f0b714fd2d6ccdc95b6cf0365"
+      },
+      {
+        "reference": "cms://content/eb880f6c14c39cdd25daad1462e31b54"
+      },
+      {
+        "reference": "cms://content/dd7db92141ffadc3d7017d08c1b547c5"
+      },
+      {
+        "reference": "cms://content/dae85f297b76d5872755eba995d724eb"
+      },
+      {
+        "reference": "cms://content/413393c4832af6164835bc5920c2551d"
+      },
+      {
+        "reference": "cms://content/79d9c5e6deb6f593f5854ff9c90b6a9f"
+      },
+      {
+        "reference": "cms://content/88149a4aeb9cc800798ef35ec89820b9"
+      },
+      {
+        "reference": "cms://content/4571feeb43aff39de36f41ca40a6e6c3"
+      }
+    ]
+  }
+}

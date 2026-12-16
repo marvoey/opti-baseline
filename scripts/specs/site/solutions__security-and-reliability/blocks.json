@@ -1,0 +1,159 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "72cd4594ca9c8b7480a4527cb6e2340e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "e449c48e8d6c921fd174a5d733032f88",
+      "contentType": "NerHeroBanner",
+      "displayName": "Security & Reliability 01 - Turn observability into continuous security",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Turn observability into continuous security",
+        "Eyebrow": "Operational Reliability",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "6c32f17c2052779e78d1d258034a1c64",
+      "contentType": "NerIntroVideo",
+      "displayName": "Security & Reliability 02 - Security risk is uptime risk",
+      "properties": {
+        "Background": "white",
+        "Heading": "Security risk is uptime risk",
+        "Body": {
+          "html": "<p>Surface active vulnerabilities in live environments. Maintain peak reliability and resolve risks before they impact operations.</p>"
+        }
+      }
+    },
+    {
+      "key": "9ee66967464c13becec090a6ac3b9283",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Security & Reliability 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/234710b69523ef09cf50adfd0b5e2494"
+          },
+          {
+            "reference": "cms://content/8f30198d81e50cf91885635e92b88e60"
+          },
+          {
+            "reference": "cms://content/848a2ad17f0aae924a773f58c6cf4d41"
+          },
+          {
+            "reference": "cms://content/e8f14a2796a343c7a89c9b05b39ac368"
+          },
+          {
+            "reference": "cms://content/f898e2614714d6eff0e3fc7fe4ff8f2d"
+          },
+          {
+            "reference": "cms://content/e2d9043f260972b52a01343864e32195"
+          }
+        ]
+      }
+    },
+    {
+      "key": "bbe0e454a98af6f3a766d033e65f3005",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security & Reliability 04 - Focus only on what's actually running",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Intelligent Prioritization",
+        "Heading": "Focus only on what's actually running",
+        "Body": {
+          "html": "<ul><li>CVE Advisory maps new disclosures directly against your live environment for instant exposure assessment</li><li>Execution context and change events tracks risk spikes from new deployments before an exploit chain matures</li><li>EPSS and CISA KEV data enrich every finding with business context so prioritization is grounded in real operational risk</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/akmjojd4mp",
+        "VideoTitle": "Focus only on what's actually running"
+      }
+    },
+    {
+      "key": "2874e48a4b25e8b87039e930f6398e51",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security & Reliability 05 - One view for security and engineering teams",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Unified Security Context",
+        "Heading": "One view for security and engineering teams",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/402b2401c80fde4a2059ec2474f5c7c0\">Security Rx</a> delivers deep application and infrastructure-layer analysis with live-memory execution context</li><li>Ingests CSPM context from AWS Security Hub to map cloud misconfigurations against application blast radius</li><li><p>Bi-directional Jira sync, automatically creates developer-ready tickets, routes them to the right owners, and verifies fixes at runtime</p></li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/5589dmsh5q",
+        "VideoTitle": "One view for security and engineering teams"
+      }
+    },
+    {
+      "key": "84ef583dad6bee20edbc861c6045dd5a",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security & Reliability 06 - Confirm every fix is live, not just closed",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "Validated Confidence",
+        "Heading": "Confirm every fix is live, not just closed",
+        "Body": {
+          "html": "<ul><li>The <a href=\"https://newrelic.com/blog/security/securityrx-agent-released\">Security Rx Agent </a>correlates production behavior with underlying code to deliver direct-fix instructions</li><li>Automated Jira integration reopens tickets automatically if a vulnerability persists after closure</li><li>Remediation is verified against what is actively running in production rather than assuming a scan passed</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/9mpka7qqas",
+        "VideoTitle": "Confirm every fix is live, not just closed"
+      }
+    },
+    {
+      "key": "0524e36fab38d9f34af46f465089fff5",
+      "contentType": "NerImageTextRow",
+      "displayName": "Security & Reliability 07 - Intelligent automation from alert to fix without the toil",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "Autonomous Operations",
+        "Heading": "Intelligent automation from alert to fix without the toil",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/f2534043853b8f9169c5191ac1af319e\">New Relic Autopilot </a>combines runtime ground truth, EPSS scoring, and CISA KEV data to surface prioritized fixes</li><li>Flexible remediation paths let engineers fix issues directly in GitHub Copilot, Claude, or cloud IDEs</li><li>Automated workflows eliminate the manual research, ticket writing, and routing overhead between finding and fixing</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "afd0efc18d43dcba80b15d4fef0e4a9c",
+      "contentType": "NerIntroVideo",
+      "displayName": "Security & Reliability 08 - How William Hill made security a reliability discipline",
+      "properties": {
+        "Background": "dark",
+        "Heading": "How William Hill made security a reliability discipline",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/e81131cf0b97d9a43635c7947e1423a4"
+        }
+      }
+    },
+    {
+      "key": "81a54160e04ac69b16b350a77a206aa8",
+      "contentType": "NerCtaBand",
+      "displayName": "Security & Reliability 09 - Start securing what's actually running",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Start securing what's actually running",
+        "Text": "Security Rx activates on your existing New Relic platform. No new agents, no new contracts—just a direct path to verified fixes.",
+        "PrimaryButton": {
+          "text": "Get demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        },
+        "SecondaryButton": {
+          "text": "Start for free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "fcfa63b97ac4aa7360841c3b1de5f35f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "bbcdad0150059cece3781a5b70a7f4c2",
+      "contentType": "NerHeroBanner",
+      "displayName": "Retail & Ecommerce 01 - New Relic for retail",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for retail",
+        "Eyebrow": "PROTECT AND GROW REVENUE",
+        "Subheading": "99.9% uptime during shopping peak 30% increase in conversion rates 80% reduction in downtime",
+        "PrimaryButton": {
+          "text": "Download eBook",
+          "url": "https://newrelic.com/sites/default/files/2026-04/new-relic-3-winning-strategies-Retail-ebook-2026.pdf"
+        },
+        "SecondaryButton": {
+          "text": "Get Interactive Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "381dce0ab9bde9d774cf1c453383d33b",
+      "contentType": "NerLogoStrip",
+      "displayName": "Retail & Ecommerce 02 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/d7609b4aef2086d965411fbeb7ba2524"
+          },
+          {
+            "reference": "cms://content/bf2610798c86a097554c64a47f159c29"
+          },
+          {
+            "reference": "cms://content/6acaa7a1ac6e5aad412b04fdaa3ce62f"
+          },
+          {
+            "reference": "cms://content/a2a02abae76903ac6cb65ea5c7af93e2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "4c80efd6d2a319e9d4f3cab06a88e87f",
+      "contentType": "NerIntroVideo",
+      "displayName": "Retail & Ecommerce 03 - Keep shoppers shopping. Keep revenue flowing.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Keep shoppers shopping. Keep revenue flowing.",
+        "Body": {
+          "html": "<p>Retail runs on uptime, conversion, and speed. The New Relic Intelligent Observability Platform connects technical performance to revenue outcomes, so your teams spend less time firefighting and more time protecting the customer experience that drives your business.</p>"
+        }
+      }
+    },
+    {
+      "key": "1d2333dafd71e61907bd75de9fd13d36",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Retail & Ecommerce 04 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/6b88e0e155cd96f4be4cbc8001951544"
+          },
+          {
+            "reference": "cms://content/96aa4db577afc57fc745b424a7aa4687"
+          },
+          {
+            "reference": "cms://content/002323ab62b452c9416e3802c25ee264"
+          },
+          {
+            "reference": "cms://content/b0e87780ca9368d899d8dac565c59232"
+          },
+          {
+            "reference": "cms://content/cf2e8032c57e49b9c36375c5db12fc7a"
+          },
+          {
+            "reference": "cms://content/32284bcfe1ef7c93498a97122457e244"
+          }
+        ]
+      }
+    },
+    {
+      "key": "0148e9e8a3444f473767b9535ed66aff",
+      "contentType": "NerCtaBand",
+      "displayName": "Retail & Ecommerce 05 - Report: Observability Forecast 2025 | Retail & eCommerce",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Report: Observability Forecast 2025 | Retail & eCommerce",
+        "Text": "Discover insights from 147 retail leaders to protect margins and perfect the customer journey.",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/report/state-of-observability-for-retail-2025"
+        }
+      }
+    },
+    {
+      "key": "59b1b21c2dd4a0089753191cfeac0bd1",
+      "contentType": "NerImageTextRow",
+      "displayName": "Retail & Ecommerce 06 - Deliver flawless experiences across every channel",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Digital experience monitoring",
+        "Heading": "Deliver flawless experiences across every channel",
+        "Body": {
+          "html": "<ul><li><p>Monitor real user behavior on web and mobile to understand exactly how customers interact — from browse to buy</p></li><li><p>Test critical flows with synthetic checks that catch issues before customers encounter them</p></li><li>Replay user sessions to see errors as they happened and connect frontend problems with backend causes </li></ul>"
+        },
+        "Button": {
+          "text": "Digital Experience Monitoring",
+          "url": "cms://content/ef2a7d85e4c924353855a523b9be17f6"
+        }
+      }
+    },
+    {
+      "key": "3341f6d61afea248057e21a69d66c737",
+      "contentType": "NerImageTextRow",
+      "displayName": "Retail & Ecommerce 07 - Understand and replay every customer experience",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "Optimize journeys",
+        "Heading": "Understand and replay every customer experience",
+        "Body": {
+          "html": "<ul><li><p>Visualize user paths from search to purchase and replay sessions to see what customers experienced</p></li><li><p>Watch visual playback of web and mobile interactions synced with backend telemetry for faster troubleshooting</p></li><li><p>Mask sensitive data with server-side controls for a privacy-first Session Replay that captures errors automatically</p></li></ul>"
+        },
+        "Button": {
+          "text": "Session Replay",
+          "url": "cms://content/4cf32126cb19680ba92f046e8e523afa"
+        }
+      }
+    },
+    {
+      "key": "0b4db48e7ec4a3293fc406718d67f4a1",
+      "contentType": "NerImageTextRow",
+      "displayName": "Retail & Ecommerce 08 - Scale operations with unified intelligence",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Drive efficiency",
+        "Heading": "Scale operations with unified intelligence",
+        "Body": {
+          "html": "<ul><li>Map critical retail journeys, checkout, fulfillment, and returns, directly to revenue impact with Intelligent Workloads</li><li>Quantify the real-time financial cost of performance degradation before it becomes a customer problem</li><li>Automate root cause analysis to cut resolution time from hours to minutes during your highest-stakes traffic events</li></ul>"
+        },
+        "Button": {
+          "text": "Business Observability",
+          "url": "cms://content/cc115ac6c2cc2d46a4193989976dcc77"
+        }
+      }
+    },
+    {
+      "key": "a525d88a671bc73ddc38aa45dfc9f51f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Retail & Ecommerce 09 - Stay ahead of your peak season, every season",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "Peak readiness",
+        "Heading": "Stay ahead of your peak season, every season",
+        "Body": {
+          "html": "<ul><li>Detect performance anti-patterns, slow queries, degraded APIs, and checkout friction before they trigger alerts or affect conversion rates</li><li>Replace static thresholds with dynamic alerting that adapts to traffic automatically — eliminating noise when you can least afford it</li><li>Automate remediation for recurring incidents so your engineering team can focus on innovation</li></ul>"
+        },
+        "Button": {
+          "text": "Workflow Automation",
+          "url": "cms://content/4072cf803063109feedd6471ea36f5ac"
+        }
+      }
+    },
+    {
+      "key": "66897921e5dd7e7c865617a432ddffdd",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Retail & Ecommerce 10 - Discover customer stories and retail insights",
+      "properties": {
+        "Background": "dark",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Discover customer stories and retail insights",
+        "Cards": [
+          {
+            "reference": "cms://content/5849ff355f15c5aa9273b7c77a92ef97"
+          },
+          {
+            "reference": "cms://content/c840d257938195a72e707af9b4540789"
+          }
+        ]
+      }
+    },
+    {
+      "key": "06da63e48c3494b5fce22e86526b1e9e",
+      "contentType": "NerImageTextRow",
+      "displayName": "Retail & Ecommerce 11 - Ready to deliver flawless retail experiences?",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Heading": "Ready to deliver flawless retail experiences?",
+        "Button": {
+          "text": "Contact Sales",
+          "url": "https://newrelic.com/contact-sales"
+        }
+      }
+    }
+  ]
+}

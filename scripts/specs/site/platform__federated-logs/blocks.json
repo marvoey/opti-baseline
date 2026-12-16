@@ -1,0 +1,154 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "0598e036a38568cd48249cd421180a5f"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "9648c44d786630f212eff02f2a9f07f2",
+      "contentType": "NerHeroBanner",
+      "displayName": "Federated Logs 01 - Federated Logs",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Federated Logs",
+        "Subheading": "Keep operational logs in your cloud region and query them alongside other telemetry in New Relic. Our regional query engine meets your data residency needs. Federated Logs is now generally available.",
+        "PrimaryButton": {
+          "text": "Read Our Blog",
+          "url": "https://newrelic.com/blog/news/federated-logs-data-residency"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "ef9aa2db20a48bbd790cbcb08eba64bc",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Federated Logs 02 - Stop choosing between data residency and visibility",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS FEDERATED LOGS ?",
+        "Heading": "Stop choosing between data residency and visibility",
+        "Cards": [
+          {
+            "reference": "cms://content/b27ba8493bc854ff8a6f4e0fb2ddfd05"
+          },
+          {
+            "reference": "cms://content/480f3ff1f72f53ffed483820573f2d2b"
+          },
+          {
+            "reference": "cms://content/85676591819f718fe1699f4e331a5f5b"
+          },
+          {
+            "reference": "cms://content/6b8f54ec64bf50886f3a592196d21f52"
+          }
+        ]
+      }
+    },
+    {
+      "key": "0a99f13b5305da9b47325d0413656529",
+      "contentType": "NerImageTextRow",
+      "displayName": "Federated Logs 03 - Three steps to data residency",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "HOW IT WORKS",
+        "Heading": "Three steps to data residency",
+        "Body": {
+          "html": "<ul><li>Deploy pipeline control gateway into your Kubernetes cluster from a prebuilt template, plus cloud resources to store and manage Federated Logs data</li><li>The gateway’s pre-built processors parse, enrich, and obfuscate logs data then route them to your object storage (e.g. Amazon S3) in efficient formats</li><li>New Relic manages a query engine that runs in the same region and returns results to the New Relic UI</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "0111210e5d6fbaeb7f12620cc19eb73a",
+      "contentType": "NerImageTextRow",
+      "displayName": "Federated Logs 04 - We manage the hard part",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "NO QUERY ENGINE TO RUN",
+        "Heading": "We manage the hard part",
+        "Body": {
+          "html": "<ul><li>New Relic deploys and operates the query engine in your geographic region, so you don’t need to</li><li>With your own gateway and storage objects, your stored logs never leave your account</li><li>Query in place, with no long-term copy outside your region</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/instant-observability/pipeline-control-gateway"
+        }
+      }
+    },
+    {
+      "key": "ae6c0090acf43320fff4594b146ce39f",
+      "contentType": "NerImageTextRow",
+      "displayName": "Federated Logs 05 - Logs in context, wherever logs reside",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "ACCELERATE MTTR",
+        "Heading": "Logs in context, wherever logs reside",
+        "Body": {
+          "html": "<ul><li>Pivot from a trace or application errors to the related logs without context switching across tools</li><li>Query federated logs with the same NRQL, UI, and dashboards you use for the rest of your telemetry stored in NRDB</li><li>Get pre-built processors for your logs in context, no more manual stitching</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "3b1aa59ed2ad78d234c84ca5b5782263",
+      "contentType": "NerImageTextRow",
+      "displayName": "Federated Logs 06 - One pipeline instead of a second logging stack",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "REDUCE OPERATIONAL TOIL",
+        "Heading": "One pipeline instead of a second logging stack",
+        "Body": {
+          "html": "<ul><li>Retire the parallel logging stack maintained purely to satisfy residency obligations</li><li>Bring back the logs you’ve been leaving out, and query them together with everything else</li><li>Parse, enrich, and obfuscate logs in one gateway before they land in your storage</li></ul>"
+        },
+        "Button": {
+          "text": "Learn more about Pipeline Control gateway",
+          "url": "https://newrelic.com/instant-observability/pipeline-control-gateway"
+        }
+      }
+    },
+    {
+      "key": "2e2a71e387d626a3e47e2379158027cc",
+      "contentType": "NerImageTextRow",
+      "displayName": "Federated Logs 07 - Global platform, regional data",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "DATA RESIDENCY BY DESIGN",
+        "Heading": "Global platform, regional data",
+        "Body": {
+          "html": "<ul><li>Log data is processed and stored at rest in your own cloud account and region</li><li>Query requests are routed to your region, and query results that transit to New Relic are encrypted and not stored outside your region</li><li>Standardize observability globally while log data stays and is queried in its region of origin</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "b9b56649e43d2b8b129485e7dc040ce4",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Federated Logs 08 - Want to learn more? Dig into these resources.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into these resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/c82828620e300009df7b846595266a63"
+          },
+          {
+            "reference": "cms://content/a408e35c50d9f6a67899904759adde51"
+          },
+          {
+            "reference": "cms://content/540a6204bb67e640d53f976ec44408d7"
+          }
+        ]
+      }
+    }
+  ]
+}

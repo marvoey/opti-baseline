@@ -1,0 +1,192 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "6cc274997579d700ab8f2371e73782ca"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "7050cae08147a17fa651bec015b9999b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 1 - AIOps",
+      "properties": {
+        "Title": "AIOps",
+        "Text": "New Relic AIOps prevents revenue-impacting incidents through AI-powered detection, automated investigation, and proactive remediation—in one unified platform.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/61551a3a0bd2f16be037f2a35a79ffe5"
+        }
+      }
+    },
+    {
+      "key": "7c107defad2d00d24c31b4fa3bf707d6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 2 - DevOps",
+      "properties": {
+        "Title": "DevOps",
+        "Text": "Supercharge your DevOps with AI. New Relic's intelligent observability platform uses AI to help you proactively resolve issues and reduce your mean time to resolution.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/b1dccde8cff87c6c56119b70d9fe9a7d"
+        }
+      }
+    },
+    {
+      "key": "3e49b6327435c35b07e58844beaae1f0",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 3 - Digital Experience Monitoring",
+      "properties": {
+        "Title": "Digital Experience Monitoring",
+        "Text": "Digital experience monitoring (DEM) combines website performance monitoring, user behavior analytics, engagement intelligence data, real user monitoring (RUM), session replay, and synthetic monitoring.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/ef2a7d85e4c924353855a523b9be17f6"
+        }
+      }
+    },
+    {
+      "key": "1375b039232fb3b587208d31509f07ce",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 4 - Intelligent Enterprise Observability",
+      "properties": {
+        "Title": "Intelligent Enterprise Observability",
+        "Text": "AI-driven for speed and power, New Relic is how enterprises outsmart complexity to get more from their technology by taking enterprise monitoring to the next level.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/07fa1b914834ec5e7d639dcf9c7f53dc"
+        }
+      }
+    },
+    {
+      "key": "25f2f353ae5542db8d80eb1c34943ef5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 5 - Industries",
+      "properties": {
+        "Title": "Industries",
+        "Text": "Observability built for the way your industry works.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/4720af7569d0e6ecb142850fc50c6638"
+        }
+      }
+    },
+    {
+      "key": "addb8a9b282329d9245a4b9cdaad0ee7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 6 - Open Source",
+      "properties": {
+        "Title": "Open Source",
+        "Text": "Instrument once. Visualize everything, Discover New Relic’s Open-Source Observability stack powered by OpenTelemetry and open standards.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/e8f42336eaf7fc0b9384793223ce1f31"
+        }
+      }
+    },
+    {
+      "key": "88900f79bdc29d02d4247af64bd3e49a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 7 - OpenTelemetry",
+      "properties": {
+        "Title": "OpenTelemetry",
+        "Text": "Collect metrics, logs, and traces from any source",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/cef7da5334afed12ac2d12998622db22"
+        }
+      }
+    },
+    {
+      "key": "8a87fd00741c24167ffa15b426ba5065",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 8 - Partner Solutions",
+      "properties": {
+        "Title": "Partner Solutions",
+        "Text": "New Relic with the cloud platforms and tools you already use.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/03b3e9cddcff616a0ad2b80ffa7c8c9d"
+        }
+      }
+    },
+    {
+      "key": "04f30db956bd2929357ae363523c0f78",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 9 - Prometheus Monitoring",
+      "properties": {
+        "Title": "Prometheus Monitoring",
+        "Text": "Simplify Prometheus monitoring without managing infrastructure",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/948b92ca6abeace3934ebf4ef227bd7c"
+        }
+      }
+    },
+    {
+      "key": "99772b6824ba779199556701777a9d4c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 10 - SAP Monitoring",
+      "properties": {
+        "Title": "SAP Monitoring",
+        "Text": "Unified observability across SAP environments",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/6373e731b63344be2975b28986e4e67c"
+        }
+      }
+    },
+    {
+      "key": "a3fa6321f1ca287537658f784ffb8fb7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 11 - Security & Reliability",
+      "properties": {
+        "Title": "Security & Reliability",
+        "Text": "Turn observability into continuous security. Find, prioritize, and fix active runtime vulnerabilities without pipeline friction.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/50381987cacb8a49925f4ed5f889c1c6"
+        }
+      }
+    },
+    {
+      "key": "998be59bdf1c2789b1ca0545fd0de6ca",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 12 - ServiceNow",
+      "properties": {
+        "Title": "ServiceNow",
+        "Text": "New Relic for ServiceNow brings observability insights into workstreams, helps you resolve tickets faster with agentic AI, and automate business-impact analysis.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/b967c008c65da2969242dc74cc5fc099"
+        }
+      }
+    },
+    {
+      "key": "4fef52f611308cf1e35737e6034af19c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 13 - Tool Consolidation",
+      "properties": {
+        "Title": "Tool Consolidation",
+        "Text": "Simplify your DevOps with New Relic's tool consolidation. Reduce complexity, improve team collaboration, and get full-stack visibility in a single, unified platform.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/bf211a44cf3142b8ec8173b21f05bba4"
+        }
+      }
+    },
+    {
+      "key": "68aef8e4c6f536356252b44c3451559e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Solutions Card 14 - SRE",
+      "properties": {
+        "Title": "SRE",
+        "Text": "Continuously improve alert quality with incident response optimization to deliver actionable alerts that ensure rapid incident resolution, and maximum uptime.",
+        "Button": {
+          "text": "Learn more",
+          "url": "cms://content/67289b8dc5ed62043548cbc5bfb6ef1a"
+        }
+      }
+    }
+  ]
+}

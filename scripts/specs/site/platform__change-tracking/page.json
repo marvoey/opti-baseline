@@ -1,0 +1,46 @@
+{
+  "page": "b569127e7389e59cc1f5956ca89414ad",
+  "path": "/platform/change-tracking/",
+  "locale": "en",
+  "displayName": "Change Tracking",
+  "routeSegment": "change-tracking",
+  "properties": {
+    "MetaTitle": "Change Tracking",
+    "MetaDescription": "Track every change across code, config, infrastructure, and CI/CD. Correlate impact instantly to performance, errors, and incidents.",
+    "Content": [
+      {
+        "reference": "cms://content/b0628e99fd65298e7846177a56a2892e"
+      },
+      {
+        "reference": "cms://content/868cc8260da1cae3173b8025930f81af"
+      },
+      {
+        "reference": "cms://content/fb2e53fc78038aa228b06617b89fd4c1"
+      },
+      {
+        "reference": "cms://content/540246d92fe9186a42ae438f87c58515"
+      },
+      {
+        "reference": "cms://content/ffc906fc0188692695d883ac1d2e7426"
+      },
+      {
+        "reference": "cms://content/dd9afe47150bfe34cd8abaeb8173e4c0"
+      },
+      {
+        "reference": "cms://content/5ff1fe351bfff1829c20813b996ff26f"
+      },
+      {
+        "reference": "cms://content/268aa9ca7ab4fae5de8e1ea83077be45"
+      },
+      {
+        "reference": "cms://content/b28019a09b77510f13bd7107705b6032"
+      },
+      {
+        "reference": "cms://content/11baf94a313c9d1ce4f26dc4cdcaee16"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

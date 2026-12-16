@@ -1,0 +1,43 @@
+{
+  "page": "19dde00c57c69d5a595f61167a017940",
+  "path": "/platform/alerts/",
+  "locale": "en",
+  "displayName": "Alerts",
+  "routeSegment": "alerts",
+  "properties": {
+    "MetaTitle": "Smart Alerts",
+    "MetaDescription": "New Relic Alerts helps teams detect and understand issues sooner, reduce alert noise, and respond faster with intelligent alerting and AI-powered insights.",
+    "Content": [
+      {
+        "reference": "cms://content/959f9d8fdcbe6423d6463ef34c461cd0"
+      },
+      {
+        "reference": "cms://content/b4d18417ce1a00c0b461f0a792f08f16"
+      },
+      {
+        "reference": "cms://content/fa1d0fa4956676aed2c54e245c48d03b"
+      },
+      {
+        "reference": "cms://content/d073450d970758784413f905962f5bcb"
+      },
+      {
+        "reference": "cms://content/82ebc6d4e66a61f7e08b9ceaff1e59cd"
+      },
+      {
+        "reference": "cms://content/edd74398bbcef8fa7fdb3f461e3d1921"
+      },
+      {
+        "reference": "cms://content/95967f2ff4e6bf2846eeafca823e78f6"
+      },
+      {
+        "reference": "cms://content/1b9f030fc421a5a778014fab70f6409f"
+      },
+      {
+        "reference": "cms://content/ec3229f9928c9bfa6ecbfe7c23dd4854"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

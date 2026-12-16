@@ -1,0 +1,245 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "20a265e77080420c61d59674c89e3464"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "4b68f665ee8691f115d6efa5e0404da0",
+      "contentType": "NerHeroBanner",
+      "displayName": "Pricing 01 - Simple, transparent pricing Only pay for what you use",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Simple, transparent pricing Only pay for what you use",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Request Pricing",
+          "url": "https://newrelic.com/request-pricing"
+        }
+      }
+    },
+    {
+      "key": "4186feeb2ac804f114e0be2a31b78002",
+      "contentType": "NerPricingTiers",
+      "displayName": "Pricing 02 - Pay as you grow Pick the edition that's right for you",
+      "properties": {
+        "Background": "tint",
+        "Heading": "Pay as you grow Pick the edition that's right for you",
+        "Tiers": [
+          {
+            "reference": "cms://content/0b20743e51ee437b2cdd69dd0fa1d8f0"
+          },
+          {
+            "reference": "cms://content/d884d3e061cde287969d7776147d2fb5"
+          },
+          {
+            "reference": "cms://content/df675e76f7cff5169e0f0d730ce7817b"
+          },
+          {
+            "reference": "cms://content/18af93ba837a180b4adef193f37d0191"
+          }
+        ]
+      }
+    },
+    {
+      "key": "f3eaf13001d72a27df1aaccbff32e6e3",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Pricing 03 - How we calculate price",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Heading": "How we calculate price",
+        "Cards": [
+          {
+            "reference": "cms://content/b4b5447a9716530d6371ea4e62d77912"
+          },
+          {
+            "reference": "cms://content/1650c44fa90e55c6167b7dac1d542692"
+          },
+          {
+            "reference": "cms://content/d2fb0317ff3a70e2c26d6c39d74cc600"
+          },
+          {
+            "reference": "cms://content/d787e4184ae6ea98d964572c416222b5"
+          }
+        ]
+      }
+    },
+    {
+      "key": "653f32b6b01754335ad137bff55e75ec",
+      "contentType": "NerCtaBand",
+      "displayName": "Pricing 04 - New: New Relic Compute and Advanced Compute",
+      "properties": {
+        "Background": "brand",
+        "Heading": "New: New Relic Compute and Advanced Compute",
+        "Text": "Pay only for the compute you use, with no user fees",
+        "PrimaryButton": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/pricing/compute"
+        }
+      }
+    },
+    {
+      "key": "def848cc4fd946a1acdc7b68670a7ac3",
+      "contentType": "NerComparisonTable",
+      "displayName": "Pricing 05 - Compare to suit your scale.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Compare to suit your scale.",
+        "ColumnHeadings": [
+          "",
+          "Free",
+          "Standard",
+          "Pro",
+          "Enterprise"
+        ],
+        "Rows": [
+          {
+            "reference": "cms://content/b08374f22d10cc2d14059e670c34d831"
+          },
+          {
+            "reference": "cms://content/59b7b0e6cd673dd99e2925bfc49b0f12"
+          },
+          {
+            "reference": "cms://content/b21eab43589c886f83434d414fd55a9b"
+          },
+          {
+            "reference": "cms://content/4c8c6bd68f317657fb7dbe6b8237057e"
+          },
+          {
+            "reference": "cms://content/5c214de40570ba99b313692a1372ee0d"
+          },
+          {
+            "reference": "cms://content/1af5179502022f120ea2783ba9a3acf7"
+          },
+          {
+            "reference": "cms://content/39c1918168321777ea3c594e587d6d3a"
+          },
+          {
+            "reference": "cms://content/0a76c0abb7b411f0a67ee7c1b5891d1c"
+          },
+          {
+            "reference": "cms://content/487922ef3cc16b1db1f90707471b0f92"
+          },
+          {
+            "reference": "cms://content/e51e4e2349f657e5c02c5c1dafe1c3ae"
+          }
+        ]
+      }
+    },
+    {
+      "key": "5a9f82924f583f6bb13ca0b92f3b49e5",
+      "contentType": "NerCtaBand",
+      "displayName": "Pricing 06 - Value Calculator: Calculate the ROI of observability",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Value Calculator: Calculate the ROI of observability",
+        "Text": "Instantly analyze the value of system-level views to your business.",
+        "PrimaryButton": {
+          "text": "Calculate ROI",
+          "url": "cms://content/d52b9fbe17e74ac34e78b79fb49d5fb6"
+        }
+      }
+    },
+    {
+      "key": "9bf817dba03f534c2b567ca228151506",
+      "contentType": "NerIntroVideo",
+      "displayName": "Pricing 07 - Maximize your monitoring with optional add-ons and bundles",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Maximize your monitoring with optional add-ons and bundles",
+        "Body": {
+          "html": "<p>Looking for more? Bundle to get these features and more at a discounted price:</p><ul><li>50+ platform capabilities</li><li>Extended data retention</li><li>EU data center</li><li>Synthetic monitor checks</li><li>Volume discounts and commit pricing</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Options",
+          "url": "https://docs.newrelic.com/docs/licenses/license-information/usage-plans/new-relic-usage-plan/#list-price"
+        }
+      }
+    },
+    {
+      "key": "3b60dd46933803c37acbb8430bfbbb9a",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Pricing 08 - New Relic Pricing FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "New Relic Pricing FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/16e59a49dee152e0295bea1e0a77c962"
+          },
+          {
+            "reference": "cms://content/365c94d7cbd4b1f53ca42f046e84a445"
+          },
+          {
+            "reference": "cms://content/baa7d9844fc28399fb21e00a79a85c4d"
+          },
+          {
+            "reference": "cms://content/48ab8f4aead17aaeb4b79bf900a41cb5"
+          },
+          {
+            "reference": "cms://content/2686af40ec7b1db4dc0e543628a5399c"
+          },
+          {
+            "reference": "cms://content/9f731cb517bbd6c2df571826e833fc15"
+          },
+          {
+            "reference": "cms://content/35ec06fcfdda2d20b6e61082731bc10d"
+          },
+          {
+            "reference": "cms://content/596c14b13465f321791eb9cc3db84574"
+          },
+          {
+            "reference": "cms://content/5737146eb420a5212610e94ab6ea3384"
+          },
+          {
+            "reference": "cms://content/9852a2500fba18f12b3f9311afa17c78"
+          },
+          {
+            "reference": "cms://content/50daf8edabcd5e245c0850ee66688524"
+          },
+          {
+            "reference": "cms://content/6c5510113751987e860211a0a91cb5cd"
+          },
+          {
+            "reference": "cms://content/2502c28aa915ffefbbca7a59ebf0fc08"
+          },
+          {
+            "reference": "cms://content/ee74cc451bc51471e016d45902e2752f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "804500224539536598cde98353efcf7c",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Pricing 09 - Related Resources",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "photo",
+        "Heading": "Related Resources",
+        "Cards": [
+          {
+            "reference": "cms://content/cb0ec7f16aa3e8eacd821a2a9dead53d"
+          },
+          {
+            "reference": "cms://content/09df52d3cf6295a27611e3b3fddbe929"
+          },
+          {
+            "reference": "cms://content/b68c9e2cea69050edfa99d57a9e91663"
+          },
+          {
+            "reference": "cms://content/12e089ce3c10610f34ce0b016009e559"
+          }
+        ]
+      }
+    }
+  ]
+}

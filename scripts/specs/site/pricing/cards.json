@@ -1,0 +1,298 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "71ea9f7e8273729c0a32186ac34d449b"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "0b20743e51ee437b2cdd69dd0fa1d8f0",
+      "contentType": "NerPricingTier",
+      "displayName": "Pricing Tier 02.1 - Free",
+      "properties": {
+        "TierName": "Free",
+        "Badge": "Start here",
+        "Audience": "Sign up for free access with our perpetual free tier and 100 GB/month of data ingest included.",
+        "Body": {
+          "html": "<ul><li>100 GB data ingest </li><li>Automatic logs obfuscation </li><li>Unlimited basic</li><li>One free full platform user</li><li>Access to 50+ capabilities</li><li>Data retention</li></ul>"
+        },
+        "PriceNote": "No credit card required",
+        "Button": {
+          "text": "Start for Free",
+          "url": "https://newrelic.com/pricing/free-tier"
+        }
+      }
+    },
+    {
+      "key": "d884d3e061cde287969d7776147d2fb5",
+      "contentType": "NerPricingTier",
+      "displayName": "Pricing Tier 02.2 - Standard",
+      "properties": {
+        "TierName": "Standard",
+        "Audience": "For small teams looking to get started with observability.",
+        "Body": {
+          "html": "<ul><li>Limited to 5 full platform users</li><li>Ticketed support availability</li><li>2 business days support response SLA</li><li>SAML single sign-on</li></ul>"
+        },
+        "Button": {
+          "text": "Get Standard Pricing",
+          "url": "cms://content/6d16461ab2f4f3e8ca6be51b916d1bd8"
+        }
+      }
+    },
+    {
+      "key": "df675e76f7cff5169e0f0d730ce7817b",
+      "contentType": "NerPricingTier",
+      "displayName": "Pricing Tier 02.3 - Pro",
+      "properties": {
+        "TierName": "Pro",
+        "Audience": "For teams with more than five engineers and complex workloads.",
+        "Body": {
+          "html": "<ul><li>Unlimited full platform users.</li><li>Commitment options </li><li>2-hour critical initial support response SLA</li><li>Data Plus eligibility </li><li>Optional: <a href=\"https://newrelic.com/pricing/compute\">Full consumption pricing</a> with no user licenses</li></ul><p><br></p>"
+        },
+        "Button": {
+          "text": "Get Pro Pricing",
+          "url": "cms://content/e7f8082d44c1d7a7eab44fe09aca13cc"
+        },
+        "Highlight": true
+      }
+    },
+    {
+      "key": "18af93ba837a180b4adef193f37d0191",
+      "contentType": "NerPricingTier",
+      "displayName": "Pricing Tier 02.4 - Enterprise",
+      "properties": {
+        "TierName": "Enterprise",
+        "Audience": "For at-scale organizations with advanced security and support needs.",
+        "Body": {
+          "html": "<ul><li>FedRAMP Moderate and HIPAA eligibility with Data Plus</li><li>Priority ticket routing</li><li>1-hour critical initial support response SLA</li><li>Optional: <a href=\"https://newrelic.com/pricing/compute\">Full consumption pricing</a> with no user licenses</li></ul>"
+        },
+        "Button": {
+          "text": "Get Custom Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    },
+    {
+      "key": "b4b5447a9716530d6371ea4e62d77912",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 03.1 - Data",
+      "properties": {
+        "Title": "Data",
+        "Text": "100 GB of free data ingest per month and $0.40/GB ingested beyond."
+      }
+    },
+    {
+      "key": "1650c44fa90e55c6167b7dac1d542692",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 03.2 - Users",
+      "properties": {
+        "Title": "Users",
+        "Text": "Three user types: basic (free), core, and full platform. Prices vary by edition. Access to the platform is based on user type.",
+        "Button": {
+          "text": "Learn More About Users",
+          "url": "https://docs.newrelic.com/docs/accounts/accounts-billing/new-relic-one-user-management/user-type/"
+        }
+      }
+    },
+    {
+      "key": "d2fb0317ff3a70e2c26d6c39d74cc600",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 03.3 - Advanced Compute",
+      "properties": {
+        "Title": "Advanced Compute",
+        "Text": "Access the latest Intelligent Observability capabilities: Transaction 360, Security RX, New Relic AI, and more.",
+        "Button": {
+          "text": "Learn More About Compute",
+          "url": "https://newrelic.com/pricing/compute#pricing_plan-compute"
+        }
+      }
+    },
+    {
+      "key": "d787e4184ae6ea98d964572c416222b5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 03.4 - Your price",
+      "properties": {
+        "Title": "Your price",
+        "Text": "Access 50+ capabilities, 800+ integrations, and unlimited hosts at no additional cost. For Advanced Compute, use Feature Control Manager to toggle capabilities ON or OFF and control exactly what you spend.",
+        "Button": {
+          "text": "Get Started",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        }
+      }
+    },
+    {
+      "key": "b08374f22d10cc2d14059e670c34d831",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.1 - DATA COSTS (MONTHLY)",
+      "properties": {
+        "RowLabel": "DATA COSTS (MONTHLY)",
+        "IsGroupHeading": true
+      }
+    },
+    {
+      "key": "59b7b0e6cd673dd99e2925bfc49b0f12",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.2 - Option 1: Original data ingest",
+      "properties": {
+        "RowLabel": "Option 1: Original data ingest",
+        "Cells": [
+          "Free100 GB free",
+          "Standard$0.40/GB beyond free 100 GB limit",
+          "Pro$0.40/GB beyond free 100 GB limit",
+          "EnterpriseContact Sales"
+        ]
+      }
+    },
+    {
+      "key": "b21eab43589c886f83434d414fd55a9b",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.3 - Option 2: Data Plus data ingest",
+      "properties": {
+        "RowLabel": "Option 2: Data Plus data ingest",
+        "Cells": [
+          "Free",
+          "Standard$0.60/GB beyond free 100 GB limit",
+          "Pro$0.60/GB beyond free 100 GB limit",
+          "EnterpriseContact Sales (includes FedRAMP Moderate and HIPAA eligibility)"
+        ]
+      }
+    },
+    {
+      "key": "4c8c6bd68f317657fb7dbe6b8237057e",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.4 - USER COSTS (MONTHLY)i VIEW PERMISSIONS",
+      "properties": {
+        "RowLabel": "USER COSTS (MONTHLY)i VIEW PERMISSIONS",
+        "IsGroupHeading": true
+      }
+    },
+    {
+      "key": "5c214de40570ba99b313692a1372ee0d",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.5 - Basic users",
+      "properties": {
+        "RowLabel": "Basic users",
+        "Cells": [
+          "Free$0",
+          "Standard$0",
+          "Pro$0",
+          "Enterprise$0"
+        ]
+      }
+    },
+    {
+      "key": "1af5179502022f120ea2783ba9a3acf7",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.6 - Core users",
+      "properties": {
+        "RowLabel": "Core users",
+        "Cells": [
+          "Free-",
+          "Standard$49/user",
+          "Pro$49/user",
+          "Enterprise$49/user"
+        ]
+      }
+    },
+    {
+      "key": "39c1918168321777ea3c594e587d6d3a",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.7 - Full platform users",
+      "properties": {
+        "RowLabel": "Full platform users",
+        "Cells": [
+          "FreeOne free user",
+          "Standard$10/first user $99/additional user (maximum of 5)",
+          "Pro$349/user (for annual commitments) $418.80/user (for monthly pay as you go)",
+          "EnterpriseContact Sales"
+        ]
+      }
+    },
+    {
+      "key": "0a76c0abb7b411f0a67ee7c1b5891d1c",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.8 - COMPUTE COSTS (MONTHLY)",
+      "properties": {
+        "RowLabel": "COMPUTE COSTS (MONTHLY)",
+        "IsGroupHeading": true
+      }
+    },
+    {
+      "key": "487922ef3cc16b1db1f90707471b0f92",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.9 - Compute capacity unit (CCU) tiers",
+      "properties": {
+        "RowLabel": "Compute capacity unit (CCU) tiers",
+        "Cells": [
+          "Free",
+          "Standard",
+          "ProContact Sales",
+          "EnterpriseContact Sales"
+        ]
+      }
+    },
+    {
+      "key": "e51e4e2349f657e5c02c5c1dafe1c3ae",
+      "contentType": "NerTableRow",
+      "displayName": "Pricing Row 05.10 - ",
+      "properties": {
+        "RowLabel": "",
+        "Cells": [
+          "FreeStart for free",
+          "StandardGet Standard",
+          "ProGet Pro",
+          "EnterpriseGet Enterprise"
+        ]
+      }
+    },
+    {
+      "key": "cb0ec7f16aa3e8eacd821a2a9dead53d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 09.1 - New Relic, Datadog, and Dynatrace cost comparison",
+      "properties": {
+        "Title": "New Relic, Datadog, and Dynatrace cost comparison",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/nerdlog/cost-comparison-new-relic-vs-datadog-vs-dynatrace"
+        }
+      }
+    },
+    {
+      "key": "09df52d3cf6295a27611e3b3fddbe929",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 09.2 - Top five observability pricing traps",
+      "properties": {
+        "Title": "Top five observability pricing traps",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/best-practices/top-5-observability-pricing-traps"
+        }
+      }
+    },
+    {
+      "key": "b68c9e2cea69050edfa99d57a9e91663",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 09.3 - Data Plus pricing: Affordable observability at scale",
+      "properties": {
+        "Title": "Data Plus pricing: Affordable observability at scale",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/nerdlog/data-plus-pricing"
+        }
+      }
+    },
+    {
+      "key": "12e089ce3c10610f34ce0b016009e559",
+      "contentType": "NerFeatureCard",
+      "displayName": "Pricing Card 09.4 - The Best Pricing and Billing Models for Observability",
+      "properties": {
+        "Title": "The Best Pricing and Billing Models for Observability",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/white-papers/observability-pricing-models"
+        }
+      }
+    }
+  ]
+}

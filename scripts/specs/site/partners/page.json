@@ -1,0 +1,22 @@
+{
+  "page": "dbb6e615b56c106f9b4581aa365002d3",
+  "path": "/partners/",
+  "locale": "en",
+  "displayName": "Cloud Partners",
+  "routeSegment": "partners",
+  "properties": {
+    "MetaTitle": "Cloud Partners",
+    "MetaDescription": "Monitor every layer of your AWS and Google Cloud environments.",
+    "Content": [
+      {
+        "reference": "cms://content/5e7e85b4f551011e786140496aaef287"
+      },
+      {
+        "reference": "cms://content/eb65ce3837ed692b5b4b3a7443cf4c0b"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "3ae0d5c86334036787f1129c63849f0a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "29f36e094ebce72f0776ebb216e63217",
+      "contentType": "NerLogo",
+      "displayName": "Intelligent Enterprise Observability Logo 02.1 - Video thumbnail",
+      "properties": {
+        "CompanyName": "Video thumbnail"
+      }
+    },
+    {
+      "key": "096d96508005b020e89d058c7afb5c27",
+      "contentType": "NerLogo",
+      "displayName": "Intelligent Enterprise Observability Logo 02.2 - Verizon",
+      "properties": {
+        "CompanyName": "Verizon"
+      }
+    },
+    {
+      "key": "7f46f1aa1255672d728f4de0aa10e6ca",
+      "contentType": "NerLogo",
+      "displayName": "Intelligent Enterprise Observability Logo 02.3 - Shutterstock",
+      "properties": {
+        "CompanyName": "Shutterstock"
+      }
+    },
+    {
+      "key": "acf28d0b2fd8ab4d93b84d46878539f8",
+      "contentType": "NerLogo",
+      "displayName": "Intelligent Enterprise Observability Logo 02.4 - Subaru",
+      "properties": {
+        "CompanyName": "Subaru"
+      }
+    },
+    {
+      "key": "d9edeb7587ff9dd067304c0ca05daabb",
+      "contentType": "NerLogo",
+      "displayName": "Intelligent Enterprise Observability Logo 02.5 - Ryanair",
+      "properties": {
+        "CompanyName": "Ryanair"
+      }
+    },
+    {
+      "key": "b42b8bddd7781d9308ee16f543a07160",
+      "contentType": "NerLogo",
+      "displayName": "Intelligent Enterprise Observability Logo 02.6 - toyota",
+      "properties": {
+        "CompanyName": "toyota"
+      }
+    },
+    {
+      "key": "09ce1e9bb454a05ce5185c0251fd2c9c",
+      "contentType": "NerPricingTier",
+      "displayName": "Intelligent Enterprise Observability Tier 07.1 - Enterprise Support",
+      "properties": {
+        "TierName": "Enterprise Support",
+        "Body": {
+          "html": "<p>New Relic’s powerful technology is expert powered, with dedicated teams to support your goals.</p>"
+        },
+        "Button": {
+          "text": "Request Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    },
+    {
+      "key": "d5c98e534e6fc95fce45907af03ced40",
+      "contentType": "NerPricingTier",
+      "displayName": "Intelligent Enterprise Observability Tier 07.2 - Hyper-Scalable Platform",
+      "properties": {
+        "TierName": "Hyper-Scalable Platform",
+        "Body": {
+          "html": "<p>The world’s largest engineering teams use New Relic to scale quickly during peak events without sacrificing performance.</p>"
+        },
+        "Button": {
+          "text": "Request Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    },
+    {
+      "key": "47d0bd4db2599e8d273537fabc48b52c",
+      "contentType": "NerPricingTier",
+      "displayName": "Intelligent Enterprise Observability Tier 07.3 - AI-Driven Innovation",
+      "properties": {
+        "TierName": "AI-Driven Innovation",
+        "Body": {
+          "html": "<p>So you stay ahead, New Relic is first in observability AI, first in APM, and first in open source.</p>"
+        },
+        "Button": {
+          "text": "Request Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    },
+    {
+      "key": "5a9702b1dcfac88b5b2e9460b1668225",
+      "contentType": "NerPricingTier",
+      "displayName": "Intelligent Enterprise Observability Tier 07.4 - Pricing Advantage",
+      "properties": {
+        "TierName": "Pricing Advantage",
+        "Body": {
+          "html": "<p>Pay for what you use, not what you don’t. Usage-based pricing gives anyone access to 30+ capabilities.</p>"
+        },
+        "Button": {
+          "text": "Request Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    },
+    {
+      "key": "58ebbd0983954a275e9baf8ef133297c",
+      "contentType": "NerQuote",
+      "displayName": "Intelligent Enterprise Observability Quote 08.1 - 1",
+      "properties": {
+        "Quote": "I’ve lost count of the number of ah-ha moments we’ve had with New Relic."
+      }
+    }
+  ]
+}

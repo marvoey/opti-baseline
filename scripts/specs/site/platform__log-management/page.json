@@ -1,0 +1,52 @@
+{
+  "page": "87c50e205d2d68211c36398996a39500",
+  "path": "/platform/log-management/",
+  "locale": "en",
+  "displayName": "Logs Intelligence",
+  "routeSegment": "log-management",
+  "properties": {
+    "MetaTitle": "AI-Powered Log Management & Monitoring Software",
+    "MetaDescription": "Deploy log management easily with simplified log forwarding to search and correlate logs for faster insights, improved data usability, and seamless troubleshooting—regardless of the data residency or original state. Plus, transparent pricing that won’t change as you scale.",
+    "Content": [
+      {
+        "reference": "cms://content/a36e09373e1c14a39c6b18d10eaca6f0"
+      },
+      {
+        "reference": "cms://content/b70298aac6f991a138bc6737a5b613fd"
+      },
+      {
+        "reference": "cms://content/bd469afd0f685aa07bcf2caed582287a"
+      },
+      {
+        "reference": "cms://content/7de074e9ff09a834c7f88ecb78a20a21"
+      },
+      {
+        "reference": "cms://content/c204a906abb0b5df704c33c7b1620f50"
+      },
+      {
+        "reference": "cms://content/8416831d49f07a5385bb3556c5a91693"
+      },
+      {
+        "reference": "cms://content/4d1b3e808da02906c8fe10204d31ec3c"
+      },
+      {
+        "reference": "cms://content/fa3b4851dd38efbfd784454ef7b850cc"
+      },
+      {
+        "reference": "cms://content/3e2f0a19b9fc73ae4ef7867038379ad1"
+      },
+      {
+        "reference": "cms://content/53ad2931839bfe538d0e9f833a02b385"
+      },
+      {
+        "reference": "cms://content/5dce664d997eec57ec55b2dc52825e13"
+      },
+      {
+        "reference": "cms://content/a9e743651c6ec91238180ead933b7024"
+      },
+      {
+        "reference": "cms://content/29f8ab63532a73861c8ebc8d38b766b9"
+      }
+    ]
+  }
+}

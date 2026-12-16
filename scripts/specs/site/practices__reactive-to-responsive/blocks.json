@@ -1,0 +1,215 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "2a236ae0020ac99858c3161936b6b9c6"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "ed0d014d61b1222b6b923ad4b74cdc3f",
+      "contentType": "NerHeroBanner",
+      "displayName": "SRE 01 - Go from reactive to responsive.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Go from reactive to responsive.",
+        "Eyebrow": "How To",
+        "Subheading": "Say goodbye to alert fatigue with enhanced responsiveness and agility for SRE teams to reduce downtime, and get back to business faster.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "ffd0154967c9218822207cd24be67028",
+      "contentType": "NerLogoStrip",
+      "displayName": "SRE 02 - LogoStrip",
+      "properties": {
+        "Background": "dark",
+        "Logos": [
+          {
+            "reference": "cms://content/e857ff6dbfa6a5f4b9f7626b614e0260"
+          },
+          {
+            "reference": "cms://content/8e6e970951d4a81f42bd6bd60d85afac"
+          },
+          {
+            "reference": "cms://content/95dabb3758ee78908a73ad4284efd52d"
+          },
+          {
+            "reference": "cms://content/d5acbf36f45856484921c3d0d9cefd9e"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d7645e72a91a4af0a3d54de57354bea5",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SRE 03 - Fire drills happen. How to respond fast to reduce impact.",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Fire drills happen. How to respond fast to reduce impact.",
+        "Cards": [
+          {
+            "reference": "cms://content/73ef9f2ac9a4dbe004604f603387bbc6"
+          },
+          {
+            "reference": "cms://content/7eba0f70dea0951d305a6be8d82d889f"
+          },
+          {
+            "reference": "cms://content/f65ab27875b64a41f79a499ae3cdd267"
+          }
+        ]
+      }
+    },
+    {
+      "key": "a2e8935e0ac94de012ac6f5cd52b78eb",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE 04 - Why nixing nuisance alerts matters.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Trust—Reduce Noise",
+        "Heading": "Why nixing nuisance alerts matters.",
+        "Body": {
+          "html": "<p>3:00 AM notifications anyone? Alerts that aren’t actionable aren’t worth losing sleep over. Get meaningful alerts by filtering issues that directly affect users, and your business. Move from high-volume alerts to high-quality notifications by filtering issues based on the type of issue, the violation, affected services, and other variables. Now your team will get alerts that they can trust, and that drive action to respond to incidents, instead of reacting to all that noise.</p>"
+        }
+      }
+    },
+    {
+      "key": "948e71ed1b7e3b034082fd6c75fc1ebc",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE 05 - How to flap less, act faster.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "Know—Improve Alert Engagement",
+        "Heading": "How to flap less, act faster.",
+        "Body": {
+          "html": "<p>Flapping alerts fire and close within five minutes—and they’re the primary cause of alert fatigue. Reduce flapping by viewing quality alerts that correlate issues with related deployments, errors, and other incidents to know the incident scope fast. Know the context of your incident, and instantly share it with your entire team using ITSM software like ServiceNow, Slack, PagerDuty, SMS, and more. And give SRE teams weekly alert quality reviews to accelerate development.</p>"
+        }
+      }
+    },
+    {
+      "key": "16f89b26dbcbf8a3ce7cd387d7f2cdea",
+      "contentType": "NerImageTextRow",
+      "displayName": "SRE 06 - Business-critical issue? There’s an alert for that.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "Understand—Pinpoint Business Impact",
+        "Heading": "Business-critical issue? There’s an alert for that.",
+        "Body": {
+          "html": "<p>If customers aren’t affected by an issue, do you really need an alert? Now you can focus alerts on metrics that tell you when something is business-critical. New Relic anomaly detection automatically spots unusual changes across all your applications, services and log data. So you toil less, and reduce risk by minimizing downtime and impact to keep customers online, and business on track.</p>"
+        }
+      }
+    },
+    {
+      "key": "fa526104a9863b59971bc78dd977bd73",
+      "contentType": "NerTestimonial",
+      "displayName": "SRE 07 - See how customers focus alerts—find issues faster.",
+      "properties": {
+        "Background": "tint",
+        "Heading": "See how customers focus alerts—find issues faster.",
+        "Quotes": [
+          {
+            "reference": "cms://content/3604eb4c9ca72628ae4124dbde01505f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "68636732c850623574ea47c72d740c81",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SRE 08 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/467c8925f810f52a833ece1f67345ca2"
+          },
+          {
+            "reference": "cms://content/d98823bf797a62a5b792909cd82a91f7"
+          },
+          {
+            "reference": "cms://content/ebc26156cc95ca24b0844a50bdccc6b7"
+          },
+          {
+            "reference": "cms://content/ac54f52a61d3bbf405374c92b7cbfaf2"
+          }
+        ]
+      }
+    },
+    {
+      "key": "90d85d3568d6fc9bd6c50f931b56016f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "SRE 09 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Cards": [
+          {
+            "reference": "cms://content/91377ffe84ce3cea42512f1039f1b159"
+          },
+          {
+            "reference": "cms://content/697330927c19b8be5d0e9162b25fa7a8"
+          },
+          {
+            "reference": "cms://content/4053f5fb1f0a4b2ea4cd4deafece779d"
+          }
+        ]
+      }
+    },
+    {
+      "key": "676df6615e8ad0a96b556c45227a194d",
+      "contentType": "NerFaqAccordion",
+      "displayName": "SRE 10 - Alert Quality FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Alert Quality FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/385b385dcf76bc7ebbc33f1fdabe2a4f"
+          },
+          {
+            "reference": "cms://content/9b81baa3fbbacfb835d4c385f41788a7"
+          },
+          {
+            "reference": "cms://content/d44249618cecaea38d1f65d577586758"
+          },
+          {
+            "reference": "cms://content/a6767c9b4162653866b120806de6e18b"
+          }
+        ]
+      }
+    },
+    {
+      "key": "d71b36ccfebdb5fab8d128358dae7429",
+      "contentType": "NerCtaBand",
+      "displayName": "SRE 11 - We’ll help make your practices perfect.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "We’ll help make your practices perfect.",
+        "Text": "Our team of experts is ready to show all the New Relic alerting capabilities, and simplified pricing, with a click.",
+        "PrimaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        },
+        "SecondaryButton": {
+          "text": "Pricing Plans",
+          "url": "cms://content/a2048ac038a9028c07ccdc1f5252afce"
+        }
+      }
+    }
+  ]
+}

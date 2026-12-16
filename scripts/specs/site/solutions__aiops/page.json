@@ -1,0 +1,43 @@
+{
+  "page": "61551a3a0bd2f16be037f2a35a79ffe5",
+  "path": "/solutions/aiops/",
+  "locale": "en",
+  "displayName": "AIOps",
+  "routeSegment": "aiops",
+  "properties": {
+    "MetaTitle": "Turn observability into action with AIOps",
+    "MetaDescription": "New Relic AIOps prevents revenue-impacting incidents through AI-powered detection, automated investigation, and proactive remediation—in one unified platform.",
+    "Content": [
+      {
+        "reference": "cms://content/627b096de924a727e97ae6e1f541e6e6"
+      },
+      {
+        "reference": "cms://content/ab77bc8be5a4fc13a488be9ecbebd072"
+      },
+      {
+        "reference": "cms://content/74249e9d4cdf02561841b3a4ae241395"
+      },
+      {
+        "reference": "cms://content/73df5521a3f675bbb4863d1d857b2e25"
+      },
+      {
+        "reference": "cms://content/497eec25986431949410096317adc2e7"
+      },
+      {
+        "reference": "cms://content/c5ea824c9672e208f4ef2bfd00b8948f"
+      },
+      {
+        "reference": "cms://content/d16b8ee2300cfd98afe186acebbdf0df"
+      },
+      {
+        "reference": "cms://content/31c3f7680f819fb4cfa948733dbbc360"
+      },
+      {
+        "reference": "cms://content/dd217fbadcbc59b3d4da7856e32e47b5"
+      },
+      {
+        "reference": "cms://content/046b1d304d998fcdd7e09c1a3e7be8bd"
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "6b6d8f628a8c2f710ed2d3cbba84ad3a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "df87d979068fcdebde484d6d5cdbc943",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 02.1 - Full-stack security insights, no toil",
+      "properties": {
+        "Title": "Full-stack security insights, no toil",
+        "Text": "Automatically correlate agents, cloud, and scanner findings"
+      }
+    },
+    {
+      "key": "8419e56a5be963e01e1819206c9158de",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 02.2 - Validate patches instantly",
+      "properties": {
+        "Title": "Validate patches instantly",
+        "Text": "Confirm fix effectiveness immediately. Stop periodic scanning"
+      }
+    },
+    {
+      "key": "3bf24689712c22945c751bd16a3f75cc",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 02.3 - Detect loaded and running libraries",
+      "properties": {
+        "Title": "Detect loaded and running libraries",
+        "Text": "Filter noise by identifying active execution paths"
+      }
+    },
+    {
+      "key": "8ab58b459006c28979599429a3b65872",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 02.4 - Target vulnerabilities that matter",
+      "properties": {
+        "Title": "Target vulnerabilities that matter",
+        "Text": "Focus specifically on active, reachable threats"
+      }
+    },
+    {
+      "key": "5c19a07c2dc391af5ed60a3c1f075de2",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 07.1 - AWS Security Hub",
+      "properties": {
+        "Title": "AWS Security Hub",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://newrelic.com/instant-observability/aws-security-hub"
+        }
+      }
+    },
+    {
+      "key": "a1489ccab1332a8686e603e3476f1b1b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 07.2 - GitHub Dependabot",
+      "properties": {
+        "Title": "GitHub Dependabot",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://newrelic.com/instant-observability/github-dependabot"
+        }
+      }
+    },
+    {
+      "key": "e3c771f463679bb36793212fc2c7ca3b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 07.3 - Security Events",
+      "properties": {
+        "Title": "Security Events",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://newrelic.com/instant-observability/security-events"
+        }
+      }
+    },
+    {
+      "key": "983bc173eb3b76764af0fa57f2e47326",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 07.4 - Snyk",
+      "properties": {
+        "Title": "Snyk",
+        "Button": {
+          "text": "Get Started",
+          "url": "https://newrelic.com/instant-observability/snyk"
+        }
+      }
+    },
+    {
+      "key": "a56b26641d0c55273df21c1fcbdc40b2",
+      "contentType": "NerQuote",
+      "displayName": "Security Rx Quote 08.1 - Rob Spekschoor",
+      "properties": {
+        "Quote": "New Relic Security RX provides zero-configuration security insights. Alert fatigue is why we wanted security factored into one monitoring tool—to make sure that when we did get an alert, it was accurate and valuable.",
+        "PersonName": "Rob Spekschoor",
+        "JobTitle": "Manager Web Development",
+        "Company": "Dustin"
+      }
+    },
+    {
+      "key": "5fcf8071faf8d7c01f3c7914be98d1ea",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 10.1 - Security RX makes William Hill more secure",
+      "properties": {
+        "Title": "Security RX makes William Hill more secure",
+        "Button": {
+          "text": "Watch Video",
+          "url": "https://newrelic.wistia.com/medias/dtftam7o4n"
+        }
+      }
+    },
+    {
+      "key": "c7c95cc2f9bb0cc5cdf7dc8d23b9c5c5",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 10.2 - Security RX data sheet",
+      "properties": {
+        "Title": "Security RX data sheet",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/resources/datasheets/vulnerability-management"
+        }
+      }
+    },
+    {
+      "key": "bb9eeb90bdd61c8d7babf0996b9bf041",
+      "contentType": "NerFeatureCard",
+      "displayName": "Security Rx Card 10.3 - How Security RX helps Dustin move from DevOps to DevSecOps",
+      "properties": {
+        "Title": "How Security RX helps Dustin move from DevOps to DevSecOps",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/how-to-relic/monitoring-solution-merger-dustin"
+        }
+      }
+    }
+  ]
+}

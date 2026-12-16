@@ -1,0 +1,47 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "7af31e7a6e0dffdb1dbca35e092a2df3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "5e7e85b4f551011e786140496aaef287",
+      "contentType": "NerHeroBanner",
+      "displayName": "Cloud Partners 01 - Hero",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Cloud Partners",
+        "Subheading": "Monitor every layer of your AWS and Google Cloud environments.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "eb65ce3837ed692b5b4b3a7443cf4c0b",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Cloud Partners 02 - Explore",
+      "properties": {
+        "Background": "white",
+        "Columns": "2",
+        "PictureStyle": "icon",
+        "Heading": "Explore cloud partners",
+        "Cards": [
+          {
+            "reference": "cms://content/163b3320ed6d2eddc93ee24dfd48d196"
+          },
+          {
+            "reference": "cms://content/1a7ba5a9e8333b6700510956bd3f4910"
+          }
+        ]
+      }
+    }
+  ]
+}

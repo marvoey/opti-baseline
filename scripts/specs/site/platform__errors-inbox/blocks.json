@@ -1,0 +1,214 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "d0a7bb43e2e32785a4b34b40a93ea632"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "315a340eb8746cce3cf9839dd681bc6f",
+      "contentType": "NerHeroBanner",
+      "displayName": "Risks and Errors Inbox 01 - Manage performance risks and errors across your stack",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Manage performance risks and errors across your stack",
+        "Eyebrow": "Performance Risks and Errors Inbox",
+        "Subheading": "Errors happen. Now you can proactively identify, manage, and prevent errors and performance risks in one place.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "e04b72a97215c6d0fae74a277d2516f5",
+      "contentType": "NerIntroVideo",
+      "displayName": "Risks and Errors Inbox 02 - Eliminate errors proactively and respond to performance risks before…",
+      "properties": {
+        "Background": "white",
+        "Eyebrow": "WHAT IS PERFORMANCE RISKS AND ERRORS INBOX?",
+        "Heading": "Eliminate errors proactively and respond to performance risks before they become issues"
+      }
+    },
+    {
+      "key": "fc075eb0a45a76bd6f0552b1312032a9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Risks and Errors Inbox 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/3e044ff223722ef74e60c37537346620"
+          },
+          {
+            "reference": "cms://content/3e693cc4e5cfff82e5a7919acde0bb54"
+          },
+          {
+            "reference": "cms://content/3360bc94a46baf58fce6f5d2b95d9c3f"
+          },
+          {
+            "reference": "cms://content/ce2d0e5535119ae6ef46f22fcbc7865a"
+          }
+        ]
+      }
+    },
+    {
+      "key": "8625245981ec58f562d11a5fec57ff52",
+      "contentType": "NerStatsBand",
+      "displayName": "Risks and Errors Inbox 04 - StatsBand",
+      "properties": {
+        "Background": "tint",
+        "Stats": [
+          {
+            "reference": "cms://content/35f47264126d3311681c6b664a3d1003"
+          },
+          {
+            "reference": "cms://content/a5b7866ba3233dc6be528147095df30e"
+          },
+          {
+            "reference": "cms://content/3d1d4bc39e303ff62ec315c6c490a50f"
+          }
+        ]
+      }
+    },
+    {
+      "key": "7ce122f340494b505b46037783f0646c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Risks and Errors Inbox 05 - Identify performance risks to eliminate errors",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Identify performance risks to eliminate errors",
+        "Body": {
+          "html": "<ul><li>Respond to predicted performance risks proactively to catch issues before they become errors</li><li>Leverage actionable context to minimize the time spent identifying problems</li><li>Pinpoint the specific root cause of complex anti-patterns to resolve potential problems faster</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "401e1ac5d95e9f8e87628774e291bd2c",
+      "contentType": "NerImageTextRow",
+      "displayName": "Risks and Errors Inbox 06 - View all errors, with full context, in one place",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "View all errors, with full context, in one place",
+        "Body": {
+          "html": "<ul><li>Detect, triage, and resolve errors for critical services and applications <a href=\"https://docs.newrelic.com/docs/apm/apm-ui-pages/error-analytics/manage-error-data/\">all on one screen</a></li><li>Tackle errors across the full application stack with APM, <a href=\"https://docs.newrelic.com/docs/browser/new-relic-browser/browser-pro-features/browsers-problem-patterns-type-or-platform/\">browser</a>, <a href=\"https://docs.newrelic.com/docs/mobile-monitoring/mobile-monitoring-ui/mobile-app-pages/mobile-apps-summary-page/\">mobile</a>, serverless, and OTel entities tracked</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/k75a3u75y6",
+        "VideoTitle": "View all errors, with full context, in one place"
+      }
+    },
+    {
+      "key": "a5945a80b79bfbaa9d956e0a099d1599",
+      "contentType": "NerImageTextRow",
+      "displayName": "Risks and Errors Inbox 07 - Resolve errors before tickets are filed",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Resolve errors before tickets are filed",
+        "Body": {
+          "html": "<ul><li>Review and triage errors before they’re reported by users</li><li>Update the status of an error group with a single click or assign it to the relevant team</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/xzb40y5onr",
+        "VideoTitle": "Resolve errors before tickets are filed"
+      }
+    },
+    {
+      "key": "d0632c78170a3cf9f766020753e76c8d",
+      "contentType": "NerImageTextRow",
+      "displayName": "Risks and Errors Inbox 08 - Stay in your (work)flow",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Heading": "Stay in your (work)flow",
+        "Body": {
+          "html": "<ul><li>Keep a close eye on newly detected error groups</li><li>Keep your team in the loop with our Slack integration</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/ptemb1zmmj",
+        "VideoTitle": "Stay in your (work)flow"
+      }
+    },
+    {
+      "key": "6a03686f208b599913e21bba04236e62",
+      "contentType": "NerImageTextRow",
+      "displayName": "Risks and Errors Inbox 09 - Collaborate across teams and time",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "Collaborate across teams and time",
+        "Body": {
+          "html": "<ul><li>Stop working in silos duplicating efforts by keeping discussions and comments within the context of error groups</li><li>Squash bugs as a team with full-error visibility and context</li></ul>"
+        },
+        "Button": {
+          "text": "Get Started Today",
+          "url": "https://docs.newrelic.com/docs/errors-inbox/errors-inbox/"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/yk6kwb0dwm",
+        "VideoTitle": "Collaborate across teams and time"
+      }
+    },
+    {
+      "key": "62a6d626a64a60e7b400c6376812040a",
+      "contentType": "NerLogoStrip",
+      "displayName": "Risks and Errors Inbox 10 - Look who has us open.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Look who has us open.",
+        "Logos": [
+          {
+            "reference": "cms://content/f9e773a2424957f959ba7753cadac171"
+          },
+          {
+            "reference": "cms://content/3814d233a329a3a656ea535e81461d36"
+          },
+          {
+            "reference": "cms://content/60c9faba3818912997cbfcf9d314d369"
+          }
+        ]
+      }
+    },
+    {
+      "key": "68ed7792320e4558e61c9fccfce625f2",
+      "contentType": "NerTestimonial",
+      "displayName": "Risks and Errors Inbox 11 - Testimonial",
+      "properties": {
+        "Background": "dark",
+        "Quotes": [
+          {
+            "reference": "cms://content/3afc9ef42a69b6ceed9833cfb1056de3"
+          }
+        ]
+      }
+    },
+    {
+      "key": "b53630fffa54883df04f7f304fe8a519",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Risks and Errors Inbox 13 - Want to learn more? Check out these resources",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "photo",
+        "Heading": "Want to learn more? Check out these resources",
+        "Cards": [
+          {
+            "reference": "cms://content/0190e46795002836c0abe664e05ea685"
+          },
+          {
+            "reference": "cms://content/8d6946be630fd5316a026699dc2ae79e"
+          },
+          {
+            "reference": "cms://content/7f56dc5814c9325963051e11df57b4e6"
+          }
+        ]
+      }
+    }
+  ]
+}

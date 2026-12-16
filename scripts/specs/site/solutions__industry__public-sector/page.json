@@ -1,0 +1,37 @@
+{
+  "page": "5470022033641bcf1a78ee6ac6ecebc0",
+  "path": "/solutions/industry/public-sector/",
+  "locale": "en",
+  "displayName": "Public Sector",
+  "routeSegment": "public-sector",
+  "properties": {
+    "MetaTitle": "Solutions - Public Sector IT",
+    "MetaDescription": "New Relic delivers the deep visibility stakeholders need for insights into their most critical workloads, all backed by the highest security standards.",
+    "Content": [
+      {
+        "reference": "cms://content/82cd447e3374f159b47317149dc3a2eb"
+      },
+      {
+        "reference": "cms://content/275573b778fbeb4333356d1d8f406b0e"
+      },
+      {
+        "reference": "cms://content/40687cd73f2901e2f9adee5301dac32f"
+      },
+      {
+        "reference": "cms://content/e7e4b6f0264a77885e4dab6aa210a594"
+      },
+      {
+        "reference": "cms://content/f21c50bbc221d739013d46e4f8beac85"
+      },
+      {
+        "reference": "cms://content/4522afea0836f3c7801ad4a2bd95497c"
+      },
+      {
+        "reference": "cms://content/f469a8c63373e4d285b2ace850595536"
+      },
+      {
+        "reference": "cms://content/3c6087e569c32e9d3b46ea911db296bc"
+      }
+    ]
+  }
+}

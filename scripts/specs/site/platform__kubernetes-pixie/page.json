@@ -1,0 +1,43 @@
+{
+  "page": "d815f2b7367e7a7040cd83f68aa30b30",
+  "path": "/platform/kubernetes-pixie/",
+  "locale": "en",
+  "displayName": "Kubernetes Monitoring",
+  "routeSegment": "kubernetes-pixie",
+  "properties": {
+    "MetaTitle": "Instant Kubernetes Observability with Pixie",
+    "MetaDescription": "Make the complex simple with instant, no-code Kubernetes monitoring from New Relic. Easily monitor your Kubernetes clusters and workloads to minimize incidents.",
+    "Content": [
+      {
+        "reference": "cms://content/ef8571333d6dc853164e65133176972c"
+      },
+      {
+        "reference": "cms://content/44ebf40b2f0d95843612e890aada2b7d"
+      },
+      {
+        "reference": "cms://content/834d117e7cb99e4733eda902afda8f4a"
+      },
+      {
+        "reference": "cms://content/aa6275ccc19fea42e8235eca2422f6e3"
+      },
+      {
+        "reference": "cms://content/d131f56c876e5e6243110ce5023cc887"
+      },
+      {
+        "reference": "cms://content/84b4bb6475a30fd3b1b0030d28d2b73f"
+      },
+      {
+        "reference": "cms://content/14d2909bb4d79aab4d04e52641186133"
+      },
+      {
+        "reference": "cms://content/464661d4e9b2d3c393dadaa03dd711bb"
+      },
+      {
+        "reference": "cms://content/8b1cac7f02cd1c785f35bfbffa1c52a8"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "page": "bed9f6bd7036d2c46f5fd145b2e26c21",
+  "path": "/blog/",
+  "locale": "en",
+  "displayName": "New Relic Blog",
+  "routeSegment": "blog",
+  "properties": {
+    "MetaTitle": "The New Relic Blog",
+    "MetaDescription": "Observatory | The New Relic Blog",
+    "Content": [
+      {
+        "reference": "cms://content/d398c42080e996337ed20ad421389bae"
+      }
+    ]
+  }
+}

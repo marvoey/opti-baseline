@@ -1,0 +1,40 @@
+{
+  "page": "cc115ac6c2cc2d46a4193989976dcc77",
+  "path": "/platform/pathpoint/",
+  "locale": "en",
+  "displayName": "Business Observability",
+  "routeSegment": "pathpoint",
+  "properties": {
+    "MetaTitle": "Business observability that connects technology to outcomes",
+    "MetaDescription": "Connect technical performance to real business outcomes so teams can prioritize what matters most to customers, revenue, and growth.",
+    "Content": [
+      {
+        "reference": "cms://content/e6205011ce21765161012b874d9117ae"
+      },
+      {
+        "reference": "cms://content/143a61054424d8735513fcdb8d225c36"
+      },
+      {
+        "reference": "cms://content/8012a7253bce951937ab60d175727932"
+      },
+      {
+        "reference": "cms://content/826a221a43d8b119b56f9011d6136987"
+      },
+      {
+        "reference": "cms://content/c091fcff9baabdbf8f0e5ad31eac77c6"
+      },
+      {
+        "reference": "cms://content/333ff9bfc86c0070f7111a492e991be6"
+      },
+      {
+        "reference": "cms://content/3de470901a73ecedcdf0ceba0d257388"
+      },
+      {
+        "reference": "cms://content/9db666b89f31b71db6d94529d6b5cf83"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

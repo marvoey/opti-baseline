@@ -1,0 +1,164 @@
+{
+  "folder": {
+    "name": "FAQ",
+    "key": "c18897d1e1938eba20583c63e7102109"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "16e59a49dee152e0295bea1e0a77c962",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.1 - Is New Relic free to use?",
+      "properties": {
+        "Question": "Is New Relic free to use?",
+        "Answer": {
+          "html": "<p>New Relic has the most generous free tier in the industry, so you get the same cloud-based observability used by the best software teams in the world.</p><p>Our free tier includes (per month):</p><ul><li>One full platform user with the ability to visualize, analyze, and troubleshoot your entire stack and access to all 50+ New Relic platform capabilities, such as APM with distributed tracing, infrastructure monitoring, error tracking, digital experience monitoring (DEM, including browser, mobile, and synthetic monitoring), log management, serverless monitoring, AIOps, and more.</li><li>Unlimited basic users with access to data ingest, querying, dashboards, and alerts.</li><li>100 GB data ingest</li><li>Default data retention of at least 8 days.</li><li>Default logs obfuscation (automatically masks known credit-card and Social-Security-number patterns in logs).</li><li>500 synthetic checks.</li></ul><p><a href=\"cms://content/d06d2ac617f9b26156a3f74303b651f3\">Start now</a>—no credit card required.</p><p><br>When your account is within 85% of exceeding your monthly 100 GB of free data ingest, you’ll receive an email and also get an onscreen alert in the platform that will prompt you to upgrade to Standard or Pro by adding a credit card, billing info, and accepting terms. <a href=\"https://newrelic.com/contact-sales\">Contact us</a> to upgrade to Enterprise. Data ingest will cease and you will lose access to the platform when you exceed your free 100 GB of data ingest for the month until you upgrade to a paid edition or until the first day of the following month when both data ingestion and access to the platform are re-enabled.</p>"
+        }
+      }
+    },
+    {
+      "key": "365c94d7cbd4b1f53ca42f046e84a445",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.2 - Do you charge per host?",
+      "properties": {
+        "Question": "Do you charge per host?",
+        "Answer": {
+          "html": "<p>No. With New Relic <a href=\"https://newrelic.com/blog/nerdlog/consumption-pricing-offers-more-value\">usage-based pricing</a>, you no longer have to count hosts or CPUs. Our straightforward pricing is based on just two core metrics—users and data ingest OR compute and data ingest—making it easy to understand what you’re paying for. In both scenarios, you pay a single, low rate for data, and either a monthly price for each engineer to access 50+ observability capabilities, or a compute price that unlocks platform access for all users. New Relic is the only observability vendor that offers user-based pricing and compute pricing (in combination with telemetry-based pricing). We’re also the only vendor to publicly announce availability of user-tiered pricing for eligible customers, which helps provide observability for all engineers.</p><p>These models are widely regarded as superior to legacy host-based pricing. With New Relic, unlimited hosts, agents, containers, devices, AWS Fargate tasks, cloud functions, and more are included at no additional cost.</p><p>View <a href=\"https://newrelic.com/resources/white-papers/observability-pricing-models#pricing-models\"><em>The Best Pricing and Billing Models for Observability</em></a> white paper to learn more about host-based pricing versus usage-based pricing. View a full-stack observability <a href=\"https://newrelic.com/blog/nerdlog/cost-comparison-new-relic-vs-datadog-vs-dynatrace\">cost comparison</a> of our user-based pricing with that of host-based pricing.</p>"
+        }
+      }
+    },
+    {
+      "key": "baa7d9844fc28399fb21e00a79a85c4d",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.3 - What are the differences between basic, core, and full platform users?",
+      "properties": {
+        "Question": "What are the differences between basic, core, and full platform users?",
+        "Answer": {
+          "html": "<p>Access to the 50+ New Relic observability platform capabilities is determined by user type, unless you’re on the Compute model.</p><ul><li><strong>Unlimited free basic users</strong> can access custom dashboards, queries, alerts, and instrumentation. The basic user type is ideal for product managers, engineers, and executives who only need shared performance dashboards or alert-status visibility.</li><li><strong>Core users—starting at $49 per user—</strong>can access everything basic users can plus telemetry data in their IDE via the New Relic CodeStream integration, error tracking, logs, and more. The core user type is ideal for developers who want visibility into their code's performance across production and pre-production environments or who collaborate on issues with DevOps and site reliability engineering (SRE) teams.</li><li><strong>Full platform users—starting at $10 per user based on your edition—</strong>can monitor, debug, and improve their entire stack with access to the full New Relic observability platform, which includes 50+ capabilities such as APM with distributed tracing, infrastructure monitoring, digital experience monitoring (browser, mobile, and synthetics), log management, AIOps, Service Architecture Intelligence (scorecards, teams, catalogs, maps), and more. The full platform user type is ideal for engineers responsible for app and system uptime and reliability or any engineer who needs advanced troubleshooting capabilities.</li></ul><p><br>View a <a href=\"https://docs.newrelic.com/docs/accounts/accounts-billing/new-relic-one-user-management/user-type/\">comparison of permissions by user type</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "48ab8f4aead17aaeb4b79bf900a41cb5",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.4 - How does New Relic calculate data ingest?",
+      "properties": {
+        "Question": "How does New Relic calculate data ingest?",
+        "Answer": {
+          "html": "<p>New Relic calculates data ingest costs based on the volume of data your organization saved in the platform after processing. This includes applying data transformation and trimming rules to the raw data in New Relic for more observability value. You can customize the amount of data you send and ingest.</p><p><br>Learn how to <a href=\"https://newrelic.com/blog/nerdlog/estimate-data-cost\">estimate your data ingest cost</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "2686af40ec7b1db4dc0e543628a5399c",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.5 - How much data retention is included with data ingest?",
+      "properties": {
+        "Question": "How much data retention is included with data ingest?",
+        "Answer": {
+          "html": "<p>Data retention varies by data option. Data Plus includes up to 90 days of extra retention for most data types over the default. Extended data retention is also available as an add-on. <a href=\"https://docs.newrelic.com/docs/data-apis/manage-data/manage-data-retention/#retention-periods\">View a comparison table</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "9f731cb517bbd6c2df571826e833fc15",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.6 - How much do you charge for egress or data hydration?",
+      "properties": {
+        "Question": "How much do you charge for egress or data hydration?",
+        "Answer": {
+          "html": "<p>Nothing! Unlike our competitors, we don’t charge for data egress or hydration. All your data is indexed and ready to query.</p>"
+        }
+      }
+    },
+    {
+      "key": "35ec06fcfdda2d20b6e61082731bc10d",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.7 - Do you offer billable add-on options and bundles?",
+      "properties": {
+        "Question": "Do you offer billable add-on options and bundles?",
+        "Answer": {
+          "html": "<p>Yes. We offer several optional billable add-ons, including:</p><ul><li>Advanced Compute capabilities (pay for what you use)<br>Additional <a href=\"https://docs.newrelic.com/docs/synthetics/synthetic-monitoring/getting-started/monitor-limits/\">synthetic monitor checks</a> for when you exceed the default number</li><li>Additional <a href=\"https://docs.newrelic.com/docs/data-apis/manage-data/manage-data-retention/#adjust-retention\">data retention time</a> for when you exceed the default time</li></ul><p>In addition to our billable add-ons, our <a href=\"https://docs.newrelic.com/docs/accounts/accounts-billing/new-relic-one-pricing-billing/data-ingest-billing/#data-prices\">Data Plus option</a> is a bundle that offers advanced data capabilities for optimized performance, scale, security, and governance.</p>"
+        }
+      }
+    },
+    {
+      "key": "596c14b13465f321791eb9cc3db84574",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.8 - What’s Data Plus?",
+      "properties": {
+        "Question": "What’s Data Plus?",
+        "Answer": {
+          "html": "<p>Choose between the New Relic original data option ($0.40/GB beyond the 100 GB free each month) and the Data Plus option ($0.60/GB beyond the 100 GB free each month). You can also choose to store data in the European Union (EU) data center for an additional $0.05/GB per month.</p><p>New Relic Data Plus is for teams of all sizes that need access to advanced performance, governance, and compliance capabilities, including:</p><ul><li><strong>Up to 90-day extended data retention over default levels:</strong> Instead of paying individual premiums for the data indexing and retention of each data source, you can choose which data is stored longer in New Relic without increasing your monthly costs per data type.</li><li><strong>FedRAMP Moderate and HIPAA eligibility:</strong> With the New Relic Data Plus option, Enterprise edition customers can request additional security configurations to help with FedRAMP and HIPAA compliance, which is especially helpful if you’re in a highly-regulated sector.</li><li><strong>Advanced logs obfuscation:</strong> Create and track rules directly in the log management UI and mask or hash sensitive log data.</li><li><strong>Enhanced streaming and historical-data export:</strong> Easily export New Relic data to external destinations for historical analysis and modeling, long-term storage, and integration with other data analytics platforms.</li></ul><p><br>Learn more about <a href=\"https://newrelic.com/blog/nerdlog/data-plus-pricing\">Data Plus</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "5737146eb420a5212610e94ab6ea3384",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.9 - Do you offer volume discounts and commit pricing?",
+      "properties": {
+        "Question": "Do you offer volume discounts and commit pricing?",
+        "Answer": {
+          "html": "<p>Yes. New Relic offers commitment contract options to Pro and Enterprise edition customers with volume and savings plans that provide volume discounts, predictability, scalability, and flexibility. With the savings plan, you can use an annual or multi-year pool of funds for any combination of usage across the entire term. Plus, New Relic is the only observability vendor that offers an automatic rollover of unused funds for up to 12 months.</p><p>Learn more about New Relic <a href=\"https://docs.newrelic.com/docs/licenses/license-information/usage-plans/new-relic-one-usage-plan-descriptions\">commitment options</a>.</p>"
+        }
+      }
+    },
+    {
+      "key": "9852a2500fba18f12b3f9311afa17c78",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.10 - Do you offer pay-as-you-go options?",
+      "properties": {
+        "Question": "Do you offer pay-as-you-go options?",
+        "Answer": {
+          "html": "<p>Yes. New Relic offers pay-as-you-go options for Standard and Pro edition customers.</p><p>With this option, billing happens at the end of each calendar month. There are no payment commitments past the current month and an organization can cancel at any time. An organization's first end-of-month bill includes billable usage starting from when their credit card information was input into New Relic.</p><p>You pay as low as $10 for your first full user (Standard edition) and any usage beyond your free benefits (100 GB ingested, 10,000 synthetic monitors). <a href=\"https://one.newrelic.com/plan-management?account=3281408&state=20ab79f8-2dc4-c6d1-3b15-44336dcaae40\">View more</a> details of plans offered and upgrade today.</p>"
+        }
+      }
+    },
+    {
+      "key": "50daf8edabcd5e245c0850ee66688524",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.11 - How is my monthly bill calculated?",
+      "properties": {
+        "Question": "How is my monthly bill calculated?",
+        "Answer": {
+          "html": "<p>New Relic is one of only two observability vendors that offer usage-based billing. That means we bill you based on your number of provisioned full platform users, the amount of gigabytes ingested, and any Compute Capacity Units (CCUs) consumed by Advanced Compute capabilities above the free 100 GB. Our original data option is $0.40/GB per month. Our Data Plus option is $0.60/GB per month and includes extended data retention and advanced data governance/performance.</p><p>You can also store data in the EU data center for an additional $0.05/GB per month. Additional synthetics checks beyond the amount included in your edition are available at $0.005 per check.</p><p>At any point, you can use tools to query, track, and alert on your monthly billing-related usage in the New Relic platform.</p>"
+        }
+      }
+    },
+    {
+      "key": "6c5510113751987e860211a0a91cb5cd",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.12 - Do you have discounts for startups and nonprofits?",
+      "properties": {
+        "Question": "Do you have discounts for startups and nonprofits?",
+        "Answer": {
+          "html": "<p>Yes. New Relic has an <a href=\"cms://content/ab3e350475de89c842a24b7e16707fc0\">Observability for Good</a> program for nonprofits, and <a href=\"https://newrelic.com/solutions/industry/startups\">New Relic for Startups</a> helps early-stage startups build and scale their next great idea.</p>"
+        }
+      }
+    },
+    {
+      "key": "2502c28aa915ffefbbca7a59ebf0fc08",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.13 - How can I be sure my data is secure?",
+      "properties": {
+        "Question": "How can I be sure my data is secure?",
+        "Answer": {
+          "html": "<p>New Relic is deeply committed to the <a href=\"https://newrelic.com/security\">security of your data</a>. Our industry-standard security technologies and comprehensive policies and controls keep everything you rely on safe.</p><p>You can also make personal data requests to New Relic in accordance with data protection laws, such as the EU General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA). In addition, you can request HIPAA- and FedRAMP-compliant data encryption and security for your eligible account and services with Data Plus and Enterprise edition.</p>"
+        }
+      }
+    },
+    {
+      "key": "ee74cc451bc51471e016d45902e2752f",
+      "contentType": "NerFaqItem",
+      "displayName": "Pricing FAQ 08.14 - Can I cancel my account?",
+      "properties": {
+        "Question": "Can I cancel my account?",
+        "Answer": {
+          "html": "<p>You can cancel anytime with the pay-as-you-go option, and you will only pay for any usage prior to cancellation. If you're on another buying program with a term commitment fee, you remain responsible for payment of your commitment fee regardless of whether you want to cease use of New Relic's offerings.</p>"
+        }
+      }
+    }
+  ]
+}

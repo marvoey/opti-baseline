@@ -1,0 +1,112 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "963de73deb23ad1c646d2a354023bec7"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "ab06af5df81369457dabbfff398b0502",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 03.1 - Speed digital transformation",
+      "properties": {
+        "Title": "Speed digital transformation",
+        "Text": "SAP helps you build a digital-first future. New Relic for SAP speeds that transformation and improves customer experiences."
+      }
+    },
+    {
+      "key": "358870e7d9dc334222083f4a5fadeb42",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 03.2 - Gain deep insights",
+      "properties": {
+        "Title": "Gain deep insights",
+        "Text": "Visualize dependencies, relationships, and their impact across your entire application technology stack, including SAP and development lifecycles."
+      }
+    },
+    {
+      "key": "0d2a0377b929e9e92979013688e60a2c",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 03.3 - Activate proactive AI",
+      "properties": {
+        "Title": "Activate proactive AI",
+        "Text": "Create an autonomous digital nervous system, powered by AI, that monitors your digital estate to anticipate and resolve issues before the first alert."
+      }
+    },
+    {
+      "key": "0814a47801b951ae8c8b17de8f4ed205",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 03.4 - Consolidate tools, telemetry, and data for AI",
+      "properties": {
+        "Title": "Consolidate tools, telemetry, and data for AI",
+        "Text": "Consolidate multiple monitoring tools and data to build a centralized data store that feeds AI and large language models (LLMs) for autonomous decision-making."
+      }
+    },
+    {
+      "key": "b483adc927fda29a5faad04809881ae4",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 03.5 - Connect clouds, processes, and experiences",
+      "properties": {
+        "Title": "Connect clouds, processes, and experiences",
+        "Text": "Connect SAP and non-SAP systems, clouds, processes, and experiences to deliver end-to-end observability and eliminate interruptions."
+      }
+    },
+    {
+      "key": "9f6e24a023b3916d82a55beb543578f5",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 03.6 - Agentless architecture",
+      "properties": {
+        "Title": "Agentless architecture",
+        "Text": "Instrument SAP production and non-production systems without agents using an ABAP-certified SAP Collector or run natively on SAP BTP integrated with Cloud ALM."
+      }
+    },
+    {
+      "key": "4940dc553cabc0214bf0d680cccde314",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 07.1 - SAP Basis admins excel with New Relic",
+      "properties": {
+        "Title": "SAP Basis admins excel with New Relic",
+        "Button": {
+          "text": "APM",
+          "url": "https://newrelic.com/blog/news/sap-basis-admins-excel-with-new-relic"
+        }
+      }
+    },
+    {
+      "key": "07809ebdfe1f74d53f596a64e2fbf176",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 07.2 - Unlocking Full-Stack Observability for Your SAP Landscape with New Re…",
+      "properties": {
+        "Title": "Unlocking Full-Stack Observability for Your SAP Landscape with New Relic",
+        "Button": {
+          "text": "Data Sheet",
+          "url": "https://newrelic.com/resources/datasheets/new-relic-monitoring-for-sapr-solutions"
+        }
+      }
+    },
+    {
+      "key": "da3e8eaafe4b22607c3cb57cbc6bd70c",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 07.3 - New Relic for SAP",
+      "properties": {
+        "Title": "New Relic for SAP",
+        "Button": {
+          "text": "Video",
+          "url": "https://newrelic.com/resources/video/new-relic-for-sap"
+        }
+      }
+    },
+    {
+      "key": "46eae6c1db678c9ae81b7551fa04d6b2",
+      "contentType": "NerFeatureCard",
+      "displayName": "SAP Monitoring Card 07.4 - Extend SAP Cloud ALM",
+      "properties": {
+        "Title": "Extend SAP Cloud ALM",
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/new-relic-observability-sap-cloud-edition-ga"
+        }
+      }
+    }
+  ]
+}

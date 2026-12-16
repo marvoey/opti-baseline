@@ -1,0 +1,221 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "30b3ec9471e682897a94733fb077493a"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "ead39cf0b15bc8e1660d5968a350e965",
+      "contentType": "NerHeroBanner",
+      "displayName": "Web Performance Monitoring 01 - Website Performance Monitoring",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Website Performance Monitoring",
+        "Subheading": "Keep your website fast and error-free, improve your customer experience, and improve conversion rates—all with our plug-and-play, free-forever tool.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "240b4dea9cfcd7c6141acb97c651ace9",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Web Performance Monitoring 02 - Get your free continuous website performance tracking dashboard.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "WHAT IS NEW RELIC WEBSITE PERFORMANCE MONITORING?",
+        "Heading": "Get your free continuous website performance tracking dashboard.",
+        "Cards": [
+          {
+            "reference": "cms://content/15080eb04c96da94f9204e864e05709e"
+          },
+          {
+            "reference": "cms://content/b4b9b3a46d0f6887388ec012a6ae2bf8"
+          },
+          {
+            "reference": "cms://content/a81cfd83e863f683e2d7dc8eb1bf3a81"
+          },
+          {
+            "reference": "cms://content/56eac410e09e18a49a6105ed057a7049"
+          }
+        ]
+      }
+    },
+    {
+      "key": "19847ae3cab0254d9357b09b0d52109b",
+      "contentType": "NerStatsBand",
+      "displayName": "Web Performance Monitoring 03 - Speedy sites attract more users and revenue.",
+      "properties": {
+        "Background": "tint",
+        "Eyebrow": "WHY WEBSITE PERFORMANCE MATTERS",
+        "Heading": "Speedy sites attract more users and revenue.",
+        "Stats": [
+          {
+            "reference": "cms://content/a933f95ce49e69fdb99fd97b4d57fe14"
+          },
+          {
+            "reference": "cms://content/f06d1fcc4e5a3ba30a5289f09db9a449"
+          },
+          {
+            "reference": "cms://content/f952ddf78689c096add615fd82248735"
+          }
+        ]
+      }
+    },
+    {
+      "key": "2c1efe5d63d6548180c1e71097afa616",
+      "contentType": "NerImageTextRow",
+      "displayName": "Web Performance Monitoring 04 - Expert-level insights without the expert set up.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "PLUG AND PLAY",
+        "Heading": "Expert-level insights without the expert set up.",
+        "Body": {
+          "html": "<ul><li>No-code, turn-key solution to track web page performance on a continuous basis.</li><li>No more manual checks. Just enter your URL once and see how your site performs over time.</li><li>Proactively monitor as many pages as you want.</li></ul>"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/jx2axvnnj7",
+        "VideoTitle": "Expert-level insights without the expert set up."
+      }
+    },
+    {
+      "key": "0e29d1d13b83e18b1b7675a9e4463268",
+      "contentType": "NerImageTextRow",
+      "displayName": "Web Performance Monitoring 05 - Spot and solve issues before they hurt your business.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "AUTOMATED WEBSITE TESTING",
+        "Heading": "Spot and solve issues before they hurt your business.",
+        "Body": {
+          "html": "<ul><li>Automated alerts for page down and broken links.</li><li>Scheduled website checks for continuous active monitoring.</li><li>Test web performance from multiple locations.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "1158bcfcefa1914b891dbcd9f2bf4da6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Web Performance Monitoring 06 - Learn how to improve UX and SEO.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "IMPROVE YOUR SITE",
+        "Heading": "Learn how to improve UX and SEO.",
+        "Body": {
+          "html": "<ul><li>Get a dashboard with key metrics, like Google’s <a href=\"https://support.google.com/webmasters/answer/9205520?hl=en\">Core Web Vitals</a>, to understand why pages are broken or slow. </li><li>Get explanations of the metrics and how they tie into user engagement and business performance.</li><li>See recommendations for best practices and how to troubleshoot.</li></ul>"
+        }
+      }
+    },
+    {
+      "key": "aefcce34962f927f5e94999d2a011128",
+      "contentType": "NerCtaBand",
+      "displayName": "Web Performance Monitoring 07 - Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025…",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Doubling down: A 2x DEM Leader: New Relic named a Leader in the 2025 Gartner® Magic Quadrant™ for Digital Experience Monitoring (DEM)",
+        "PrimaryButton": {
+          "text": "Read Report",
+          "url": "https://newrelic.com/resources/gartner-magic-quadrant-dem"
+        }
+      }
+    },
+    {
+      "key": "bee26d552b7615ed2b7e61090cd68278",
+      "contentType": "NerIntroVideo",
+      "displayName": "Web Performance Monitoring 08 - Pricing Options",
+      "properties": {
+        "Background": "white",
+        "Heading": "Pricing Options",
+        "Body": {
+          "html": "<p>Start with the generous free tier or upgrade for even more coverage.</p>"
+        }
+      }
+    },
+    {
+      "key": "1e760cfff22d6493cf9073816cbe4964",
+      "contentType": "NerTestimonial",
+      "displayName": "Web Performance Monitoring 09 - Look who has us open.",
+      "properties": {
+        "Background": "tint",
+        "Heading": "Look who has us open.",
+        "Quotes": [
+          {
+            "reference": "cms://content/8b064e23e12058b6e339d39b3c5e2fab"
+          }
+        ]
+      }
+    },
+    {
+      "key": "52173cca377015ea1d464c226e558e91",
+      "contentType": "NerLogoStrip",
+      "displayName": "Web Performance Monitoring 10 - LogoStrip",
+      "properties": {
+        "Background": "white",
+        "Logos": [
+          {
+            "reference": "cms://content/cbdb3564c09b333a4acd62d012a558e6"
+          },
+          {
+            "reference": "cms://content/83edad408b30bbe6fe79246e573f153f"
+          },
+          {
+            "reference": "cms://content/69c407d965193cd8f34b43cd6a5d41ef"
+          },
+          {
+            "reference": "cms://content/14308b56c772dd62abf7fa842f137338"
+          }
+        ]
+      }
+    },
+    {
+      "key": "53ab55cd9b6f037ceab4890cf5d87710",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Web Performance Monitoring 11 - Website Performance Monitoring FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "Website Performance Monitoring FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/2159d05ce69ea9326b6998a33b58014a"
+          },
+          {
+            "reference": "cms://content/ee319b4daf224f858f391b839575dcfc"
+          },
+          {
+            "reference": "cms://content/da621d33dc0c15bbd8023541c319662b"
+          },
+          {
+            "reference": "cms://content/66e195bc763e4e6446d7be15aba93531"
+          },
+          {
+            "reference": "cms://content/79caedc05aa3257eeaea528f7d83c50e"
+          },
+          {
+            "reference": "cms://content/4de94526dacf46ec07dfb1b34dd4022c"
+          },
+          {
+            "reference": "cms://content/87d1da9bef0fa4232d01c0097f9527ad"
+          },
+          {
+            "reference": "cms://content/3c7d807769dc4059946dbb5ccaf68309"
+          },
+          {
+            "reference": "cms://content/58529b7868e95d0e1ff538194c5ffab1"
+          },
+          {
+            "reference": "cms://content/cc931f757b5f0b67167d70d88549744d"
+          }
+        ]
+      }
+    }
+  ]
+}

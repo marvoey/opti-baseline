@@ -1,0 +1,198 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "c84fa93658a12451c1a6444da0c789f4"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "959f9d8fdcbe6423d6463ef34c461cd0",
+      "contentType": "NerHeroBanner",
+      "displayName": "Alerts 01 - New Relic Alerts",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic Alerts",
+        "Subheading": "Detect and solve issues sooner with AI-powered alerting that identifies meaningful changes, correlates related signals, and helps teams focus their attention.",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "b4d18417ce1a00c0b461f0a792f08f16",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Alerts 02 - Manage fewer alerts. Resolve more problems.",
+      "properties": {
+        "Background": "white",
+        "Columns": "4",
+        "PictureStyle": "icon",
+        "Eyebrow": "INTELLIGENT ALERTING",
+        "Heading": "Manage fewer alerts. Resolve more problems.",
+        "Cards": [
+          {
+            "reference": "cms://content/97536f12ee7f858fca941c162bfca7d4"
+          },
+          {
+            "reference": "cms://content/c3804bd94144ab8583420a5eec176071"
+          },
+          {
+            "reference": "cms://content/74b10a33e2195d30ad4e00e3dd07206d"
+          },
+          {
+            "reference": "cms://content/7f7804751c30f9954bb6dedc5a613bf6"
+          }
+        ]
+      }
+    },
+    {
+      "key": "fa1d0fa4956676aed2c54e245c48d03b",
+      "contentType": "NerImageTextRow",
+      "displayName": "Alerts 03 - Improve detection. Reduce alert noise.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "SMART ALERTS",
+        "Heading": "Improve detection. Reduce alert noise.",
+        "Body": {
+          "html": "<p>AI-driven alert tuning that continuously improves detection quality.</p><ul><li>Automatically discover missing alert coverage</li><li>Generate adaptive thresholds from historical telemetry</li><li>Standardize alert conditions across your entire environment</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Smart Alerts",
+          "url": "https://docs.newrelic.com/docs/alerts/smart-alerts/"
+        }
+      }
+    },
+    {
+      "key": "d073450d970758784413f905962f5bcb",
+      "contentType": "NerImageTextRow",
+      "displayName": "Alerts 04 - Turn related conditions into meaningful alerts",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "COMPOUND ALERTS",
+        "Heading": "Turn related conditions into meaningful alerts",
+        "Body": {
+          "html": "<p>Compound alerts combines multiple alert conditions using AND/OR logic to identify when related conditions together represent a meaningful operational situation:</p><ul><li>Reduce duplicate alerts and alert fatigue to save teams time</li><li>Reveal relationships across applications and infrastructure</li><li>Accelerate incident triage with complete operational context</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Compound Alerts",
+          "url": "https://docs.newrelic.com/docs/alerts/create-alert/create-alert-condition/compound-alerts/compound-alerts/"
+        }
+      }
+    },
+    {
+      "key": "82ebc6d4e66a61f7e08b9ceaff1e59cd",
+      "contentType": "NerImageTextRow",
+      "displayName": "Alerts 05 - Find problems before customers notice",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "ADVANCED DETECTION",
+        "Heading": "Find problems before customers notice",
+        "Body": {
+          "html": "<p>Replace static thresholds with intelligent detection techniques that surface issues earlier:</p><ul><li>Anomaly detection identifies unusual behavior automatically</li><li>Outlier detection finds unhealthy services instantly</li><li>Predictive alerts forecast future issues before impact</li></ul>"
+        },
+        "Button": {
+          "text": "Learn about Anomaly Detection",
+          "url": "https://docs.newrelic.com/docs/alerts/create-alert/set-thresholds/anomaly-detection/"
+        }
+      }
+    },
+    {
+      "key": "edd74398bbcef8fa7fdb3f461e3d1921",
+      "contentType": "NerImageTextRow",
+      "displayName": "Alerts 06 - Every detection capability. One intelligent signal.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "left",
+        "Eyebrow": "ALERT GOVERNANCE",
+        "Heading": "Every detection capability. One intelligent signal.",
+        "Body": {
+          "html": "<p>New Relic combines AI-driven alerting, signal correlation, anomaly detection, predictive intelligence, and deployment context to surface critical issues:</p><ul><li>Smart Alerts reduce alert noise with AI</li><li>Compound alerts correlate related signals into one incident</li><li>Anomaly, outlier, and predictive detection uncover issues earlier</li><li>Change Tracking explains what changed before incidents occurred</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Detection Capabilities",
+          "url": "https://docs.newrelic.com/docs/tutorial-create-alerts/create-new-relic-alerts/"
+        }
+      }
+    },
+    {
+      "key": "95967f2ff4e6bf2846eeafca823e78f6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Alerts 07 - Reliable detection powers autonomous operations",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Eyebrow": "AUTONOMOUS OPERATIONS",
+        "Heading": "Reliable detection powers autonomous operations",
+        "Body": {
+          "html": "<p>Automation is only as smart as the signals driving it. New Relic filters out background noise to deliver high-precision alerts, providing engineers and AI systems with the accurate context to automate resolution:</p><ul><li>Replace raw telemetry noise with high-confidence alert triggers</li><li>Accelerate AI-assisted investigation and decision-making</li><li>Build safe, self-healing operations on trusted operational data</li></ul>"
+        },
+        "Button": {
+          "text": "Explore Autonomous Operations",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    },
+    {
+      "key": "1b9f030fc421a5a778014fab70f6409f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Alerts 08 - Learn more about New Relic alerts",
+      "properties": {
+        "Background": "dark",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Learn more about New Relic alerts",
+        "Cards": [
+          {
+            "reference": "cms://content/09072f7fdbe992e9e70cebd12a5c6ff9"
+          },
+          {
+            "reference": "cms://content/cc7a0222187d525d3df675621533c6e5"
+          },
+          {
+            "reference": "cms://content/de220286e489628447a41853253268ab"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ec3229f9928c9bfa6ecbfe7c23dd4854",
+      "contentType": "NerFaqAccordion",
+      "displayName": "Alerts 09 - FAQs",
+      "properties": {
+        "Background": "white",
+        "Heading": "FAQs",
+        "Questions": [
+          {
+            "reference": "cms://content/c965dae08cafc3151ae0549ee908eade"
+          },
+          {
+            "reference": "cms://content/0cea1236cbc046d2acfd36ac0ed9d2b9"
+          },
+          {
+            "reference": "cms://content/a587a29cc3bb630b271ee1d24daef6ea"
+          },
+          {
+            "reference": "cms://content/09f3fb29c457ff94ece3a75a01bb6fd9"
+          },
+          {
+            "reference": "cms://content/8dada3fea09752bc035cfc79e4c17090"
+          },
+          {
+            "reference": "cms://content/112f91cfe11a97b30e3b6e8d25ef420a"
+          },
+          {
+            "reference": "cms://content/1ee4f90ae80ff8ec1a51c5fdaa9c00ff"
+          }
+        ]
+      }
+    }
+  ]
+}

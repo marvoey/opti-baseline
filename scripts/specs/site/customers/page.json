@@ -1,0 +1,34 @@
+{
+  "page": "06dd5f27527f74a588ccd4ae0fd49063",
+  "path": "/customers/",
+  "locale": "en",
+  "displayName": "Customers",
+  "routeSegment": "customers",
+  "properties": {
+    "MetaTitle": "Our Customers",
+    "MetaDescription": "Explore our case studies to see how customers use the New Relic all-in-one observability platform to empower engineers and boost business performance.",
+    "Content": [
+      {
+        "reference": "cms://content/0beb6e41d103fbc73449ba4b08abac2a"
+      },
+      {
+        "reference": "cms://content/9b61ef646d592a1546e1ea5b3c41f6c3"
+      },
+      {
+        "reference": "cms://content/baa984f34318e62b19d9b1a9ca3a9dac"
+      },
+      {
+        "reference": "cms://content/0a69c9ad4004b4c305e643f76a3c9294"
+      },
+      {
+        "reference": "cms://content/1a9e0b5d888c6368e61e130d2e9b48a7"
+      },
+      {
+        "reference": "cms://content/afb9406dcb50d198c98194425bdac339"
+      },
+      {
+        "reference": "cms://content/b52a3bc779868a9a22f11c16c522b1a9"
+      }
+    ]
+  }
+}

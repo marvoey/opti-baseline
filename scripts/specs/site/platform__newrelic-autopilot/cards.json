@@ -1,0 +1,94 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "401ae53dd2f936d34ca5c95111327db7"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "da0aec529c695e85507d8f8142399b58",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 02.1 - Ever-growing team of experts",
+      "properties": {
+        "Title": "Ever-growing team of experts",
+        "Text": "Deploy a fleet of specialized agents built on your data substrate."
+      }
+    },
+    {
+      "key": "bbe30ec8872ec14629f942dcb0681721",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 02.2 - Trusted agentic workflows",
+      "properties": {
+        "Title": "Trusted agentic workflows",
+        "Text": "See the reasoning behind every action and use feedback for auto-tuning."
+      }
+    },
+    {
+      "key": "bd77f25cb232ef51446f4eed10d443e9",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 02.3 - Full in-context automation",
+      "properties": {
+        "Title": "Full in-context automation",
+        "Text": "Get insights from your live data, runbooks, retros, Jira, and GitHub."
+      }
+    },
+    {
+      "key": "bea8481a66e7ce273fd9acad74def259",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 02.4 - Capture tribal knowledge",
+      "properties": {
+        "Title": "Capture tribal knowledge",
+        "Text": "Long-term memory helps anyone make decisions like a seasoned pro."
+      }
+    },
+    {
+      "key": "9bd0c832e626d99c966f2bfb7832995d",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 06.1 - From Insight to Action: How AutoPilot Accelerates Incident Resolution…",
+      "properties": {
+        "Title": "From Insight to Action: How AutoPilot Accelerates Incident Resolution with AI",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-autopilot-autonomous-operations"
+        }
+      }
+    },
+    {
+      "key": "ecfefe995087986abfeac8e2c65b49b4",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 06.2 - New Relic Ground Truth: The Missing Layer Between Observability and A…",
+      "properties": {
+        "Title": "New Relic Ground Truth: The Missing Layer Between Observability and Autonomous Operations",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/new-relic-ground-truth"
+        }
+      }
+    },
+    {
+      "key": "a46d70cff72952c614002a885f50ea0b",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 06.3 - AI Doesn’t Need More Intelligence. It Needs your operational context",
+      "properties": {
+        "Title": "AI Doesn’t Need More Intelligence. It Needs your operational context",
+        "Button": {
+          "text": "Blog",
+          "url": "https://newrelic.com/blog/ai/autonomous-operations-trusted-operational-intelligence"
+        }
+      }
+    },
+    {
+      "key": "d8daff0b61b0448f2cc686578e67bbf9",
+      "contentType": "NerFeatureCard",
+      "displayName": "New Relic Autopilot Card 06.4 - New Relic Autopilot Documentation: Intelligent Incident Response and…",
+      "properties": {
+        "Title": "New Relic Autopilot Documentation: Intelligent Incident Response and Remediation",
+        "Button": {
+          "text": "Doc",
+          "url": "https://docs.newrelic.com/docs/agentic-ai/autopilot/overview/"
+        }
+      }
+    }
+  ]
+}

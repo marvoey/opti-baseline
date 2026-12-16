@@ -1,0 +1,175 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "9fee47e98ecda8d2c076d66ab2efd49e"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "c7a081682a1f17c14b8777f400240e14",
+      "contentType": "NerHeroBanner",
+      "displayName": "Intelligent Enterprise Observability 01 - Intelligent Enterprise Observability",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Intelligent Enterprise Observability",
+        "Subheading": "AI-driven for speed and power, New Relic is how enterprises outsmart complexity to get more from their technology.",
+        "PrimaryButton": {
+          "text": "Calculate ROI",
+          "url": "cms://content/d52b9fbe17e74ac34e78b79fb49d5fb6"
+        },
+        "SecondaryButton": {
+          "text": "Request Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    },
+    {
+      "key": "e8a88240c8d46d4a4ffe79763a38e4b1",
+      "contentType": "NerLogoStrip",
+      "displayName": "Intelligent Enterprise Observability 02 - LogoStrip",
+      "properties": {
+        "Background": "dark",
+        "Logos": [
+          {
+            "reference": "cms://content/29f36e094ebce72f0776ebb216e63217"
+          },
+          {
+            "reference": "cms://content/096d96508005b020e89d058c7afb5c27"
+          },
+          {
+            "reference": "cms://content/7f46f1aa1255672d728f4de0aa10e6ca"
+          },
+          {
+            "reference": "cms://content/acf28d0b2fd8ab4d93b84d46878539f8"
+          },
+          {
+            "reference": "cms://content/d9edeb7587ff9dd067304c0ca05daabb"
+          },
+          {
+            "reference": "cms://content/b42b8bddd7781d9308ee16f543a07160"
+          }
+        ]
+      }
+    },
+    {
+      "key": "4f57404bae068a50b96e009af4bb997e",
+      "contentType": "NerCtaBand",
+      "displayName": "Intelligent Enterprise Observability 03 - Value Calculator: Calculate the ROI of observability.",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Value Calculator: Calculate the ROI of observability.",
+        "Text": "Instantly analyze the value of AI-driven monitoring.",
+        "PrimaryButton": {
+          "text": "Calculate Now",
+          "url": "cms://content/d52b9fbe17e74ac34e78b79fb49d5fb6"
+        }
+      }
+    },
+    {
+      "key": "24fb2f0d12f8ae39f2ea29500a0020c0",
+      "contentType": "NerImageTextRow",
+      "displayName": "Intelligent Enterprise Observability 04 - Ensure systems stay up, even during peak demand.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Eyebrow": "MAXIMIZE UPTIME",
+        "Heading": "Ensure systems stay up, even during peak demand.",
+        "Body": {
+          "html": "<ul><li>Budweiser parent company, AB InBev, resolves incidents 80% faster using New Relic. </li><li>Integrated frontend, APM, and infra monitoring speed up their buyer’s portal. </li><li>New Relic replaces 9 siloed monitoring solutions, saving time for AB InBev’s engineers.</li></ul>"
+        },
+        "Button": {
+          "text": "Read More",
+          "url": "https://newrelic.com/customers/abinbev"
+        }
+      }
+    },
+    {
+      "key": "bbcd6f4110a1b8f5bb39c7910c5955d6",
+      "contentType": "NerImageTextRow",
+      "displayName": "Intelligent Enterprise Observability 05 - Future proof your platform, come what may.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Eyebrow": "INNOVATE FASTER",
+        "Heading": "Future proof your platform, come what may.",
+        "Body": {
+          "html": "<ul><li>Domino’s UK achieves a 99.6% SLO attainment to keep more hungry customers satisfied. </li><li>Improves reliability by shifting left to tackle issues early in the software development lifecycle. </li><li>Empowers every engineer with observability capabilities like session replay for optimizing customer journeys. </li></ul>"
+        },
+        "Button": {
+          "text": "Read More",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    },
+    {
+      "key": "8ba136c0d03e820b731d327d926d1cf0",
+      "contentType": "NerCtaBand",
+      "displayName": "Intelligent Enterprise Observability 06 - Case Studies: More customer stories.",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Case Studies: More customer stories.",
+        "Text": "Learn how more than 16,000 companies use New Relic.",
+        "PrimaryButton": {
+          "text": "See Stories",
+          "url": "cms://content/06dd5f27527f74a588ccd4ae0fd49063"
+        }
+      }
+    },
+    {
+      "key": "8c771ed611f9c33e8b7f3fadf195c77c",
+      "contentType": "NerPricingTiers",
+      "displayName": "Intelligent Enterprise Observability 07 - Built for success at scale.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Built for success at scale.",
+        "Intro": "Built for success at scale. Maximize Uptime Optimize Business Innovate Faster",
+        "Tiers": [
+          {
+            "reference": "cms://content/09ce1e9bb454a05ce5185c0251fd2c9c"
+          },
+          {
+            "reference": "cms://content/d5c98e534e6fc95fce45907af03ced40"
+          },
+          {
+            "reference": "cms://content/47d0bd4db2599e8d273537fabc48b52c"
+          },
+          {
+            "reference": "cms://content/5a9702b1dcfac88b5b2e9460b1668225"
+          }
+        ]
+      }
+    },
+    {
+      "key": "ae4a1f055169a292d6913a954afe19eb",
+      "contentType": "NerTestimonial",
+      "displayName": "Intelligent Enterprise Observability 08 - Analyze performance across your entire stack.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Analyze performance across your entire stack.",
+        "Quotes": [
+          {
+            "reference": "cms://content/58ebbd0983954a275e9baf8ef133297c"
+          }
+        ]
+      }
+    },
+    {
+      "key": "e09e1da38877a39061158fe0ff2ff3b8",
+      "contentType": "NerCtaBand",
+      "displayName": "Intelligent Enterprise Observability 09 - Outsmart complexity with intelligent enterprise observability.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Outsmart complexity with intelligent enterprise observability.",
+        "PrimaryButton": {
+          "text": "Calculate ROI",
+          "url": "cms://content/d52b9fbe17e74ac34e78b79fb49d5fb6"
+        },
+        "SecondaryButton": {
+          "text": "Request Pricing",
+          "url": "cms://content/3b13ff0961f09cf59dab3d28a0ceeb1f"
+        }
+      }
+    }
+  ]
+}

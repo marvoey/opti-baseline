@@ -1,0 +1,208 @@
+{
+  "folder": {
+    "name": "Blocks",
+    "key": "b643d3f67d155d9632dd84f92d4b58cb"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "1db49c3a528c317dbcbd199bdc3bbd60",
+      "contentType": "NerHeroBanner",
+      "displayName": "Azure Cloud Monitoring 01 - New Relic for Azure",
+      "properties": {
+        "Background": "dark",
+        "Heading": "New Relic for Azure",
+        "Eyebrow": "INTELLIGENT OBSERVABILITY FOR CLOUD",
+        "PrimaryButton": {
+          "text": "Get Started Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    },
+    {
+      "key": "c1c4a3dbe02479126b7ecd6567a07559",
+      "contentType": "NerIntroVideo",
+      "displayName": "Azure Cloud Monitoring 02 - Intelligent Observability built for Azure.",
+      "properties": {
+        "Background": "white",
+        "Heading": "Intelligent Observability built for Azure.",
+        "Body": {
+          "html": "<p>Gain complete visibility into your Azure environment with dashboards that correlate app-infra performance. Respond faster with AI-driven anomaly detection and alerts.</p>"
+        }
+      }
+    },
+    {
+      "key": "552978392bd35721999a23185650d88f",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Azure Cloud Monitoring 03 - FeatureCardGrid",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Cards": [
+          {
+            "reference": "cms://content/dd18198dcbf17600044aa8c0de38a650"
+          },
+          {
+            "reference": "cms://content/44f47b7d0eb2aa7979264b9761ecce4c"
+          },
+          {
+            "reference": "cms://content/21b7093cdf4fc99666f0688b887d7ef5"
+          },
+          {
+            "reference": "cms://content/cb0d2ba9013379c24489a31d0a74002c"
+          },
+          {
+            "reference": "cms://content/7a047a0f3bab53224757789931006bbd"
+          },
+          {
+            "reference": "cms://content/b608691316696df33e51e7d90f6fe459"
+          }
+        ]
+      }
+    },
+    {
+      "key": "68ef3c93f3c17b56c91e9f65747188fa",
+      "contentType": "NerCtaBand",
+      "displayName": "Azure Cloud Monitoring 04 - Video: We put you first, by putting Azure first.",
+      "properties": {
+        "Background": "brand",
+        "Heading": "Video: We put you first, by putting Azure first.",
+        "Text": "Learn about easy onboarding in 30 seconds.",
+        "PrimaryButton": {
+          "text": "Watch Video",
+          "url": "https://newrelic.wistia.com/medias/r1bmdt4o3f"
+        }
+      }
+    },
+    {
+      "key": "139494e1ce22d0327ebf2059865f0219",
+      "contentType": "NerImageTextRow",
+      "displayName": "Azure Cloud Monitoring 05 - Rapid onboarding in the Azure portal.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Heading": "Rapid onboarding in the Azure portal.",
+        "Body": {
+          "html": "<ul><li>Get started in the Azure portal. </li><li>Use site extensions to install infrastructure agents.</li><li>Use Azure App Service extensions to install .NET and Java language agents.</li><li>Manage your Azure services directly in the Azure portal.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/infrastructure/microsoft-azure-integrations/get-started/azure-native/"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/hmmt14edxn",
+        "VideoTitle": "Rapid onboarding in the Azure portal."
+      }
+    },
+    {
+      "key": "380efa7cd112280a3562029577e2f1f9",
+      "contentType": "NerImageTextRow",
+      "displayName": "Azure Cloud Monitoring 06 - Troubleshoot faster with AI-powered insights.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Heading": "Troubleshoot faster with AI-powered insights.",
+        "Body": {
+          "html": "<ul><li>Debug faster with AI-powered insights for Azure metrics, traces, and logs—all on a single Azure UI.</li><li>Use out-of-the-box anomaly detectionwith intelligent alerting to identify and remediate issues in real time.</li><li>Automatically correlate performance data across apps, infra, and services for faster troubleshooting. </li><li>Dynamically view relationships and dependencies across your Azure environment in a <a href=\"https://docs.newrelic.com/docs/new-relic-solutions/new-relic-one/ui-data/service-maps/service-maps/\">service map</a>.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/98126eb1497de0259e6b1379ae925522"
+        },
+        "VideoUrl": "https://fast.wistia.net/embed/iframe/hwwzbb0ckp",
+        "VideoTitle": "Troubleshoot faster with AI-powered insights."
+      }
+    },
+    {
+      "key": "f36451ea1fac9aeefc00c6af89a14900",
+      "contentType": "NerImageTextRow",
+      "displayName": "Azure Cloud Monitoring 07 - Uncover over-utilized services and save.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "right",
+        "Heading": "Uncover over-utilized services and save.",
+        "Body": {
+          "html": "<ul><li>Optimize resource utilization by analyzing performance metrics across apps, infra, and Azure services.</li><li>Take immediate corrective action by identifying usage patterns, unusual spikes, and misconfigured services.</li><li>Ensure cost-effective performance by tracking Azure resources to prevent over or under provisioning.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/best-practices/cloud-computing-costs-strategies-to-consider"
+        }
+      }
+    },
+    {
+      "key": "92d083df1f3b51d78a411be283fff579",
+      "contentType": "NerImageTextRow",
+      "displayName": "Azure Cloud Monitoring 08 - Migrate and modernize on the cloud with ease.",
+      "properties": {
+        "Background": "dark",
+        "MediaPosition": "left",
+        "Heading": "Migrate and modernize on the cloud with ease.",
+        "Body": {
+          "html": "<ul><li>Validate migration progress and reduce risks with comprehensive measurements before, during, and afterwards.</li><li>Scale quickly and optimize cost efficiency using real-time analytics and key performance indicators (KPIs).</li><li>Ensure seamless migration by accelerating processes and minimizing potential risks.</li></ul>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://docs.newrelic.com/docs/new-relic-solutions/new-relic-solutions/create-application-baselines/"
+        }
+      }
+    },
+    {
+      "key": "817c2db494d672de3c723a90a8386ccc",
+      "contentType": "NerImageTextRow",
+      "displayName": "Azure Cloud Monitoring 09 - AB InBev improves MTTR by 80%.",
+      "properties": {
+        "Background": "white",
+        "MediaPosition": "right",
+        "Heading": "AB InBev improves MTTR by 80%.",
+        "Body": {
+          "html": "<p>\"New Relic helped us solve the basics by showing us where problems were occurring. Now we’re able to take action to make improvements.”</p><p>Eduardo Juarez,<br>Global Director of Digital Solutions, AB InBev</p><p><a href=\"https://newrelic.com/customers/abinbev\">Read Case Study</a></p>"
+        }
+      }
+    },
+    {
+      "key": "f6ade70025efce94657ec7c62ed17b8d",
+      "contentType": "NerFeatureCardGrid",
+      "displayName": "Azure Cloud Monitoring 10 - Want to learn more? Dig into more resources.",
+      "properties": {
+        "Background": "white",
+        "Columns": "3",
+        "PictureStyle": "icon",
+        "Heading": "Want to learn more? Dig into more resources.",
+        "Cards": [
+          {
+            "reference": "cms://content/c3db29faa9a9d578923da6f06074bb6f"
+          },
+          {
+            "reference": "cms://content/b8fd256f905309c8a510e3843eef1de1"
+          },
+          {
+            "reference": "cms://content/5e1f2b9db7159e4fa486f86aab8db007"
+          }
+        ]
+      }
+    },
+    {
+      "key": "556eb3ba580f59c9cc16cdf83115f026",
+      "contentType": "NerCtaBand",
+      "displayName": "Azure Cloud Monitoring 11 - Achieve Azure-native observability.",
+      "properties": {
+        "Background": "dark",
+        "Heading": "Achieve Azure-native observability.",
+        "PrimaryButton": {
+          "text": "Get Started for Free",
+          "url": "cms://content/d06d2ac617f9b26156a3f74303b651f3"
+        },
+        "SecondaryButton": {
+          "text": "Get Demo",
+          "url": "cms://content/6110eb1a8cddb235284cee4955167342"
+        }
+      }
+    }
+  ]
+}

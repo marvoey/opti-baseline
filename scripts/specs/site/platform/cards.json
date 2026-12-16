@@ -1,0 +1,299 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "4f996b6fa11ef783bdfdf5a6abd58cd3"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "2e5e44fcfed313849b620abaff1b1ea4",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 03.1 - Automatic root cause analysis",
+      "properties": {
+        "Label": "Automatic root cause analysis",
+        "Text": "AI uncovers and acts autonomously.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/f2534043853b8f9169c5191ac1af319e"
+        }
+      }
+    },
+    {
+      "key": "aae37210d20aa6d353afe634d6a5abbe",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 03.2 - Grounded actions",
+      "properties": {
+        "Label": "Grounded actions",
+        "Text": "Shows what changed and what to do next.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/82a38fd4c4707b33a87cc4d7a4f68745"
+        }
+      }
+    },
+    {
+      "key": "1f344f40c41387048ffbbbe9b8c9c7c1",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 03.3 - Natural language access",
+      "properties": {
+        "Label": "Natural language access",
+        "Text": "Ask a question, get an answer.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/a6972dab83ea7bf9ecfc9c4335b626ca"
+        }
+      }
+    },
+    {
+      "key": "5cf98c00088e30c0c181f70430e19005",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 03.4 - Predictive alerting",
+      "properties": {
+        "Label": "Predictive alerting",
+        "Text": "Issues flagged before customers notice.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/cef6ad7f03f201bb16880f198136a665"
+        }
+      }
+    },
+    {
+      "key": "780ff401a1dca79f0b7e7a5dfc69d593",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 03.5 - Reduce operational toil",
+      "properties": {
+        "Label": "Reduce operational toil",
+        "Text": "Alert coverage based on how applications actually behave.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/19dde00c57c69d5a595f61167a017940"
+        }
+      }
+    },
+    {
+      "key": "c700a445d735eaa279d8899f57b2f743",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 05.1 - Open standards",
+      "properties": {
+        "Label": "Open standards",
+        "Text": "Use OpenTelemetry, Prometheus, StatsD, eBPF, and the telemetry pipelines your teams already have.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/e8f42336eaf7fc0b9384793223ce1f31"
+        }
+      }
+    },
+    {
+      "key": "745f218d6abd8455a73794a2d4a158b5",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 05.2 - Operational context",
+      "properties": {
+        "Label": "Operational context",
+        "Text": "Fuse telemetry with runbooks, service catalogs, incident and shared insights into one workflow.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/d9f508a424d949a3d36660bbf02fe5a1"
+        }
+      }
+    },
+    {
+      "key": "e49e87815eabd2b46eb55a857f5344d8",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 05.3 - Business KPIs",
+      "properties": {
+        "Label": "Business KPIs",
+        "Text": "Connect system performance to revenue, conversion, customer experience, and operational goals.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/cc115ac6c2cc2d46a4193989976dcc77"
+        }
+      }
+    },
+    {
+      "key": "eadd8dfe32da1b9bef6a87b9c6bc4197",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 05.4 - Real-time at any scale",
+      "properties": {
+        "Label": "Real-time at any scale",
+        "Text": "Act on petabytes of live data instantly, no sampling, no pre-aggregation, no tradeoffs.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/136d87863defb05472ffd9783a7760be"
+        }
+      }
+    },
+    {
+      "key": "fdc7e6c794f3564f51b96ae4a816a7a5",
+      "contentType": "NerShowcaseTab",
+      "displayName": "Platform Tab 05.5 - Query anywhere",
+      "properties": {
+        "Label": "Query anywhere",
+        "Text": "Find answers faster with telemetry analysis across warehouses and lakes, without moving data.",
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/b93c7cebd9125c561a2c280085df6c58"
+        }
+      }
+    },
+    {
+      "key": "ae4b890778190dcc0e0139e52f653487",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 07.1 - Business-aware Observability",
+      "properties": {
+        "Title": "Business-aware Observability",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/5ccea016aec640e8ada50d29fa5c8426\">Application Performance Monitoring</a></li><li><a href=\"cms://content/136d87863defb05472ffd9783a7760be\">Transaction 360</a></li><li><a href=\"cms://content/896fc92f1ddb0163a315839d49e63fab\">Cloud Cost Intelligence</a></li><li><a href=\"cms://content/cc115ac6c2cc2d46a4193989976dcc77\">Business Observability</a></li><li><a href=\"cms://content/6373e731b63344be2975b28986e4e67c\">SAP Monitoring</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "971e136eda9fc959982dfcd1be4627a3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 07.2 - Log Management",
+      "properties": {
+        "Title": "Log Management",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/87c50e205d2d68211c36398996a39500\">Logs-in-Context</a></li><li><a href=\"cms://content/87c50e205d2d68211c36398996a39500\">No-Code parsing</a></li><li><a href=\"cms://content/87c50e205d2d68211c36398996a39500\">Patterns</a></li><li><a href=\"cms://content/87c50e205d2d68211c36398996a39500\">Log Forwarder</a></li><li><a href=\"cms://content/a815b398b16a832484601a7f4923f7e5\">Federated Logs</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "8b6e9416b2cac4283f609c3a0a534a4d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 07.3 - AI Monitoring",
+      "properties": {
+        "Title": "AI Monitoring",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/13d061f08609e5bc291f3e13e30db4d4\">Model performance</a></li><li><a href=\"cms://content/13d061f08609e5bc291f3e13e30db4d4\">Prompt analytics</a></li><li><a href=\"cms://content/13d061f08609e5bc291f3e13e30db4d4\">Cost tracking</a></li><li><a href=\"cms://content/13d061f08609e5bc291f3e13e30db4d4\">Response quality</a></li><li><a href=\"cms://content/13d061f08609e5bc291f3e13e30db4d4\">Agent traces</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "d02f302e831e87e9608837beba28256c",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 07.4 - Application Performance Monitoring",
+      "properties": {
+        "Title": "Application Performance Monitoring",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/5ccea016aec640e8ada50d29fa5c8426\">APM 360</a></li><li><a href=\"https://newrelic.com/blog/apm/distributed-tracing-guide\">Distributed tracing</a></li><li><a href=\"cms://content/5ccea016aec640e8ada50d29fa5c8426\">Service maps</a></li><li><a href=\"cms://content/077407501bf390131e6e5df4efedd0a6\">Errors inbox</a></li><li><a href=\"cms://content/5ccea016aec640e8ada50d29fa5c8426\">Code-level metrics</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "c7ea172064c50206f99a8ee780329e49",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 07.5 - Infrastructure Monitoring",
+      "properties": {
+        "Title": "Infrastructure Monitoring",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/98126eb1497de0259e6b1379ae925522\">Hosts</a></li><li><a href=\"cms://content/d815f2b7367e7a7040cd83f68aa30b30\">Kubernetes</a></li><li><a href=\"cms://content/98126eb1497de0259e6b1379ae925522\">Cloud integrations</a></li><li><a href=\"cms://content/7200e4e1b980a82b5f4b95b8eed6ed06\">Network performance</a></li><li><a href=\"cms://content/b53189b6099b00cee476d008ea02854d\">eBPF</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "bf98461bbbd12008b059c9d31a7a0d95",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 07.6 - Digital Experience",
+      "properties": {
+        "Title": "Digital Experience",
+        "Body": {
+          "html": "<ul><li><a href=\"cms://content/5d68817c19af5c614f16a56cac2c8e3a\">Browser monitoring</a></li><li><a href=\"cms://content/8489aeea552f37248a02896205f5246c\">Mobile Monitoring</a></li><li><a href=\"cms://content/f6c83c0748849538e4b876f16624eda7\">Synthetic Checks</a></li><li><a href=\"cms://content/4cf32126cb19680ba92f046e8e523afa\">Session Replay</a></li><li><a href=\"cms://content/5d68817c19af5c614f16a56cac2c8e3a\">Core Web Vitals</a></li></ul>"
+        }
+      }
+    },
+    {
+      "key": "80e9b7e32f793fbf45cd937bc5c91e52",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 08.1 - 99.6% availability",
+      "properties": {
+        "Title": "99.6% availability",
+        "Body": {
+          "html": "<p><strong>CASE STUDY</strong></p><p>Domino's Global achieved 99.6% on availability using one monitoring platform.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "cms://content/b618a0f8f1aac1dc650d25d705f60b4b"
+        }
+      }
+    },
+    {
+      "key": "d015f51b6bfc2335ed191367c084fd15",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 08.2 - $16 million per year saved",
+      "properties": {
+        "Title": "$16 million per year saved",
+        "Body": {
+          "html": "<p><strong>CASE STUDY</strong></p><p>Blackline estimates saving $16 million per year saved via proactive monitoring.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/blog/observability/blackline-monitoring-tools-cost"
+        }
+      }
+    },
+    {
+      "key": "53d11a263455accf74f65e5a431a05e9",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 08.3 - 80% improvement in MTTR",
+      "properties": {
+        "Title": "80% improvement in MTTR",
+        "Body": {
+          "html": "<p><strong>CASE STUDY</strong></p><p>ABinBev has seen its mean-time-to-resolution improve by 80%.</p>"
+        },
+        "Button": {
+          "text": "Learn More",
+          "url": "https://newrelic.com/customers/abinbev"
+        }
+      }
+    },
+    {
+      "key": "47afb15241b913b3d9c141aa8841f83b",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 10.1 - Intelligence across your business and stack",
+      "properties": {
+        "Title": "Intelligence across your business and stack"
+      }
+    },
+    {
+      "key": "420c570e332d319b064ddc69cec0ee4e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 10.2 - 800+ pre-built integrations",
+      "properties": {
+        "Title": "800+ pre-built integrations"
+      }
+    },
+    {
+      "key": "ace750c79377a2f26e51e0f098ce325f",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 10.3 - Enterprise-grade security and governance",
+      "properties": {
+        "Title": "Enterprise-grade security and governance"
+      }
+    },
+    {
+      "key": "3144efeb1cd9b8bb85d806e4b128de5d",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 10.4 - Smarter logs with context",
+      "properties": {
+        "Title": "Smarter logs with context"
+      }
+    },
+    {
+      "key": "a29da0e5935c0733430dd1e0dfbdd1dc",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 10.5 - One inbox for all errors",
+      "properties": {
+        "Title": "One inbox for all errors"
+      }
+    },
+    {
+      "key": "7a0e1b74bc0883fc332d1395d9f9af5a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Platform Card 10.6 - All-in-one full-stack observability",
+      "properties": {
+        "Title": "All-in-one full-stack observability"
+      }
+    }
+  ]
+}

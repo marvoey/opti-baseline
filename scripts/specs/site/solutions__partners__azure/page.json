@@ -1,0 +1,46 @@
+{
+  "page": "770a8b000e86ff425f53e7571ba47887",
+  "path": "/solutions/partners/azure/",
+  "locale": "en",
+  "displayName": "Azure Cloud Monitoring",
+  "routeSegment": "azure",
+  "properties": {
+    "MetaTitle": "New Relic for Azure Monitoring",
+    "MetaDescription": "Monitor your Azure services and applications, and we can store your telemetry in Azure, too. Find New Relic on the Azure Marketplace for faster onboarding.",
+    "Content": [
+      {
+        "reference": "cms://content/1db49c3a528c317dbcbd199bdc3bbd60"
+      },
+      {
+        "reference": "cms://content/c1c4a3dbe02479126b7ecd6567a07559"
+      },
+      {
+        "reference": "cms://content/552978392bd35721999a23185650d88f"
+      },
+      {
+        "reference": "cms://content/68ef3c93f3c17b56c91e9f65747188fa"
+      },
+      {
+        "reference": "cms://content/139494e1ce22d0327ebf2059865f0219"
+      },
+      {
+        "reference": "cms://content/380efa7cd112280a3562029577e2f1f9"
+      },
+      {
+        "reference": "cms://content/f36451ea1fac9aeefc00c6af89a14900"
+      },
+      {
+        "reference": "cms://content/92d083df1f3b51d78a411be283fff579"
+      },
+      {
+        "reference": "cms://content/817c2db494d672de3c723a90a8386ccc"
+      },
+      {
+        "reference": "cms://content/f6ade70025efce94657ec7c62ed17b8d"
+      },
+      {
+        "reference": "cms://content/556eb3ba580f59c9cc16cdf83115f026"
+      }
+    ]
+  }
+}

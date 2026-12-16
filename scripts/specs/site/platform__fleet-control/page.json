@@ -1,0 +1,34 @@
+{
+  "page": "17c62e8e963b1ece648e21b89772862d",
+  "path": "/platform/fleet-control/",
+  "locale": "en",
+  "displayName": "Fleet Control",
+  "routeSegment": "fleet-control",
+  "properties": {
+    "MetaTitle": "Fleet Control",
+    "MetaDescription": "New Relic fleet control is the industry's most comprehensive control plane. Automate agent lifecycle management for Kubernetes and beyond.",
+    "Content": [
+      {
+        "reference": "cms://content/0df543c067b960581c4b6481a71bbbfc"
+      },
+      {
+        "reference": "cms://content/ecb1b211c4afdc20684f5b70b4b7497c"
+      },
+      {
+        "reference": "cms://content/94a0a423f67da05c3a80045314fa2880"
+      },
+      {
+        "reference": "cms://content/79ce69576521965f2fda3ffb8c56c32e"
+      },
+      {
+        "reference": "cms://content/d9fcfd2111566f6933388dc0d3918340"
+      },
+      {
+        "reference": "cms://content/51ee5aa73c8f3368062639b6b4fbe4a0"
+      },
+      {
+        "reference": "cms://content/9fc592362e6ac59f600bdb2ee830b82e"
+      }
+    ]
+  }
+}

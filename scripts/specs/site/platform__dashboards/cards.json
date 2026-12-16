@@ -1,0 +1,212 @@
+{
+  "folder": {
+    "name": "Cards",
+    "key": "d89f40b0a1eb2247b16aa00000b3a96d"
+  },
+  "locale": "en",
+  "publish": true,
+  "items": [
+    {
+      "key": "32438a268a68a82b9a2127351fb616e6",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 02.1 - Break down data silos",
+      "properties": {
+        "Title": "Break down data silos",
+        "Text": "Unify entity, observability, and external business data in custom, configurable and shareable dashboards"
+      }
+    },
+    {
+      "key": "d3371bfa8950b979dd5ce5892a81d745",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 02.2 - Collaborate in real time",
+      "properties": {
+        "Title": "Collaborate in real time",
+        "Text": "Combine queries, visualizations, and explanatory text in shareable Notebooks"
+      }
+    },
+    {
+      "key": "dc9de1f410661545437a45af75dfdf32",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 02.3 - Simplify advanced queries",
+      "properties": {
+        "Title": "Simplify advanced queries",
+        "Text": "Effortlessly join entity metadata, relationship data, and telemetry"
+      }
+    },
+    {
+      "key": "a7644ac9c8663c2193846f83b1dd9082",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 02.4 - Drive business outcomes",
+      "properties": {
+        "Title": "Drive business outcomes",
+        "Text": "Directly connect operational performance metrics with key business data"
+      }
+    },
+    {
+      "key": "bd0ee006b6ce4f3693236035ecf6b69e",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 08.1 - Java",
+      "properties": {
+        "Title": "Java",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/java"
+        }
+      }
+    },
+    {
+      "key": "cc603b1f159fad3303a0cb95717aadb7",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 08.2 - Node.js",
+      "properties": {
+        "Title": "Node.js",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/node-js"
+        }
+      }
+    },
+    {
+      "key": "6365b63cb2f3b6719e712c7299541b51",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 08.3 - Laravel",
+      "properties": {
+        "Title": "Laravel",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/laravel"
+        }
+      }
+    },
+    {
+      "key": "074d6ee71c8052105f5da89e493f1b6a",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 08.4 - .Net",
+      "properties": {
+        "Title": ".Net",
+        "Button": {
+          "text": "View Integration",
+          "url": "https://newrelic.com/instant-observability/dotnet"
+        }
+      }
+    },
+    {
+      "key": "0825b1a90e4e169d6b1abce1cfcbf67a",
+      "contentType": "NerLogo",
+      "displayName": "Homepage and Dashboards Logo 09.1 - Chegg",
+      "properties": {
+        "CompanyName": "Chegg"
+      }
+    },
+    {
+      "key": "125db9ff9392bbd4a81f20ea7a8ec32d",
+      "contentType": "NerLogo",
+      "displayName": "Homepage and Dashboards Logo 09.2 - PicPay",
+      "properties": {
+        "CompanyName": "PicPay"
+      }
+    },
+    {
+      "key": "4e565a5521edcc89854bd75c2870c5cb",
+      "contentType": "NerLogo",
+      "displayName": "Homepage and Dashboards Logo 09.3 - Tokopedia",
+      "properties": {
+        "CompanyName": "Tokopedia"
+      }
+    },
+    {
+      "key": "84af172801a40cf01611b03ee7cc2000",
+      "contentType": "NerLogo",
+      "displayName": "Homepage and Dashboards Logo 09.4 - Zenhub",
+      "properties": {
+        "CompanyName": "Zenhub"
+      }
+    },
+    {
+      "key": "0732a63364056b58ed12ff742b702570",
+      "contentType": "NerLogo",
+      "displayName": "Homepage and Dashboards Logo 09.5 - Skyscanner",
+      "properties": {
+        "CompanyName": "Skyscanner"
+      }
+    },
+    {
+      "key": "2c69e8948d573ac54541870002adc7aa",
+      "contentType": "NerQuote",
+      "displayName": "Homepage and Dashboards Quote 10.1 - Garett Vargas",
+      "properties": {
+        "Quote": "Whether I want to look at site speed, purchase success rates, or any other metric we’ve deemed important, I can look at a New Relic dashboard that shows me day by day or hour by hour, if performance is improving or degrading. This is hugely helpful.",
+        "PersonName": "Garett Vargas",
+        "JobTitle": "CTO",
+        "Company": "carrentals.com"
+      }
+    },
+    {
+      "key": "ec692e0ce9ac558d310e51cbd53cbd8f",
+      "contentType": "NerQuote",
+      "displayName": "Homepage and Dashboards Quote 10.2 - Gordon Rogers",
+      "properties": {
+        "Quote": "Because of the variables functionality, it's simple to migrate our dashboards from Grafana to New Relic, where we can also benefit from being connected to the rest of the New Relic platform, so we don't have to switch between multiple tools.",
+        "PersonName": "Gordon Rogers",
+        "JobTitle": "Senior Software Engineer",
+        "Company": "Skyscanner"
+      }
+    },
+    {
+      "key": "d3c53ca0b67b33169e8bb23ad0cc979e",
+      "contentType": "NerQuote",
+      "displayName": "Homepage and Dashboards Quote 10.3 - Alexander Schwer",
+      "properties": {
+        "Quote": "New Relic’s Public Dashboards are incredibly powerful. They’ve enabled us to develop innovative solutions, such as Boomi Insights, which integrates Public Dashboards into our proprietary platform. The ability to embed dashboards played a key role in our decision to partner with New Relic, alongside their robust and comprehensive observability platform. Relying on a single vendor for monitoring has streamlined our processes, offering greater scalability and consistency in the insight that we and our customers rely on.",
+        "PersonName": "Alexander Schwer"
+      }
+    },
+    {
+      "key": "5dd41ab8af90eb86ca8cf86ad1b254e3",
+      "contentType": "NerQuote",
+      "displayName": "Homepage and Dashboards Quote 10.4 - Adam Gelina",
+      "properties": {
+        "Quote": "It started with one business dashboard in New Relic showing transactions for a new product offering. But now we’re getting requests for other custom dashboards that show usage, transactions, button clicks, and other metrics that help stakeholders measure success and track KPIs that are important for the business.",
+        "PersonName": "Adam Gelina",
+        "JobTitle": "Advisory Software Engineer",
+        "Company": "Constant Contact"
+      }
+    },
+    {
+      "key": "a18622838936b1e23e6abe0f9f3008be",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 12.1 - Modernize Your Observability Experience",
+      "properties": {
+        "Title": "Modernize Your Observability Experience",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/news/modernize-your-observability-experience"
+        }
+      }
+    },
+    {
+      "key": "c98138f17f4d81bafbac39cb0c434bc3",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 12.2 - Creating dashboards with Terraform and JSON templates",
+      "properties": {
+        "Title": "Creating dashboards with Terraform and JSON templates",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/how-to-relic/create-nr-dashboards-with-terraform-part-1"
+        }
+      }
+    },
+    {
+      "key": "d9b19adc3f112d3431306e3f504d1849",
+      "contentType": "NerFeatureCard",
+      "displayName": "Homepage and Dashboards Card 12.3 - Explore new customization options for New Relic dashboards",
+      "properties": {
+        "Title": "Explore new customization options for New Relic dashboards",
+        "Button": {
+          "text": "Read Blog",
+          "url": "https://newrelic.com/blog/how-to-relic/dashboard-chart-customizations"
+        }
+      }
+    }
+  ]
+}
