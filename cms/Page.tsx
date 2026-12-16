@@ -7,6 +7,7 @@ import { LogImageTextBlockContentType } from './LogImageTextBlock';
 import { LogCardGridBlockContentType } from './LogCardGridBlock';
 import { LogIconFeatureRowBlockContentType } from './LogIconFeatureRowBlock';
 import { LogConsultationFormBlockContentType } from './LogConsultationFormBlock';
+import { LogMediaBandBlockContentType } from './LogMediaBandBlock';
 
 /**
  * Page — a fixed-layout Page (`_page`). The body is a `Content` area: an ordered
@@ -124,6 +125,7 @@ export const PageContentType = contentType({
           LogCardGridBlockContentType,
           LogIconFeatureRowBlockContentType,
           LogConsultationFormBlockContentType,
+          LogMediaBandBlockContentType,
         ],
         restrictedTypes: [],
       },

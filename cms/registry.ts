@@ -20,6 +20,7 @@ import LogIconFeatureRow, {
 } from './LogIconFeatureRowBlock';
 import LogConsultationFormBlock, { LogConsultationFormBlockContentType } from './LogConsultationFormBlock';
 import { LogPageBannerBlockContentType } from './LogPageBannerBlock';
+import LogMediaBandBlock, { LogMediaBandBlockContentType } from './LogMediaBandBlock';
 // The banner is rendered through a wrapper that adds the breadcrumb (it needs next/* and the CMS
 // content tree, which cms/*.tsx must not import). See app/_components/LogPageBannerWithCrumbs.tsx.
 import LogPageBannerWithCrumbs from '../app/_components/LogPageBannerWithCrumbs';
@@ -68,6 +69,7 @@ export const registeredContentTypes = [
   LogIconFeatureContentType,
   LogIconFeatureRowBlockContentType,
   LogConsultationFormBlockContentType,
+  LogMediaBandBlockContentType,
 ];
 
 initContentTypeRegistry(registeredContentTypes);
@@ -86,5 +88,6 @@ initReactComponentRegistry({
     LogCardGridBlock: LogCardGrid,
     LogIconFeatureRowBlock: LogIconFeatureRow,
     LogConsultationFormBlock,
+    LogMediaBandBlock,
   },
 });

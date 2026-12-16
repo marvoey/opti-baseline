@@ -10,6 +10,8 @@ type Props = {
   onDark: boolean;
   /** In the editor, show the thank-you message under the form so its wording can be reviewed. */
   showThankYouPreview: boolean;
+  /** Leave out the Company field (all Logisnext forms except Material Handling). */
+  hideCompany?: boolean;
 };
 
 type FieldKey = 'firstName' | 'lastName' | 'email' | 'phone' | 'company' | 'contactMethod' | 'message';
@@ -83,6 +85,7 @@ export default function LogConsultationForm({
   thankYouText,
   onDark,
   showThankYouPreview,
+  hideCompany = false,
 }: Props) {
   const uid = useId();
   const [values, setValues] = useState<Values>(EMPTY);
@@ -200,17 +203,19 @@ export default function LogConsultationForm({
             className={`${control} ${border('phone')}`}
           />
         </Field>
-        <Field id={idOf('company')} label="Company" onDark={onDark}>
-          <input
-            {...aria('company')}
-            type="text"
-            autoComplete="organization"
-            value={values.company}
-            onChange={onChange('company')}
-            className={`${control} ${border('company')}`}
-          />
-        </Field>
-        <Field id={idOf('contactMethod')} label="Preferred Method of Contact" onDark={onDark}>
+        {hideCompany ? null : (
+          <Field id={idOf('company')} label="Company" onDark={onDark}>
+            <input
+              {...aria('company')}
+              type="text"
+              autoComplete="organization"
+              value={values.company}
+              onChange={onChange('company')}
+              className={`${control} ${border('company')}`}
+            />
+          </Field>
+        )}
+        <Field id={idOf('contactMethod')} label="Preferred Method of Contact" onDark={onDark} wide={hideCompany}>
           <select
             {...aria('contactMethod')}
             value={values.contactMethod}

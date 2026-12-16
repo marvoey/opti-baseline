@@ -110,6 +110,17 @@ export const LogCardGridBlockContentType = contentType({
         { value: 'grey', displayName: 'Grey' },
       ],
     },
+    ImageFit: {
+      type: 'string',
+      displayName: 'Image fit',
+      description:
+        'Cover (default) crops each image to fill its frame. Contain shows the whole image, centred on a black frame, for illustrations.',
+      sortOrder: 70,
+      enum: [
+        { value: 'cover', displayName: 'Cover' },
+        { value: 'contain', displayName: 'Contain' },
+      ],
+    },
   },
 });
 
@@ -123,10 +134,19 @@ function Arrow() {
   );
 }
 
+function ExternalIcon() {
+  return (
+    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none">
+      <path d="M5 2H2v10h10V9M8 2h4v4M12 2 6.5 7.5" stroke="currentColor" strokeWidth="1.6" />
+    </svg>
+  );
+}
+
 export default function LogCardGrid({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const cards = content.Cards ?? [];
   const three = content.Columns === '3';
+  const contain = content.ImageFit === 'contain';
   const buttonText = content.HeaderButton?.text;
   const hasButton = !!(buttonText || content.HeaderButton?.url?.default);
 
@@ -140,7 +160,7 @@ export default function LogCardGrid({ content }: Props) {
             </h2>
           ) : null}
           {content.Intro ? (
-            <p {...pa('Intro')} className="mt-4 text-base leading-relaxed md:text-lg">
+            <p {...pa('Intro')} className="mt-4 whitespace-pre-line text-base leading-relaxed md:text-lg">
               {content.Intro}
             </p>
           ) : null}
@@ -153,6 +173,12 @@ export default function LogCardGrid({ content }: Props) {
               className="btn mt-6"
             >
               {buttonText || 'Learn more'}
+              {content.HeaderButton?.target === '_blank' ? (
+                <>
+                  <ExternalIcon />
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </>
+              ) : null}
             </a>
           ) : null}
         </div>
@@ -168,7 +194,7 @@ export default function LogCardGrid({ content }: Props) {
                     src={src}
                     alt={card.ImageAlt ?? ''}
                     loading="lazy"
-                    className="aspect-video w-full rounded-card object-cover"
+                    className={`aspect-video w-full rounded-card ${contain ? 'bg-black object-contain' : 'object-cover'}`}
                   />
                 ) : null}
                 {card.Title ? <h3 className="font-display text-2xl font-extrabold">{card.Title}</h3> : null}

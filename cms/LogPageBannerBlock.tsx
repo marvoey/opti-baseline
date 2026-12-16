@@ -60,6 +60,28 @@ export const LogPageBannerBlockContentType = contentType({
         { value: 'grey', displayName: 'Grey' },
       ],
     },
+    Layout: {
+      type: 'string',
+      displayName: 'Layout',
+      description:
+        'Overlay (default): the photo sits behind the text. Inset: a rounded band with the photo inset above (or beside) the heading and intro.',
+      sortOrder: 70,
+      enum: [
+        { value: 'overlay', displayName: 'Overlay' },
+        { value: 'inset', displayName: 'Inset' },
+      ],
+    },
+    ImageSide: {
+      type: 'string',
+      displayName: 'Image position (Inset layout)',
+      description: 'Inset layout only. Top (default) puts the photo above the text; Left or Right puts it beside the text.',
+      sortOrder: 80,
+      enum: [
+        { value: 'top', displayName: 'Top' },
+        { value: 'left', displayName: 'Left' },
+        { value: 'right', displayName: 'Right' },
+      ],
+    },
   },
 });
 
@@ -69,8 +91,11 @@ type Props = {
   breadcrumb?: ReactNode;
 };
 
-/** True when the banner text must be white: a photo with its overlay, or the dark band. */
+const isInset = (content: Props['content']) => content.Layout === 'inset';
+
+/** True when the banner text must be white: the dark band, or (overlay layout) a photo with its overlay. */
 export function isDarkBanner(content: Props['content']): boolean {
+  if (isInset(content)) return isDarkBackground(content.Background, 'dark');
   return !!imageSrc(content.Image) || isDarkBackground(content.Background, 'dark');
 }
 
@@ -80,6 +105,75 @@ export default function LogPageBanner({ content, breadcrumb }: Props) {
   const dark = isDarkBanner(content);
   const ctaText = content.Cta?.text;
   const hasCta = !!(ctaText || content.Cta?.url?.default);
+
+  if (isInset(content)) {
+    const side = content.ImageSide === 'left' || content.ImageSide === 'right' ? content.ImageSide : 'top';
+    const heading = content.Heading ? (
+      <h1
+        {...pa('Heading')}
+        className="font-display text-4xl font-extrabold leading-tight sm:text-5xl min-[1440px]:text-6xl"
+      >
+        {content.Heading}
+      </h1>
+    ) : null;
+    const intro = content.Intro ? (
+      <p {...pa('Intro')} className="text-lg leading-relaxed md:text-xl">
+        {content.Intro}
+      </p>
+    ) : null;
+    const cta = hasCta ? (
+      <a
+        {...pa('Cta')}
+        href={ctaHref(content.Cta)}
+        target={content.Cta?.target ?? undefined}
+        rel={content.Cta?.target === '_blank' ? 'noopener noreferrer' : undefined}
+        className={`btn ${dark ? 'btn-on-dark' : ''}`}
+      >
+        {ctaText || 'Learn more'}
+      </a>
+    ) : null;
+    const photo = (ratio: string) =>
+      src ? (
+        <img
+          {...pa('Image')}
+          src={src}
+          alt={content.ImageAlt ?? ''}
+          fetchPriority="high"
+          className={`w-full rounded-card object-cover ${ratio}`}
+        />
+      ) : null;
+
+    return (
+      <section className="w-full bg-white px-4 py-6 md:py-10">
+        <div className={`mx-auto max-w-6xl rounded-panel p-6 md:p-10 ${backgroundClass(content.Background, 'dark')}`}>
+          {breadcrumb}
+          {side === 'top' ? (
+            <>
+              {photo('aspect-[1160/497]')}
+              <div className={`grid gap-6 md:grid-cols-2 md:gap-12 ${src ? 'mt-8' : ''}`}>
+                <div>{heading}</div>
+                <div className="space-y-6">
+                  {intro}
+                  {cta}
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="grid items-center gap-8 md:grid-cols-2 md:gap-12">
+              {src ? (
+                <div className={`order-first ${side === 'left' ? 'md:order-1' : 'md:order-2'}`}>{photo('aspect-video')}</div>
+              ) : null}
+              <div className={`space-y-6 ${side === 'left' ? 'md:order-2' : 'md:order-1'}`}>
+                {heading}
+                {intro}
+                {cta}
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section

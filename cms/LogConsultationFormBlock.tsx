@@ -1,8 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 import { contentType, type ContentProps } from '@optimizely/cms-sdk';
 import { getPreviewUtils } from '@optimizely/cms-sdk/react/server';
+import { RichText as RichTextRenderer } from '@optimizely/cms-sdk/react/richText';
 import LogConsultationForm from '../app/_components/LogConsultationForm';
-import { H2_CLASS, backgroundClass, imageSrc, isDarkBackground } from './logShared';
+import { H2_CLASS, PROSE_CLASS, PROSE_INVERT_CLASS, backgroundClass, imageSrc, isDarkBackground } from './logShared';
 
 export const LogConsultationFormBlockContentType = contentType({
   key: 'LogConsultationFormBlock',
@@ -73,6 +74,32 @@ export const LogConsultationFormBlockContentType = contentType({
         { value: 'grey', displayName: 'Grey' },
       ],
     },
+    ExtraCopy: {
+      type: 'richText',
+      displayName: 'Extra copy',
+      description: 'Optional rich text between the intro and the form fields, for example an Expect list with bullets.',
+      isLocalized: true,
+      sortOrder: 90,
+    },
+    HideCompanyField: {
+      type: 'boolean',
+      displayName: 'Hide the Company field',
+      description: 'Tick to leave out the Company field. Unticked (default) shows it.',
+      sortOrder: 100,
+    },
+    ShowAccentBar: {
+      type: 'boolean',
+      displayName: 'Show the yellow accent bar',
+      description: 'Tick to show a yellow vertical bar beside the heading. Default: off.',
+      sortOrder: 110,
+    },
+    AnchorId: {
+      type: 'string',
+      displayName: 'Anchor id',
+      description:
+        'In-page anchor for this band, so a button can scroll to it with #id. Letters, digits, hyphens and underscores only. Default: public-form.',
+      sortOrder: 120,
+    },
   },
 });
 
@@ -82,11 +109,13 @@ export default function LogConsultationFormBlock({ content }: Props) {
   const { pa } = getPreviewUtils(content);
   const src = imageSrc(content.Icon);
   const dark = isDarkBackground(content.Background, 'dark');
+  const accent = content.ShowAccentBar === true;
+  const anchorId = /^[A-Za-z][\w-]*$/.test(content.AnchorId ?? '') ? (content.AnchorId as string) : 'public-form';
 
   return (
-    <section className={`w-full px-4 py-12 md:py-16 ${backgroundClass(content.Background, 'dark')}`}>
+    <section id={anchorId} className={`w-full scroll-mt-20 px-4 py-12 md:py-16 ${backgroundClass(content.Background, 'dark')}`}>
       <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
-        <div>
+        <div className={accent ? 'border-l-4 border-bright-yellow pl-5' : ''}>
           {src ? (
             <img {...pa('Icon')} src={src} alt={content.IconAlt ?? ''} className="mb-4 h-10 w-auto max-w-14 object-contain object-left" />
           ) : null}
@@ -100,6 +129,11 @@ export default function LogConsultationFormBlock({ content }: Props) {
               {content.Intro}
             </p>
           ) : null}
+          {content.ExtraCopy?.json ? (
+            <div {...pa('ExtraCopy')} className={`mt-4 ${dark ? PROSE_INVERT_CLASS : PROSE_CLASS}`}>
+              <RichTextRenderer content={content.ExtraCopy.json} />
+            </div>
+          ) : null}
         </div>
         <div>
           <LogConsultationForm
@@ -108,6 +142,7 @@ export default function LogConsultationFormBlock({ content }: Props) {
             thankYouText={content.ThankYouText || 'A Logisnext specialist will be in touch soon.'}
             onDark={dark}
             showThankYouPreview={!!content.__context?.edit}
+            hideCompany={content.HideCompanyField === true}
           />
         </div>
       </div>
