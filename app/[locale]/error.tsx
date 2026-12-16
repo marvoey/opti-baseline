@@ -21,13 +21,13 @@ export default function Error({
 
   return (
     <main className="mx-auto flex min-h-[50vh] max-w-2xl flex-col items-center justify-center px-6 py-24 text-center">
-      <h1 className="text-2xl font-bold text-slate-900">Something went wrong</h1>
-      <p className="mt-3 text-slate-600">
+      <h1 className="text-3xl text-blue-950">Something went wrong</h1>
+      <p className="mt-3 text-khov-graphite">
         We hit an unexpected error loading this page. Please try again.
       </p>
       <button
         onClick={reset}
-        className="mt-8 rounded-full bg-blue-800 px-6 py-3 font-bold text-white transition-colors hover:bg-blue-900"
+        className="mt-8 bg-blue-400 px-6 py-3 font-semibold text-blue-950 transition-colors hover:bg-blue-500"
       >
         Try again
       </button>

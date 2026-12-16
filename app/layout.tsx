@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter } from "next/font/google";
+import { Space_Grotesk, Inter, Playfair_Display, Figtree } from "next/font/google";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
 import DevQuickLinks from "./_components/DevQuickLinks";
@@ -9,6 +9,7 @@ import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
+// Baseline faces, kept for the non-site routes (/admin keeps its native UI).
 // VC Nudge (Optimizely's display face) is a licensed face; Space Grotesk is the
 // closest free substitute — chunky, geometric grotesque with strong personality.
 const displayFont = Space_Grotesk({
@@ -21,6 +22,22 @@ const displayFont = Space_Grotesk({
 const bodyFont = Inter({
   variable: "--font-body",
   subsets: ["latin"],
+});
+
+// K. Hovnanian brand faces, applied only inside `.site-theme` (app/globals.css).
+// khov.com uses Butler (a high-contrast serif) for headlines; Playfair Display is
+// the closest free Google substitute.
+const brandDisplayFont = Playfair_Display({
+  variable: "--font-brand-display",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+});
+
+// khov.com's body face is a licensed geometric sans; Figtree is a close free match.
+const brandBodyFont = Figtree({
+  variable: "--font-brand-body",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
 });
 
 /**
@@ -65,7 +82,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}
+      className={`${displayFont.variable} ${bodyFont.variable} ${brandDisplayFont.variable} ${brandBodyFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         {children}

@@ -5,11 +5,11 @@
 export default function Loading() {
   return (
     <div className="w-full animate-pulse">
-      <div className="h-[480px] w-full bg-slate-200" />
+      <div className="h-[480px] w-full bg-blue-100" />
       <div className="mx-auto max-w-3xl space-y-4 px-6 py-12">
-        <div className="h-6 w-2/3 rounded bg-slate-200" />
-        <div className="h-4 w-full rounded bg-slate-100" />
-        <div className="h-4 w-5/6 rounded bg-slate-100" />
+        <div className="h-6 w-2/3 bg-blue-100" />
+        <div className="h-4 w-full bg-blue-50" />
+        <div className="h-4 w-5/6 bg-blue-50" />
       </div>
     </div>
   );

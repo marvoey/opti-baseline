@@ -19,35 +19,90 @@
    * │  REBRAND HERE.  This is the whole colour theme for the site.          │
    * │  The Tailwind `blue-*` scale is remapped, so chrome and blocks that   │
    * │  use `bg-blue-950`, `text-blue-800`, etc. all reskin when you edit    │
-   * │  these ~11 hex values. Set blue-950 = your darkest brand colour and   │
-   * │  blue-800 = your primary; the rest are tints/shades between.          │
+   * │  the hex values in the `.site-theme` block below. blue-950 = darkest  │
+   * │  brand colour, blue-800 = primary; the rest are tints/shades.         │
    * └──────────────────────────────────────────────────────────────────────┘
    *
-   * Optimizely brand green ramp.
-   * Anchors: Dark Fir #08251a (darkest), LFGreen #abff44 (signature accent).
+   * The values live on `.site-theme` (the wrapper SiteChrome puts around every
+   * CMS page and /preview), so /admin and /setup-guide keep their native UI.
    */
-  --color-blue-950: #08251a; /* Dark Fir — footer / hero background */
-  --color-blue-900: #0d3a29; /* Mid Fir — header bg */
-  --color-blue-800: #197050; /* Light Fir — primary green, links */
-  --color-blue-700: #3ab533; /* Good-to-go */
-  --color-blue-600: #4dc844;
-  --color-blue-500: #62d84f;
-  --color-blue-400: #7ddd3d; /* Grass */
-  --color-blue-300: #91dbda; /* Light Blue — teal accent */
-  --color-blue-200: #abff44; /* LFGreen — signature bright green */
-  --color-blue-100: #d8e4cb; /* Neutral 4 */
-  --color-blue-50:  #e4f0da; /* Neutral 3 — light wash */
+  --color-blue-950: var(--brand-950);
+  --color-blue-900: var(--brand-900);
+  --color-blue-800: var(--brand-800);
+  --color-blue-700: var(--brand-700);
+  --color-blue-600: var(--brand-600);
+  --color-blue-500: var(--brand-500);
+  --color-blue-400: var(--brand-400);
+  --color-blue-300: var(--brand-300);
+  --color-blue-200: var(--brand-200);
+  --color-blue-100: var(--brand-100);
+  --color-blue-50: var(--brand-50);
 
-  /* Named Optimizely brand tokens for direct use in custom components. */
-  --color-lfgreen:    #abff44;
-  --color-grass:      #7ddd3d;
-  --color-good-to-go: #3ab533;
-  --color-dark-fir:   #08251a;
-  --color-mid-fir:    #0d3a29;
-  --color-light-fir:  #197050;
-  --color-light-blue: #91dbda;
-  --color-neutral-2:  #eff6e9;
-  --color-neutral-3:  #e4f0da;
+  /* Named K. Hovnanian tokens for direct use in custom components. */
+  --color-khov-navy: var(--khov-navy);
+  --color-khov-slate: var(--khov-slate);
+  --color-khov-sky: var(--khov-sky);
+  --color-khov-sky-dark: var(--khov-sky-dark);
+  --color-khov-mist: var(--khov-mist);
+  --color-khov-ice: var(--khov-ice);
+  --color-khov-orange: var(--khov-orange);
+  --color-khov-ink: var(--khov-ink);
+  --color-khov-graphite: var(--khov-graphite);
+  --color-khov-stone: var(--khov-stone);
+  --color-khov-green: var(--khov-green);
+  --color-khov-red: var(--khov-red);
+}
+
+/*
+ * K. Hovnanian® Homes theme (khov.com). Anchors: Navy #072531 (darkest, text
+ * and dark surfaces), Slate #1a4251 (primary on light surfaces), Sky #89b8c9
+ * (primary button fill), Mist #e1edf1 (light brand surface, footer), Orange
+ * #cf5a12 (promo / "reserve now" accent).
+ */
+.site-theme {
+  --brand-950: #072531; /* Navy: utility bar, dark surfaces */
+  --brand-900: #0f3341;
+  --brand-800: #1a4251; /* Slate: primary links / buttons on light surfaces */
+  --brand-700: #2f6378;
+  --brand-600: #4a87a0;
+  --brand-500: #5ea4be; /* Sky dark: button hover */
+  --brand-400: #89b8c9; /* Sky: primary button fill */
+  --brand-300: #a9cad7;
+  --brand-200: #c4dbe4;
+  --brand-100: #e1edf1; /* Mist: light brand surface */
+  --brand-50: #f3f8fa; /* Ice: lightest wash */
+
+  --khov-navy: #072531;
+  --khov-slate: #1a4251;
+  --khov-sky: #89b8c9;
+  --khov-sky-dark: #5ea4be;
+  --khov-mist: #e1edf1;
+  --khov-ice: #f3f8fa;
+  --khov-orange: #cf5a12;
+  --khov-ink: #171a1c;
+  --khov-graphite: #50555a;
+  --khov-stone: #a5a9ac;
+  --khov-green: #57a144;
+  --khov-red: #ab1b1b;
+
+  /* Swap the fonts inside the site only (see app/layout.tsx). */
+  --font-display: var(--font-brand-display);
+  --font-body: var(--font-brand-body);
+
+  --background: #ffffff;
+  --foreground: var(--khov-ink);
+  color-scheme: light;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+.site-theme h1,
+.site-theme h2,
+.site-theme h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 
 @media (prefers-color-scheme: dark) {
