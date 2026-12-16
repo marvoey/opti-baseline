@@ -21,7 +21,8 @@ export const KhoStateMapBlockContentType = contentType({
   baseType: '_component',
   displayName: '[KHO] State Map',
   description: 'Interactive US map with a prompt, an Available states select and a Select a State button, driven by shared map states.',
-  compositionBehaviors: ['elementEnabled', 'sectionEnabled'],
+  // A block with an array property (States) must be sectionEnabled only: the CMS rejects elementEnabled.
+  compositionBehaviors: ['sectionEnabled'],
   mayContainTypes: [],
   properties: {
     Heading: { type: 'string', displayName: 'Heading', description: 'Prompt above the map, rendered as h2.', isLocalized: true, sortOrder: 10 },
