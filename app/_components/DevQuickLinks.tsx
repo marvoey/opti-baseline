@@ -2,10 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import DevQuickLinksMenu, { type QuickLink } from './DevQuickLinksMenu';
 
-// Top-level folders under app/ that are never listed (api, preview) ("[locale]" and other
-// dynamic / private / parallel folders are skipped by the walker itself).
-const EXCLUDED_ROOTS = new Set(['api', 'preview']);
-const HOME_LINK: QuickLink = { label: 'Home', href: '/' };
+// Route folders (relative to app/) whose pages are listed in the menu.
+const ROUTE_ROOTS = ['demo', 'admin'];
 const PAGE_FILE = /^page\.(tsx|ts|jsx|js|mdx)$/;
 // Route handlers (for example /demo/fx-guide, a self-contained HTML document) are listed too.
 const ROUTE_FILE = /^route\.(ts|js)$/;
@@ -21,7 +19,7 @@ const toLabel =(segment: string) =>
 // Walks a route folder under app/ and returns a link for every folder that contains a page or route file.
 // Route groups "(x)" don't affect the URL; private "_x" and dynamic "[x]" /
 // parallel "@x" folders are skipped since they can't be linked to directly.
-function collectLinks(dir: string, segments: string[]): QuickLink[] {
+function collectLinks(dir: string, root: string, segments: string[]): QuickLink[] {
   let entries: fs.Dirent[];
   try {
     entries = fs.readdirSync(dir, { withFileTypes: true });
@@ -45,9 +43,9 @@ function collectLinks(dir: string, segments: string[]): QuickLink[] {
 
   for (const entry of entries.filter((e) => e.isDirectory()).sort((a, b) => a.name.localeCompare(b.name))) {
     const { name } = entry;
-    if (/^[_@[]/.test(name) || (segments.length === 0 && EXCLUDED_ROOTS.has(name))) continue;
+    if (/^[_@[]/.test(name)) continue;
     const isGroup = name.startsWith('(') && name.endsWith(')');
-    links.push(...collectLinks(path.join(dir, name), isGroup ? segments : [...segments, name]));
+    links.push(...collectLinks(path.join(dir, name), root, isGroup ? segments : [...segments, name]));
   }
 
   return links;

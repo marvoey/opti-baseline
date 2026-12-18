@@ -2,6 +2,7 @@ import {
   config,
   initContentTypeRegistry,
   initDisplayTemplateRegistry,
+  BlankExperienceContentType,
   BlankSectionContentType,
 } from '@optimizely/cms-sdk';
 import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
@@ -57,8 +58,7 @@ config({
  * registered with the SDK below.
  */
 export const registeredContentTypes = [
-  // BlankExperience mirrors the CMS definition (see cms/BlankExperience.tsx);
-  // BlankSection is SDK-native.
+  // SDK-native types the CMS can send (e.g. during preview).
   BlankExperienceContentType,
   BlankSectionContentType,
   PageContentType,

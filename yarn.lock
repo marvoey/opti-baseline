@@ -1311,8 +1311,8 @@ __metadata:
   linkType: hard
 
 "@optimizely/optimizely-sdk@npm:^6.7.0":
-  version: 6.7.0
-  resolution: "@optimizely/optimizely-sdk@npm:6.7.0"
+  version: 6.7.1
+  resolution: "@optimizely/optimizely-sdk@npm:6.7.1"
   dependencies:
     decompress-response: "npm:^7.0.0"
     json-schema: "npm:^0.4.0"
@@ -1335,7 +1335,7 @@ __metadata:
       optional: true
     ua-parser-js:
       optional: true
-  checksum: 10c0/ac8e745d95d838a6a6b397cda3cb3be656e0a4b6be1e9f7b03a041cbfa04ed1c1518d262d00d8cf047a5c290aed7ce1ff8eb3376242bf3780026f778d35c0ad1
+  checksum: 10c0/ce598999c10247daa5576f235577bb777b4f24929cf05a941d5bafadb7b76eec2b6d90b5ed396ad8b809c45d3d92faae42f9938413d0fe1748cb26139d4e0095
   languageName: node
   linkType: hard
 
