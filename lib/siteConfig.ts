@@ -8,7 +8,7 @@
  * (public/use-case-1-ask-liberty.html, public/use-case-2-agent-portal.html).
  */
 
-export type NavLink = { label: string; href: string };
+export type NavLink = { label: string; href: string; external?: boolean };
 export type FooterColumn = { heading: string; links: NavLink[] };
 
 export const siteConfig = {

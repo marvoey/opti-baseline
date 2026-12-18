@@ -57,6 +57,7 @@ function forwardedHeaders(request: NextRequest): Headers {
 
 export async function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+  if (pathname === '/admin' || pathname.startsWith('/admin/')) return guardAdmin(request);
   const seg = firstSegment(pathname);
 
   // /admin and the static .html pages in public/ (the "Static pages" in the dev quick
