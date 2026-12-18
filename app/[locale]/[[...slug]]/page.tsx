@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import { DEFAULT_LOCALE, findLocale } from '@/lib/locales';
 import { siteOrigin } from '@/lib/siteHost';
 import { siteConfig } from '@/lib/siteConfig';
+import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
 import { headers } from 'next/headers';
 import { decideVariation } from '@/lib/experimentation';
@@ -158,7 +159,21 @@ const loadContent = cache(async (locale: string, slug: string[]) => {
   return served;
 });
 
-/** Per-page <title> from the CMS, falling back to the site name. */
+type PageSeo = {
+  MetaTitle?: string;
+  MetaDescription?: string;
+  Keywords?: string;
+  CanonicalUrl?: UrlValue;
+  RobotsDirectives?: string;
+  OgImageUrl?: UrlValue;
+  _metadata?: { displayName?: string };
+};
+
+/**
+ * Per-page SEO and social-preview tags from the CMS (MetaTitle, MetaDescription, Keywords,
+ * CanonicalUrl, RobotsDirectives, OgImageUrl), falling back to the brand defaults in siteConfig.
+ * The root layout supplies metadataBase, so relative paths below become absolute URLs.
+ */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug = [] } = await params;
   if (!findLocale(locale)) return { title: siteConfig.title };

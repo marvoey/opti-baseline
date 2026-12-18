@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { LOCALE_SEGMENTS } from '@/lib/locales';
+import { isAdminAuthorized, isAdminConfigured } from '@/lib/adminAuth';
 
 const DEFAULT_LOCALE = process.env.OPTIMIZELY_DEFAULT_LOCALE || 'en';
 const KNOWN_LOCALE_SEGMENTS = LOCALE_SEGMENTS;
@@ -13,8 +14,21 @@ function firstSegment(pathname: string): string {
   return pathname.split('/')[1] ?? '';
 }
 
+/** Password gate for /admin (HTTP Basic). Also covers its server actions. */
+function guardAdmin(request: NextRequest) {
+  if (!isAdminConfigured()) {
+    return new NextResponse('Admin is disabled: set ADMIN_PASSWORD to enable it.', { status: 503 });
+  }
+  if (isAdminAuthorized(request.headers.get('authorization'))) return NextResponse.next();
+  return new NextResponse('Authentication required.', {
+    status: 401,
+    headers: { 'WWW-Authenticate': 'Basic realm="Admin", charset="UTF-8"' },
+  });
+}
+
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+  if (pathname === '/admin' || pathname.startsWith('/admin/')) return guardAdmin(request);
   const seg = firstSegment(pathname);
 
   // Default-locale prefix is visible: redirect to the clean path (unchanged).
