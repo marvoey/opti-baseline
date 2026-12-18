@@ -1276,9 +1276,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@optimizely/cms-sdk@npm:2.2.0, @optimizely/cms-sdk@npm:^2.2.0":
-  version: 2.2.0
-  resolution: "@optimizely/cms-sdk@npm:2.2.0"
+"@optimizely/cms-sdk@npm:3.1.0":
+  version: 3.1.0
+  resolution: "@optimizely/cms-sdk@npm:3.1.0"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.0"
   peerDependencies:
@@ -1293,9 +1293,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@optimizely/optimizely-sdk@npm:^6.7.0":
-  version: 6.7.0
-  resolution: "@optimizely/optimizely-sdk@npm:6.7.0"
+"@optimizely/cms-sdk@npm:^2.2.0":
+  version: 2.2.0
+  resolution: "@optimizely/cms-sdk@npm:2.2.0"
+  dependencies:
+    "@opentelemetry/api": "npm:^1.9.0"
+  peerDependencies:
+    next: ">=14.0.0"
+    react: ">=19.0.0"
+  peerDependenciesMeta:
+    next:
+      optional: true
+    react:
+      optional: true
+  checksum: 10c0/ec907b8b84ec2316fc1d3605a9b237e31504bcdefecdc21605f0de353f0829f0c9834145900df20532931e4fa86efcb1a252417cf3647619ea1aeecb53dbd586
+  languageName: node
+  linkType: hard
+
+"@optimizely/optimizely-sdk@npm:^6.7.0, @optimizely/optimizely-sdk@npm:^6.7.1":
+  version: 6.7.1
+  resolution: "@optimizely/optimizely-sdk@npm:6.7.1"
   dependencies:
     decompress-response: "npm:^7.0.0"
     json-schema: "npm:^0.4.0"
@@ -1318,20 +1335,20 @@ __metadata:
       optional: true
     ua-parser-js:
       optional: true
-  checksum: 10c0/ac8e745d95d838a6a6b397cda3cb3be656e0a4b6be1e9f7b03a041cbfa04ed1c1518d262d00d8cf047a5c290aed7ce1ff8eb3376242bf3780026f778d35c0ad1
+  checksum: 10c0/ce598999c10247daa5576f235577bb777b4f24929cf05a941d5bafadb7b76eec2b6d90b5ed396ad8b809c45d3d92faae42f9938413d0fe1748cb26139d4e0095
   languageName: node
   linkType: hard
 
 "@optimizely/react-sdk@npm:^4.3.0":
-  version: 4.3.0
-  resolution: "@optimizely/react-sdk@npm:4.3.0"
+  version: 4.3.1
+  resolution: "@optimizely/react-sdk@npm:4.3.1"
   dependencies:
-    "@optimizely/optimizely-sdk": "npm:^6.7.0"
+    "@optimizely/optimizely-sdk": "npm:^6.7.1"
     tslib: "npm:^2.8.1"
     use-sync-external-store: "npm:^1.6.0"
   peerDependencies:
     react: ">=16.8.0"
-  checksum: 10c0/1f561d29ca8c57e0dffe21fe3db066f71ec68fd226570b22d402c8f62f152908931a2c34b251f27bbbfe3ebb253cfb3a0c94204657106de8076cc437b0edc028
+  checksum: 10c0/194480cc871bfad6aa71df8eed85fe88ac2788d542a142684503499e59e2a8fdaf087edf1ecda3e73d2f44e5af5bb0cea729c3b5372ae91d28eb9e9df3d2280e
   languageName: node
   linkType: hard
 
@@ -4693,7 +4710,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nextjs-banner@workspace:."
   dependencies:
-    "@optimizely/cms-cli": "npm:^2.0.0"
+    "@optimizely/cms-cli": "npm:^3.1.0"
     "@optimizely/cms-sdk": "npm:^2.2.0"
     "@optimizely/optimizely-sdk": "npm:^6.7.0"
     "@optimizely/react-sdk": "npm:^4.3.0"
