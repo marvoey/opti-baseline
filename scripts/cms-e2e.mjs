@@ -36,7 +36,6 @@ import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 import {
-  BlankExperienceContentType,
   BlankSectionContentType,
   config,
   getClient,
@@ -99,9 +98,10 @@ async function bootSdk() {
     console.log = realLog;
   }
   config({ apiKey: process.env.OPTIMIZELY_GRAPH_SINGLE_KEY, graphUrl: process.env.OPTIMIZELY_GRAPH_GATEWAY });
-  // IMPORTANT: the SDK-native Blank* types are registered in registry.ts, not defined in cms/*.tsx,
-  // so findMetaData never returns them. Without them getContentByPath silently returns [].
-  const all = [BlankExperienceContentType, BlankSectionContentType, ...contentTypes];
+  // IMPORTANT: the SDK-native BlankSection is registered in registry.ts, not defined in cms/*.tsx,
+  // so findMetaData never returns it (BlankExperience is defined in cms/BlankExperience.tsx, so it
+  // does come back). Without them getContentByPath silently returns [].
+  const all = [BlankSectionContentType, ...contentTypes];
   initContentTypeRegistry(all);
   return new Set(all.map((t) => t.key));
 }
