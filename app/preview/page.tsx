@@ -1,6 +1,6 @@
 import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
-import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
+import { PreviewComponent } from '@optimizely/cms-sdk/react/client';
 import Script from 'next/script';
 import SiteChrome from '@/app/_components/SiteChrome';
 import { demoSwitchEnabled, setAgentOverride } from '@/lib/agent/getAgent';
@@ -20,9 +20,8 @@ type Props = {
  * Site chrome is added here by <SiteChrome> (the catch-all gets it from
  * app/[locale]/layout), so portal content can get the portal header.
  *
- * Uses NextPreviewComponent from /react/nextjs (SDK v3+): soft-refreshes via
- * router.refresh() on save instead of a full reload, and retries CMS media with
- * the preview token (cmsUrl).
+ * Uses PreviewComponent from /react/client (the docs' NextPreviewComponent lives
+ * at @optimizely/cms-sdk/next, which is NOT exported in the installed v2.0.0).
  */
 /** The header for previewed portal content, chosen by page type (the preview URL says nothing about the page). */
 function previewChrome(typeName: string): 'signin' | 'agent' | 'plain' | 'portal' | undefined {
@@ -59,7 +58,7 @@ async function Page({ searchParams }: Props) {
   return (
     <SiteChrome force={previewChrome(typeName)}>
       <Script src={injectorSrc} strategy="afterInteractive" />
-      <NextPreviewComponent cmsUrl={process.env.OPTIMIZELY_CMS_URL} />
+      <PreviewComponent />
       {relativePath && (
         <a
           href={`http://localhost:${port}${relativePath}`}
