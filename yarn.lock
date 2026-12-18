@@ -1276,7 +1276,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@optimizely/cms-sdk@npm:3.1.0, @optimizely/cms-sdk@npm:^3.1.0":
+"@optimizely/cms-sdk@npm:3.1.0":
   version: 3.1.0
   resolution: "@optimizely/cms-sdk@npm:3.1.0"
   dependencies:
@@ -1290,6 +1290,23 @@ __metadata:
     react:
       optional: true
   checksum: 10c0/4a539de83ac1779fea5bea21eb3e58c5e1b5fab114196e52ccb55961580ed486cd8e08b3449d3e70aa8a5222a5a4b68d3996030adf9d1370f9ebcacd7c9b5f8f
+  languageName: node
+  linkType: hard
+
+"@optimizely/cms-sdk@npm:^2.0.0":
+  version: 2.2.0
+  resolution: "@optimizely/cms-sdk@npm:2.2.0"
+  dependencies:
+    "@opentelemetry/api": "npm:^1.9.0"
+  peerDependencies:
+    next: ">=14.0.0"
+    react: ">=19.0.0"
+  peerDependenciesMeta:
+    next:
+      optional: true
+    react:
+      optional: true
+  checksum: 10c0/ec907b8b84ec2316fc1d3605a9b237e31504bcdefecdc21605f0de353f0829f0c9834145900df20532931e4fa86efcb1a252417cf3647619ea1aeecb53dbd586
   languageName: node
   linkType: hard
 
@@ -4680,7 +4697,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "nextjs-banner@workspace:."
   dependencies:
-    "@optimizely/cms-cli": "npm:^2.0.0"
+    "@optimizely/cms-cli": "npm:^3.1.0"
     "@optimizely/cms-sdk": "npm:^2.0.0"
     "@optimizely/optimizely-sdk": "npm:6.7.0"
     "@tailwindcss/postcss": "npm:^4"

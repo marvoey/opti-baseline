@@ -53,7 +53,6 @@ function withVisitor(response: NextResponse, issued?: string): NextResponse {
 
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
-  if (pathname === '/admin' || pathname.startsWith('/admin/')) return guardAdmin(request);
   const seg = firstSegment(pathname);
 
   // /demo/* is excluded from the CMS locale routing below, but still needs the
