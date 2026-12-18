@@ -1,13 +1,14 @@
 /**
  * Site config — the single place to rebrand the non-colour chrome for a new
  * demo. Colours live in app/globals.css (the `@theme` token block); everything
- * else — site name, logo, nav links, footer columns, legal copy — lives here.
+ * else — site name, logo, header links, footer columns, legal copy — lives here.
+ * The primary nav itself comes from the CMS content tree (lib/navTree.ts).
  *
  * To stand up a new demo: edit this file, drop a new public/logo.svg, and tweak
  * the hex values in app/globals.css. No component edits required.
  */
 
-export type NavLink = { label: string; href: string };
+export type NavLink = { label: string; href: string; external?: boolean };
 export type FooterColumn = { heading: string; links: NavLink[] };
 
 export const siteConfig = {
@@ -18,6 +19,16 @@ export const siteConfig = {
   /** Default meta description. */
   description:
     'File with a Jackson Hewitt Tax Pro at 5,200+ offices and 2,600+ Walmart locations, or file online for a flat $25. Maximum Refund and 100% Accuracy Guarantees.',
+
+  /**
+   * Default social-share image (1200x630 JPEG) for og:image / twitter:image, used when a page has
+   * no "OG / Social Image URL" of its own. Built from the brand logo and colours by
+   * `node scripts/make-og-image.mjs` (see its header for --logo / --bg / --bar / --photo options).
+   * On rebrand, re-run the script and update `alt`.
+   */
+  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Optimizely' },
+  /** Twitter/X handle of the organisation (e.g. '@optimizely'), for twitter:site. Empty = omitted. */
+  twitterSite: '@optimizely',
 
   /** Header logo (place the asset in /public). */
   logoSrc: '/jh-logo.svg',
