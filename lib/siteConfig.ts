@@ -12,7 +12,7 @@
  * in-app route.
  */
 
-export type NavLink = { label: string; href: string };
+export type NavLink = { label: string; href: string; external?: boolean };
 export type FooterColumn = { heading: string; links: NavLink[] };
 export type SocialLink = { label: string; href: string; glyph: string };
 export type PromoBarConfig = { text: string; highlight: string; cta: string; href: string };

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import OptimizelyActivation from "./_components/OptimizelyActivation";
-import { QuickLinks } from "./_components/QuickLinks";
 import DevQuickLinks from "./_components/DevQuickLinks";
 import { siteConfig } from "@/lib/siteConfig";
+import { siteOrigin } from "@/lib/siteHost";
+import { parseOrigin } from "@/lib/seo";
 import "./globals.css";
 import "@/cms/registry";
 
