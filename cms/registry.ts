@@ -2,14 +2,13 @@ import {
   config,
   initContentTypeRegistry,
   initDisplayTemplateRegistry,
-  BlankExperienceContentType,
   BlankSectionContentType,
 } from '@optimizely/cms-sdk';
 import { initForms, initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
 import { requireEnv } from '@/lib/env';
 import { uliFormHandlers } from '@/app/_components/forms';
 
-import BlankExperience from './BlankExperience';
+import BlankExperience, { BlankExperienceContentType } from './BlankExperience';
 import BlankSection from './BlankSection';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
@@ -61,7 +60,8 @@ config({
  * registered with the SDK below.
  */
 export const registeredContentTypes = [
-  // SDK-native types the CMS can send (e.g. during preview).
+  // BlankExperience mirrors the CMS definition (see cms/BlankExperience.tsx);
+  // BlankSection is SDK-native.
   BlankExperienceContentType,
   BlankSectionContentType,
   PageContentType,
