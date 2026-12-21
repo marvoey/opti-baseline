@@ -45,7 +45,9 @@ console.log(`[run-next] Starting "next ${command}" on port ${port}`);
 const child = spawn(
   'next',
   [command, '-p', port, ...forwarded],
-  { cwd: ROOT, stdio: 'inherit', shell: false },
+  // On Windows `next` is a .cmd shim, which Node can only spawn through a shell.
+  // Args are validated above (numeric port) or come from the developer's own CLI.
+  { cwd: ROOT, stdio: 'inherit', shell: process.platform === 'win32' },
 );
 
 child.on('exit', (code, signal) => {
