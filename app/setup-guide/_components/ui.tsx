@@ -68,13 +68,14 @@ export function Step({
   meta,
   children,
 }: {
-  n: number;
+  /** A step number (anchor `#s7`), or a label such as "M1" for the manual setup page (anchor `#m1`). */
+  n: number | string;
   title: ReactNode;
   meta: ReactNode;
   children: ReactNode;
 }) {
   return (
-    <Card id={`s${n}`}>
+    <Card id={typeof n === 'number' ? `s${n}` : n.toLowerCase()}>
       <div className={s.stepHead}>
         <div className={s.num} aria-hidden="true">{n}</div>
         <div>

@@ -33,14 +33,25 @@ export const CHECKS = {
   'mac-s3': 'git --version shows a version number',
   'native-s3': 'git --version shows a version number',
   'wsl-s3': 'git --version shows a version number',
-  // Steps 4 to 8 (same for everyone)
-  s4: 'node -v shows v22.x.x',
-  s4b: 'node -v still shows v22 in a new terminal',
+  // Steps 4 to 6 (same for everyone)
+  s4: 'node -v shows v24.x.x',
+  s4b: 'node -v still shows v24 in a new terminal',
   s5: 'yarn --version shows 4.14.1',
   s6: 'All five lines look right',
+  // Steps 7 to 10: the Demo Manager (opti-baseline-mgr) sets up the project and connects it to the CMS
+  's7-mgr': 'The Demo Manager is open in my browser',
+  's8-base': 'The manager says “Your base code is ready”',
+  's9-access': 'My new key has all six rights (Read to Administer) on Root in Set Access Rights',
+  's9-settings': 'The manager says my settings file (.env) is in place',
+  's10-packages': 'The manager says the project’s packages are installed',
+  's10-connect': 'The manager says “Connected to your CMS”',
+  's10-site': 'The website starts from the manager and opens in my browser',
+  // Step 11
+  's11-install': 'Mark Desktop is installed and opens',
+  // Manual setup (the long way, on /setup-guide/manual-setup). Optional: listed in MANUAL_CHECK_IDS, so they
+  // are not counted in the progress bar. Their ids and meanings must not change: saved progress refers to them.
   s7: 'The project is open in VS Code, and the terminal prompt includes opti-baseline-main',
   's8-install': 'yarn install finished with “Done”',
-  // Steps 9 to 12: connect the project to the CMS and run it
   's9-env': 'A .env file is saved next to package.json',
   's10-single': 'My Single key is in .env (OPTIMIZELY_GRAPH_SINGLE_KEY)',
   's10-client': 'My Client ID and Secret are in .env, and it is saved',
@@ -48,8 +59,24 @@ export const CHECKS = {
   s11a: 'yarn cms:align connected: only Page and RichTextBlock are MISSING (no 401/403 error)',
   's11-push': 'yarn cms:push added them, and yarn cms:align now says passed',
   s11b: 'http://localhost:3034 loads in the browser',
-  's12-install': 'Mark Desktop is installed and opens',
 } as const;
+
+/**
+ * The tick boxes on the manual setup page. They stay valid (old saved progress and the facilitator view keep
+ * working) but are optional: the Demo Manager does these steps, so they don't count towards the progress bar
+ * or the "Continue" button.
+ */
+export const MANUAL_CHECK_IDS: ReadonlySet<string> = new Set([
+  's7',
+  's8-install',
+  's9-env',
+  's10-single',
+  's10-client',
+  's10-access',
+  's11a',
+  's11-push',
+  's11b',
+]);
 
 export type CheckId = keyof typeof CHECKS;
 
@@ -59,6 +86,9 @@ export type Shell = 'zsh' | 'bash';
 export type WinMode = 'native' | 'wsl';
 
 export const CHECK_IDS = Object.keys(CHECKS) as CheckId[];
+
+/** The tick boxes that count towards progress: every box except the optional manual-setup ones. */
+export const TRACKED_CHECK_IDS = CHECK_IDS.filter((id) => !MANUAL_CHECK_IDS.has(id));
 
 export const isCheckId = (id: unknown): id is CheckId => typeof id === 'string' && id in CHECKS;
 export const isOs = (v: unknown): v is Os => v === 'mac' || v === 'win';
@@ -73,7 +103,7 @@ export function appliesTo(id: CheckId, os: Os, winMode: WinMode = 'native'): boo
   return true;
 }
 
-/** Step number a tick box belongs to: 0 for "terminal basics", otherwise 1–12. */
+/** Step number a tick box belongs to: 0 for "terminal basics", otherwise 1–11. */
 export function stepOf(id: CheckId): number {
   const m = /(?:^|-)s(\d+)/.exec(id);
   return m ? Number(m[1]) : 0;
@@ -81,7 +111,7 @@ export function stepOf(id: CheckId): number {
 
 export function computeProgress(checked: Iterable<string>, os: Os, winMode: WinMode = 'native') {
   const done = new Set(checked);
-  const relevant = CHECK_IDS.filter((id) => appliesTo(id, os, winMode));
+  const relevant = TRACKED_CHECK_IDS.filter((id) => appliesTo(id, os, winMode));
   const ticked = relevant.filter((id) => done.has(id));
   const next = relevant.find((id) => !done.has(id));
   return {
@@ -108,7 +138,9 @@ const LEGACY_WSL_IDS: Record<string, CheckId> = {
   // "Get your API keys" became Step 10: "Check it works" (was 10) is now Step 11, "Mark Desktop" (was 11) is Step 12.
   s10a: 's11a',
   s10b: 's11b',
-  s11: 's12-install',
+  // The Demo Manager replaced Steps 7 to 11, so "Mark Desktop" is now Step 11 again.
+  s11: 's11-install',
+  's12-install': 's11-install',
 };
 
 type SavedProgress = { checks: string[]; os?: Os; shell?: Shell; winMode?: WinMode; updatedAt?: string };

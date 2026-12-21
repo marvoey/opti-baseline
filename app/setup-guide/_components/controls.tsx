@@ -90,10 +90,11 @@ export function ShellControl() {
   );
 }
 
-/** Progress through the guide's steps. Hidden on Create Custom Demos, which is not part of those steps. */
+/** Progress through the guide's steps. Hidden on Create Custom Demos, the manual setup page and the Quick start (which has its own gate), as they are not part of those steps. */
 export function Progress() {
   const { percent } = useGuide();
-  const onGuide = !usePathname().startsWith('/setup-guide/create-custom-demos');
+  const path = usePathname();
+  const onGuide = !['/setup-guide/create-custom-demos', '/setup-guide/manual-setup', '/setup-guide/quick-start'].some((p) => path.startsWith(p));
   if (!onGuide) return null;
   return (
     <div className={s.progress}>

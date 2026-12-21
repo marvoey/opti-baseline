@@ -4,9 +4,17 @@ import { Figure, FigureRow, Pin } from '../_components/Figure';
 import { Callout, Example, ModKey, Step } from '../_components/ui';
 
 /**
- * Step 10: where to get the three private values that go into the main .env, and how. Nothing else is typed here:
+ * Step 9 (and manual step M4): where to get the private values for the main .env, and how.
+ *
+ * Two modes, one set of CMS screens and screenshots:
+ *   'manager'  the main guide (Step 9). The reader pastes the values into the Demo Manager's settings form
+ *              (opti-baseline-mgr, EnvForm.tsx), which also asks for the CMS address and writes the .env file.
+ *              That form links here as /setup-guide#s9: keep the anchor in step with it.
+ *   'env'      the manual setup page (M4). The reader pastes the three keys into .env by hand, in VS Code.
+ *
+ * In the .env, nothing else is typed here:
  * PORT and the two CMS root IDs (HOME_PAGE_CONTENT_ID, ASSET_BASE_FOLDER_ID, the same in every CMS (SaaS)) already come
- * filled in from .env.example, which Step 9 copies.
+ * filled in from .env.example, which manual step M3 copies.
  *
  *   OPTIMIZELY_GRAPH_SINGLE_KEY      CMS > Settings > API Keys > Delivery Keys > Render Content > Single key
  *   OPTIMIZELY_CMS_CLIENT_ID         CMS > Settings > API Keys > Manage Content > Create API Key
@@ -22,24 +30,52 @@ import { Callout, Example, ModKey, Step } from '../_components/ui';
 
 const SHOTS = '/setup-guide/cms';
 
-export default function ApiKeys() {
+export default function ApiKeys({ mode = 'manager' }: { mode?: 'manager' | 'env' }) {
+  const env = mode === 'env';
   return (
-    <Step n={10} title="Get your API keys from the CMS" meta="About 10 min">
-      <p>
-        The <code>.env</code> file from Step 9 still has empty spots for the private keys. This step fills them. An{' '}
-        <b>API key</b> works like a password: it proves to the CMS that a program (your website, or a command) is allowed
-        to talk to it. You need three values from the CMS, and each one goes on its own line in your <code>.env</code>.
-      </p>
+    <Step n={env ? 'M4' : 9} title="Get your API keys from the CMS" meta="About 10 min">
+      {env ? (
+        <p>
+          The <code>.env</code> file from step M3 still has empty spots for the private keys. This step fills them. An{' '}
+          <b>API key</b> works like a password: it proves to the CMS that a program (your website, or a command) is
+          allowed to talk to it. You need three values from the CMS, and each one goes on its own line in your{' '}
+          <code>.env</code>.
+        </p>
+      ) : (
+        <>
+          <p>
+            The manager now needs to know how to reach your CMS. It asks for four values and keeps them private in a
+            settings file called <code>.env</code> on your laptop. An <b>API key</b> works like a password: it proves to
+            the CMS that a program (your website, or the manager) is allowed to talk to it. You copy three of the values
+            from the CMS, and the fourth is your CMS’s web address.
+          </p>
+          <p>
+            In the manager you’ll see a form called <b>Settings file</b> with four boxes. <b>Leave it open in its own
+            browser tab</b> and paste each value into it as you go.
+          </p>
+        </>
+      )}
 
       <table>
         <thead>
           <tr>
             <th>Value</th>
             <th>Where to find it in the CMS</th>
-            <th>Goes on this line of your .env</th>
+            <th>{env ? 'Goes on this line of your .env' : 'Goes in this box of the manager'}</th>
           </tr>
         </thead>
         <tbody>
+          {!env && (
+            <tr>
+              <td>
+                <b>CMS address</b>
+              </td>
+              <td>The address bar of your browser while you’re in the CMS. It starts with <code>https://app-</code>.</td>
+              <td>
+                <b>Your CMS address</b>
+              </td>
+            </tr>
+          )}
           <tr>
             <td>
               <b>Single key</b>
@@ -47,9 +83,7 @@ export default function ApiKeys() {
             <td>
               Settings → API Keys → Delivery Keys → Render Content → <b>Single key</b>. It’s already there: you only copy it.
             </td>
-            <td>
-              <code>OPTIMIZELY_GRAPH_SINGLE_KEY</code>
-            </td>
+            <td>{env ? <code>OPTIMIZELY_GRAPH_SINGLE_KEY</code> : <b>Single key</b>}</td>
           </tr>
           <tr>
             <td>
@@ -58,18 +92,14 @@ export default function ApiKeys() {
             <td>
               Settings → API Keys → Manage Content → <b>Create API Key</b>. You create it yourself.
             </td>
-            <td>
-              <code>OPTIMIZELY_CMS_CLIENT_ID</code>
-            </td>
+            <td>{env ? <code>OPTIMIZELY_CMS_CLIENT_ID</code> : <b>Client ID</b>}</td>
           </tr>
           <tr>
             <td>
               <b>Secret</b>
             </td>
             <td>Shown once, in the same window as the Client ID.</td>
-            <td>
-              <code>OPTIMIZELY_CMS_CLIENT_SECRET</code>
-            </td>
+            <td>{env ? <code>OPTIMIZELY_CMS_CLIENT_SECRET</code> : <b>Secret</b>}</td>
           </tr>
         </tbody>
       </table>
@@ -80,15 +110,28 @@ export default function ApiKeys() {
           start without it.
         </div>
         <div>
-          <b>The Client ID and Secret</b>A username and password for the tools. Commands such as{' '}
-          <code>yarn cms:align</code> and <code>yarn site:new</code> use them to sign in to the CMS.
+          <b>The Client ID and Secret</b>A username and password for the tools.{' '}
+          {env ? (
+            <>
+              Commands such as <code>yarn cms:align</code> and <code>yarn site:new</code> use them to sign in to the CMS.
+            </>
+          ) : (
+            <>The manager uses them to sign in to the CMS when it checks the connection and creates demo sites.</>
+          )}
         </div>
       </div>
 
-      <Callout kind="tip" title="You’ll switch between two windows">
-        The CMS is in your web browser, and your <code>.env</code> file is in VS Code. Copy in one window, then paste in the
-        other.
-      </Callout>
+      {env ? (
+        <Callout kind="tip" title="You’ll switch between two windows">
+          The CMS is in your web browser, and your <code>.env</code> file is in VS Code. Copy in one window, then paste in
+          the other.
+        </Callout>
+      ) : (
+        <Callout kind="tip" title="You’ll switch between two browser tabs">
+          The CMS is in one tab and the manager’s <b>Settings file</b> form is in another. Copy in one tab, then paste in
+          the other. The form checks each value as you go and tells you in plain words if something is wrong.
+        </Callout>
+      )}
       <Callout kind="tip" title="Can’t see the gear icon, or API Keys in the menu?">
         Creating API keys needs administrator access to your CMS. If you can’t find them below, ask the administrator of
         your CMS to give you that access, then come back to this step.
@@ -103,6 +146,12 @@ export default function ApiKeys() {
             home.optimizely.com
           </a>{' '}
           and open your Content Management System from there.
+          {!env && (
+            <>
+              {' '}
+              Copy the address from the address bar and paste it into the <b>Your CMS address</b> box in the manager.
+            </>
+          )}
         </li>
         <li>
           Look at the narrow bar of icons on the far left. Click the <b>gear icon</b> (Settings).
@@ -146,28 +195,35 @@ export default function ApiKeys() {
         Graph) is not needed. The green boxes hide the real values here. Yours shows them.
       </Figure>
 
-      <h3>b. Copy your Single key into .env</h3>
+      <h3>{env ? 'b. Copy your Single key into .env' : 'b. Copy your Single key into the manager'}</h3>
       <ol start={4}>
         <li>
           On the API Keys page, find <b>Delivery Keys</b>, then <b>Render Content</b>, then the row called{' '}
           <b>SINGLE KEY</b> (marker <Pin n={1} />). Double-click the long string of letters and numbers next to it to
           select it all. Then copy it (<ModKey /> <kbd>C</kbd>).
         </li>
-        <li>
-          Switch to VS Code and click the <code>.env</code> tab. Find the line that starts with{' '}
-          <code>OPTIMIZELY_GRAPH_SINGLE_KEY=</code>. Click right after the <code>=</code> and paste (<ModKey /> <kbd>V</kbd>
-          ). Then save with <ModKey /> <kbd>S</kbd>.
-        </li>
+        {env ? (
+          <li>
+            Switch to VS Code and click the <code>.env</code> tab. Find the line that starts with{' '}
+            <code>OPTIMIZELY_GRAPH_SINGLE_KEY=</code>. Click right after the <code>=</code> and paste (<ModKey />{' '}
+            <kbd>V</kbd>). Then save with <ModKey /> <kbd>S</kbd>.
+          </li>
+        ) : (
+          <li>
+            Switch to the manager’s tab, click the <b>Single key</b> box and paste (<ModKey /> <kbd>V</kbd>). The box shows
+            dots instead of the key. That’s on purpose.
+          </li>
+        )}
       </ol>
-      <ul>
-        <li>
-          If there’s already some text after the <code>=</code> (a placeholder), select it and replace it. Only your key
-          should be there.
-        </li>
-        <li>
-          Can’t find the line? Add it on a new line at the bottom of the file.
-        </li>
-      </ul>
+      {env && (
+        <ul>
+          <li>
+            If there’s already some text after the <code>=</code> (a placeholder), select it and replace it. Only your key
+            should be there.
+          </li>
+          <li>Can’t find the line? Add it on a new line at the bottom of the file.</li>
+        </ul>
+      )}
 
       <h3>c. Create your own API key (the Client ID and Secret)</h3>
       <ol start={6}>
@@ -207,19 +263,42 @@ export default function ApiKeys() {
         <b>8.</b> The <b>Save your Secret</b> window. The green boxes hide the real values here. Yours shows them.
       </Figure>
       <Callout kind="warn" title="The Secret is shown only once">
-        Don’t click <b>Done</b> until both values are pasted into <code>.env</code> and saved. Once you close this window,
-        the CMS can’t show the Secret again. If that happens, just create a new key (see{' '}
+        {env ? (
+          <>
+            Don’t click <b>Done</b> until both values are pasted into <code>.env</code> and saved.
+          </>
+        ) : (
+          <>
+            Don’t click <b>Done</b> until both values are pasted into the manager’s form.
+          </>
+        )}{' '}
+        Once you close this window, the CMS can’t show the Secret again. If that happens, just create a new key (see{' '}
         <a href="#help">Troubleshooting</a>).
       </Callout>
       <ol start={9}>
-        <li>
-          Click the copy icon next to <b>Client ID</b>. Switch to VS Code and paste it right after{' '}
-          <code>OPTIMIZELY_CMS_CLIENT_ID=</code> in your <code>.env</code>.
-        </li>
-        <li>
-          Go back to the CMS window, click the copy icon next to <b>Secret</b>, switch to VS Code and paste it right after{' '}
-          <code>OPTIMIZELY_CMS_CLIENT_SECRET=</code>. Save with <ModKey /> <kbd>S</kbd>.
-        </li>
+        {env ? (
+          <>
+            <li>
+              Click the copy icon next to <b>Client ID</b>. Switch to VS Code and paste it right after{' '}
+              <code>OPTIMIZELY_CMS_CLIENT_ID=</code> in your <code>.env</code>.
+            </li>
+            <li>
+              Go back to the CMS window, click the copy icon next to <b>Secret</b>, switch to VS Code and paste it right
+              after <code>OPTIMIZELY_CMS_CLIENT_SECRET=</code>. Save with <ModKey /> <kbd>S</kbd>.
+            </li>
+          </>
+        ) : (
+          <>
+            <li>
+              Click the copy icon next to <b>Client ID</b>. Switch to the manager’s tab and paste it into the{' '}
+              <b>Client ID</b> box.
+            </li>
+            <li>
+              Go back to the CMS tab, click the copy icon next to <b>Secret</b>, switch to the manager’s tab and paste it
+              into the <b>Secret</b> box. Don’t save anything yet: you do that in part d.
+            </li>
+          </>
+        )}
         <li>
           Only now, go back to the CMS and click <b>Done</b>. Your new key appears in the list under Manage Content, with
           the name you chose.
@@ -268,9 +347,13 @@ export default function ApiKeys() {
           numbers), not by the name you chose.
         </li>
         <li>
-          Find <b>your</b> key: type or paste the start of your Client ID in the search box (it’s on the{' '}
-          <code>OPTIMIZELY_CMS_CLIENT_ID=</code> line of your <code>.env</code>), then click your key in the list. It
-          now appears as a new row in the table.
+          Find <b>your</b> key: type or paste the start of your Client ID in the search box ({env ? (
+            <>
+              it’s on the <code>OPTIMIZELY_CMS_CLIENT_ID=</code> line of your <code>.env</code>
+            </>
+          ) : (
+            <>it’s in the <b>Client ID</b> box of the manager’s form</>
+          )}), then click your key in the list. It now appears as a new row in the table.
         </li>
         <li>
           In your key’s row, tick <b>all six boxes</b>: <b>READ</b>, <b>CREATE</b>, <b>CHANGE</b>, <b>DELETE</b>,{' '}
@@ -289,42 +372,73 @@ export default function ApiKeys() {
         keys, and all six columns are ticked in your key’s row. The green boxes hide real Client IDs and site names here.
         Yours shows them.
       </Figure>
-      <Check id="s10-access" />
+      <Check id={env ? 's10-access' : 's9-access'} />
 
-      <h3>d. Check your .env</h3>
-      <Example
-        label="How the three lines should look. The real values replace the words in < >. Don’t type this."
-        lines={[
-          'OPTIMIZELY_GRAPH_SINGLE_KEY=<your Single key>',
-          'OPTIMIZELY_CMS_CLIENT_ID=<your Client ID>',
-          'OPTIMIZELY_CMS_CLIENT_SECRET=<your Secret>',
-        ]}
-      />
-      <ul>
-        <li>
-          Each value sits right after the <code>=</code>: no space before or after it, and no quote marks.
-        </li>
-        <li>Nothing from the template is left after your value.</li>
-        <li>
-          Each value is on its own line, and the <code>.env</code> tab has no white dot (so it’s saved).
-        </li>
-      </ul>
-      <Check id="s10-single" />
-      <Check id="s10-client" />
+      {env ? (
+        <>
+          <h3>d. Check your .env</h3>
+          <Example
+            label="How the three lines should look. The real values replace the words in < >. Don’t type this."
+            lines={[
+              'OPTIMIZELY_GRAPH_SINGLE_KEY=<your Single key>',
+              'OPTIMIZELY_CMS_CLIENT_ID=<your Client ID>',
+              'OPTIMIZELY_CMS_CLIENT_SECRET=<your Secret>',
+            ]}
+          />
+          <ul>
+            <li>
+              Each value sits right after the <code>=</code>: no space before or after it, and no quote marks.
+            </li>
+            <li>Nothing from the template is left after your value.</li>
+            <li>
+              Each value is on its own line, and the <code>.env</code> tab has no white dot (so it’s saved).
+            </li>
+          </ul>
+          <Check id="s10-single" />
+          <Check id="s10-client" />
+        </>
+      ) : (
+        <>
+          <h3>d. Save them in the manager</h3>
+          <p>
+            Switch to the manager’s tab. All four boxes should now be filled in. Click <b>Create the .env file</b>. The
+            manager checks each value again, writes the file in your base code folder, and keeps it private on your laptop.
+          </p>
+          <ul>
+            <li>
+              The page then says <b>Your settings file (.env) is in place</b>. If a box shows a red note, fix that value
+              and click the button again.
+            </li>
+            <li>
+              The manager never shows your Single key or Secret again, but you can replace one later: open{' '}
+              <b>Details and edit</b> on that same banner.
+            </li>
+          </ul>
+          <Check id="s9-settings" />
+        </>
+      )}
 
-      <Callout kind="tip" title="What about the other lines in .env?">
-        You only need these three values. The other lines came with the template in Step 9. The port number and the two
-        content IDs are already filled in, and the rest can stay as they are.
-      </Callout>
+      {env && (
+        <Callout kind="tip" title="What about the other lines in .env?">
+          You only need these three values. The other lines came with the template in step M3. The port number and the two
+          content IDs are already filled in, and the rest can stay as they are.
+        </Callout>
+      )}
       <Callout kind="tip" title="Things on the API Keys page you don’t need">
-        The <b>Manage Graph</b> app key and secret, and the <b>Address</b> next to the Single key. Leave the{' '}
-        <code>OPTIMIZELY_GRAPH_GATEWAY</code> line alone: the project already knows the right address, and the one on this
-        page isn’t the full address it uses.
+        The <b>Manage Graph</b> app key and secret, and the <b>Address</b> next to the Single key.
+        {env && (
+          <>
+            {' '}
+            Leave the <code>OPTIMIZELY_GRAPH_GATEWAY</code> line alone: the project already knows the right address, and the
+            one on this page isn’t the full address it uses.
+          </>
+        )}
       </Callout>
       <Callout kind="warn" title="Treat your keys like passwords">
         Never paste them into chat or email, and blur them in any screenshot you share. If you share one by accident,
-        create a new key (part c), put its Client ID and Secret in <code>.env</code>, then remove the old key: on the API
-        Keys page, open the ⋯ menu at the end of the old key’s row.
+        create a new key (part c), put its Client ID and Secret in{' '}
+        {env ? <code>.env</code> : <>the manager (<b>Details and edit</b>)</>}, then remove the old key: on the API Keys
+        page, open the ⋯ menu at the end of the old key’s row.
       </Callout>
       <Callout kind="tip" title="A new key may need permission">
         A key with no access rights can’t do anything. If a later step says <code>403</code> or <i>forbidden</i>, go back to

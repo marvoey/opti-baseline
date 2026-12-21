@@ -87,7 +87,7 @@ const WRONG: { has: ReactNode; happens: ReactNode }[] = [
     ),
     happens: (
       <>
-        The main site opens at <code>http://localhost:3009</code> instead of <code>3034</code>, so the links in Step 11 don’t
+        The main site opens at <code>http://localhost:3009</code> instead of <code>3034</code>, so the links in step M5 don’t
         work.
       </>
     ),
@@ -105,10 +105,10 @@ const WRONG: { has: ReactNode; happens: ReactNode }[] = [
 export default function MainEnv() {
   return (
     <Card id="mainenv">
-      <div className={s.eyebrow}>Read before Step 9</div>
+      <div className={s.eyebrow}>Read before step M3</div>
       <h2>Why the main .env matters most</h2>
       <p>
-        The <code>.env</code> you add in Step 9 isn’t only for the main project. It’s the{' '}
+        The <code>.env</code> you add in step M3 (the Demo Manager makes the same file for you in Step 9) isn’t only for the main project. It’s the{' '}
         <b>parent of every demo site you create later</b>. When you run <code>yarn site:new:local</code>, the command reads this
         file, uses it to set up your new site in the CMS, and then writes your new site’s own <code>.env</code> for you.
       </p>
@@ -294,9 +294,9 @@ export default function MainEnv() {
         </table>
       </Help>
 
-      <Callout kind="ok" title="You build this file yourself, in two steps">
-        Step 9 copies the project’s template into your own <code>.env</code>. The port number and the two content IDs are
-        already filled in. <a href="#s10">Step 10</a> adds your private keys from the CMS. Please don’t change a line that
+      <Callout kind="ok" title="You build this file yourself, in two steps (the manager does both for you)">
+        Step M3 copies the project’s template into your own <code>.env</code>. The port number and the two content IDs are
+        already filled in. <a href="#m4">Step M4</a> adds your private keys from the CMS. Please don’t change a line that
         those two steps don’t mention.
       </Callout>
     </Card>

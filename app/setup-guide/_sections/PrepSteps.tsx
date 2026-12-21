@@ -1,11 +1,9 @@
 import s from '../setup-guide.module.css';
 import { Check, ShellSwitch, WinModeSwitch } from '../_components/controls';
-import { FolderInputs, FolderName, FolderTree, CloneCommands } from '../_components/FolderSetup';
 import { Callout, Cmd, Cmds, Example, Only, Step } from '../_components/ui';
 import { FACILITATOR } from '../_lib/contact';
-import { REPO_URL, SITE_ACCELERATOR_URL } from '../_lib/repo';
 
-/** Steps 1–8: installs, the project download and its packages. */
+/** Steps 1–6: install the tools on the laptop. Steps 7 and up are in SessionSteps.tsx (the Demo Manager). */
 
 // Shorthand for the two Windows variants.
 const N = { os: 'win', mode: 'native' } as const; // PowerShell (default)
@@ -57,7 +55,7 @@ export function NvmCommands() {
   );
 }
 
-const WINGET_FLAGS = '-e --source winget --accept-package-agreements --accept-source-agreements';
+export const WINGET_FLAGS = '-e --source winget --accept-package-agreements --accept-source-agreements';
 
 function Step1() {
   return (
@@ -342,14 +340,14 @@ function Step2() {
               what: 'Installs Git, the tool that downloads the project. Click Yes when Windows asks. It takes a few minutes.',
             },
             {
-              c: `winget install --id OpenJS.NodeJS.22 ${WINGET_FLAGS}`,
-              what: 'Installs Node.js 22, the engine that runs the website. Click Yes when Windows asks.',
+              c: `winget install --id OpenJS.NodeJS.24 ${WINGET_FLAGS}`,
+              what: 'Installs Node.js 24, the engine that runs the website. Click Yes when Windows asks.',
             },
           ]}
         />
-        <Example lines={['Found Node.js 22 [OpenJS.NodeJS.22] Version 22.23.5', 'Downloading https://nodejs.org/dist/…', 'Successfully installed']} />
+        <Example lines={['Found Node.js 24 [OpenJS.NodeJS.24] Version 24.22.3', 'Downloading https://nodejs.org/dist/…', 'Successfully installed']} />
         <Callout kind="tip" title="Already have Node.js on this laptop?">
-          The project needs version 22. If the Node.js command says a newer version is already installed, open{' '}
+          The tools in this guide need version 24. If the Node.js command says a newer version is already installed, open{' '}
           <b>Settings → Apps → Installed apps</b>, uninstall <b>Node.js</b>, then run that command again.
         </Callout>
         <p>When all three say “Successfully installed”:</p>
@@ -571,8 +569,8 @@ function Step4() {
       n={4}
       title={
         <>
-          <Only unix as="span">Install Node.js 22</Only>
-          <Only {...N} as="span">Check Node.js 22</Only>
+          <Only unix as="span">Install Node.js 24</Only>
+          <Only {...N} as="span">Check Node.js 24</Only>
         </>
       }
       meta={
@@ -584,7 +582,7 @@ function Step4() {
     >
       <Only unix>
         <p>
-          <b>Node.js</b> is the engine that runs the website on your laptop. The project needs version 22. You’ll install
+          <b>Node.js</b> is the engine that runs the website on your laptop. The tools in this guide need version 24. You’ll install
           it with a free helper called <b>nvm</b>, which{' '}
           <a href="https://nodejs.org/en/download" target="_blank" rel="noopener noreferrer">
             nodejs.org
@@ -623,47 +621,47 @@ function Step4() {
           </div>
         </details>
 
-        <h3>b. Install Node 22</h3>
+        <h3>b. Install Node 24</h3>
         <Cmds
           items={[
             {
-              c: 'nvm install 22',
+              c: 'nvm install 24',
               what: (
                 <>
-                  Downloads and installs Node 22. It takes about a minute and ends with a line like{' '}
-                  <code>Now using node v22.21.1</code>.
+                  Downloads and installs Node 24. It takes about a minute and ends with a line like{' '}
+                  <code>Now using node v24.22.3</code>.
                 </>
               ),
             },
             {
-              c: 'nvm alias default 22',
+              c: 'nvm alias default 24',
               what: (
                 <>
-                  Makes Node 22 the default in every new terminal. It prints a line starting with{' '}
-                  <code>{'default -> 22'}</code>.
+                  Makes Node 24 the default in every new terminal. It prints a line starting with{' '}
+                  <code>{'default -> 24'}</code>.
                 </>
               ),
             },
             { c: 'node -v', what: 'Shows your Node version.' },
           ]}
         />
-        <Example lines={['v22.21.1']} />
+        <Example lines={['v24.22.3']} />
         <p>
-          Any number starting with <code>v22.</code> is fine.
+          Any number starting with <code>v24.</code> is fine.
         </p>
       </Only>
 
       <Only {...N}>
         <p>
-          <b>Node.js</b> is the engine that runs the website on your laptop. The project needs version 22, which you
+          <b>Node.js</b> is the engine that runs the website on your laptop. The tools in this guide need version 24, which you
           installed in Step 2. Click inside VS Code’s terminal and run:
         </p>
         <Cmd c="node -v" what="Shows your Node version." />
-        <Example lines={['v22.23.5']} />
+        <Example lines={['v24.22.3']} />
         <p>
-          Any number starting with <code>v22.</code> is fine.
+          Any number starting with <code>v24.</code> is fine.
         </p>
-        <Callout kind="tip" title="Shows v20, v24 or another number, or “node is not recognized”?">
+        <Callout kind="tip" title="Shows v20, v22 or another number, or “node is not recognized”?">
           <b>Another number:</b> a different Node.js on your laptop is taking priority. Open{' '}
           <b>Settings → Apps → Installed apps</b>, uninstall every <b>Node.js</b>, then run the Node command from Step 2
           again and open a new VS Code window. <b>Not recognized:</b> close VS Code completely (<b>File → Exit</b>) and open
@@ -676,7 +674,7 @@ function Step4() {
       </h3>
       <p>
         Open a fresh terminal: click the <b>+</b> at the top right of the terminal panel. In the new terminal, run{' '}
-        <code>node -v</code> again. If it still shows <code>v22…</code>, you’re all set.{' '}
+        <code>node -v</code> again. If it still shows <code>v24…</code>, you’re all set.{' '}
         <Only unix as="span">
           If it says <i>command not found</i>, see the first item in <a href="#help">Troubleshooting</a>.
         </Only>
@@ -783,10 +781,10 @@ function Step6() {
           what="Prints five lines, one for each thing you set up."
         />
         <Only os="mac">
-          <Example lines={['/bin/zsh', 'git version 2.39.5 (Apple Git-154)', 'v22.21.1', '4.14.1', 'node-modules']} />
+          <Example lines={['/bin/zsh', 'git version 2.39.5 (Apple Git-154)', 'v24.22.3', '4.14.1', 'node-modules']} />
         </Only>
         <Only {...W}>
-          <Example lines={['/bin/bash', 'git version 2.43.0', 'v22.21.1', '4.14.1', 'node-modules']} />
+          <Example lines={['/bin/bash', 'git version 2.43.0', 'v24.22.3', '4.14.1', 'node-modules']} />
         </Only>
         <table>
           <thead>
@@ -814,7 +812,7 @@ function Step6() {
             <tr>
               <td>3 · Node</td>
               <td>
-                Starts with <code>v22.</code>
+                Starts with <code>v24.</code>
               </td>
               <td>
                 Redo Step 4, or see <a href="#help">Troubleshooting</a>
@@ -844,7 +842,7 @@ function Step6() {
           c="git --version; node -v; yarn --version; yarn config get nodeLinker"
           what="Prints four lines, one for each thing you set up."
         />
-        <Example lines={['git version 2.56.1.windows.1', 'v22.23.5', '4.14.1', 'node-modules']} />
+        <Example lines={['git version 2.56.1.windows.1', 'v24.22.3', '4.14.1', 'node-modules']} />
         <table>
           <thead>
             <tr>
@@ -864,7 +862,7 @@ function Step6() {
             <tr>
               <td>2 · Node</td>
               <td>
-                Starts with <code>v22.</code>
+                Starts with <code>v24.</code>
               </td>
               <td>
                 Redo Step 2 (the Node.js command), or see <a href="#help">Troubleshooting</a>
@@ -890,143 +888,8 @@ function Step6() {
       </Only>
 
       <p>
-        All the tools are installed. <b>One more step:</b> download the project.
+        All the tools are installed. <b>Next:</b> download the Demo Manager. It does the rest of the setup for you.
       </p>
-    </Step>
-  );
-}
-
-function Step7() {
-  return (
-    <Step n={7} title="Download the project" meta="About 2 min">
-      <p>
-        Now download the project from GitHub. Developers call this <i>cloning</i>.
-      </p>
-      <h3>What you’re downloading</h3>
-      <p>
-        The project is called <b>opti-baseline</b>. It lives in a <b>GitHub repository</b> (a <i>repo</i>): an online
-        folder that stores a project’s files and their full history. This one holds a ready-made website that shows its
-        content from Optimizely CMS (SaaS). It’s the clean starting point for every demo site you’ll build: each demo site you
-        create later is its own copy of it, with its own folder and settings.
-      </p>
-      <p>
-        You can look at it any time:{' '}
-        <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
-          {REPO_URL.replace('https://', '')}
-        </a>
-        . It’s public, so you don’t need a GitHub account to open it or to download it.
-      </p>
-      <Callout kind="tip" title="Already know Site Accelerator?">
-        Site Accelerator is Optimizely’s demo project, in this repo:{' '}
-        <a href={SITE_ACCELERATOR_URL} target="_blank" rel="noopener noreferrer">
-          {SITE_ACCELERATOR_URL.replace('https://', '')}
-        </a>
-        . The code in opti-baseline is different, but it uses the same Next.js base. Once you’re comfortable with this
-        process, you can apply the same steps to Site Accelerator if you like. For now, just use opti-baseline.
-      </Callout>
-      <h3>Choose your folder names</h3>
-      <p>
-        The tools you’ll use later rely on this folder layout, so it’s worth a minute.
-      </p>
-      <FolderInputs />
-      <FolderTree />
-      <ul>
-        <li>
-          <b>
-            <code>
-              <FolderName which="container" />
-            </code>
-          </b>{' '}
-          is the one folder that holds everything. The main project goes in it now. Later, every demo site you create gets
-          its own folder in it too.
-        </li>
-        <li>
-          <b>
-            <code>
-              <FolderName which="main" />
-            </code>
-          </b>{' '}
-          is the folder for the main project. Pick a name you won’t use for a customer, because demo sites are created{' '}
-          <b>next to this one</b>, not inside it.
-        </li>
-      </ul>
-      <p>
-        The commands below use your names. Run these four commands in VS Code’s terminal, in order:
-      </p>
-      <CloneCommands />
-      <ol>
-        <li>
-          A new VS Code window opens with the project’s files listed on the left. If it asks{' '}
-          <i>“Do you trust the authors of the files in this folder?”</i>, click <b>Yes, I trust the authors</b>.
-        </li>
-        <li>You can close the old VS Code window. Use the new one from now on.</li>
-        <li>
-          In the new window, open the terminal: <b>Terminal → New Terminal</b> (
-          <a href="#vscode">where is that?</a>). The prompt should include <code>opti-baseline-main</code>.
-        </li>
-      </ol>
-      <Only os="mac">
-        <Callout kind="tip" title="Seeing “code: command not found”?">
-          Redo the “Shell Command” part of Step 2, then try the last command again.
-        </Callout>
-      </Only>
-      <Only {...N}>
-        <Callout kind="warn" title="Keep it out of OneDrive">
-          Don’t move this folder into <b>Documents</b>, <b>Desktop</b> or anywhere OneDrive syncs. The project has
-          thousands of small files and syncing them makes everything slow. <code>
-            C:\Users\you\
-            <FolderName which="container" />
-          </code> is the right
-          place.
-        </Callout>
-        <Callout kind="tip" title="Seeing “code is not recognized”?">
-          Close VS Code completely (<b>File → Exit</b>), open it again from the Start menu and open a new terminal. Then
-          run the last command again.
-        </Callout>
-      </Only>
-      <Only {...W}>
-        <Callout kind="warn" title="Check the bottom-left corner">
-          It should still say <b>WSL: Ubuntu</b>. This keeps the project inside Ubuntu, where it runs fast.
-        </Callout>
-      </Only>
-      <Check id="s7" />
-    </Step>
-  );
-}
-
-function Step8() {
-  return (
-    <Step n={8} title="Install the project’s packages" meta="2–5 min">
-      <p>
-        In VS Code’s terminal (the prompt should include <code>opti-baseline-main</code>), run:
-      </p>
-      <Cmd
-        c="yarn install"
-        what="Downloads all the building blocks the website needs. It takes 2–5 minutes and prints a lot of text. Leave it alone until it finishes."
-      />
-      <Example lines={['➤ YN0000: · Yarn 4.14.1', '…', '➤ YN0000: · Done with warnings in 1m 12s']} />
-      <ul>
-        <li>
-          <b>You’re done</b> when the last line says <i>Done</i> (with or without “with warnings”) and the prompt comes
-          back.
-        </li>
-        <li>
-          <b>Yellow lines and warnings are normal.</b> Red lines that say <i>error</i> are not, so check{' '}
-          <a href="#help">Troubleshooting</a>.
-        </li>
-        <li>
-          A new folder called <code>node_modules</code> appears in the Explorer. Don’t open or change it.
-        </li>
-        <Only {...N} as="li">
-          <b>On some Windows laptops it takes longer</b>, for example when antivirus software checks each new file. Be
-          patient and wait for the last line.
-        </Only>
-      </ul>
-      <Check id="s8-install" />
-      <Callout kind="ok" title="That’s the prep done.">
-        Your laptop is ready. <a href="#connect">Carry on with Step 9</a>, where you’ll set up your settings file and get
-        your keys from the CMS.
-      </Callout>
     </Step>
   );
 }
@@ -1040,8 +903,6 @@ export default function PrepSteps() {
       <Step4 />
       <Step5 />
       <Step6 />
-      <Step7 />
-      <Step8 />
     </>
   );
 }

@@ -11,7 +11,8 @@ const by = (mac: ReactNode, native: ReactNode, wsl: ReactNode = mac) => (
   </>
 );
 
-export type TocItem = { href: string; n?: number; label: ReactNode };
+/** `n` is a step number, or a label such as "M1" on the manual setup page. */
+export type TocItem = { href: string; n?: number | string; label: ReactNode };
 
 /** The contents of the guide page. */
 const GUIDE_ITEMS: TocItem[] = [
@@ -24,14 +25,12 @@ const GUIDE_ITEMS: TocItem[] = [
   { href: '#s4', n: 4, label: by('Install Node.js', 'Check Node.js', 'Install Node.js') },
   { href: '#s5', n: 5, label: 'Install Yarn' },
   { href: '#s6', n: 6, label: 'Final check' },
-  { href: '#s7', n: 7, label: 'Download the project' },
-  { href: '#s8', n: 8, label: 'Install packages' },
-  { href: '#connect', label: 'Next: connect to the CMS' },
-  { href: '#mainenv', label: 'Why the main .env matters' },
-  { href: '#s9', n: 9, label: 'Add your .env file' },
-  { href: '#s10', n: 10, label: 'Get your API keys' },
-  { href: '#s11', n: 11, label: 'Check it works' },
-  { href: '#s12', n: 12, label: 'Install Mark Desktop' },
+  { href: '#manager', label: 'Next: the Demo Manager' },
+  { href: '#s7', n: 7, label: 'Get the Demo Manager' },
+  { href: '#s8', n: 8, label: 'Download the base project' },
+  { href: '#s9', n: 9, label: 'Get your API keys' },
+  { href: '#s10', n: 10, label: 'Install, connect and run' },
+  { href: '#s11', n: 11, label: 'Install Mark Desktop' },
   { href: '#recap', label: 'What you’ve done' },
   { href: '#rules', label: 'Ground rules' },
   { href: '#help', label: 'Troubleshooting' },

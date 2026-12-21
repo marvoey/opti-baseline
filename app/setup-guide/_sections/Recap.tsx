@@ -3,7 +3,8 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import s from '../setup-guide.module.css';
-import { appliesTo, CHECK_IDS, stepOf } from '../_lib/checks';
+import { appliesTo, stepOf, TRACKED_CHECK_IDS } from '../_lib/checks';
+import { MGR_BASE_FOLDER, MGR_FOLDER } from '../_lib/repo';
 import { useGuide } from '../_components/GuideProvider';
 import { useReadiness } from '../_components/readiness';
 import { Card } from '../_components/ui';
@@ -12,13 +13,13 @@ import { Card } from '../_components/ui';
 function useStepDone() {
   const { checks, os, winMode } = useGuide();
   return (n: number) => {
-    const ids = CHECK_IDS.filter((id) => stepOf(id) === n && appliesTo(id, os, winMode));
+    const ids = TRACKED_CHECK_IDS.filter((id) => stepOf(id) === n && appliesTo(id, os, winMode));
     return ids.length > 0 && ids.every((id) => checks.has(id));
   };
 }
 
 /**
- * The wrap-up after Step 12: what the reader has set up, in their own terms (their computer, terminal and
+ * The wrap-up after Step 11: what the reader has set up, in their own terms (their computer, terminal and
  * folder names), with a tick for each part they have finished. The button to "Create Custom Demos" opens when
  * every box is ticked.
  */
@@ -47,7 +48,7 @@ export default function Recap() {
       ? []
       : [
           { step: 3, text: 'You installed Git.' },
-          { step: 4, text: 'You installed Node.js 22.' },
+          { step: 4, text: 'You installed Node.js 24.' },
         ]),
     { step: 5, text: 'You installed Yarn.' },
     { step: 6, text: 'You checked that all the tools work together.' },
@@ -55,15 +56,24 @@ export default function Recap() {
       step: 7,
       text: (
         <>
-          You downloaded the project into <code>~/{folders.container}/{folders.main}</code>.
+          You downloaded the Demo Manager into <code>~/{folders.container}/{MGR_FOLDER}</code> and opened it.
         </>
       ),
     },
-    { step: 8, text: 'You installed the packages the project needs.' },
-    { step: 9, text: <>You added your <code>.env</code> settings file.</> },
-    { step: 10, text: 'You created your CMS API keys and put them in that file.' },
-    { step: 11, text: 'You connected the project to your CMS, added the missing content types and opened the site on your laptop.' },
-    { step: 12, text: 'You installed Mark Desktop.' },
+    {
+      step: 8,
+      text: (
+        <>
+          The manager downloaded the base project into <code>~/{folders.container}/{MGR_BASE_FOLDER}</code>.
+        </>
+      ),
+    },
+    { step: 9, text: <>You created your CMS API keys and saved them in the manager’s settings file (<code>.env</code>).</> },
+    {
+      step: 10,
+      text: 'The manager installed the project’s packages, connected it to your CMS, added the missing content types and started the website.',
+    },
+    { step: 11, text: 'You installed Mark Desktop.' },
   ];
 
   return (
@@ -88,7 +98,9 @@ export default function Recap() {
       </ul>
       <p>
         With this in place you can create as many demo sites as you like. Each one gets its own folder, its own settings
-        and its own pages in your CMS, and the main project folder is only ever used as the starting point.
+        and its own pages in your CMS, and the base project is only ever used as the starting point.
+        Curious how it works under the hood? The <Link href="/setup-guide/manual-setup">manual setup page</Link> shows
+        every step the manager did for you, as commands.
       </p>
       {ready ? (
         <Link className={s.primaryLink} href="/setup-guide/create-custom-demos">

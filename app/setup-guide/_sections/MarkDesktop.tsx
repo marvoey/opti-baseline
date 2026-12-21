@@ -9,7 +9,7 @@ const N = { os: 'win', mode: 'native' } as const; // PowerShell (default)
 const W = { os: 'win', mode: 'wsl' } as const; // WSL (advanced)
 
 /**
- * Set up Mark Desktop, on the Create Custom Demos page. Installing it is Step 12 of the guide (MarkInstall.tsx).
+ * Set up Mark Desktop, on the Create Custom Demos page. Installing it is Step 11 of the guide (MarkInstall.tsx).
  * Here, in order: log in and select the CMS product instance (a), then add the project folder as a Workspace (b).
  */
 export default function MarkDesktop() {
@@ -18,7 +18,7 @@ export default function MarkDesktop() {
       <h2>Set up Mark Desktop</h2>
       <div className={s.meta}>About 5 min</div>
       <p>
-        You installed Mark Desktop in <Link href="/setup-guide#s12">Step 12</Link>. Now tell it which CMS to use, and give
+        You installed Mark Desktop in <Link href="/setup-guide#s11">Step 11</Link>. Now tell it which CMS to use, and give
         it your demo site’s folder.
       </p>
 
@@ -48,9 +48,9 @@ export default function MarkDesktop() {
         <Pin n={1} /> <b>Select Product Instance</b>, top right: choose your CMS here. <Pin n={2} /> <b>Workspaces</b>,
         above the chat box: you’ll use it in part b.
       </Figure>
-      <Callout kind="warn" title="Pick the CMS from Step 10">
+      <Callout kind="warn" title="Pick the CMS from Step 9">
         Your organization may have several product instances, for example other CMSs or Web Experimentation. Choose the
-        CMS you got your API keys from in Step 10. Its name is shown in the bar at the top of the CMS, after{' '}
+        CMS you got your API keys from in Step 9. Its name is shown in the bar at the top of the CMS, after{' '}
         <i>Content Management System</i>, for example <i>Content Management System (jsmith001: Production)</i>. While the
         button still says <b>Select Product Instance</b>, no instance is chosen yet.
       </Callout>

@@ -1,10 +1,11 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import s from '../setup-guide.module.css';
 import { FACILITATOR } from '../_lib/contact';
 import { Check } from '../_components/controls';
 import { Callout, Card, Only, StopKey } from '../_components/ui';
 
-const CHIPS = ['Optimizely CMS (SaaS) only', 'VS Code', 'Git', 'Node.js 22', 'Yarn 4', 'About 1 hour'];
+const CHIPS = ['Optimizely CMS (SaaS) only', 'VS Code', 'Git', 'Node.js 24', 'Yarn 4', 'About 1 hour'];
 
 export function Hero() {
   return (
@@ -34,6 +35,11 @@ export function BeforeYouStart() {
     <Card id="start">
       <h2>Before you start</h2>
 
+      <Callout kind="tip" title="Not used to a terminal? Try the Quick start">
+        <Link href="/setup-guide/quick-start">The Quick start</Link> is a shorter, simpler version of Steps 1–6 for
+        Windows and Mac. It uses the same tick boxes, so you can switch between the two at any time.
+      </Callout>
+
       <Callout kind="warn" title="This guide is for Optimizely CMS (SaaS) only">
         The project and every step here are built for <b>Optimizely CMS (SaaS)</b>, the cloud-hosted CMS. It does{' '}
         <b>not</b> work with <b>Optimizely CMS (PaaS)</b>, the older .NET version that is installed and hosted
@@ -44,10 +50,10 @@ export function BeforeYouStart() {
       <h3>What you’ll do</h3>
       <ol>
         <li>
-          <b>Install four free tools, download the project and install its packages</b> (Steps 1–8).
+          <b>Install four free tools on your laptop</b> (Steps 1–6).
         </li>
         <li>
-          <b>Connect the project to the CMS and run it</b> (Steps 9–12).
+          <b>Download the Demo Manager, and let it set up the project, connect it to the CMS and run it</b> (Steps 7–11).
         </li>
       </ol>
 
@@ -73,11 +79,11 @@ export function BeforeYouStart() {
           <Only os="mac" as="span">One Apple download in Step 3 can take a while.</Only>
         </li>
         <li>
-          <b>Nothing for the CMS yet.</b> In Steps 9–12 you’ll copy a settings template into your own{' '}
-          <code>.env</code> file and get your private keys from the CMS. That needs administrator access to the CMS.
+          <b>Nothing for the CMS yet.</b> In Step 9 you’ll get your private keys from the CMS and paste them into
+          the Demo Manager, which keeps them safe in a settings file on your laptop. That needs administrator access to the CMS.
         </li>
         <li>
-          <b>Your Optimizely account.</b> In Step 12 you’ll install the <b>Mark Desktop</b> app. You’ll sign in to it later, on the Create Custom Demos page.
+          <b>Your Optimizely account.</b> In Step 11 you’ll install the <b>Mark Desktop</b> app. You’ll sign in to it later, on the Create Custom Demos page.
           Nothing to install for it before then.
         </li>
       </ul>

@@ -102,7 +102,7 @@ export default function VsCodeTerminal() {
           <b>A · Activity Bar</b>The column of icons on the far left. The top one (two sheets of paper) shows your files.
         </div>
         <div>
-          <b>B · Explorer</b>The list of the project’s files and folders. It appears once you open the project in Step 7.
+          <b>B · Explorer</b>The list of the project’s files and folders. It appears once you open the Demo Manager’s folder in Step 7.
         </div>
         <div>
           <b>C · Editor</b>Where a file opens when you click it. You won’t need to change any code.

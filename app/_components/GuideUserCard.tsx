@@ -1,4 +1,4 @@
-import { CHECKS, appliesTo, computeProgress, isCheckId, CHECK_IDS } from '@/app/setup-guide/_lib/checks';
+import { CHECKS, MANUAL_CHECK_IDS, appliesTo, computeProgress, isCheckId, CHECK_IDS } from '@/app/setup-guide/_lib/checks';
 import { getUserByKey } from '@/lib/guide/users';
 
 /**
@@ -44,7 +44,10 @@ export default async function GuideUserCard({ content }: Props) {
   const winMode = user.progress.winMode ?? 'native';
   const ticked = new Set(user.progress.checks.filter(isCheckId));
   const progress = computeProgress(ticked, os, winMode);
-  const steps = CHECK_IDS.filter((id) => appliesTo(id, os, winMode));
+  // The counted boxes, plus any optional manual-setup box this person ticked.
+  const steps = CHECK_IDS.filter(
+    (id) => appliesTo(id, os, winMode) && (!MANUAL_CHECK_IDS.has(id) || ticked.has(id)),
+  );
   const computer =
     os === 'mac'
       ? `macOS${user.progress.shell ? ` · ${user.progress.shell}` : ''}`

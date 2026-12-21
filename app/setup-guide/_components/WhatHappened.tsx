@@ -57,7 +57,7 @@ export default function WhatHappened({ container }: { container?: string }) {
           <code>{prefix}</code>, the port number, and a new random token.
         </li>
         <li>
-          <b>The project’s packages</b>, installed in the new folder, as in Step 8, so the site is ready to run.
+          <b>The project’s packages</b>, installed in the new folder, as the manager did for the base project in Step 10, so the site is ready to run.
         </li>
       </ul>
 

@@ -6,13 +6,13 @@ const MARK_DOWNLOAD = 'https://www.optimizely.com/downloads/ai';
 const MARK_DOCS = 'https://docs.optimizely.com/agent-platform/docs/mark-desktop-app';
 
 /**
- * Step 12: install Mark Desktop. Logging in, choosing the CMS instance and adding the project folder are in
+ * Step 11: install Mark Desktop. Logging in, choosing the CMS instance and adding the project folder are in
  * MarkDesktop.tsx on the Create Custom Demos page. Source: the Mark Desktop app docs (MARK_DOCS) and the download
  * page (MARK_DOWNLOAD), which offers Windows, Mac and Linux downloads.
  */
 export default function MarkInstall() {
   return (
-    <Step n={12} title="Install Mark Desktop" meta="About 5 min">
+    <Step n={11} title="Install Mark Desktop" meta="About 5 min">
       <p>
         <b>Mark Desktop</b> is the Mark app for your computer. Unlike Mark in a web browser, it can work with files on your
         laptop, so Mark can read your project and help build your demo site. In this step you install it. You log in and give it
@@ -56,7 +56,7 @@ export default function MarkInstall() {
         </a>
         .
       </p>
-      <Check id="s12-install" />
+      <Check id="s11-install" />
     </Step>
   );
 }

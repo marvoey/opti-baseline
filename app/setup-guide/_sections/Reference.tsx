@@ -185,7 +185,7 @@ export function Troubleshooting() {
           <p>
             Open the <b>Microsoft Store</b>, search for <b>App Installer</b> and click <b>Update</b> (or <b>Get</b>). Then
             open a new PowerShell window and run <code>winget --version</code> again. On a work laptop, IT may have removed
-            it: ask them to install <b>App Installer</b>, or download VS Code, Git and Node.js 22 from their websites
+            it: ask them to install <b>App Installer</b>, or download VS Code, Git and Node.js 24 from their websites
             instead.
           </p>
         </Help>
@@ -294,7 +294,7 @@ export function Troubleshooting() {
             <a href="#s4">Step 4a</a> again. The commands there change to match the switch.
           </p>
           <p>
-            Then run <code>nvm alias default 22</code> and open a new terminal. For reference, the settings file for each
+            Then run <code>nvm alias default 24</code> and open a new terminal. For reference, the settings file for each
             combination is:
           </p>
           <ShellFileTable />
@@ -303,13 +303,13 @@ export function Troubleshooting() {
         <Help
           q={
             <>
-              <code>node -v</code> doesn’t show v22
+              <code>node -v</code> doesn’t show v24
             </>
           }
         >
-          <Cmds items={[{ c: 'nvm use 22' }, { c: 'nvm alias default 22' }]} />
+          <Cmds items={[{ c: 'nvm use 24' }, { c: 'nvm alias default 24' }]} />
           <p>
-            Open a new terminal and run <code>node -v</code> again. If it still isn’t v22, another copy of Node on your
+            Open a new terminal and run <code>node -v</code> again. If it still isn’t v24, another copy of Node on your
             laptop is getting in the way. Ask {FACILITATOR} for help.
           </p>
         </Help>
@@ -396,11 +396,13 @@ export function Troubleshooting() {
         }
       >
         <p>
-          <code>401</code> usually means the Client ID or Secret in your <code>.env</code> was copied wrongly. Check those
-          two lines against <a href="#s10">Step 10</a>: nothing missing, no spaces and no quote marks. <code>403</code>{' '}
-          usually means your key hasn’t been given access rights yet. Go back to “Give your new key
-          full access” in <a href="#s10">Step 10</a>, part c: with <b>Root</b> selected in <b>Settings → Set Access Rights</b>,
-          add your key and tick all six boxes.
+          <code>401</code> usually means the Client ID or Secret was copied wrongly. In the manager (it says{' '}
+          <i>“The CMS didn’t accept your keys”</i>), open <b>Details and edit</b> on the <b>Settings file</b> banner and paste
+          the value again. If you work in <code>.env</code> by hand, check those two lines instead: nothing missing, no
+          spaces and no quote marks. <code>403</code> usually means your key hasn’t been given access rights yet. Go back
+          to “Give your new key full access” in <Link href="/setup-guide#s9">Step 9</Link> (on the manual page,{' '}
+          <Link href="/setup-guide/manual-setup#m4">step M4</Link>), part c: with <b>Root</b> selected in{' '}
+          <b>Settings → Set Access Rights</b>, add your key and tick all six boxes.
         </p>
       </Help>
 
@@ -412,9 +414,10 @@ export function Troubleshooting() {
         }
       >
         <p>
-          That’s expected on a new CMS: it doesn’t have the project’s two content types yet. Add them with part b of{' '}
-          <a href="#s11">Step 11</a> (<code>yarn cms:push --dry</code>, then <code>yarn cms:push --allow-main</code>), then
-          run <code>yarn cms:align</code> again.
+          That’s expected on a new CMS: it doesn’t have the project’s two content types yet. In the manager, use{' '}
+          <b>Preview</b> and then <b>Add them to the CMS</b> (part c of <Link href="/setup-guide#s10">Step 10</Link>). By
+          hand, use part b of <Link href="/setup-guide/manual-setup#m5">step M5</Link> (<code>yarn cms:push --dry</code>,
+          then <code>yarn cms:push --allow-main</code>). Then check the connection again.
         </p>
       </Help>
 
@@ -448,7 +451,7 @@ export function Troubleshooting() {
 
       <Help q="Mark can’t find my CMS content, or answers about a different CMS">
         <p>
-          Check the button in the top-right corner of Mark. It should show your CMS instance (the one from Step 10), not{' '}
+          Check the button in the top-right corner of Mark. It should show your CMS instance (the one from Step 9), not{' '}
           <b>Select Product Instance</b> or another product. Click it and choose your CMS. See{' '}
           <Link href="/setup-guide/create-custom-demos#mark">Set up Mark Desktop</Link>, part a.
         </p>
@@ -464,7 +467,8 @@ export function Troubleshooting() {
       >
         <p>
           The two ID lines in your main <code>.env</code> should be exactly as they are in <code>.env.example</code>, where
-          they came from in <a href="#s9">Step 9</a>. They’re the same for every CMS. Open <code>.env.example</code>, copy
+          they came from: the manager copies that template when it creates your <code>.env</code> (by hand, that’s{' '}
+          <Link href="/setup-guide/manual-setup#m3">step M3</Link>). They’re the same for every CMS. Open <code>.env.example</code>, copy
           its <code>HOME_PAGE_CONTENT_ID</code> and <code>ASSET_BASE_FOLDER_ID</code> lines, and paste them over those two
           lines in <code>.env</code>. Check that each name appears only once and that you saved the file. If it still
           happens after that, ask {FACILITATOR}.
@@ -481,8 +485,9 @@ export function Troubleshooting() {
             Give it a new name, such as <code>jsmith-setup-guide-2</code>.
           </li>
           <li>
-            Paste the new Client ID and Secret into your <code>.env</code> (<a href="#s10">Step 10</a>, part c), replacing
-            the old ones, and save.
+            Paste the new Client ID and Secret into the manager (<b>Details and edit</b> on the <b>Settings file</b>{' '}
+            banner, <Link href="/setup-guide#s9">Step 9</Link>), or into your <code>.env</code> if you work by hand (
+            <Link href="/setup-guide/manual-setup#m4">step M4</Link>, part c). Replace the old ones, and save.
           </li>
         </ol>
         <p>The old key is harmless: nobody has its secret. You can leave it in the list.</p>
@@ -652,13 +657,13 @@ const ENV_ROWS: [setting: string, purpose: React.ReactNode, newSite: React.React
   ['OPTIMIZELY_CMS_URL', 'The address of the CMS.', 'Copied.'],
   [
     'OPTIMIZELY_CMS_CLIENT_ID / _SECRET',
-    'A username and password that let the tools read and update the CMS setup. Get them in Step 10.',
+    'A username and password that let the tools read and update the CMS setup. Get them in Step 9.',
     'Copied. Also used by site:new to sign in to the CMS.',
   ],
   [
     'OPTIMIZELY_GRAPH_SINGLE_KEY',
     <>
-      <b>Required.</b> The key for reading published content. The site won’t start without it. Get it in Step 10.
+      <b>Required.</b> The key for reading published content. The site won’t start without it. Get it in Step 9.
     </>,
     'Copied.',
   ],
@@ -691,9 +696,9 @@ export function EnvReference() {
     <Card id="envref">
       <h2>.env reference (optional reading)</h2>
       <p>
-        You fill in the main file yourself in Steps 9 and 10, and
+        The Demo Manager writes the main file for you in Step 9 (by hand, that’s manual steps M3 and M4), and
         the <code>site:new</code> command writes each new site’s file from it. This table explains what’s inside, and what{' '}
-        <code>site:new</code> does with each line. The full story is in <Link href="/setup-guide#mainenv">Why the main .env matters</Link>.
+        <code>site:new</code> does with each line. The full story is in <Link href="/setup-guide/manual-setup#mainenv">Why the main .env matters</Link>.
       </p>
       <table>
         <thead>
@@ -715,7 +720,7 @@ export function EnvReference() {
           ))}
         </tbody>
       </table>
-      <p className={s.foot}>opti-baseline · Next.js 16 · Optimizely CMS SDK v2 · Node 22 · Yarn 4.14.1</p>
+      <p className={s.foot}>opti-baseline · Next.js 16 · Optimizely CMS SDK v2 · Node 24 · Yarn 4.14.1</p>
     </Card>
   );
 }

@@ -8,7 +8,7 @@ import { isCheckId, type Os } from '../_lib/checks';
 import { isFacilitator, requireUser } from '@/lib/guide/session';
 
 /**
- * Shared by the signed-in guide pages (the guide itself and Create Custom Demos).
+ * Shared by the signed-in guide pages (the guide itself, Manual setup and Create Custom Demos).
  *
  * The guide state lives here, above both pages, so it survives moving between them: ticks, the
  * computer and terminal switches, the folder names and the site boxes are not lost, and an

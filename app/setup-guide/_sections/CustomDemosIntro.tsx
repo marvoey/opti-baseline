@@ -32,8 +32,8 @@ export default function CustomDemosIntro() {
       <h2>Create Custom Demos</h2>
       <p>
         Setting up your laptop built you a <b>framework</b>: a ready-made starting point for building custom demos with{' '}
-        <b>Mark AI</b>. It rests on one <b>main</b> codebase, the <code>opti-baseline</code> project you downloaded in{' '}
-        <Link href="/setup-guide#s7">Step 7</Link>. You never build a customer’s demo in the main project. You create a
+        <b>Mark AI</b>. It rests on one <b>main</b> codebase, the <code>opti-baseline</code> project the Demo Manager downloaded for you in{' '}
+        <Link href="/setup-guide#s8">Step 8</Link>. You never build a customer’s demo in the main project. You create a
         new demo site from it, so each demo gets its own folder and its own settings.
       </p>
 
@@ -61,8 +61,8 @@ export default function CustomDemosIntro() {
 
       <h3 id="cms">How the CMS is connected</h3>
       <p>
-        The link to your Optimizely CMS (SaaS) is the <code>.env</code> file you made in{' '}
-        <Link href="/setup-guide#s9">Step 9</Link> and <Link href="/setup-guide#s10">Step 10</Link>. It holds your CMS keys
+        The link to your Optimizely CMS (SaaS) is the <code>.env</code> file the Demo Manager made for you in{' '}
+        <Link href="/setup-guide#s9">Step 9</Link>. It holds your CMS keys
         and the two IDs that say <b>where in the CMS</b> your content lives. The <code>.env</code> in the main folder is
         the <b>parent of every demo site</b>: if it’s right, every new site starts right.
       </p>
@@ -99,14 +99,14 @@ export default function CustomDemosIntro() {
         <code>http://localhost:</code> and your site’s port instead, so this guide uses that one.
       </Callout>
       <p>
-        The full story is in <Link href="/setup-guide#mainenv">Why the main .env matters most</Link>. Treat the file like
+        The full story is in <Link href="/setup-guide/manual-setup#mainenv">Why the main .env matters most</Link>. Treat the file like
         a password and never share it.
       </p>
 
       <h3 id="commands">The commands you’ll use</h3>
       <p>
         You run these in VS Code’s terminal with <code>yarn</code>, the tool that runs the project’s scripts. You met the
-        first three in <Link href="/setup-guide#s11">Step 11</Link>.
+        first three in <Link href="/setup-guide#s10">Step 10</Link>, where the Demo Manager ran them for you.
       </p>
       <table>
         <thead>

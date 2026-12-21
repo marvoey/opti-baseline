@@ -5,26 +5,28 @@ import s from '../setup-guide.module.css';
 import { DEFAULT_FOLDERS, MAX_FOLDER_NAME, type Folders } from '../_lib/folders';
 import { useGuide } from './GuideProvider';
 import { Cmds, Example, Only } from './ui';
-import { REPO_CLONE_URL } from '../_lib/repo';
+import { MGR_BASE_FOLDER, MGR_FOLDER, MGR_REPO_CLONE_URL, REPO_CLONE_URL } from '../_lib/repo';
 
 /**
- * Step 7's two folder names. The reader types them once; the folder picture and the commands to copy
- * follow what was typed.
+ * The folder names a reader chooses in Step 7. The reader types them once; the folder picture and the commands to
+ * copy follow what was typed. Step 7 asks only for the container folder (the Demo Manager and the base code have
+ * fixed names); manual step M1 asks for both.
  */
 
 const N = { os: 'win', mode: 'native' } as const; // PowerShell (default)
 
 const FIELDS: { which: keyof Folders; label: string; hint: string }[] = [
-  { which: 'container', label: 'Container folder', hint: 'Holds the main project and, later, every demo site.' },
+  { which: 'container', label: 'Container folder', hint: 'Holds all your demo work: the project and, later, every demo site.' },
   { which: 'main', label: 'Main project folder', hint: 'Holds the project you download now.' },
 ];
 
-export function FolderInputs() {
+/** `only` limits the boxes shown (Step 7 shows just the container folder). */
+export function FolderInputs({ only }: { only?: (keyof Folders)[] }) {
   const { typedFolders, setFolder, finishFolder } = useGuide();
   const id = useId();
   return (
     <div className={s.folderForm}>
-      {FIELDS.map(({ which, label, hint }) => (
+      {FIELDS.filter(({ which }) => !only || only.includes(which)).map(({ which, label, hint }) => (
         <label key={which} className={s.field}>
           {label}
           <input
@@ -124,6 +126,82 @@ export function CloneCommands() {
               ),
             },
             { c: `cd $HOME\\${container}\\${main}`, what: cdWhat },
+            clone,
+            open,
+          ]}
+        />
+      </Only>
+    </>
+  );
+}
+
+/** Step 7's folder layout: the container holds the Demo Manager, the base code the manager downloads, and later each demo. */
+export function ManagerFolderTree() {
+  const { container } = useGuide().folders;
+  const rows: [left: string, note?: string][] = [
+    [container, 'holds all your demo work'],
+    [`├─ ${MGR_FOLDER}`, 'the Demo Manager: you download it now'],
+    [`├─ ${MGR_BASE_FOLDER}`, 'the clean base project: the manager downloads it for you'],
+    ['├─ acme', 'later: a folder for each customer demo,'],
+    ['│  └─ opti-baseline-acme', '  created for you by the manager'],
+    ['└─ …'],
+  ];
+  const width = Math.max(...rows.map(([left]) => left.length)) + 3;
+  return (
+    <Example
+      label="How your folders will look"
+      lines={rows.map(([left, note]) => (note ? `${left.padEnd(width)}← ${note}` : left))}
+    />
+  );
+}
+
+/** The commands that create the container folder, download the Demo Manager into it and open it in VS Code. */
+export function CloneManagerCommands() {
+  const { container } = useGuide().folders;
+  const clone = {
+    c: `git clone ${MGR_REPO_CLONE_URL} ${MGR_FOLDER}`,
+    what: (
+      <>
+        Downloads the Demo Manager into a new folder called <code>{MGR_FOLDER}</code>. It takes under a minute and ends
+        with a line like <code>Resolving deltas: 100%… done</code>. No GitHub login is needed.
+      </>
+    ),
+  };
+  const cdWhat =
+    'Moves the terminal into that folder, like double-clicking it. It prints nothing, but the prompt now shows the folder name.';
+  const open = { c: `code ${MGR_FOLDER}`, what: 'Opens the Demo Manager in a new VS Code window.' };
+  return (
+    <>
+      <Only unix>
+        <Cmds
+          items={[
+            {
+              c: `mkdir -p ~/${container}`,
+              what: (
+                <>
+                  Creates your container folder (<code>~</code> means your home folder). It prints nothing.
+                </>
+              ),
+            },
+            { c: `cd ~/${container}`, what: cdWhat },
+            clone,
+            open,
+          ]}
+        />
+      </Only>
+      <Only {...N}>
+        <Cmds
+          items={[
+            {
+              c: `mkdir -Force $HOME\\${container}`,
+              what: (
+                <>
+                  Creates your container folder inside your user folder (<code>$HOME</code>, for example{' '}
+                  <code>C:\Users\jsmith</code>). It prints a small table with the folder’s name. That’s normal.
+                </>
+              ),
+            },
+            { c: `cd $HOME\\${container}`, what: cdWhat },
             clone,
             open,
           ]}
