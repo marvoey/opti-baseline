@@ -25,7 +25,7 @@ yarn site:new acme --prefix Acme --name "Acme Corp" --opp Acme
 | Argument | Meaning |
 |---|---|
 | `acme` | Branch name, lowercase with hyphens. Must not exist locally or on `origin`. |
-| `--prefix Acme` | PascalCase prefix for this site's content types (`AcmeHeroBlock`, `[ACME] Hero Banner`). Must be unused in the CMS. |
+| `--prefix Acme` | Prefix for this site's content types (`AcmeHeroBlock`, `[ACME] Hero Banner`). Any case, 2-12 letters/digits, starting with a letter. Must be unused in the CMS. |
 | `--name "Acme Corp"` | Display name for the start page, CMS application and asset folder. |
 | `--opp Acme` | The opportunity folder under your `Opps` root. The site is created at `Opps/Acme/opti-baseline-acme` (the folder is created if missing). Without it, a folder named like the branch is used. |
 | `--host`, `--port`, `--dir`, `--from` | Optional overrides. Defaults: `<branch>.<your domain>`, lowest free port from 3035 that no other checkout under `Opps` uses, `Opps/<opp>/opti-baseline-<branch>`, `main`. `--dir <absolute path>` replaces `--opp`. |
@@ -76,7 +76,7 @@ cloning it again. Each branch can be checked out in only one folder at a time.
 - **Remove a site cleanly** with `git worktree remove <folder>` from the hub, not by deleting the folder
   (`git worktree prune` cleans up if you already did). Then delete its CMS application, start page and
   asset folder.
-- **The Opps root** is two levels above the hub checkout; set `OPPS_ROOT` if yours is elsewhere.
+- **The Opps root** is the folder two levels above the hub checkout, whatever it is named. Set `OPPS_ROOT` to use another location; if the folder two levels up is unusable (the filesystem root or your home directory), `~/Opps` is used.
 - **Ports** come from each site's `.env`. `site:new` avoids ports used by running servers, by CMS preview
   hosts, and by every `Opps/<opportunity>/<folder>/.env`.
 

@@ -18,11 +18,17 @@
  *                       values (SITE_BRANCH, SITE_PREFIX, PORT, DEPLOYED_URL, keys) + fresh secrets
  *   7. yarn install     in the worktree (skip with --no-install)
  *
+ * Local variant: `yarn site:new:local <branch> --prefix ... --name ...` takes the same arguments, but the
+ * application gets ONE host, http://localhost:<port> (primary, https disabled), instead of the public
+ * hostname + a preview host, and DEPLOYED_URL becomes http://localhost:<port>. No DNS or hosting is needed.
+ * --host is not accepted in this mode.
+ *
  * Nothing is deployed and nothing is committed. Registering the hostname in the CMS does not make
  * it resolve: DNS / hosting for <host> is a separate, manual step.
  *
  * Options
- *   --prefix <Prefix>      PascalCase content type prefix, e.g. Acme (required; must be unused in the CMS)
+ *   --prefix <Prefix>      content type prefix, 2-12 letters/digits starting with a letter, e.g. Acme
+ *                          (required; must be unused in the CMS)
  *   --name "<Name>"        site display name (required): start page, application and asset folder
  *   --host <host>          public hostname (default: <branch>.<domain of this checkout's DEPLOYED_URL>)
  *   --port <n>             local dev port (default: lowest free port >= 3035)
@@ -45,7 +51,8 @@
  *
  * Folder layout: the main checkout is the permanent hub (<Opps>/<hub folder>/<checkout>); every site
  * is a git worktree of it, placed next to your other opportunities: <Opps>/<opportunity>/opti-baseline-<site>.
- * The Opps root is two levels above this checkout (override with the OPPS_ROOT environment variable).
+ * The Opps root is the folder two levels above this checkout, whatever it is named (override with the
+ * OPPS_ROOT environment variable; falls back to ~/Opps when that location is unusable).
  * Port choice also reads the .env of every <Opps>/<opportunity>/<folder> checkout, so a new site never
  * reuses a port that one of your older clones already claims.
  */
@@ -53,7 +60,8 @@
 import { randomBytes } from 'node:crypto';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { basename, dirname, isAbsolute, join, resolve } from 'node:path';
+import { homedir } from 'node:os';
+import { basename, dirname, isAbsolute, join, parse, resolve } from 'node:path';
 
 import {
   BASE_BRANCH,
@@ -75,6 +83,8 @@ const args = parseArgs();
 const DRY = Boolean(args.dry);
 const LOCALE = process.env.OPTIMIZELY_DEFAULT_LOCALE || 'en';
 const MIN_PORT = 3035;
+// Set by scripts/site-new-local.mjs (yarn site:new:local): localhost:<port> is the primary host, over plain http.
+const LOCAL = process.env.SITE_NEW_LOCAL === '1';
 const DEFAULT_PREVIEW_FORMATS = { any: '{host}/preview?key={key}&ver={version}&loc={locale}&ctx={context}' };
 
 // Keys that belong to ONE site and are never copied from this checkout's .env.
@@ -102,13 +112,27 @@ function readEnvFile(file) {
 }
 
 // ── Port helpers ────────────────────────────────────────────────────────────
+/** TCP ports something is already listening on (best effort: an empty set when the platform tool is missing). */
 function listeningPorts() {
-  try {
-    const outp = execFileSync('ss', ['-ltnH'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
-    return new Set([...outp.matchAll(/:(\d{2,5})\s/g)].map((m) => Number(m[1])));
-  } catch {
-    return new Set();
+  const run = (cmd, cmdArgs) => {
+    try {
+      return execFileSync(cmd, cmdArgs, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    } catch {
+      return '';
+    }
+  };
+  let ports = [];
+  if (process.platform === 'win32') {
+    // "  TCP    0.0.0.0:3034    0.0.0.0:0    LISTENING    1234". A listening socket always has foreign port 0,
+    // which also works on non-English Windows, where the word LISTENING is translated.
+    ports = [...run('netstat', ['-ano', '-p', 'TCP']).matchAll(/^\s*TCP\s+\S+:(\d{2,5})\s+\S+:0\s/gim)].map((m) => Number(m[1]));
+  } else if (process.platform === 'darwin') {
+    // "node  1234 you  23u  IPv6 ...  TCP *:3034 (LISTEN)"
+    ports = [...run('lsof', ['-nP', '-iTCP', '-sTCP:LISTEN']).matchAll(/:(\d{2,5})\s+\(LISTEN\)/g)].map((m) => Number(m[1]));
+  } else {
+    ports = [...run('ss', ['-ltnH']).matchAll(/:(\d{2,5})\s/g)].map((m) => Number(m[1]));
   }
+  return new Set(ports);
 }
 
 function worktreePorts() {
@@ -151,6 +175,19 @@ function otherCheckoutPorts(oppsRoot) {
   return { ports, scanned };
 }
 
+// ── Opps root ────────────────────────────────────────────────────────────────────────────────
+/**
+ * The folder that holds your opportunity folders. OPPS_ROOT wins; otherwise it is the folder two
+ * levels above this checkout (<root>/<hub folder>/<checkout>) whatever it is called. Only when that
+ * location is unusable (the filesystem root or your home directory itself) fall back to ~/Opps.
+ */
+function resolveOppsRoot(top) {
+  if (process.env.OPPS_ROOT) return resolve(process.env.OPPS_ROOT);
+  const guess = dirname(dirname(top));
+  if (guess === parse(guess).root || guess === homedir()) return join(homedir(), 'Opps');
+  return guess;
+}
+
 // ── Validation ──────────────────────────────────────────────────────────────
 function validateInputs() {
   const problems = [];
@@ -161,12 +198,13 @@ function validateInputs() {
   } else if (branch === BASE_BRANCH) problems.push(`the branch cannot be the baseline "${BASE_BRANCH}"`);
 
   const prefix = typeof args.prefix === 'string' ? args.prefix : null;
-  if (!prefix) problems.push('missing --prefix (PascalCase content type prefix, e.g. --prefix Acme)');
-  else if (!/^[A-Z][A-Za-z0-9]{1,11}$/.test(prefix)) problems.push(`--prefix "${prefix}" must be PascalCase, 2-12 letters/digits, e.g. Acme`);
+  if (!prefix) problems.push('missing --prefix (content type prefix, e.g. --prefix Acme)');
+  else if (!/^[A-Za-z][A-Za-z0-9]{1,11}$/.test(prefix)) problems.push(`--prefix "${prefix}" must start with a letter and be 2-12 letters/digits, e.g. Acme`);
 
   const name = typeof args.name === 'string' ? args.name.trim() : null;
   if (!name) problems.push('missing --name (site display name, e.g. --name "Acme Corp")');
 
+  if (LOCAL && args.host !== undefined) problems.push('--host cannot be used with site:new:local (the primary host is localhost:<port>); use yarn site:new for a public hostname');
   if (args.port !== undefined && !/^\d{4,5}$/.test(String(args.port))) problems.push('--port must be a number');
   if (args.opp !== undefined) {
     const opp = typeof args.opp === 'string' ? args.opp.trim() : '';
@@ -194,7 +232,7 @@ async function main() {
   if (git(['rev-parse', '--verify', '--quiet', `${from}^{commit}`]) === null) problems.push(`base ref "${from}" does not exist`);
   const localBranch = git(['rev-parse', '--verify', '--quiet', `refs/heads/${branch}`]) !== null;
   const remoteBranch = git(['rev-parse', '--verify', '--quiet', `refs/remotes/origin/${branch}`]) !== null;
-  const oppsRoot = resolve(process.env.OPPS_ROOT || dirname(dirname(top)));
+  const oppsRoot = resolveOppsRoot(top);
   const hubName = basename(dirname(top));
   let oppFolder = null;
   let dir;
@@ -203,9 +241,6 @@ async function main() {
   } else {
     oppFolder = typeof args.opp === 'string' ? args.opp.trim() : branch;
     dir = join(oppsRoot, oppFolder, 'opti-baseline-' + branch);
-    if (!process.env.OPPS_ROOT && basename(oppsRoot) !== 'Opps') {
-      problems.push('could not locate your Opps folder (expected this checkout at <Opps>/<folder>/<checkout>, but the root would be ' + oppsRoot + '). Set OPPS_ROOT, or pass --dir <absolute path>');
-    }
     if (oppFolder === hubName) {
       problems.push('"' + oppFolder + '" is the folder that holds this main checkout; choose the opportunity folder for the new site with --opp');
     }
@@ -214,7 +249,9 @@ async function main() {
     }
   }
   const worktrees = (git(['worktree', 'list', '--porcelain']) ?? '').split('\n\n');
-  const existingWt = worktrees.find((w) => w.startsWith(`worktree ${dir}\n`));
+  // git prints worktree paths with forward slashes (and any drive-letter case) on Windows.
+  const norm = (p) => (process.platform === 'win32' ? p.replace(/\\/g, '/').toLowerCase() : p);
+  const existingWt = worktrees.find((w) => norm(w.split('\n')[0].replace(/^worktree /, '')) === norm(dir));
   const wtOnBranch = existingWt?.includes(`branch refs/heads/${branch}`);
   if ((localBranch || remoteBranch) && !(args.resume && localBranch && wtOnBranch)) {
     problems.push(
@@ -270,28 +307,12 @@ async function main() {
   const assetKey = deterministicKey('site-assets', branch);
   const entryPoint = `cms://content/${startKey}`;
 
-  const srcHost = (() => {
-    try {
-      return new URL(process.env.DEPLOYED_URL).host;
-    } catch {
-      return null;
-    }
-  })();
-  const host = (typeof args.host === 'string' ? args.host : srcHost ? `${branch}.${srcHost.split('.').slice(1).join('.')}` : null)
-    ?.toLowerCase()
-    .replace(/^https?:\/\//, '')
-    .replace(/\/.*$/, '');
-  if (!host) problems.push('could not derive a hostname (DEPLOYED_URL is not set); pass --host <host>');
-  else if (!/^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+(:\d+)?$/.test(host)) problems.push(`"${host}" is not a valid hostname`);
-
   const existingApp = apps.find((a) => a.key === appKey);
   if (existingApp && normKey(existingApp.entryPoint.replace('cms://content/', '')) !== startKey) {
     problems.push(`CMS application "${appKey}" already exists for another site (${existingApp.displayName}). Pick another branch name`);
   }
-  const hostOwner = apps.find((a) => a.key !== appKey && (a.hosts ?? []).some((h) => h.authority.toLowerCase() === host));
-  if (hostOwner) problems.push(`hostname ${host} is already used by application "${hostOwner.key}" (${hostOwner.displayName})`);
 
-  const other = (process.env.OPPS_ROOT || basename(oppsRoot) === 'Opps') ? otherCheckoutPorts(oppsRoot) : { ports: new Map(), scanned: 0 };
+  const other = otherCheckoutPorts(oppsRoot);
   const usedPorts = new Set([...listeningPorts(), ...worktreePorts(), ...other.ports.keys()]);
   for (const a of apps) for (const h of a.hosts ?? []) {
     const m = /^localhost:(\d+)$/.exec(h.authority);
@@ -299,12 +320,44 @@ async function main() {
   }
   let port = args.port !== undefined ? Number(args.port) : null;
   const ownPreview = existingApp?.hosts?.find((h) => /^localhost:\d+$/.test(h.authority));
-  if (!port && ownPreview) port = Number(ownPreview.authority.split(':')[1]); // resume keeps its port
+  // The port registered in the CMS application is the source of truth: the CMS host is not changed on a
+  // re-run, so .env must follow it (step 6), never the other way round.
+  const cmsPort = ownPreview ? Number(ownPreview.authority.split(':')[1]) : null;
+  if (cmsPort && args.port !== undefined && Number(args.port) !== cmsPort) {
+    problems.push('--port ' + args.port + ' differs from http://localhost:' + cmsPort + ' already defined in the CMS application "' + appKey + '"; omit --port (or change the host in the CMS first)');
+  }
+  if (!port && cmsPort) port = cmsPort; // resume keeps its port
   if (port && usedPorts.has(port) && !(ownPreview && port === Number(ownPreview.authority.split(':')[1]))) {
     const claimed = other.ports.get(port);
     problems.push('port ' + port + ' is already used' + (claimed ? ' by ' + claimed : " (a running server, another checkout's .env, or another CMS application)"));
   }
   if (!port) for (port = MIN_PORT; usedPorts.has(port); port++);
+
+  // Public mode: https://<host> is the primary host and localhost:<port> a preview host.
+  // Local mode: localhost:<port> is the primary host, over http (https disabled), and there is no other host.
+  const srcHost = (() => {
+    try {
+      return new URL(process.env.DEPLOYED_URL).host;
+    } catch {
+      return null;
+    }
+  })();
+  const host = LOCAL
+    ? `localhost:${port}`
+    : (typeof args.host === 'string' ? args.host : srcHost ? `${branch}.${srcHost.split('.').slice(1).join('.')}` : null)
+        ?.toLowerCase()
+        .replace(/^https?:\/\//, '')
+        .replace(/\/.*$/, '');
+  const scheme = LOCAL ? 'http' : 'https';
+  const siteUrl = `${scheme}://${host}`;
+  if (!host) problems.push('could not derive a hostname (DEPLOYED_URL is not set); pass --host <host>');
+  else if (!LOCAL && !/^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+(:\d+)?$/.test(host)) problems.push(`"${host}" is not a valid hostname`);
+
+  const hostOwner = apps.find((a) => a.key !== appKey && (a.hosts ?? []).some((h) => h.authority.toLowerCase() === host));
+  if (hostOwner) problems.push(`hostname ${host} is already used by application "${hostOwner.key}" (${hostOwner.displayName})`);
+  if (LOCAL && existingApp && !existingApp.hosts?.some((h) => h.authority === host && h.type === 'primary')) {
+    problems.push(`CMS application "${appKey}" already exists without ${host} as its primary host (an earlier run without site:new:local?). Pick another branch name, or fix the hosts in the CMS`);
+  }
 
   // ── CMS: prefix must be unused ──
   const types = await cms.listAll('/v1/contenttypes');
@@ -318,10 +371,12 @@ async function main() {
   say(`site name     ${name}`);
   say(`prefix        ${prefix}  (types like ${prefix}HeroBlock, display names like [${prefix.toUpperCase()}] Hero Banner)`);
   say('port          ' + port + '  (http://localhost:' + port + c.dim('; also checked ' + other.scanned + ' other .env files under ' + oppsRoot) + ')');
-  say(`DEPLOYED_URL  https://${host}`);
+  say(`DEPLOYED_URL  ${siteUrl}`);
   say(`start page    ${startKey}  BlankExperience "${name}" under ${contentRoot}`);
   say(`asset folder  ${assetKey}  "${name}" under ${assetsRoot}`);
-  say(`application   ${appKey}${existingApp ? c.dim('  exists, resuming') : ''}  hosts https://${host} (primary, ${LOCALE}) + http://localhost:${port} (preview)`);
+  say(`application   ${appKey}${existingApp ? c.dim('  exists, resuming') : ''}  ` + (LOCAL
+    ? `host ${siteUrl} (primary, ${LOCALE}, https disabled)`
+    : `hosts ${siteUrl} (primary, ${LOCALE}) + http://localhost:${port} (preview)`));
   for (const n of notes) console.log(`  ${warn(n)}`);
 
   if (problems.length) {
@@ -374,10 +429,12 @@ async function main() {
       entryPoint,
       isDefault: false, // never take over the instance default
       useApplicationSpecificAssets: false,
-      hosts: [
-        { authority: host, type: 'primary', locale: LOCALE, preferredUrlScheme: 'https' },
-        { authority: `localhost:${port}`, type: 'preview', preferredUrlScheme: 'http' },
-      ],
+      hosts: LOCAL
+        ? [{ authority: host, type: 'primary', locale: LOCALE, preferredUrlScheme: 'http' }]
+        : [
+            { authority: host, type: 'primary', locale: LOCALE, preferredUrlScheme: 'https' },
+            { authority: `localhost:${port}`, type: 'preview', preferredUrlScheme: 'http' },
+          ],
       usePreviewTokens: true,
       previewUrlFormats: source?.previewUrlFormats ?? DEFAULT_PREVIEW_FORMATS,
     });
@@ -426,8 +483,8 @@ async function main() {
     indexed = d?._Content?.items?.[0]?._metadata?.url ?? null;
   }
   if (!indexed) console.log(`  ${warn('Graph has not indexed the start page yet (check again with yarn cms:e2e --wait 120)')}`);
-  else if ((indexed.base || '').replace(/\/$/, '') !== `https://${host}`) {
-    console.log(`  ${warn(`Graph indexed the start page under ${indexed.base}${indexed.default}, not https://${host}. Re-publish the start page in the CMS to refresh it.`)}`);
+  else if ((indexed.base || '').replace(/\/$/, '') !== siteUrl) {
+    console.log(`  ${warn(`Graph indexed the start page under ${indexed.base}${indexed.default}, not ${siteUrl}. Re-publish the start page in the CMS to refresh it.`)}`);
   } else console.log(`  ${ok(`Graph: ${indexed.base}${indexed.default}`)}`);
 
   // ── 5. worktree ──
@@ -442,14 +499,25 @@ async function main() {
   step('6/7 .env');
   const envFile = join(dir, '.env');
   if (existsSync(envFile) && args.resume) {
-    console.log(`  ${ok('exists, left unchanged')}`);
+    // Everything else is left alone, but PORT must match the localhost host defined in the CMS application.
+    const current = readFileSync(envFile, 'utf8');
+    const line = /^PORT=.*$/m;
+    if (new RegExp(`^PORT=["']?${port}["']?\\s*(#.*)?$`, 'm').test(current)) {
+      console.log(`  ${ok(`exists, PORT already ${port}, rest left unchanged`)}`);
+    } else {
+      const updated = line.test(current)
+        ? current.replace(line, () => `PORT=${port}`)
+        : current.replace(/\n*$/, '\n') + `PORT=${port}\n`;
+      writeFileSync(envFile, updated);
+      console.log(`  ${ok(`exists, PORT set to ${port} to match the CMS localhost host, rest left unchanged`)}`);
+    }
   } else {
     const site = new Map([
       ['SITE_BRANCH', branch],
       ['SITE_PREFIX', prefix],
       ['SITE_NAME', JSON.stringify(name)],
       ['PORT', String(port)],
-      ['DEPLOYED_URL', `https://${host}`],
+      ['DEPLOYED_URL', siteUrl],
       ['HOME_PAGE_CONTENT_ID', startKey],
       ['ASSET_BASE_FOLDER_ID', assetKey],
       ['MARK_TOOLS_NAME_PREFIX', branch],
@@ -486,7 +554,8 @@ async function main() {
   step('7/7 dependencies');
   if (args['no-install']) console.log(c.dim('  skipped (--no-install). Run: yarn install'));
   else {
-    const r = spawnSync('yarn', ['install'], { cwd: dir, stdio: 'inherit' });
+    // On Windows yarn is yarn.cmd, which Node only starts through a shell (arguments here are fixed).
+    const r = spawnSync('yarn', ['install'], { cwd: dir, stdio: 'inherit', shell: process.platform === 'win32' });
     if (r.status !== 0) console.log(`  ${warn('yarn install failed; run it manually in the worktree')}`);
   }
 
@@ -499,13 +568,13 @@ async function main() {
   console.log(`
   Next:
     cd ${quoted(dir)}
-    yarn dev                 # http://localhost:${port}  (CMS preview host is registered for this port)
+    yarn dev                 # http://localhost:${port}  (${LOCAL ? 'registered in the CMS as the primary host' : 'CMS preview host is registered for this port'})
     yarn cms:align           # baseline types in sync; your ${prefix}* blocks will show up here
 
   Then follow the /site-replica playbook from Step 1 (Site Recon) in this worktree.
   In Mark Desktop, attach ${winPath ?? dir} as the working folder for this site.
 
-  Not done for you (on purpose): DNS / hosting for ${host}, deploying, committing.`);
+  Not done for you (on purpose): ${LOCAL ? '' : `DNS / hosting for ${host}, `}deploying, committing.`);
 }
 
 main().catch((err) => fatal('site:new', err));

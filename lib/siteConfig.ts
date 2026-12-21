@@ -29,6 +29,16 @@ export const siteConfig = {
   logoSrc: '/gta-v-logo.svg',
   logoAlt: 'Grand Theft Auto V',
 
+  /**
+   * Default social-share image (1200x630 JPEG) for og:image / twitter:image, used when a page has
+   * no "OG / Social Image URL" of its own. Built from the brand logo and colours by
+   * `node scripts/make-og-image.mjs` (see its header for --logo / --bg / --bar / --photo options).
+   * Still the default Optimizely image: re-run the script with the GTA logo and colours, then update `alt`.
+   */
+  ogImage: { url: '/og-default.jpg', width: 1200, height: 630, alt: 'Optimizely' },
+  /** Twitter/X handle of the organisation (e.g. '@optimizely'), for twitter:site. Empty = omitted. */
+  twitterSite: '',
+
   /** Yellow announcement strip above the header. */
   announcement: {
     label: 'Grand Theft Auto VI',
