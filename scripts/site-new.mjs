@@ -321,7 +321,13 @@ async function main() {
   }
   let port = args.port !== undefined ? Number(args.port) : null;
   const ownPreview = existingApp?.hosts?.find((h) => /^localhost:\d+$/.test(h.authority));
-  if (!port && ownPreview) port = Number(ownPreview.authority.split(':')[1]); // resume keeps its port
+  // The port registered in the CMS application is the source of truth: the CMS host is not changed on a
+  // re-run, so .env must follow it (step 6), never the other way round.
+  const cmsPort = ownPreview ? Number(ownPreview.authority.split(':')[1]) : null;
+  if (cmsPort && args.port !== undefined && Number(args.port) !== cmsPort) {
+    problems.push('--port ' + args.port + ' differs from http://localhost:' + cmsPort + ' already defined in the CMS application "' + appKey + '"; omit --port (or change the host in the CMS first)');
+  }
+  if (!port && cmsPort) port = cmsPort; // resume keeps its port
   if (port && usedPorts.has(port) && !(ownPreview && port === Number(ownPreview.authority.split(':')[1]))) {
     const claimed = other.ports.get(port);
     problems.push('port ' + port + ' is already used' + (claimed ? ' by ' + claimed : " (a running server, another checkout's .env, or another CMS application)"));
@@ -494,7 +500,18 @@ async function main() {
   step('6/7 .env');
   const envFile = join(dir, '.env');
   if (existsSync(envFile) && args.resume) {
-    console.log(`  ${ok('exists, left unchanged')}`);
+    // Everything else is left alone, but PORT must match the localhost host defined in the CMS application.
+    const current = readFileSync(envFile, 'utf8');
+    const line = /^PORT=.*$/m;
+    if (new RegExp(`^PORT=["']?${port}["']?\\s*(#.*)?$`, 'm').test(current)) {
+      console.log(`  ${ok(`exists, PORT already ${port}, rest left unchanged`)}`);
+    } else {
+      const updated = line.test(current)
+        ? current.replace(line, () => `PORT=${port}`)
+        : current.replace(/\n*$/, '\n') + `PORT=${port}\n`;
+      writeFileSync(envFile, updated);
+      console.log(`  ${ok(`exists, PORT set to ${port} to match the CMS localhost host, rest left unchanged`)}`);
+    }
   } else {
     const site = new Map([
       ['SITE_BRANCH', branch],
