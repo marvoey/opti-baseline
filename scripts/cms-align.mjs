@@ -17,7 +17,7 @@
  *     L1  array-of-component property + elementEnabled behavior  (CMS rejects it)
  *     L2  `content` property/items without allowedTypes          (shared-block refs)
  *     L3  cms/*.tsx imports next/* or lucide-react               (breaks the CLI esbuild bundle)
- *     L4  contentType() export not registered in cms/registry.ts (renders nothing / Graph query gaps)
+ *     L4  contentType() export not registered in cms/registry.ts or cms/stdRegistry.ts (renders nothing / Graph query gaps)
  *     L5  allowedTypes / contentType pointing at an unknown type (dangling reference)
  *     L6  with SITE_PREFIX set: a type defined outside the baseline files does not start with it
  *
@@ -159,7 +159,11 @@ async function lintSources() {
   const findings = [];
   const cmsDir = join(ROOT, 'cms');
   const files = (await readdir(cmsDir)).filter((f) => /\.(tsx?|mjs)$/.test(f));
-  const registry = await readFile(join(cmsDir, 'registry.ts'), 'utf8').catch(() => '');
+  // The Std* core library registers its types in cms/stdRegistry.ts (which registry.ts spreads in), so L4 reads both.
+  const registry =
+    (await readFile(join(cmsDir, 'registry.ts'), 'utf8').catch(() => '')) +
+    '\n' +
+    (await readFile(join(cmsDir, 'stdRegistry.ts'), 'utf8').catch(() => ''));
 
   for (const f of files) {
     const src = await readFile(join(cmsDir, f), 'utf8');
@@ -183,7 +187,7 @@ async function lintSources() {
           level: 'error',
           rule: 'L4',
           key: f,
-          message: `${m[1]} is not referenced in cms/registry.ts (add it to registeredContentTypes + the registry calls)`,
+          message: `${m[1]} is not referenced in cms/registry.ts or cms/stdRegistry.ts (add it to registeredContentTypes + the registry calls)`,
         });
       }
     }
