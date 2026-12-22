@@ -107,7 +107,7 @@ published, so re-publish a page if it was published before its application exist
 ## Rules that keep the shared CMS safe
 
 - **One site per worktree.** The scripts refuse to run when `SITE_BRANCH` in `.env` is not the
-  checked-out branch, and refuse CMS writes from `main`.
+  checked-out branch, and refuse CMS writes from `main` (`cleanup/*` may only run `cms:push`, to add missing types).
 - **Prefix everything.** Every type a site adds starts with its `SITE_PREFIX` (`cms:align` rule L6).
   Only the baseline types on `main` (`Page`, `RichTextBlock`) are unprefixed.
 - **Never narrow shared lists.** `Page > Content` allows blocks from every site. A CMS list that is

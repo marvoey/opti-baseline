@@ -157,7 +157,7 @@ function propertyRefs(p, out = new Set()) {
 /** Folders whose files define content types: the base's (cms/) and the demo's own (site/blocks/). */
 const SOURCE_DIRS = ['cms', 'site/blocks'];
 /** Where a content type must be registered to render: the base registry or the demo's block list. */
-const REGISTRY_FILES = ['cms/registry.ts', 'site/blocks/index.ts'];
+const REGISTRY_FILES = ['cms/registry.ts', 'cms/stdRegistry.ts', 'site/blocks/index.ts'];
 
 async function lintSources() {
   const findings = [];
@@ -192,7 +192,7 @@ async function lintSources() {
             level: 'error',
             rule: 'L4',
             key: rel,
-            message: `${m[1]} is not referenced in cms/registry.ts or site/blocks/index.ts (add it to the content types and the resolver)`,
+            message: `${m[1]} is not referenced in cms/registry.ts, cms/stdRegistry.ts or site/blocks/index.ts (add it to the content types and the resolver)`,
           });
         }
       }

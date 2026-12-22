@@ -7,6 +7,7 @@
  * Flags:
  *   --all    Push every content type regardless of CMS state (original behaviour)
  *   --dry    Show what would be pushed without sending anything
+ *   --allow-main  Allow the push from main. (cleanup/* branches may push without it, but never with --all.)
  *
  * Examples:
  *   node --env-file=.env scripts/cms-push.mjs           # push missing only
@@ -123,9 +124,16 @@ async function main() {
     return;
   }
 
-  // 0. Never push from the wrong checkout: the .env must belong to this branch, and the baseline
-  //    branch holds no site types (override with --allow-main).
-  const ctx = assertSiteContext({ write: !DRY_MODE, allowMain: process.argv.includes('--allow-main') });
+  // 0. Never push from the wrong checkout: the .env must belong to this branch, and main holds no
+  //    site types (override with --allow-main). Work on the baseline (cleanup/*) MAY push: this script
+  //    only adds missing types, so it cannot change what other demos already depend on. --all re-sends
+  //    every type and would overwrite shared ones (Page lists other demos' blocks that the base's copy
+  //    lacks), so it stays refused there.
+  const ctx = assertSiteContext({
+    write: !DRY_MODE,
+    allowMain: process.argv.includes('--allow-main'),
+    allowCleanup: !ALL_MODE,
+  });
   console.log(siteBanner(ctx));
 
   // 1. Read optimizely.config.mjs and extract content types (same as CLI does)

@@ -1,0 +1,62 @@
+{
+  "StdHero": {
+    "BlockWidth": "string",
+    "Eyebrow": "string",
+    "Headline": "string",
+    "HeadlineHighlight": "string",
+    "Subtext": "string",
+    "PrimaryCta": "link",
+    "SecondaryCta": "link",
+    "Image": "contentReference",
+    "ImageAlt": "string",
+    "VideoUrl": "url"
+  },
+  "StdCtaBand": {
+    "BlockWidth": "string",
+    "Eyebrow": "string",
+    "Heading": "string",
+    "Body": "string",
+    "PrimaryCta": "link",
+    "SecondaryCta": "link"
+  },
+  "StdCardGrid": {
+    "BlockWidth": "string",
+    "Eyebrow": "string",
+    "Heading": "string",
+    "Intro": "string",
+    "Cards": "array"
+  },
+  "StdCardItem": {
+    "Image": "contentReference",
+    "ImageAlt": "string",
+    "Tag": "string",
+    "Title": "string",
+    "Text": "string",
+    "Link": "link"
+  },
+  "StdFeatureList": {
+    "BlockWidth": "string",
+    "Eyebrow": "string",
+    "Heading": "string",
+    "Intro": "string",
+    "Items": "array"
+  },
+  "StdFeatureItem": {
+    "Image": "contentReference",
+    "ImageAlt": "string",
+    "Title": "string",
+    "Text": "string",
+    "Link": "link"
+  },
+  "StdFaq": {
+    "BlockWidth": "string",
+    "Eyebrow": "string",
+    "Heading": "string",
+    "Intro": "string",
+    "Items": "array"
+  },
+  "StdFaqItem": {
+    "Question": "string",
+    "Answer": "richText"
+  }
+}

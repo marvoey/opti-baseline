@@ -50,6 +50,8 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
   `site.config.ts` in that language, call `siteConfigFor(locale.key)` from `lib/siteConfig.ts`; for
   `messages/` text, `t(locale.key, 'your.key')` on the server or `useT()` in a client component.
 - `overrides.ts` and `blocks/` are server-side: client components must not import them (a test checks).
+- A core block (`Std*`, in `cms/`) can be restyled for this demo by listing the same key in `blocks/index.ts`
+  `resolver`, with a component written against the same property names. The site's entry wins.
 - Files in `blocks/*.tsx` are bundled by the CMS command line tool together with what they import, so
   they cannot use `next/*` or `lucide-react`. Use a plain `<a>` and `<img>`. `yarn cms:align` checks this.
 - Push a new block to the CMS (`yarn cms:push`, from a site worktree, never from `main`) **before** you

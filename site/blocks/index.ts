@@ -16,7 +16,7 @@ import type { SiteBlocks } from '@/lib/siteTypes';
  *          resolver: { AcmeHeroBlock: AcmeHero },
  *        };
  *   3. `yarn cms:align` to check it against the CMS, then `yarn cms:push` from a site worktree
- *      (never from main or cleanup/*). Push BEFORE you run the site: a type registered here that the CMS
+ *      (never from main; cleanup/* may run cms:push). Push BEFORE you run the site: a type registered here that the CMS
  *      does not have yet makes Graph reject the page queries ("Unknown type"), so pages fail with a 500.
  *
  * A `resolver` key that the base also uses (such as `RichTextBlock`) replaces the base component.

@@ -341,12 +341,18 @@ export function git(args, { cwd = ROOT } = {}) {
 /** The baseline branch every site replica is cut from (override with SITE_BASE_BRANCH). */
 export const BASE_BRANCH = process.env.SITE_BASE_BRANCH?.trim() || 'main';
 
+/** Work on the baseline itself (cleanup/*, for example cleanup/v2). */
+export function isCleanupBranch(branch) {
+  return /^cleanup\//.test(branch ?? '');
+}
+
 /**
  * Branches that hold no site content: the baseline itself and work on the baseline (cleanup/*, for
- * example cleanup/v2). Their .env points at the shared CMS like main's, so CMS writes are refused there.
+ * example cleanup/v2). Their .env points at the shared CMS like main's, so CMS writes are refused there,
+ * except the ones a command opts into with `allowCleanup` (see assertSiteContext).
  */
-export function isBaselineBranch(branch) {
-  return branch === BASE_BRANCH || /^cleanup\//.test(branch ?? '');
+export function isBaselineBranch(branch, baseBranch = BASE_BRANCH) {
+  return branch === baseBranch || isCleanupBranch(branch);
 }
 
 /**
@@ -363,26 +369,50 @@ export function siteContext() {
 }
 
 /**
- * Refuse to run when the .env and the checkout disagree, so one site's scripts can never read or
- * write another site's CMS tree (all sites share ONE CMS instance).
- *  - SITE_BRANCH set and different from the checked-out branch -> error (read and write).
- *  - write on a baseline branch (main or cleanup/*) -> error unless allowMain (no site content there).
- *  - SITE_BRANCH unset on a site branch -> warning only (branches created before site:new).
- * Returns the context so callers can print it.
+ * Why a command may not run here, or null when it may. Pure (no git, no env), so tests can drive it.
+ *  - SITE_BRANCH set and different from the checked-out branch -> refused (read and write).
+ *  - write on the baseline branch (main) -> refused unless allowMain (no site content there).
+ *  - write on a cleanup/* branch -> refused unless allowMain, or the command passes allowCleanup. Only a
+ *    command that adds to the shared CMS without changing what is there (cms:push for missing types) may.
  */
-export function assertSiteContext({ write = false, allowMain = false, quiet = false } = {}) {
-  const ctx = siteContext();
+export function guardProblem(ctx, { write = false, allowMain = false, allowCleanup = false } = {}, baseBranch = BASE_BRANCH) {
   if (ctx.siteBranch && ctx.branch && ctx.branch !== 'HEAD' && ctx.branch !== ctx.siteBranch) {
-    throw new Error(
+    return (
       `This .env belongs to site "${ctx.siteBranch}" (SITE_BRANCH) but the checkout is on branch "${ctx.branch}". ` +
-        'Run the command from that site\'s own worktree, or fix SITE_BRANCH in .env.',
+      'Run the command from that site\'s own worktree, or fix SITE_BRANCH in .env.'
     );
   }
-  if (write && isBaselineBranch(ctx.branch) && !allowMain) {
-    throw new Error(
-      `Refusing to write to the CMS from the baseline branch "${ctx.branch}": it holds no site content. ` +
-        'Create a site worktree first (yarn site:new <branch>), or pass --allow-main if you really mean it.',
-    );
+  if (write && !allowMain) {
+    if (ctx.branch === baseBranch) {
+      return (
+        `Refusing to write to the CMS from the baseline branch "${ctx.branch}": it holds no site content. ` +
+        'Create a site worktree first (yarn site:new <branch>), or pass --allow-main if you really mean it.'
+      );
+    }
+    if (isCleanupBranch(ctx.branch) && !allowCleanup) {
+      return (
+        `Refusing to write to the CMS from the baseline branch "${ctx.branch}": it holds no site content. ` +
+        'Only "yarn cms:push" (adding missing types) is allowed from cleanup/*. For anything else create a ' +
+        'site worktree first (yarn site:new <branch>), or pass --allow-main if you really mean it.'
+      );
+    }
+  }
+  return null;
+}
+
+/**
+ * Refuse to run when the .env and the checkout disagree, so one site's scripts can never read or
+ * write another site's CMS tree (all sites share ONE CMS instance). The rules are in guardProblem.
+ *  - SITE_BRANCH unset on a site branch -> warning only (branches created before site:new).
+ * `allowCleanup`: the command may write from a cleanup/* branch (cms:push, without --all). main still needs
+ * allowMain. Returns the context so callers can print it.
+ */
+export function assertSiteContext({ write = false, allowMain = false, allowCleanup = false, quiet = false } = {}) {
+  const ctx = siteContext();
+  const problem = guardProblem(ctx, { write, allowMain, allowCleanup });
+  if (problem) throw new Error(problem);
+  if (!quiet && write && allowCleanup && !allowMain && isCleanupBranch(ctx.branch)) {
+    console.log(c.dim(`  writing from "${ctx.branch}": adds missing types only, never changes an existing one`));
   }
   if (!quiet && !ctx.siteBranch && ctx.branch && !isBaselineBranch(ctx.branch)) {
     console.error(c.yellow(`! SITE_BRANCH is not set in .env (branch "${ctx.branch}"). Add SITE_BRANCH=${ctx.branch} to enable the site guard.`));

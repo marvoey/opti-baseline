@@ -19,10 +19,24 @@ Images go in `public/`, secrets and ids in `.env`. Everything else (`app/`, `lib
 the base cannot do, change the base in its own commit on the baseline branch. The app reads `site/`
 in six places only; `tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
 
+## Core blocks (`cms/Std*.tsx`)
+
+Hero, CTA band, card grid, feature list and FAQ are shared by every demo. Their rules, checked by
+`tests/stdBlocks.test.ts`: keys start with `Std` and are permanent; fields are only ever added, never renamed
+or removed (`tests/fixtures/stdFields.json` pins them); a block with an array property is section-only; no
+UI text inside a block (everything shown is the editor's content); `cms/*.tsx` imports no `next/*` and no `@/`
+alias. To change how one looks in a demo, list the same key in `site/blocks/index.ts` `resolver`: that
+component replaces the core one. Pages are `BlankExperience`s: these blocks go in the outline as sections, so
+the shared `Page` type is not involved.
+
+They are registered in `cms/registry.ts` only once their types exist in the shared CMS (its header has the
+steps). A type registered there that the CMS lacks makes Graph reject every page query: a 500 on every page.
+
 ## CMS safety (one CMS instance is shared by every demo)
 
-- Never run `yarn cms:push`, `cms:bulk` or `cms:align --fix-allowed` from `main` or `cleanup/*`.
-  The scripts refuse; do not work around that.
+- Never run `yarn cms:push`, `cms:bulk` or `cms:align --fix-allowed` from `main`. From `cleanup/*` only
+  `yarn cms:push` is allowed (it adds missing types and never changes an existing one), and not with `--all`.
+  `cms:bulk` and `cms:align --fix-allowed` are refused on both. The scripts refuse; do not work around that.
 - Prefix a demo's content type keys with `SITE_PREFIX` (from `.env`). Never narrow a shared type's
   allowed-types list: other demos depend on it.
 - Run `yarn cms:align` (read-only) before `cms:push`. Push a new block **before** running the site,

@@ -26,6 +26,15 @@ import RichText, { RichTextContentType } from './RichText';
  * The base types are registered here. A demo's own types are NOT added here: they go in
  * site/blocks/index.ts (see its header) and are merged in below, so a demo never edits this file.
  *
+ * The Std* core library (cms/stdRegistry.ts: hero, CTA band, card grid, feature list, FAQ) is built and tested
+ * but NOT registered here yet. Do not add it until its types exist in the shared CMS: a type registered here
+ * that the CMS does not have makes Graph reject every page query ("Unknown type", so a 500 on every page of
+ * every app that runs this code). The order:
+ *   1. yarn cms:push (it adds the missing types; it reads the cms/*.tsx files, not this registry).
+ *   2. Then, here: spread stdContentTypes into coreContentTypes, stdDisplayTemplates into the display
+ *      template registry call and stdResolver into the resolver, before the site's own.
+ * tests/stdRegistry.test.ts checks the wiring by itself once those spreads are in.
+ *
  * To add a new BASE content type (one every demo gets):
  *   1. Define it in a cms/<Name>.tsx file (export the contentType() + a default
  *      React component, plus any display template).
