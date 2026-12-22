@@ -7,6 +7,7 @@ import {
 import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
 import { mediaContentTypes } from '@/lib/cms/mediaTypes';
 import { requireEnv } from '@/lib/env';
+import { siteBlocks } from '@/site/blocks';
 
 import BlankExperience, { BlankExperienceContentType } from './BlankExperience';
 import BlankSection from './BlankSection';
@@ -22,7 +23,10 @@ import RichText, { RichTextContentType } from './RichText';
  * glob does not pick it up during `opti-cli config push` — only the files that
  * define content types should be scanned.
  *
- * To add a new content type:
+ * The base types are registered here. A demo's own types are NOT added here: they go in
+ * site/blocks/index.ts (see its header) and are merged in below, so a demo never edits this file.
+ *
+ * To add a new BASE content type (one every demo gets):
  *   1. Define it in a cms/<Name>.tsx file (export the contentType() + a default
  *      React component, plus any display template).
  *   2. Import it here and register it in the three calls below:
@@ -38,12 +42,8 @@ config({
   graphUrl: env.OPTIMIZELY_GRAPH_GATEWAY,
 });
 
-/**
- * The content types this app defines and pushes to the CMS. Exported so other
- * surfaces (e.g. the /admin inspector) can read the same source of truth that's
- * registered with the SDK below.
- */
-export const registeredContentTypes = [
+/** The content types the base defines and pushes to the CMS (a demo's own are in site/blocks). */
+const coreContentTypes = [
   // BlankExperience mirrors the CMS definition (see cms/BlankExperience.tsx);
   // BlankSection is SDK-native.
   BlankExperienceContentType,
@@ -53,13 +53,17 @@ export const registeredContentTypes = [
   RichTextContentType,
 ];
 
+/** The base types plus this demo's own (site/blocks). */
+export const registeredContentTypes = [...coreContentTypes, ...siteBlocks.contentTypes];
+
 // The CMS's built-in media types are registered with the SDK only, never pushed (lib/cms/mediaTypes.ts).
 initContentTypeRegistry([...registeredContentTypes, ...mediaContentTypes]);
 
-initDisplayTemplateRegistry([]);
+initDisplayTemplateRegistry([...siteBlocks.displayTemplates]);
 
 initReactComponentRegistry({
   resolver: {
+    // Base components. The site's own come last, so a key used by both resolves to the site's.
     BlankExperience,
     BlankSection,
     Page,
@@ -69,5 +73,6 @@ initReactComponentRegistry({
     ImageMedia: MediaPreview,
     VideoMedia: MediaPreview,
     GenericMedia: MediaPreview,
+    ...siteBlocks.resolver,
   },
 });

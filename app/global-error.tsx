@@ -1,11 +1,13 @@
 'use client';
 
 import { useEffect } from 'react';
+import { siteConfig } from '@/lib/siteConfig';
 
 /**
  * Last-resort boundary for errors thrown in the ROOT layout itself. It replaces
  * the whole document, so it must render its own <html>/<body> and cannot rely
- * on SiteChrome or globals.css being applied. Keep it self-contained.
+ * on SiteChrome or globals.css being applied. Keep it self-contained: styles are
+ * inline, and the one brand colour comes from site.config.ts (brandColor).
  */
 export default function GlobalError({
   error,
@@ -18,6 +20,7 @@ export default function GlobalError({
     console.error(error);
   }, [error]);
 
+  const { title, message, button } = siteConfig.pages.criticalError;
   return (
     <html lang="en">
       <body
@@ -32,16 +35,14 @@ export default function GlobalError({
         }}
       >
         <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 700 }}>Something went wrong</h1>
-          <p style={{ marginTop: '0.75rem', color: '#475569' }}>
-            A critical error occurred. Please try again.
-          </p>
+          <h1 style={{ fontSize: '1.5rem', fontWeight: 700 }}>{title}</h1>
+          <p style={{ marginTop: '0.75rem', color: '#475569' }}>{message}</p>
           <button
             onClick={reset}
             style={{
               marginTop: '2rem',
               borderRadius: '9999px',
-              background: '#1d5b9c',
+              background: siteConfig.brandColor,
               color: '#fff',
               fontWeight: 700,
               padding: '0.75rem 1.5rem',
@@ -49,7 +50,7 @@ export default function GlobalError({
               cursor: 'pointer',
             }}
           >
-            Try again
+            {button}
           </button>
         </div>
       </body>

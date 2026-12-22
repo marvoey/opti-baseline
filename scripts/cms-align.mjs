@@ -1,5 +1,5 @@
 /**
- * cms:align — verify that the content types defined in code (cms/*.tsx) match
+ * cms:align — verify that the content types defined in code (cms/*.tsx, site/blocks/*.tsx) match
  * what is live in the CMS, and lint them against the known CMS SaaS quirks
  * BEFORE you push or build pages. Read-only: it never writes to the CMS.
  *
@@ -16,8 +16,8 @@
  *   LINT     preflight rules learned the hard way:
  *     L1  array-of-component property + elementEnabled behavior  (CMS rejects it)
  *     L2  `content` property/items without allowedTypes          (shared-block refs)
- *     L3  cms/*.tsx imports next/* or lucide-react               (breaks the CLI esbuild bundle)
- *     L4  contentType() export not registered in cms/registry.ts (renders nothing / Graph query gaps)
+ *     L3  cms/ or site/blocks/ file imports next/* or lucide-react    (breaks the CLI esbuild bundle)
+ *     L4  contentType() export not in cms/registry.ts or site/blocks/index.ts (renders nothing / Graph query gaps)
  *     L5  allowedTypes / contentType pointing at an unknown type (dangling reference)
  *     L6  with SITE_PREFIX set: a type defined outside the baseline files does not start with it
  *
@@ -90,9 +90,9 @@ async function loadLocalTypes() {
 /** type key -> file that defines it, e.g. AcmeHeroBlock -> cms/AcmeHero.tsx (filled by loadLocalTypes). */
 const FILE_OF_TYPE = new Map();
 
-/** Files under cms/ on the baseline branch: types defined there are shared baseline types. */
+/** Files under cms/ and site/blocks/ on the baseline branch: types defined there are shared baseline types. */
 function baselineFiles() {
-  const out = git(['ls-tree', '--name-only', BASE_BRANCH, 'cms/']);
+  const out = git(['ls-tree', '-r', '--name-only', BASE_BRANCH, 'cms/', 'site/blocks/']);
   return out ? new Set(out.split('\n').filter(Boolean)) : null;
 }
 
@@ -154,42 +154,52 @@ function propertyRefs(p, out = new Set()) {
   return out;
 }
 
+/** Folders whose files define content types: the base's (cms/) and the demo's own (site/blocks/). */
+const SOURCE_DIRS = ['cms', 'site/blocks'];
+/** Where a content type must be registered to render: the base registry or the demo's block list. */
+const REGISTRY_FILES = ['cms/registry.ts', 'site/blocks/index.ts'];
+
 async function lintSources() {
   const findings = [];
-  const cmsDir = join(ROOT, 'cms');
-  const files = (await readdir(cmsDir)).filter((f) => /\.(tsx?|mjs)$/.test(f));
-  const registry = await readFile(join(cmsDir, 'registry.ts'), 'utf8').catch(() => '');
+  const registry = (
+    await Promise.all(REGISTRY_FILES.map((f) => readFile(join(ROOT, f), 'utf8').catch(() => '')))
+  ).join('\n');
 
-  for (const f of files) {
-    const src = await readFile(join(cmsDir, f), 'utf8');
+  for (const dir of SOURCE_DIRS) {
+    const files = (await readdir(join(ROOT, dir), { recursive: true }).catch(() => [])).filter((f) =>
+      /\.(tsx?|mjs)$/.test(f),
+    );
+    for (const f of files) {
+      const rel = `${dir}/${f.replaceAll('\\', '/')}`;
+      const src = await readFile(join(ROOT, dir, f), 'utf8');
 
-    // L3 — imports that break the CLI's esbuild bundle.
-    if (f !== 'registry.ts') {
-      for (const m of src.matchAll(/from\s+['"](next(?:\/[^'"]*)?|lucide-react)['"]/g)) {
-        findings.push({
-          level: 'error',
-          rule: 'L3',
-          key: f,
-          message: `imports "${m[1]}" — keep cms/*.tsx free of next/* and icon packages or cms:push's bundler fails`,
-        });
+      // L3 - imports that break the CLI's esbuild bundle.
+      if (!REGISTRY_FILES.includes(rel)) {
+        for (const m of src.matchAll(/from\s+['"](next(?:\/[^'"]*)?|lucide-react)['"]/g)) {
+          findings.push({
+            level: 'error',
+            rule: 'L3',
+            key: rel,
+            message: `imports "${m[1]}" - keep ${dir}/ free of next/* and icon packages or cms:push's bundler fails`,
+          });
+        }
       }
-    }
 
-    // L4 — exported contentType() must be referenced from registry.ts.
-    for (const m of src.matchAll(/export\s+const\s+(\w+)\s*=\s*contentType\s*\(/g)) {
-      if (registry && !new RegExp(`\\b${m[1]}\\b`).test(registry)) {
-        findings.push({
-          level: 'error',
-          rule: 'L4',
-          key: f,
-          message: `${m[1]} is not referenced in cms/registry.ts (add it to registeredContentTypes + the registry calls)`,
-        });
+      // L4 - exported contentType() must be referenced from the registry or the site's block list.
+      for (const m of src.matchAll(/export\s+const\s+(\w+)\s*=\s*contentType\s*\(/g)) {
+        if (registry && !new RegExp(`\\b${m[1]}\\b`).test(registry)) {
+          findings.push({
+            level: 'error',
+            rule: 'L4',
+            key: rel,
+            message: `${m[1]} is not referenced in cms/registry.ts or site/blocks/index.ts (add it to the content types and the resolver)`,
+          });
+        }
       }
     }
   }
   return findings;
 }
-
 function lintTypes(localTypes, knownKeys, sitePrefix) {
   const findings = [];
   // L6 — every site-owned type carries the site prefix (all sites share one CMS, so an unprefixed

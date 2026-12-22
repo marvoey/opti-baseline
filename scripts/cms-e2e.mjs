@@ -205,7 +205,7 @@ function analyze(content, knownTypes) {
         issues.push({ level: 'fail', message: `${label}: component data is null (type missing in registry, or block not indexed)` });
       } else {
         if (!knownTypes.has(node.type)) {
-          issues.push({ level: 'fail', message: `${label}: "${node.type}" is not defined in code (cms/*.tsx)` });
+          issues.push({ level: 'fail', message: `${label}: "${node.type}" is not defined in code (cms/ or site/blocks/)` });
         }
         if (node.component.__typename && node.component.__typename !== node.type) {
           issues.push({ level: 'warn', message: `${label}: node type "${node.type}" ≠ component __typename "${node.component.__typename}"` });

@@ -1,3 +1,42 @@
+# Project rules
+
+This repo is the base for Optimizely CMS (SaaS) demo sites: Next.js 16, Optimizely Graph, Tailwind 4.
+Each demo is a branch cut from it. The rules below keep a baseline update mergeable into every demo.
+
+## A demo edits only `site/**`
+
+| To change | Edit |
+|---|---|
+| Name, logo, links, footer, 404 and error copy | `site/site.config.ts` |
+| Colours, button shape, your own CSS | `site/theme.css` |
+| Fonts | `site/fonts.ts` |
+| The structure of the header, top bar, footer or 404 | `site/overrides.ts` + `site/components/` |
+| The demo's own content types | `site/blocks/` (see its `index.ts`) |
+
+Images go in `public/`, secrets and ids in `.env`. Everything else (`app/`, `lib/`, `cms/`, `scripts/`,
+`proxy.ts`, `next.config.ts`) is the shared base: do not edit it for a demo. If a demo needs something
+the base cannot do, change the base in its own commit on the baseline branch. The app reads `site/`
+in five places only; `tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
+
+## CMS safety (one CMS instance is shared by every demo)
+
+- Never run `yarn cms:push`, `cms:bulk` or `cms:align --fix-allowed` from `main` or `cleanup/*`.
+  The scripts refuse; do not work around that.
+- Prefix a demo's content type keys with `SITE_PREFIX` (from `.env`). Never narrow a shared type's
+  allowed-types list: other demos depend on it.
+- Run `yarn cms:align` (read-only) before `cms:push`. Push a new block **before** running the site,
+  or Graph answers "Unknown type" and pages fail.
+
+## Commands
+
+`yarn dev` (Turbopack), `yarn build`, `yarn test`, `npx tsc --noEmit`, `npx eslint .`,
+`yarn cms:align`, `yarn cms:push --dry`. Run the checks before you commit.
+
+## Content and routing, in one paragraph
+
+Graph is read only through `lib/cms/content.ts`. `proxy.ts` rewrites clean URLs to `/[locale]/...`;
+URLs end with a slash (`trailingSlash`). `/preview` is the CMS editor route and is always `noindex`.
+Demo sites are `noindex` unless `ALLOW_INDEXING=true` is set before building (`lib/indexing.ts`).
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

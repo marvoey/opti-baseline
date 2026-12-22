@@ -1,5 +1,5 @@
 // Builds the default social-share image (public/og-default.jpg, 1200x630) from the brand logo
-// and colours, so a rebrand is "edit siteConfig + re-run this". JPEG, not WebP, because some
+// and colours, so a rebrand is "edit site/site.config.ts + re-run this". JPEG, not WebP, because some
 // social crawlers still reject WebP.
 //
 // Usage: node scripts/make-og-image.mjs [--logo public/logo.png] [--bg "#ffffff"]
@@ -7,10 +7,10 @@
 //
 //   --logo    brand logo (PNG/SVG, ideally with a transparent background)
 //   --bg      card background (default white)
-//   --bar     colour of the bottom band (default Dark Fir, the footer colour in app/globals.css)
+//   --bar     colour of the bottom band (default Dark Fir, the footer colour in site/theme.css)
 //   --accent  thin stripe above the bottom band (default LFGreen)
 //   --photo   optional hero photo; when given, it fills the card and the logo moves onto the band
-//   --out     output path, relative to the project root. Keep siteConfig.ogImage.url in sync.
+//   --out     output path, relative to the project root. Keep ogImage.url in site/site.config.ts in sync.
 import sharp from 'sharp';
 import { mkdirSync } from 'node:fs';
 import { dirname, isAbsolute, join, relative, resolve } from 'node:path';

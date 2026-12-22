@@ -1,9 +1,9 @@
-import { Space_Grotesk, Inter } from 'next/font/google';
 import Script from 'next/script';
 import OptimizelyActivation from './OptimizelyActivation';
 import DevQuickLinks from './DevQuickLinks';
 import '../globals.css';
 import '@/cms/registry';
+import { fontClassNames } from '@/site/fonts';
 
 /**
  * The <html> document shared by every root layout.
@@ -11,23 +11,9 @@ import '@/cms/registry';
  * The app has three root layouts instead of one app/layout.tsx: app/[locale]/layout.tsx (CMS pages,
  * so <html lang> can follow the URL's locale), app/preview/layout.tsx and app/admin/layout.tsx.
  * Moving between two of them is a full page load, which is fine: the editor preview and /admin are
- * never linked from the site. Everything they share lives here: fonts, global CSS, the SDK
+ * never linked from the site. Everything they share lives here: the fonts (site/fonts.ts), global CSS, the SDK
  * registry (cms/registry.ts configures the SDK) and the scripts at the end of <body>.
  */
-
-// VC Nudge (Optimizely's display face) is a licensed face; Space Grotesk is the
-// closest free substitute: chunky, geometric grotesque with strong personality.
-const displayFont = Space_Grotesk({
-  variable: '--font-display',
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-});
-
-// Die Grotesk B (the brand body face) -> Inter as the closest neutral grotesque.
-const bodyFont = Inter({
-  variable: '--font-body',
-  subsets: ['latin'],
-});
 
 // Optimizely Web Experimentation / Personalization project id. Public by design
 // (it ends up in a client-side script URL), so it uses the NEXT_PUBLIC_ prefix.
@@ -36,7 +22,7 @@ const WEB_SNIPPET_ID = process.env.NEXT_PUBLIC_OPTIMIZELY_WEB_SNIPPET_ID;
 
 export default function RootDocument({ lang, children }: { lang: string; children: React.ReactNode }) {
   return (
-    <html lang={lang} className={`${displayFont.variable} ${bodyFont.variable} h-full antialiased`}>
+    <html lang={lang} className={`${fontClassNames} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         {children}
         {/*

@@ -83,8 +83,12 @@ const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
       <div className="container mx-auto px-4 flex justify-between items-center h-16">
         <div className="navbar-brand flex items-center" data-cms-field="brand_logo">
           <Link href="/" title="Go to home page" className="flex items-center">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-14 w-auto" />
+            {siteConfig.logoSrc ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-14 w-auto" />
+            ) : (
+              <span className="font-display text-xl font-bold text-white">{siteConfig.name}</span>
+            )}
           </Link>
         </div>
 
@@ -101,16 +105,20 @@ const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
         </nav>
 
         <div className="flex items-center gap-3">
-          <button className="hidden sm:flex items-center gap-2 px-3 py-1.5 text-white/70 font-medium text-sm hover:text-white transition-colors">
-            <User size={16} />
-            <span>{siteConfig.accountLabel}</span>
-          </button>
-          <Link
-            href={siteConfig.primaryCta.href}
-            className="hidden sm:inline-flex items-center px-4 py-2 bg-blue-200 text-blue-950 font-bold text-sm rounded-full hover:bg-blue-400 transition-colors"
-          >
-            {siteConfig.primaryCta.label}
-          </Link>
+          {siteConfig.accountLabel ? (
+            <button className="hidden sm:flex items-center gap-2 px-3 py-1.5 text-white/70 font-medium text-sm hover:text-white transition-colors">
+              <User size={16} />
+              <span>{siteConfig.accountLabel}</span>
+            </button>
+          ) : null}
+          {siteConfig.primaryCta ? (
+            <Link
+              href={siteConfig.primaryCta.href}
+              className="hidden sm:inline-flex items-center px-4 py-2 bg-blue-200 text-blue-950 font-bold text-sm rounded-button hover:bg-blue-400 transition-colors"
+            >
+              {siteConfig.primaryCta.label}
+            </Link>
+          ) : null}
           <details className="relative lg:hidden">
             <summary className="list-none cursor-pointer p-2 text-white [&::-webkit-details-marker]:hidden">
               <Menu size={22} />
