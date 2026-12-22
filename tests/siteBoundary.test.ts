@@ -17,6 +17,7 @@ const SEAMS: Record<string, string[]> = {
   'app/_components/RootDocument.tsx': ['fonts'], // the typefaces
   'cms/registry.ts': ['blocks'], // the demo's own content types
   'lib/i18n/messages.ts': ['messages'], // the demo's UI text, laid over the base text
+  'app/globals.css': ['theme.css'], // the demo's colours and CSS (@import)
 };
 
 const ROOT = process.cwd();
@@ -33,11 +34,12 @@ const sources = [
   ...['app', 'lib', 'cms'].flatMap((d) => walk(join(ROOT, d))),
   join(ROOT, 'proxy.ts'),
   join(ROOT, 'next.config.ts'),
-].filter((f) => /\.(ts|tsx)$/.test(f));
+].filter((f) => /\.(ts|tsx|css)$/.test(f));
 
 /**
  * What a file imports from site/, as the part after site/: `@/site/x` or a relative `../site/x`,
- * as `import ... from`, a bare `import '...'` (side effect) or a dynamic `import('...')`.
+ * as `import ... from`, a bare `import '...'` (side effect), a dynamic `import('...')` or a CSS
+ * `@import "..."`.
  */
 function siteImports(source: string): string[] {
   const pattern = /(?:from\s+|import\s*\(?\s*)['"](?:@\/|(?:\.\.?\/)+)site\/([^'"]+)['"]/g;

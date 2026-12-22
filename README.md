@@ -157,7 +157,7 @@ yarn build       # production build
 yarn messages:check   # UI and config text missing or misspelled, for the languages enabled in the CMS
 ```
 
-`.github/workflows/ci.yml` runs all four on every pull request and on `main`. It needs no secrets: the
+`.github/workflows/ci.yml` runs the first four on every pull request and on `main`. It needs no secrets: the
 build only gets a placeholder `OPTIMIZELY_GRAPH_SINGLE_KEY`. `yarn cms:align` is not part of it,
 because it compares the code with the CMS and needs real credentials.
 

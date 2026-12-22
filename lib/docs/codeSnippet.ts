@@ -7,7 +7,8 @@ import path from 'node:path';
  *
  * Only files named in DOCS_SOURCE_FILES can be read. Callers pass hard-coded paths, never request
  * input, and the allow-list is checked anyway so a typo or later refactor cannot open the door to
- * other files (such as .env).
+ * other files (such as .env). The list holds exactly the files the /docs pages show
+ * (tests/docsCodeSnippet.test.ts checks that): add a file here when a page starts showing it.
  */
 export const DOCS_SOURCE_FILES = [
   'next.config.ts',
@@ -15,12 +16,8 @@ export const DOCS_SOURCE_FILES = [
   'app/[locale]/layout.tsx',
   'app/[locale]/[[...slug]]/page.tsx',
   'app/_components/RootDocument.tsx',
-  'app/_components/SiteChrome.tsx',
-  'app/preview/page.tsx',
-  'app/admin/layout.tsx',
   'cms/registry.ts',
   'cms/Page.tsx',
-  'cms/RichText.tsx',
   'lib/cms/content.ts',
   'lib/locales.ts',
   'lib/site.ts',
@@ -78,9 +75,4 @@ export function findLine(source: string, text: string, after = 1): number {
 export function readSourceFile(file: string, root = process.cwd()): string {
   if (!isDocsSourceFile(file)) throw new Error(`Not a documented source file: ${file}`);
   return fs.readFileSync(path.join(/*turbopackIgnore: true*/ root, file), 'utf8');
-}
-
-/** Read lines `from`..`to` of an allow-listed file, relative to the project root. */
-export function readSourceLines(file: string, from: number, to: number, root = process.cwd()): string {
-  return sliceLines(readSourceFile(file, root), from, to);
 }

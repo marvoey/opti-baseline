@@ -4,9 +4,8 @@
  * clear, named error instead of a confusing Optimizely Graph failure later.
  *
  * Only the vars the runtime truly needs to fetch content are required here.
- * CMS-CLI-only vars (client id/secret) and optional ones (Web snippet, preview
- * secret) are intentionally NOT required so `yarn dev` works as soon as Graph
- * is configured.
+ * CMS-CLI-only vars (client id/secret) and optional ones (the Web snippet id) are
+ * intentionally NOT required so `yarn dev` works as soon as Graph is configured.
  */
 
 const REQUIRED = ['OPTIMIZELY_GRAPH_SINGLE_KEY'] as const;

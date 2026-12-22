@@ -77,7 +77,6 @@ type ConfigOf<T> = {
 };
 
 export type NavLink = NavLinkOf<LocalizedText>;
-export type FooterColumn = FooterColumnOf<LocalizedText>;
 
 /** The config as a demo writes it: every piece of text is a string or a per-language map. */
 export type SiteConfig = ConfigOf<LocalizedText>;

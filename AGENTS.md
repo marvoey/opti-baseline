@@ -17,7 +17,8 @@ Each demo is a branch cut from it. The rules below keep a baseline update mergea
 Images go in `public/`, secrets and ids in `.env`. Everything else (`app/`, `lib/`, `cms/`, `scripts/`,
 `proxy.ts`, `next.config.ts`) is the shared base: do not edit it for a demo. If a demo needs something
 the base cannot do, change the base in its own commit on the baseline branch. The app reads `site/`
-in six places only; `tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
+in seven places only (six code imports and the theme import in `app/globals.css`);
+`tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
 
 ## Core blocks (`cms/Std*.tsx`)
 

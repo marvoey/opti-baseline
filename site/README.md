@@ -56,4 +56,5 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
   they cannot use `next/*` or `lucide-react`. Use a plain `<a>` and `<img>`. `yarn cms:align` checks this.
 - Push a new block to the CMS (`yarn cms:push`, from a site worktree, never from `main`) **before** you
   run the site, or Graph rejects the page queries with "Unknown type".
-- The app reads this folder in six places only, listed in `tests/siteBoundary.test.ts`.
+- The app reads this folder in seven places only (six code imports and the theme import in
+  `app/globals.css`), listed in `tests/siteBoundary.test.ts`.
