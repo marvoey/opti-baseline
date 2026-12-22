@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { siteConfig } from '@/lib/siteConfig';
+import { siteConfigFor } from '@/lib/siteConfig';
 import { defaultMetadata, isNoindex, ogLocale, parseOrigin, parseRobots, safeUrl, urlOf } from '@/lib/seo';
 
 // -- urlOf ---------------------------------------------------------------------------------------
@@ -103,6 +103,7 @@ test('parseOrigin: a malformed Host header gives undefined instead of an excepti
 });
 
 test('defaultMetadata: brand title, description and social image, on the request origin', () => {
+  const siteConfig = siteConfigFor('en');
   const metadata = defaultMetadata('https://demo.example.com');
   assert.equal(new URL(String(metadata.metadataBase)).origin, 'https://demo.example.com');
   assert.equal(metadata.title, siteConfig.title);
@@ -110,6 +111,15 @@ test('defaultMetadata: brand title, description and social image, on the request
   assert.equal((metadata.openGraph as { siteName?: string }).siteName, siteConfig.name);
   assert.deepEqual((metadata.openGraph as { images?: unknown[] }).images, [siteConfig.ogImage]);
   assert.deepEqual((metadata.twitter as { images?: unknown[] }).images, [siteConfig.ogImage.url]);
+});
+
+test('defaultMetadata: the title and description are in the page language', () => {
+  const es = defaultMetadata('https://demo.example.com', 'es');
+  assert.equal(es.title, siteConfigFor('es').title);
+  assert.equal(es.description, siteConfigFor('es').description);
+  assert.notEqual(es.title, defaultMetadata('https://demo.example.com', 'en').title);
+  assert.equal((es.openGraph as { title?: string }).title, siteConfigFor('es').title);
+  assert.equal((es.twitter as { description?: string }).description, siteConfigFor('es').description);
 });
 
 test('defaultMetadata: no usable origin means no metadataBase, not a crash', () => {

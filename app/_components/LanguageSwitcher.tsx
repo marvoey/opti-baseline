@@ -4,12 +4,12 @@ import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Globe, ChevronDown } from 'lucide-react';
-import { useT } from '@/lib/i18n/LocaleProvider';
+import { useLocaleKey, useT } from '@/lib/i18n/LocaleProvider';
 import { LOCALES, localizePath, stripLocale, findLocale } from '@/lib/locales';
 
 /**
  * Language switcher driven by the CMS-enabled locales (lib/locales.generated.ts).
- * Derives the current locale from the URL and links to the same page in each
+ * Shows the page's language (from LocaleProvider) and links to the same page in each
  * other locale, keeping the user on their current path. Renders nothing when
  * only one locale is enabled.
  *
@@ -22,6 +22,9 @@ export default function LanguageSwitcher() {
   const ref = useRef<HTMLDivElement>(null);
   const pathname = usePathname() || '/';
   const t = useT();
+  // The page's language, not the URL's: on a CMS page they are the same, but the preview (/preview)
+  // has no language in its URL and shows the previewed page's.
+  const localeKey = useLocaleKey();
 
   // While open, close on a click/tap outside the switcher or on Escape.
   useEffect(() => {
@@ -42,7 +45,7 @@ export default function LanguageSwitcher() {
 
   if (LOCALES.length < 2) return null;
 
-  const { localeKey, cleanPath } = stripLocale(pathname);
+  const { cleanPath } = stripLocale(pathname);
   const current = findLocale(localeKey) ?? LOCALES[0];
 
   return (

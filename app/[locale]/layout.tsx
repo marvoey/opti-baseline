@@ -12,8 +12,9 @@ import { defaultMetadata } from '@/lib/seo';
  * built from the CMS content tree for this site and locale. /preview uses the same SiteChrome so
  * the editor matches.
  */
-export async function generateMetadata(): Promise<Metadata> {
-  return defaultMetadata((await resolveSite()).origin);
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const locale = localeFromSegment((await params).locale) ?? DEFAULT_LOCALE_ENTRY;
+  return defaultMetadata((await resolveSite()).origin, locale.key);
 }
 
 export default async function LocaleLayout({

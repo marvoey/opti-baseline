@@ -4,7 +4,8 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { checkMessages, entries } from '@/lib/i18n/checkMessages';
 import { BASE_MESSAGES, SITE_MESSAGES } from '@/lib/i18n/messages';
-import { fill, lookup, messageLocales, t, translate, type Catalogs } from '@/lib/i18n/t';
+import { messageLocales } from '@/lib/i18n/languages';
+import { fill, lookup, t, translate, type Catalogs } from '@/lib/i18n/t';
 
 // -- messageLocales ------------------------------------------------------------------------------
 

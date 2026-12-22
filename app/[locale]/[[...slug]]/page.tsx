@@ -7,7 +7,7 @@ import { t } from '@/lib/i18n/t';
 import { resolveSite } from '@/lib/site';
 import { getPage, getPageVersions } from '@/lib/cms/content';
 import { canonicalPath, pageAlternates } from '@/lib/languageUrls';
-import { siteConfig } from '@/lib/siteConfig';
+import { siteConfigFor } from '@/lib/siteConfig';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
 import NotFoundContent from '@/app/_components/NotFoundContent';
@@ -40,7 +40,8 @@ type PageSeo = {
 
 /**
  * Per-page SEO and social-preview tags from the CMS (MetaTitle, MetaDescription, Keywords,
- * CanonicalUrl, RobotsDirectives, OgImageUrl), falling back to the brand defaults in siteConfig.
+ * CanonicalUrl, RobotsDirectives, OgImageUrl), falling back to the brand defaults in site.config.ts
+ * (in the page's language).
  * The root layout supplies metadataBase, so relative paths below become absolute URLs.
  *
  * A page that exists in more than one language also gets <link rel="alternate" hreflang> tags to
@@ -51,6 +52,7 @@ type PageSeo = {
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug, content } = await loadRoute(params);
+  const siteConfig = siteConfigFor(locale?.key ?? DEFAULT_LOCALE);
   if (!locale || (!content && slug.length > 0)) {
     return { title: `${t(locale?.key ?? DEFAULT_LOCALE, 'notFound.title')} | ${siteConfig.name}`, robots: { index: false } };
   }

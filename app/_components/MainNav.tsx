@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { User, Menu, ChevronDown, ArrowUpRight } from 'lucide-react';
-import { siteConfig } from '@/lib/siteConfig';
+import { siteConfigFor } from '@/lib/siteConfig';
 import { getNavTree, type NavNode } from '@/lib/navTree';
 import { t } from '@/lib/i18n/t';
 import { localizePath, type Locale } from '@/lib/locales';
@@ -12,7 +12,7 @@ import type { Site } from '@/lib/site';
  * The primary nav comes from the CMS content tree (lib/navTree.ts): the start
  * page, its child pages, and a dropdown (CSS hover / keyboard focus) for any
  * page that has children. Links that are not CMS pages go in
- * siteConfig.mainNavExtraLinks. The mobile menu is a native <details>
+ * the config's mainNavExtraLinks. The mobile menu is a native <details>
  * disclosure, so this stays a Server Component with no client JS.
  */
 const linkClass = 'inline-flex items-center gap-1 hover:text-white transition-colors';
@@ -72,6 +72,7 @@ function MobileItem({ node, depth = 0 }: { node: NavNode; depth?: number }) {
 }
 
 const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
+  const siteConfig = siteConfigFor(locale.key);
   const tree = await getNavTree(site, locale);
   const topLevel: NavNode[] = [
     ...(tree.home ? [{ label: siteConfig.homeNavLabel || t(locale.key, 'nav.home'), href: tree.home.href, children: [] }] : []),

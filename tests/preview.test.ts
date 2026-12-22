@@ -5,6 +5,7 @@ import {
   firstParam,
   isPreviewNotFound,
   missingPreviewParams,
+  previewLocale,
   toPreviewParams,
   withStandaloneComposition,
 } from '@/lib/preview';
@@ -85,4 +86,43 @@ test('standalone block: experiences, existing compositions and a missing key are
   assert.equal(withStandaloneComposition(node, 'k1'), node);
   const block = { __typename: 'RichTextBlock' };
   assert.equal(withStandaloneComposition(block, ''), block);
+});
+// -- previewLocale -------------------------------------------------------------------------------
+
+const EN = { key: 'en', displayName: 'English', routeSegment: '' };
+const ES = { key: 'es', displayName: 'Espanol', routeSegment: 'es' };
+const SV = { key: 'sv', displayName: 'Svenska', routeSegment: 'sv' };
+const ENABLED = [EN, ES, SV];
+
+test('preview locale: the content\'s own language comes first', () => {
+  assert.equal(previewLocale(['es', 'sv'], ENABLED, EN), ES);
+});
+
+test('preview locale: the CMS loc param is used when the content has no language', () => {
+  assert.equal(previewLocale([undefined, 'sv'], ENABLED, EN), SV);
+  assert.equal(previewLocale([null, 'es'], ENABLED, EN), ES);
+  assert.equal(previewLocale(['', 'es'], ENABLED, EN), ES);
+});
+
+test('preview locale: media, blocks and a failed load carry no language: the default', () => {
+  assert.equal(previewLocale(['', ''], ENABLED, EN), EN);
+  assert.equal(previewLocale([undefined, undefined], ENABLED, SV), SV, 'the default is whatever the caller says');
+  assert.equal(previewLocale([], ENABLED, EN), EN);
+});
+
+test('preview locale: a language the site has not enabled is skipped, not used', () => {
+  assert.equal(previewLocale(['fr', 'es'], ENABLED, EN), ES, 'fr is not enabled: next candidate');
+  assert.equal(previewLocale(['fr'], ENABLED, EN), EN);
+});
+
+test('preview locale: letter case does not matter, and a region matches its base language', () => {
+  assert.equal(previewLocale(['ES'], ENABLED, EN), ES);
+  assert.equal(previewLocale(['sv-SE'], ENABLED, EN), SV);
+  assert.equal(previewLocale(['  es  '], ENABLED, EN), ES);
+});
+
+test('preview locale: an exact region beats its base language', () => {
+  const MX = { key: 'es-MX', displayName: 'Espanol (Mexico)', routeSegment: 'es-mx' };
+  assert.equal(previewLocale(['es-MX'], [EN, ES, MX], EN), MX);
+  assert.equal(previewLocale(['es-AR'], [EN, ES, MX], EN), ES, 'no es-AR: the base language');
 });

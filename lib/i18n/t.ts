@@ -1,5 +1,6 @@
 import { DEFAULT_LOCALE } from '@/lib/locales';
-import { BASE_MESSAGES, SITE_MESSAGES, SOURCE_LANGUAGE, type MessageKey } from './messages';
+import { messageLocales } from './languages';
+import { BASE_MESSAGES, SITE_MESSAGES, type MessageKey } from './messages';
 import type { MessageCatalog, MessageTree, MessageVars } from './types';
 
 /**
@@ -9,31 +10,13 @@ import type { MessageCatalog, MessageTree, MessageVars } from './types';
  *   Server components: t(locale.key, 'notFound.title')
  *   Client components: const t = useT(); t('notFound.title')   (lib/i18n/LocaleProvider.tsx)
  *
- * Never throws: a language or key with no text falls back (see messageLocales), and a key with no
+ * Never throws: a language or key with no text falls back (see messageLocales in languages.ts, which tries the site's file before the base's in each language), and a key with no
  * text anywhere is returned as is, so a gap is visible on the page instead of breaking it.
  */
 
 export type Catalogs = { base: MessageCatalog; site: MessageCatalog };
 
 const CATALOGS: Catalogs = { base: BASE_MESSAGES, site: SITE_MESSAGES };
-
-/**
- * The message files to try for a CMS language, best first: the language itself, its base language
- * (sv-SE -> sv), then the site's default language, then English, the language every message is
- * written in. Within each, the site's file is tried before the base's.
- *   messageLocales('es', 'en')    -> ['es', 'en']
- *   messageLocales('sv-SE', 'en') -> ['sv-SE', 'sv', 'en']
- *   messageLocales('es', 'sv')    -> ['es', 'sv', 'en']
- */
-export function messageLocales(locale: string, defaultLocale: string): string[] {
-  const out: string[] = [];
-  for (const tag of [locale, defaultLocale, SOURCE_LANGUAGE]) {
-    for (const candidate of [tag, tag.split('-')[0]]) {
-      if (candidate && !out.includes(candidate)) out.push(candidate);
-    }
-  }
-  return out;
-}
 
 /** The string at a dot path ('notFound.title'), or undefined. */
 export function lookup(tree: MessageTree | undefined, key: string): string | undefined {

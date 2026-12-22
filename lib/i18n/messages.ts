@@ -18,8 +18,5 @@ export const BASE_MESSAGES: MessageCatalog = { en, es, sv, fr, de };
 
 export const SITE_MESSAGES: MessageCatalog = siteMessages;
 
-/** The language every message is written in first, and the last fallback. */
-export const SOURCE_LANGUAGE = 'en';
-
 /** Every message key: the base's, plus the ones the site adds in site/messages/en.json. */
 export type MessageKey = MessagePaths<typeof en> | MessagePaths<(typeof siteMessages)['en']>;

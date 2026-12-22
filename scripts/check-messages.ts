@@ -5,9 +5,10 @@
 // code is 1 only for errors: a misspelled key, placeholders that differ from English, a value that
 // is not text. `yarn test` fails on the same errors, so CI catches them too.
 
-import { checkMessages } from '@/lib/i18n/checkMessages';
+import { checkConfigText, checkMessages } from '@/lib/i18n/checkMessages';
 import { BASE_MESSAGES, SITE_MESSAGES } from '@/lib/i18n/messages';
 import { DEFAULT_LOCALE, LOCALES } from '@/lib/locales';
+import { siteConfig } from '@/lib/siteConfig';
 
 const MAX_LISTED = 12;
 
@@ -31,6 +32,21 @@ if (noFile.length) {
   console.log(
     `\n  No message file for: ${noFile.map((l) => l.key).join(', ')}. Add site/messages/<code>.json and list it in site/messages/index.ts.`,
   );
+}
+
+// Text in site/site.config.ts that is written per language (a plain string is the same in every language).
+const config = checkConfigText(siteConfig, LOCALES.map((l) => l.key));
+const configLines = LOCALES.filter((l) => config.missing[l.key]?.length).map((l) => {
+  const paths = config.missing[l.key];
+  const shown = paths.slice(0, MAX_LISTED).join(', ') + (paths.length > MAX_LISTED ? `, and ${paths.length - MAX_LISTED} more` : '');
+  return `  ${l.key.padEnd(6)} ${paths.length} missing, shown in the default language: ${shown}`;
+});
+if (configLines.length || config.unused.length) {
+  console.log('\nsite/site.config.ts text written per language:');
+  for (const line of configLines) console.log(line);
+  for (const { path, language } of config.unused) {
+    console.log(`  "${path}" has text for "${language}", which is not a language enabled in the CMS (a typo?)`);
+  }
 }
 
 if (report.errors.length) {

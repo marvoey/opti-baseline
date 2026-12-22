@@ -6,7 +6,7 @@ merges without conflicts.
 
 | File | What it controls |
 |---|---|
-| `site.config.ts` | Name, title, description, logo, top-bar links, header button, footer text and links, the brand colour for the last-resort error page |
+| `site.config.ts` | Name, title, description, logo, top-bar links, header button, footer text and links (each can be written per language), the brand colour for the last-resort error page |
 | `messages/` | UI text in each language: change the base wording (menu labels, the 404, error and "coming soon" pages) or add the demo's own strings. See `messages/index.ts` |
 | `theme.css` | Colours (the `blue-*` ramp plus named tokens), button shape, dark mode. Add your own CSS here |
 | `fonts.ts` | Typefaces |
@@ -18,7 +18,9 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
 ## Setting up a new demo
 
 1. **`site.config.ts`**: set `name`. The title, logo alt text, social image alt text and copyright line
-   follow it. Then the description, links and footer. Leave out anything you do not need: the defaults
+   follow it. To translate a label, write a map instead of a string:
+   `{ en: 'Log in', es: 'Iniciar sesión' }`. It works for the title, description, every link label and
+   link address, the header button, the footer tagline, headings and copyright line. Then the description, links and footer. Leave out anything you do not need: the defaults
    in `lib/siteConfig.ts` are blank, so nothing of another brand shows up.
 2. **`public/`**: add the logo and a social image (`node scripts/make-og-image.mjs` builds one), then
    set `logoSrc` and `ogImage`. With no `logoSrc` the header shows the name as text.
@@ -39,8 +41,14 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
   once, in a separate commit on the baseline branch, so every demo gets it.
 - `site.config.ts` and `messages/` are plain data (client components read them): no components, no
   imports except types.
-- Text in `site.config.ts` (links, button labels, footer) is the same in every language. Text that has
-  to follow the page's language goes in `messages/`.
+- Text in `site.config.ts` is the same in every language when it is a string, and follows the page's
+  language when it is a map (`{ en: ..., es: ... }`). A language the map leaves out shows the default
+  language's text; `yarn messages:check` lists what is missing and any language code that matches no
+  enabled language (a typo). The words the base itself puts on the page (menu labels, the 404, error and
+  "coming soon" pages) are not in `site.config.ts`: they go in `messages/`.
+- Your own `overrides.ts` components receive the page's `locale` (TopNav, MainNav and Footer). To read
+  `site.config.ts` in that language, call `siteConfigFor(locale.key)` from `lib/siteConfig.ts`; for
+  `messages/` text, `t(locale.key, 'your.key')` on the server or `useT()` in a client component.
 - `overrides.ts` and `blocks/` are server-side: client components must not import them (a test checks).
 - Files in `blocks/*.tsx` are bundled by the CMS command line tool together with what they import, so
   they cannot use `next/*` or `lucide-react`. Use a plain `<a>` and `<img>`. `yarn cms:align` checks this.

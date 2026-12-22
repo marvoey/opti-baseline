@@ -17,5 +17,11 @@ export type MessagePaths<T, Prefix extends string = ''> = T extends string
     ? { [K in keyof T & string]: MessagePaths<T[K], Prefix extends '' ? K : `${Prefix}.${K}`> }[keyof T & string]
     : never;
 
+/**
+ * A piece of text in site/site.config.ts: a plain string (the same in every language) or a map from
+ * CMS language code to text: { en: 'Log in', es: 'Iniciar sesión', sv: 'Logga in' }.
+ */
+export type LocalizedText = string | Readonly<Record<string, string>>;
+
 /** Values for {placeholders} in a message. */
 export type MessageVars = Readonly<Record<string, string | number>>;

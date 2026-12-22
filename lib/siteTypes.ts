@@ -13,16 +13,18 @@ type ServerComponent<P = object> = (props: P) => ReactNode | Promise<ReactNode>;
 
 /**
  * site/overrides.ts: replace a part of the base chrome with your own component. Leave a slot out to
- * keep the base version, which reads its text and links from site/site.config.ts. To hide a part,
+ * keep the base version, which reads its text and links from site/site.config.ts. To read that file in
+ * the page's language, call siteConfigFor(locale.key) from lib/siteConfig.ts. To hide a part,
  * use a component that returns null. All of these are server components: do not add 'use client' to
  * the file that exports them (a client component can sit inside one).
  */
 export type SiteOverrides = {
-  /** The thin bar above the header (utility links and the language switcher). */
-  TopNav?: ServerComponent;
+  /** The thin bar above the header (utility links and the language switcher). Receives the page's locale. */
+  TopNav?: ServerComponent<{ locale: Locale }>;
   /** The header: logo, main navigation and call to action. Receives the site and locale for the CMS-driven nav. */
   MainNav?: ServerComponent<{ site: Site; locale: Locale }>;
-  Footer?: ServerComponent;
+  /** The footer. Receives the page's locale. */
+  Footer?: ServerComponent<{ locale: Locale }>;
   /** The "page not found" message, shown inside the site chrome. For text in the page's language, render a client component that calls useT(). */
   NotFound?: ServerComponent;
 };

@@ -4,6 +4,7 @@
  */
 
 import type { PreviewParams } from '@optimizely/cms-sdk';
+import type { Locale } from '@/lib/locales';
 
 /** Search params as Next passes them to a page. */
 export type SearchParams = Record<string, string | string[] | undefined>;
@@ -34,6 +35,27 @@ const REQUIRED_PARAMS = ['key', 'ver'] as const;
 /** The required preview params that are missing or empty (none when the CMS opened the page). */
 export function missingPreviewParams(params: SearchParams): string[] {
   return REQUIRED_PARAMS.filter((name) => !firstParam(params[name]).trim());
+}
+
+/**
+ * The locale the preview's header, footer and UI text are in: the first of `candidates` (the
+ * previewed content's own language, then the CMS's `loc` param) that is an enabled language, else
+ * `fallback`. A tag matches by its own key (case-insensitive), then by its base language
+ * (sv-SE -> sv). Media and blocks carry no language (an empty `loc`), so they get the fallback.
+ */
+export function previewLocale(
+  candidates: ReadonlyArray<string | null | undefined>,
+  locales: readonly Locale[],
+  fallback: Locale,
+): Locale {
+  for (const candidate of candidates) {
+    const tag = candidate?.trim().toLowerCase();
+    if (!tag) continue;
+    const match =
+      locales.find((l) => l.key.toLowerCase() === tag) ?? locales.find((l) => l.key.toLowerCase() === tag.split('-')[0]);
+    if (match) return match;
+  }
+  return fallback;
 }
 
 const MAX_ERROR_LENGTH = 300;

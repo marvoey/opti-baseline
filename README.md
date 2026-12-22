@@ -142,7 +142,7 @@ yarn typecheck   # TypeScript
 yarn lint        # ESLint
 yarn test        # unit tests (tsx --test); none of them need the CMS or a .env
 yarn build       # production build
-yarn messages:check   # UI text missing or misspelled, for the languages enabled in the CMS
+yarn messages:check   # UI and config text missing or misspelled, for the languages enabled in the CMS
 ```
 
 `.github/workflows/ci.yml` runs all four on every pull request and on `main`. It needs no secrets: the

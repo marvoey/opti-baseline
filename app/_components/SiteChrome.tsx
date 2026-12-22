@@ -15,7 +15,7 @@ import { overrides } from '@/site/overrides';
  * `min-h-full flex flex-col`).
  *
  * A demo can replace any of the three parts from site/overrides.ts; without an override the base
- * component is used, with its text and links from site/site.config.ts.
+ * component is used, with its text and links from site/site.config.ts, in the page's language.
  *
  * Also gives every client component inside (the page included) the page's language, for useT().
  */
@@ -35,10 +35,10 @@ export default function SiteChrome({
   const Footer = overrides.Footer ?? DefaultFooter;
   return (
     <LocaleProvider locale={locale.key}>
-      <TopNav />
+      <TopNav locale={locale} />
       <MainNav site={site} locale={locale} />
       <div className="flex-1">{children}</div>
-      <Footer />
+      <Footer locale={locale} />
     </LocaleProvider>
   );
 }

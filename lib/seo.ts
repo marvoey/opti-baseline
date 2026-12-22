@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import { siteConfig } from '@/lib/siteConfig';
+import { DEFAULT_LOCALE } from '@/lib/locales';
+import { siteConfigFor } from '@/lib/siteConfig';
 
 /** A `url` property as Graph delivers it (an object), or a plain string when set by hand. */
 export type UrlValue =
@@ -62,12 +63,13 @@ export function parseRobots(value: string | undefined): Metadata['robots'] {
 }
 
 /**
- * Site-wide default metadata, set by the root layouts (CMS pages override it in the catch-all's
- * generateMetadata). `metadataBase` turns relative image/canonical paths into the absolute URLs
+ * Site-wide default metadata, set by the root layouts, in the page's language (CMS pages override it
+ * in the catch-all's generateMetadata). `metadataBase` turns relative image/canonical paths into the absolute URLs
  * that social crawlers require. openGraph/twitter are replaced, not merged, by a child route,
  * so pages that set their own must repeat the image.
  */
-export function defaultMetadata(origin: string | undefined): Metadata {
+export function defaultMetadata(origin: string | undefined, localeKey: string = DEFAULT_LOCALE): Metadata {
+  const siteConfig = siteConfigFor(localeKey);
   const { ogImage, twitterSite } = siteConfig;
   return {
     metadataBase: parseOrigin(origin),

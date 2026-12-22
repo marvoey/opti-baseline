@@ -1,5 +1,6 @@
-import { SOURCE_LANGUAGE } from './messages';
-import { lookup, messageLocales, type Catalogs } from './t';
+import { mapTexts, type SiteConfig } from '@/lib/siteConfig';
+import { SOURCE_LANGUAGE, hasOwnText, messageLocales } from './languages';
+import { lookup, type Catalogs } from './t';
 import type { MessageTree } from './types';
 
 /**
@@ -83,4 +84,33 @@ export function checkMessages(catalogs: Catalogs, enabledLocales: readonly strin
   }
 
   return { errors, missing };
+}
+
+// -- site/site.config.ts -------------------------------------------------------------------------
+
+export type ConfigTextReport = {
+  /** Enabled CMS language -> the text fields written per language that have nothing for it (sorted by path). */
+  missing: Record<string, string[]>;
+  /** Language codes in a per-language map that match no enabled language: usually a typo ("sp" for "es"). */
+  unused: { path: string; language: string }[];
+};
+
+/**
+ * Checks the text in site/site.config.ts that is written per language (a map instead of a string). A
+ * plain string is the same in every language on purpose, so it is never reported. Never an error:
+ * a language with no text shows the default language's, so this is a to-do list, not a failure.
+ * Pure: `yarn messages:check` prints it.
+ */
+export function checkConfigText(config: SiteConfig, enabledLocales: readonly string[]): ConfigTextReport {
+  const missing: Record<string, string[]> = Object.fromEntries(enabledLocales.map((locale) => [locale, [] as string[]]));
+  const unused: ConfigTextReport['unused'] = [];
+  const known = new Set(enabledLocales.flatMap((locale) => [locale, locale.split('-')[0]]));
+
+  mapTexts(config, (text, path) => {
+    if (typeof text === 'string') return text;
+    for (const locale of enabledLocales) if (!hasOwnText(text, locale)) missing[locale].push(path);
+    for (const language of Object.keys(text)) if (!known.has(language)) unused.push({ path, language });
+    return '';
+  });
+  return { missing, unused };
 }

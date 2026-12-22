@@ -213,7 +213,8 @@ export default function RequestLifecyclePage() {
         <li>
           <strong>/preview</strong>: the CMS editor opens this URL inside an iframe. It skips the proxy and has its own
           root layout (<code>app/preview/layout.tsx</code>), and it loads a draft with <code>getPreview</code> instead
-          of a published page.
+          of a published page. The page draws the site chrome itself, in the language of the draft, because a layout
+          cannot read the <code>loc</code> parameter.
         </li>
         <li>
           <strong>/admin</strong>: the proxy asks for a password (HTTP Basic) before the page runs.

@@ -2,7 +2,17 @@ import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/s
 import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
 import Script from 'next/script';
 import { getPreview, type CmsContent } from '@/lib/cms/content';
-import { describePreviewError, missingPreviewParams, toPreviewParams, withStandaloneComposition } from '@/lib/preview';
+import { DEFAULT_LOCALE_ENTRY, LOCALES } from '@/lib/locales';
+import {
+  describePreviewError,
+  firstParam,
+  missingPreviewParams,
+  previewLocale,
+  toPreviewParams,
+  withStandaloneComposition,
+} from '@/lib/preview';
+import { resolveSite } from '@/lib/site';
+import SiteChrome from '../_components/SiteChrome';
 import PreviewMessage from './PreviewMessage';
 
 // Preview is always per-request (preview tokens, draft versions): never cached.
@@ -18,8 +28,10 @@ const CMS_URL = process.env.OPTIMIZELY_CMS_URL?.trim() || undefined;
  * CMS live-preview / on-page-editing route. The CMS opens this URL with preview params
  * (preview_token, key, ctx, ver, loc); see lib/preview.ts.
  *
- * Site chrome comes from app/preview/layout (mirroring how the catch-all gets it from
- * app/[locale]/layout).
+ * The page draws the same site chrome as the published pages (SiteChrome), in the language of what
+ * is being previewed: the content's own language, else the `loc` param, else the default. (A layout
+ * cannot read search params, so unlike app/[locale]/layout this cannot be done there.) `<html lang>`
+ * stays the default; a wrapper with the right `lang` around the chrome and content covers the rest.
  *
  * Uses NextPreviewComponent from /react/nextjs (SDK v3+): soft-refreshes via router.refresh() on
  * save instead of a full reload, and retries CMS media with the preview token (cmsUrl).
@@ -67,33 +79,41 @@ async function Page({ searchParams }: Props) {
   const url = content?._metadata?.url?.default;
   const relativePath = process.env.NODE_ENV === 'development' && url?.startsWith('/') ? url : undefined;
 
+  // The chrome's language: what is being previewed, else what the CMS asked for (the content may not
+  // have loaded), else the default. `contents` keeps the wrapper out of the page layout (the body is a
+  // flex column and the chrome's parts are its children) while `lang` still applies to everything inside.
+  const locale = previewLocale([content?._metadata?.locale, firstParam(params.loc)], LOCALES, DEFAULT_LOCALE_ENTRY);
+  const site = await resolveSite();
+
   return (
-    <>
-      {CMS_URL && (
-        <Script
-          src={new URL('/util/javascript/communicationinjector.js', CMS_URL).href}
-          strategy="afterInteractive"
-        />
-      )}
-      <NextPreviewComponent cmsUrl={CMS_URL} />
-      {problem || !content ? (
-        <PreviewMessage {...(problem ?? { title: 'Nothing to preview', detail: 'The CMS returned no content.' })} />
-      ) : (
-        <>
-          {relativePath && (
-            <a
-              href={`http://localhost:${port}${relativePath}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="fixed top-3 right-3 z-[9999] rounded-md border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-700 shadow-md hover:bg-gray-100 transition-colors"
-            >
-              Open on localhost:{port}
-            </a>
-          )}
-          <OptimizelyComponent content={content} />
-        </>
-      )}
-    </>
+    <div lang={locale.key} className="contents">
+      <SiteChrome site={site} locale={locale}>
+        {CMS_URL && (
+          <Script
+            src={new URL('/util/javascript/communicationinjector.js', CMS_URL).href}
+            strategy="afterInteractive"
+          />
+        )}
+        <NextPreviewComponent cmsUrl={CMS_URL} />
+        {problem || !content ? (
+          <PreviewMessage {...(problem ?? { title: 'Nothing to preview', detail: 'The CMS returned no content.' })} />
+        ) : (
+          <>
+            {relativePath && (
+              <a
+                href={`http://localhost:${port}${relativePath}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="fixed top-3 right-3 z-[9999] rounded-md border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-700 shadow-md hover:bg-gray-100 transition-colors"
+              >
+                Open on localhost:{port}
+              </a>
+            )}
+            <OptimizelyComponent content={content} />
+          </>
+        )}
+      </SiteChrome>
+    </div>
   );
 }
 

@@ -7,7 +7,7 @@ Each demo is a branch cut from it. The rules below keep a baseline update mergea
 
 | To change | Edit |
 |---|---|
-| Name, logo, links, footer | `site/site.config.ts` |
+| Name, logo, links, footer (text can be a per-language map: `{ en: 'Log in', es: 'Iniciar sesión' }`) | `site/site.config.ts` |
 | UI text per language (menu labels, 404, error and "coming soon" pages, the demo's own strings) | `site/messages/` (see its `index.ts`) |
 | Colours, button shape, your own CSS | `site/theme.css` |
 | Fonts | `site/fonts.ts` |
