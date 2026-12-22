@@ -2,6 +2,7 @@ import { cache } from 'react';
 import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
 import type { PageVersion } from '@/lib/languageUrls';
 import type { Locale } from '@/lib/locales';
+import { reportWarning, traced, withReporting } from '@/lib/monitoring';
 import { isPreviewNotFound } from '@/lib/preview';
 import type { Site } from '@/lib/site';
 
@@ -80,7 +81,7 @@ export async function findPage(
   const translation = await client.getContent({ key, locale: locale.key }).catch((err: unknown) => {
     // Graph's Locales enum lists only languages that have content. A language with none yet
     // (enabled in the CMS, nothing published) is rejected as unknown: that just means no translation.
-    if (!isUnknownGraphLocale(err)) console.warn(`[content] translation lookup failed for ${key} (${locale.key})`, err);
+    if (!isUnknownGraphLocale(err)) reportWarning('content.translation', err, { key, locale: locale.key });
     return null;
   });
   return (translation as CmsContent | null) ?? defaultPage;
@@ -94,11 +95,14 @@ function isUnknownGraphLocale(err: unknown): boolean {
 // React cache compares arguments by identity, so the cached function takes plain strings.
 const loadPage = cache(
   (origin: string | undefined, defaultLocale: string, localeKey: string, routeSegment: string, slugPath: string) =>
-    findPage(
-      getClient(),
-      { origin, defaultLocale },
-      { key: localeKey, routeSegment },
-      slugPath ? slugPath.split('/') : [],
+    // A failed read is logged with the page it was for, then thrown on to the error page.
+    withReporting('content.page', { path: slugPath ? `/${slugPath}/` : '/', locale: localeKey, host: origin }, () =>
+      findPage(
+        getClient(),
+        { origin, defaultLocale },
+        { key: localeKey, routeSegment },
+        slugPath ? slugPath.split('/') : [],
+      ),
     ),
 );
 
@@ -141,9 +145,9 @@ export async function findPageVersions(client: GraphReader, key: string): Promis
 }
 
 const loadPageVersions = cache((key: string) =>
-  findPageVersions(getClient(), key).catch((err: unknown) => {
+  traced('app.content.versions', { key }, () => findPageVersions(getClient(), key)).catch((err: unknown) => {
     // The hreflang links are a bonus: a Graph hiccup here must not take the page down with it.
-    console.warn(`[content] language versions lookup failed for ${key}`, err);
+    reportWarning('content.versions', err, { key });
     return [] as PageVersion[];
   }),
 );
@@ -216,8 +220,9 @@ export async function findNavPages(
   return pages;
 }
 
+// Only traced here: getNavTree (lib/navTree.ts) catches a failure and logs it.
 const loadNavPages = cache((origin: string | undefined, localeKey: string) =>
-  findNavPages(getClient(), origin, localeKey),
+  traced('app.content.nav', { locale: localeKey, host: origin }, () => findNavPages(getClient(), origin, localeKey)),
 );
 
 /** Every published page of a site in one locale, in CMS sort order. */
@@ -298,7 +303,9 @@ export async function findSitemapPages(
 }
 
 const loadSitemapPages = cache((origin: string | undefined, localeKey: string) =>
-  findSitemapPages(getClient(), origin, localeKey),
+  withReporting('content.sitemap', { locale: localeKey, host: origin }, () =>
+    findSitemapPages(getClient(), origin, localeKey),
+  ),
 );
 
 /** Every published page of a site in one locale, for the sitemap. */
@@ -369,5 +376,8 @@ const defaultSleep = (ms: number) => new Promise<void>((resolve) => setTimeout(r
 
 /** The draft the CMS preview URL points at. See fetchPreview. */
 export function getPreview(params: PreviewParams): Promise<CmsContent> {
-  return fetchPreview(getClient(), params);
+  // The preview token is not part of what is logged or traced.
+  return withReporting('content.preview', { key: params.key, version: params.ver, locale: params.loc }, () =>
+    fetchPreview(getClient(), params),
+  );
 }

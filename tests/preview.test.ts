@@ -5,6 +5,7 @@ import {
   firstParam,
   isPreviewNotFound,
   missingPreviewParams,
+  previewBridge,
   previewLocale,
   toPreviewParams,
   withStandaloneComposition,
@@ -125,4 +126,51 @@ test('preview locale: an exact region beats its base language', () => {
   const MX = { key: 'es-MX', displayName: 'Espanol (Mexico)', routeSegment: 'es-mx' };
   assert.equal(previewLocale(['es-MX'], [EN, ES, MX], EN), MX);
   assert.equal(previewLocale(['es-AR'], [EN, ES, MX], EN), ES, 'no es-AR: the base language');
+});
+
+// ── previewBridge: the CMS connection of /preview (OPTIMIZELY_CMS_URL) ────────
+
+test('previewBridge: a CMS address gives its origin and the injector script, no notice', () => {
+  assert.deepEqual(previewBridge('https://acme.cms.optimizely.com/'), {
+    cmsUrl: 'https://acme.cms.optimizely.com',
+    injectorSrc: 'https://acme.cms.optimizely.com/util/javascript/communicationinjector.js',
+  });
+});
+
+test('previewBridge: spaces and a path after the host are dropped', () => {
+  const bridge = previewBridge('  https://cms.acme.example/ui/edit  ');
+  assert.equal(bridge.cmsUrl, 'https://cms.acme.example');
+  assert.equal(bridge.injectorSrc, 'https://cms.acme.example/util/javascript/communicationinjector.js');
+  assert.equal(bridge.notice, undefined);
+});
+
+test('previewBridge: not set (or blank) gives a notice and no script', () => {
+  for (const value of [undefined, '', '   ']) {
+    const bridge = previewBridge(value);
+    assert.equal(bridge.cmsUrl, undefined);
+    assert.equal(bridge.injectorSrc, undefined);
+    assert.equal(bridge.notice?.title, 'OPTIMIZELY_CMS_URL is not set');
+    assert.match(bridge.notice?.hint ?? '', /restart the server/);
+  }
+});
+
+test('previewBridge: a value that is not a web address gives a notice instead of throwing', () => {
+  for (const value of ['acme.cms.optimizely.com', 'localhost:3000', 'ftp://acme.example', 'not a url']) {
+    const bridge = previewBridge(value);
+    assert.equal(bridge.injectorSrc, undefined, value);
+    assert.equal(bridge.notice?.title, 'OPTIMIZELY_CMS_URL is not a valid web address', value);
+    assert.ok(bridge.notice?.detail.includes(value.slice(0, 20)), value);
+  }
+});
+
+test('previewBridge: the example value from .env.example is reported, not used', () => {
+  const bridge = previewBridge('https://your-instance.cms.optimizely.com/');
+  assert.equal(bridge.injectorSrc, undefined);
+  assert.equal(bridge.notice?.title, 'OPTIMIZELY_CMS_URL is still the example value');
+});
+
+test('previewBridge: http is allowed (a local CMS), and a token in the value is not echoed', () => {
+  assert.equal(previewBridge('http://localhost:8000').cmsUrl, 'http://localhost:8000');
+  const jwt = 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIn0.c2lnbmF0dXJl';
+  assert.ok(!JSON.stringify(previewBridge(`Bearer ${jwt}`)).includes(jwt));
 });

@@ -17,7 +17,7 @@
 const OPTIMIZELY_CMS_HOSTS = 'https://*.cms.optimizely.com';
 
 /** The origin of a URL, or undefined when it is empty, not a URL, or not http(s). */
-function originOf(url: string | undefined): string | undefined {
+export function originOf(url: string | undefined): string | undefined {
   if (!url?.trim()) return undefined;
   try {
     const parsed = new URL(url.trim());

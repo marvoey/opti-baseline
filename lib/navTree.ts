@@ -1,6 +1,7 @@
 import { cache } from 'react';
 import { DEFAULT_LOCALE_ENTRY, localizePath, type Locale } from '@/lib/locales';
 import { getNavPages, type NavPage } from '@/lib/cms/content';
+import { reportError } from '@/lib/monitoring';
 import type { Site } from '@/lib/site';
 
 /**
@@ -103,7 +104,7 @@ export const getNavTree = cache(async (site: Site, locale: Locale): Promise<NavT
     }
     return buildTree(pages, locale, site.defaultLocale);
   } catch (err) {
-    console.error('[navTree] failed to load the content tree', err);
+    reportError('navTree', err, { locale: locale.key, host: site.origin });
     return { home: null, items: [] };
   }
 });

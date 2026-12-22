@@ -5,6 +5,7 @@
 
 import type { PreviewParams } from '@optimizely/cms-sdk';
 import type { Locale } from '@/lib/locales';
+import { originOf } from './previewHeaders';
 
 /** Search params as Next passes them to a page. */
 export type SearchParams = Record<string, string | string[] | undefined>;
@@ -56,6 +57,57 @@ export function previewLocale(
     if (match) return match;
   }
   return fallback;
+}
+
+/** What the preview shows the person running the site when its setup is wrong (app/preview/PreviewNotice.tsx). */
+export type PreviewNoticeContent = { title: string; detail: string; hint?: string };
+
+/** How the preview connects to the CMS editor, worked out from OPTIMIZELY_CMS_URL. */
+export type PreviewBridge = {
+  /** The CMS origin, for NextPreviewComponent (media needs it to retry with the preview token). */
+  cmsUrl?: string;
+  /** The CMS script that connects the editor to this page for on-page editing. */
+  injectorSrc?: string;
+  /** Set when OPTIMIZELY_CMS_URL cannot be used: the preview still renders, but without the bridge. */
+  notice?: PreviewNoticeContent;
+};
+
+const INJECTOR_PATH = '/util/javascript/communicationinjector.js';
+/** The value .env.example ships with: copied as is, it points at no CMS. */
+const EXAMPLE_CMS_HOST = /^your-instance\./i;
+
+const CMS_URL_EFFECTS =
+  'The CMS editor cannot connect to this page for on-page editing, and images or files that need a preview token may not load.';
+const CMS_URL_HINT =
+  'Set OPTIMIZELY_CMS_URL in .env (or the hosting environment) to your CMS address, for example https://your-instance.cms.optimizely.com/, and restart the server.';
+
+/**
+ * Work out the CMS connection of /preview from OPTIMIZELY_CMS_URL. A usable value gives the CMS
+ * origin and the script address. A missing, example or invalid value gives a notice instead (the page
+ * keeps rendering, as the editor still needs to see the content), and the script is not loaded:
+ * `new URL(path, 'not-a-url')` would otherwise throw and turn the preview into a 500.
+ */
+export function previewBridge(raw: string | undefined): PreviewBridge {
+  const value = raw?.trim();
+  if (!value) {
+    return { notice: { title: 'OPTIMIZELY_CMS_URL is not set', detail: CMS_URL_EFFECTS, hint: CMS_URL_HINT } };
+  }
+  const origin = originOf(value);
+  if (!origin) {
+    return {
+      notice: {
+        title: 'OPTIMIZELY_CMS_URL is not a valid web address',
+        detail: `The value "${describePreviewError(value).slice(0, 80)}" does not start with https:// (or http://). ${CMS_URL_EFFECTS}`,
+        hint: CMS_URL_HINT,
+      },
+    };
+  }
+  if (EXAMPLE_CMS_HOST.test(new URL(origin).hostname)) {
+    return {
+      notice: { title: 'OPTIMIZELY_CMS_URL is still the example value', detail: CMS_URL_EFFECTS, hint: CMS_URL_HINT },
+    };
+  }
+  return { cmsUrl: origin, injectorSrc: new URL(INJECTOR_PATH, origin).href };
 }
 
 const MAX_ERROR_LENGTH = 300;
