@@ -13,7 +13,7 @@
  * Usage
  *   node --env-file=.env scripts/cms-bulk.mjs --spec scripts/specs/<file>.json [--dry] [options]
  *   node --env-file=.env scripts/cms-bulk.mjs --export <folderKey> --out scripts/specs/<file>.json
- *   npm run cms:bulk -- --spec scripts/specs/product-cards.json --dry
+ *   yarn cms:bulk --spec scripts/specs/product-cards.json --dry
  *
  * Options
  *   --dry               plan only; make NO writes (strongly recommended first)
@@ -145,7 +145,7 @@ async function preflight(cms, spec, items) {
   const defs = new Map();
   for (const t of types) {
     const { data, status } = await cms.get(`/v1/contenttypes/${encodeURIComponent(t)}`, { allow: [404] });
-    if (status === 404) problems.push(`content type "${t}" does not exist in the CMS (run npm run cms:push)`);
+    if (status === 404) problems.push(`content type "${t}" does not exist in the CMS (run yarn cms:push)`);
     else defs.set(t, data);
   }
   const seenKeys = new Map();
@@ -317,7 +317,7 @@ async function runExport(cms) {
   writeFileSync(outFile, JSON.stringify(spec, null, 2) + '\n');
   out(`  ${c.green('✓')} wrote ${clean.length} item(s) to ${outFile}`);
   if (clean.length !== kids.length) out(c.yellow(`  ! skipped ${kids.length - clean.length} item(s) with no ${locale} version`));
-  out(c.dim(`  Re-run to verify idempotency:  npm run cms:bulk -- --spec ${outFile.replace(ROOT + '/', '')} --dry\n`));
+  out(c.dim(`  Re-run to verify idempotency:  yarn cms:bulk --spec ${outFile.replace(ROOT + '/', '')} --dry\n`));
 }
 
 // ── Main ────────────────────────────────────────────────────────────────────

@@ -6,9 +6,9 @@
 // resolved port through, so the port is configurable from one place: .env.
 //
 // The Next subcommand is the first arg; extra args are forwarded:
-//   node scripts/run-next.mjs dev            (npm run dev)
-//   node scripts/run-next.mjs start          (npm run start)
-//   npm run dev -- -H 0.0.0.0
+//   node scripts/run-next.mjs dev            (yarn dev)
+//   node scripts/run-next.mjs start          (yarn start)
+//   yarn dev -H 0.0.0.0
 
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';

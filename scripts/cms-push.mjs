@@ -168,7 +168,7 @@ async function main() {
       console.log(
         c.dim(
           '\n  To push these too, run:\n' +
-          '    npm run cms:push:all\n' +
+          '    yarn cms:push:all\n' +
           '  or:\n' +
           '    node --env-file=.env scripts/cms-push.mjs --all\n',
         ),

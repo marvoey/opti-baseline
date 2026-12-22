@@ -22,7 +22,7 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
    `{ en: 'Log in', es: 'Iniciar sesión' }`. It works for the title, description, every link label and
    link address, the header button, the footer tagline, headings and copyright line. Then the description, links and footer. Leave out anything you do not need: the defaults
    in `lib/siteConfig.ts` are blank, so nothing of another brand shows up.
-2. **`public/`**: add the logo and a social image (`node scripts/make-og-image.mjs` builds one), then
+2. **`public/`**: add the logo and a social image (`yarn og:image` builds one), then
    set `logoSrc` and `ogImage`. With no `logoSrc` the header shows the name as text.
 3. **`theme.css`**: set `--color-blue-950` (darkest, footer and header) through `--color-blue-50`.
    `blue-800` is the primary colour: links and buttons. Also set `brandColor` in `site.config.ts` to the

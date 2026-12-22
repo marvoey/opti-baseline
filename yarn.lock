@@ -4812,6 +4812,7 @@ __metadata:
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     react-medium-image-zoom: "npm:^5.4.9"
+    sharp: "npm:^0.35.6"
     shiki: "npm:^4.3.0"
     tailwindcss: "npm:^4"
     tsx: "npm:4.23.16"

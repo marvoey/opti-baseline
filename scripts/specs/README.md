@@ -3,8 +3,8 @@
 One JSON file per set of shared blocks for this site, run with:
 
 ```bash
-npm run cms:bulk -- --spec scripts/specs/<file>.json --dry   # plan only, no writes
-npm run cms:bulk -- --spec scripts/specs/<file>.json         # create / update / publish
+yarn cms:bulk --spec scripts/specs/<file>.json --dry   # plan only, no writes
+yarn cms:bulk --spec scripts/specs/<file>.json         # create / update / publish
 ```
 
 Re-running a spec is safe: every item has an explicit or deterministic key, and items
@@ -14,7 +14,7 @@ To turn an existing CMS folder into a spec (for example to read the content keys
 replay the blocks into another environment):
 
 ```bash
-npm run cms:bulk -- --export <folderKey> --out scripts/specs/<file>.json
+yarn cms:bulk --export <folderKey> --out scripts/specs/<file>.json
 ```
 
 ## Format

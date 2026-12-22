@@ -36,7 +36,7 @@ type ConfigOf<T> = {
   description: T;
   /**
    * Default social-share image (1200x630) for og:image / twitter:image, used when a page has no
-   * "OG / Social Image URL" of its own. Put the file in /public; `node scripts/make-og-image.mjs`
+   * "OG / Social Image URL" of its own. Put the file in /public; `yarn og:image`
    * builds one from the logo and colours. `alt` defaults to `name`.
    */
   ogImage: { url: string; width: number; height: number; alt: string };

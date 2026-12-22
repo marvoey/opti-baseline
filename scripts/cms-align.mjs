@@ -4,7 +4,7 @@
  * BEFORE you push or build pages. Read-only: it never writes to the CMS.
  *
  * What it checks
- *   MISSING  a type defined in code that is not in the CMS      -> npm run cms:push
+ *   MISSING  a type defined in code that is not in the CMS      -> yarn cms:push
  *   DRIFT    a type exists but a property/behavior differs       -> targeted type update
  *            (marked BREAKING when type/format/behaviors changed; those need the
  *             breaking-change flag on the update)
@@ -29,7 +29,7 @@
  *                mayContainTypes), PATCH the CMS list to the UNION of both. It never removes a type
  *                (other sites sharing this CMS rely on them). Typical use: a new site adds its blocks
  *                to Page > Content. With --dry it only prints the planned union.
- *   npm run cms:align
+ *   yarn cms:align
  *
  * Exit code: 1 when anything is MISSING (unless --allow-missing), has DRIFT, or has an
  * error-level LINT finding; 0 otherwise.
@@ -322,7 +322,7 @@ async function main() {
       if (r.status === 'in-sync') {
         log(`  ${ok(r.key.padEnd(30))} ${c.dim('in sync')}`);
       } else if (r.status === 'missing') {
-        log(`  ${c.yellow('✗')} ${r.key.padEnd(30)} ${c.yellow('MISSING in CMS')}  ${c.dim('→ npm run cms:push')}`);
+        log(`  ${c.yellow('✗')} ${r.key.padEnd(30)} ${c.yellow('MISSING in CMS')}  ${c.dim('→ yarn cms:push')}`);
       } else {
         const breaking = r.diffs.some((d) => d.breaking);
         log(`  ${c.red('✗')} ${r.key.padEnd(30)} ${c.red(`DRIFT (${r.diffs.length})`)}${breaking ? c.red('  BREAKING') : ''}`);
@@ -351,7 +351,7 @@ async function main() {
       `  ${inSync.length} in sync · ${missing.length} missing · ${drift.length} drift · ` +
         `${lintErrors.length} lint error(s) · ${lintWarns.length} lint warning(s)`,
     );
-    if (missing.length) log(c.dim('  Fix missing:  npm run cms:push -- --dry   (then without --dry)'));
+    if (missing.length) log(c.dim('  Fix missing:  yarn cms:push --dry   (then without --dry)'));
     if (drift.length) {
       log(c.dim('  Fix drift:    targeted PATCH /v1/contenttypes/<key>; pass the breaking-change flag if marked BREAKING.'));
       log(c.dim('                (cms:push only ADDS missing types — it never updates existing ones.)'));

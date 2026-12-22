@@ -13,11 +13,11 @@
  *   5. RENDER    GET the page HTML (local dev server if running, else DEPLOYED_URL, or --base)
  *                and verify that the headings/labels coming from Graph appear in the markup,
  *                with no error-page markers. (A deployed site will not show new blocks until
- *                the code is deployed — use --local against `npm run dev` before deploying.)
+ *                the code is deployed — use --local against `yarn dev` before deploying.)
  *
  * Usage
  *   node --env-file=.env scripts/cms-e2e.mjs [options]
- *   npm run cms:e2e -- --wait 120
+ *   yarn cms:e2e --wait 120
  *
  * Options
  *   --paths /,/products/          pages to check (default: every _Page/_Experience on DEPLOYED_URL)

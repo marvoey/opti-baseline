@@ -2,7 +2,7 @@
 // and colours, so a rebrand is "edit site/site.config.ts + re-run this". JPEG, not WebP, because some
 // social crawlers still reject WebP.
 //
-// Usage: node scripts/make-og-image.mjs [--logo public/logo.png] [--bg "#ffffff"]
+// Usage: yarn og:image [--logo public/logo.png] [--bg "#ffffff"]
 //          [--accent "#abff44"] [--bar "#08251a"] [--photo public/hero.jpg] [--out public/og-default.jpg]
 //
 //   --logo    brand logo (PNG/SVG, ideally with a transparent background)

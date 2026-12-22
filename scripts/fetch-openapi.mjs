@@ -1,7 +1,7 @@
 // Fetches the Optimizely CMS REST API (Content) OpenAPI schema and writes it to
 // `cms-openapi.json` at the project root.
 //
-// Run via: `npm run schema:pull`
+// Run via: `yarn schema:pull`
 //
 // Auth + endpoints mirror the cms-cli's REST client
 // (node_modules/@optimizely/cms-cli/dist/service/cmsRestClient.js): OAuth
@@ -10,8 +10,8 @@
 //
 // Usage:
 //   node --env-file=.env scripts/fetch-openapi.mjs [outFile]
-//   npm run schema:pull                 # writes cms-openapi.json
-//   npm run schema:pull -- ./other.json # custom output path
+//   yarn schema:pull                 # writes cms-openapi.json
+//   yarn schema:pull ./other.json    # custom output path
 
 import { writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';

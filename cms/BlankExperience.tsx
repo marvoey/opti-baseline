@@ -10,7 +10,7 @@ import { ComponentWrapper } from './wrappers';
  * SDK only requests properties that are in its registry, so without these the SEO /
  * AEO fields below would never be fetched from Graph for an experience.
  *
- * Keep this in sync with the CMS (`npm run cms:align`). Property keys, groups and
+ * Keep this in sync with the CMS (`yarn cms:align`). Property keys, groups and
  * sort orders are copied from the live type; `ogimage` is lowercase in the CMS.
  */
 export const BlankExperienceContentType = contentType({
