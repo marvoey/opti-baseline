@@ -40,7 +40,7 @@ yarn site:new acme --prefix Acme --name "Acme Corp" --opp Acme
 5. the git worktree on the new branch (no commit),
 6. the worktree's `.env`: shared credentials copied from this checkout, site values filled in
    (`SITE_BRANCH`, `SITE_PREFIX`, `PORT`, `DEPLOYED_URL`, `HOME_PAGE_CONTENT_ID`,
-   `ASSET_BASE_FOLDER_ID`) and a fresh `ADMIN_PASSWORD` and `MARK_TOOLS_TOKEN`,
+   `ASSET_BASE_FOLDER_ID`) and a fresh `ADMIN_PASSWORD`,
 7. `yarn install` (skip with `--no-install`).
 
 Every step is idempotent: if a run fails part-way, fix the cause and re-run with `--resume`.

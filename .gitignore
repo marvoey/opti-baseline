@@ -41,8 +41,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Mark tools backups
-/.mark-tools/
-
 # CMS OpenAPI schema written by `yarn schema:pull`
 /cms-openapi.json
