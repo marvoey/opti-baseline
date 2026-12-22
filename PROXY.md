@@ -90,9 +90,11 @@ matcher: [
 ```
 
 The second entry runs the locale logic on everything **except** API routes, Next.js
-internals (`_next/static`, `_next/image`), `/preview`, `/admin`, `favicon.ico`, and any
+internals (`_next/static`, `_next/image`), `/preview`, `/admin`, `/docs`, `favicon.ico`, and any
 path containing a dot (static assets like `/logo.svg`). The first entry sends `/admin` and
 `/admin/*` to the HTTP Basic password gate (`ADMIN_PASSWORD`) and nothing else.
 
 The exclusions are **prefix** matches: a CMS page whose path starts with `api`, `preview`
 or `admin` (for example `/preview-2` or `/administration`) is skipped by the proxy too.
+`/docs` is matched as a whole segment (`docs(?:/|$)`), so a CMS page such as `/docs-and-guides`
+still goes through the proxy.

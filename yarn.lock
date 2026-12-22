@@ -4811,6 +4811,7 @@ __metadata:
     next: "npm:16.5.3"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
+    react-medium-image-zoom: "npm:^5.4.9"
     shiki: "npm:^4.3.0"
     tailwindcss: "npm:^4"
     tsx: "npm:4.23.16"
@@ -5222,6 +5223,16 @@ __metadata:
   version: 16.13.1
   resolution: "react-is@npm:16.13.1"
   checksum: 10c0/33977da7a5f1a287936a0c85639fec6ca74f4f15ef1e59a6bc20338fc73dc69555381e211f7a3529b8150a1f71e4225525b41b60b52965bda53ce7d47377ada1
+  languageName: node
+  linkType: hard
+
+"react-medium-image-zoom@npm:^5.4.9":
+  version: 5.4.9
+  resolution: "react-medium-image-zoom@npm:5.4.9"
+  peerDependencies:
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  checksum: 10c0/3b4015d30b73318f6c774a7f67cc471a574e046b5e74b0347e22fe315a5ba8e3702e75a67714e44b7e3c0a2ab183fb4e2106b49f4573056f62eda7ed753c615e
   languageName: node
   linkType: hard
 

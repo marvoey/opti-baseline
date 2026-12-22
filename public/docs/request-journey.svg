@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" font-family="Inter, Arial, sans-serif">
+  <title>A request's journey: browser, proxy, route, layouts, page, Optimizely Graph, components</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+  </defs>
+  <rect width="960" height="330" fill="#f8fafc"/>
+  <g font-size="14" text-anchor="middle">
+    <g><rect x="20" y="40" width="130" height="64" rx="10" fill="#e2e8f0"/><text x="85" y="68" font-weight="700" fill="#0f172a">1 Browser</text><text x="85" y="88" fill="#475569">GET /vb-demo/</text></g>
+    <g><rect x="190" y="40" width="130" height="64" rx="10" fill="#dbeafe"/><text x="255" y="68" font-weight="700" fill="#1e3a8a">2 proxy.ts</text><text x="255" y="88" fill="#1e40af">rewrite to /en/…</text></g>
+    <g><rect x="360" y="40" width="130" height="64" rx="10" fill="#dbeafe"/><text x="425" y="68" font-weight="700" fill="#1e3a8a">3 Route match</text><text x="425" y="88" fill="#1e40af">[locale]/[[...slug]]</text></g>
+    <g><rect x="530" y="40" width="130" height="64" rx="10" fill="#dbeafe"/><text x="595" y="68" font-weight="700" fill="#1e3a8a">4 Layouts</text><text x="595" y="88" fill="#1e40af">html, nav, footer</text></g>
+    <g><rect x="700" y="40" width="130" height="64" rx="10" fill="#dbeafe"/><text x="765" y="68" font-weight="700" fill="#1e3a8a">5 page.tsx</text><text x="765" y="88" fill="#1e40af">loads the content</text></g>
+    <g><rect x="700" y="170" width="130" height="64" rx="10" fill="#fef3c7"/><text x="765" y="198" font-weight="700" fill="#78350f">6 Optimizely Graph</text><text x="765" y="218" fill="#92400e">find page by path</text></g>
+    <g><rect x="530" y="170" width="130" height="64" rx="10" fill="#dcfce7"/><text x="595" y="198" font-weight="700" fill="#14532d">7 Registry</text><text x="595" y="218" fill="#166534">type to component</text></g>
+    <g><rect x="360" y="170" width="130" height="64" rx="10" fill="#dcfce7"/><text x="425" y="198" font-weight="700" fill="#14532d">8 Components</text><text x="425" y="218" fill="#166534">Page, RichText…</text></g>
+    <g><rect x="20" y="170" width="130" height="64" rx="10" fill="#e2e8f0"/><text x="85" y="198" font-weight="700" fill="#0f172a">9 HTML</text><text x="85" y="218" fill="#475569">sent to browser</text></g>
+  </g>
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M150 72H186"/><path d="M320 72H356"/><path d="M490 72H526"/><path d="M660 72H696"/>
+    <path d="M765 104V166"/><path d="M696 202H664"/><path d="M526 202H494"/><path d="M356 202H154"/>
+  </g>
+  <text x="480" y="290" text-anchor="middle" font-size="13" fill="#475569">Steps 1 to 5 run on the way in; the content comes back from Graph (6) and is turned into HTML (7 to 9).</text>
+</svg>

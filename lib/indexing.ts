@@ -32,12 +32,16 @@ export type HeaderRule = { source: string; headers: { key: string; value: string
 /**
  * The header rules for next.config.ts.
  *   - Indexing off: every path is noindex.
- *   - Always: /preview is noindex. It is only ever opened by the CMS editor, and must never be
- *     listed even on a site that allows indexing.
+ *   - Always: /preview and /docs are noindex. /preview is only ever opened by the CMS editor, /docs is
+ *     internal developer documentation; neither must ever be
+ *     listed, even on a site that allows indexing.
  */
 export function indexingHeaders(allowed: boolean): HeaderRule[] {
   const noindex = [{ key: 'X-Robots-Tag', value: NOINDEX_VALUE }];
-  const rules: HeaderRule[] = [{ source: '/preview/:path*', headers: noindex }];
+  const rules: HeaderRule[] = [
+    { source: '/preview/:path*', headers: noindex },
+    { source: '/docs/:path*', headers: noindex },
+  ];
   if (!allowed) rules.unshift({ source: '/:path*', headers: noindex });
   return rules;
 }

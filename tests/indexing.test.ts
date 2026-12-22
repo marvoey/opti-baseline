@@ -15,14 +15,14 @@ test('indexing is off unless ALLOW_INDEXING is exactly "true"', () => {
 
 test('indexing off: every path is noindex, and so is /preview', () => {
   const rules = indexingHeaders(false);
-  assert.deepEqual(rules.map((r) => r.source), ['/:path*', '/preview/:path*']);
+  assert.deepEqual(rules.map((r) => r.source), ['/:path*', '/preview/:path*', '/docs/:path*']);
   for (const rule of rules) assert.deepEqual(rule.headers, [{ key: 'X-Robots-Tag', value: NOINDEX_VALUE }]);
   assert.match(NOINDEX_VALUE, /^noindex, nofollow/);
 });
 
-test('indexing on: only /preview stays noindex', () => {
+test('indexing on: only /preview and /docs stay noindex', () => {
   const rules = indexingHeaders(true);
-  assert.deepEqual(rules.map((r) => r.source), ['/preview/:path*']);
+  assert.deepEqual(rules.map((r) => r.source), ['/preview/:path*', '/docs/:path*']);
   assert.equal(rules[0].headers[0].key, 'X-Robots-Tag');
 });
 

@@ -65,13 +65,14 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Run on everything EXCEPT API routes, Next internals, /preview, /admin and any path
-  // containing a dot (static assets like /logo.svg). /preview and /admin live outside
+  // Run on everything EXCEPT API routes, Next internals, /preview, /admin, /docs and any path
+  // containing a dot (static assets like /logo.svg). /preview, /admin and /docs live outside
   // [locale] and must not be rewritten into a locale; /admin is matched by the first
   // entry, for the password gate only. The exclusions are prefix matches, so a CMS page
-  // whose path starts with one of them (e.g. /preview-2) is skipped too.
+  // whose path starts with one of them (e.g. /preview-2) is skipped too; /docs is the exception:
+  // it only matches a whole segment, so /docs-and-guides still reaches the CMS.
   matcher: [
     '/admin/:path*',
-    '/((?!api|_next/static|_next/image|preview|admin|favicon.ico|.*\\..*).*)',
+    '/((?!api|_next/static|_next/image|preview|admin|docs(?:/|$)|favicon.ico|.*\\..*).*)',
   ],
 };
