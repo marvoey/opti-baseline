@@ -14,6 +14,8 @@
  *                       application that owns it at publish time), then confirm Graph's URL base
  *   5. git worktree     <dir> on new branch <branch> from <from> (default main). No commit.
  *                       Only COMMITTED changes on <from> are in the new branch.
+ *                       site/site.config.ts is replaced with one that sets only the name
+ *                       (uncommitted), so the demo does not start out wearing the base's sample brand
  *   6. .env             from .env.example + shared credentials of THIS checkout's .env + new site
  *                       values (SITE_BRANCH, SITE_PREFIX, PORT, DEPLOYED_URL, keys) + fresh secrets
  *   7. yarn install     in the worktree (skip with --no-install)
@@ -62,6 +64,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { basename, dirname, isAbsolute, join, parse, resolve } from 'node:path';
+import { SITE_CONFIG_PATH, siteConfigSource } from './lib/site-config-file.mjs';
 
 import {
   BASE_BRANCH,
@@ -341,20 +344,29 @@ async function main() {
   // Local mode: localhost:<port> is the primary host, over http (https disabled), and there is no other host.
   const srcHost = (() => {
     try {
-      return new URL(process.env.DEPLOYED_URL).host;
+      return new URL(process.env.DEPLOYED_URL).hostname;
     } catch {
       return null;
     }
   })();
+  // The new site borrows this checkout's domain: main.optimoey.com -> <branch>.optimoey.com. A localhost
+  // or one-word DEPLOYED_URL has no domain to borrow.
+  const srcDomain = srcHost ? srcHost.split('.').slice(1).join('.') : '';
   const host = LOCAL
     ? `localhost:${port}`
-    : (typeof args.host === 'string' ? args.host : srcHost ? `${branch}.${srcHost.split('.').slice(1).join('.')}` : null)
+    : (typeof args.host === 'string' ? args.host : srcDomain ? `${branch}.${srcDomain}` : null)
         ?.toLowerCase()
         .replace(/^https?:\/\//, '')
         .replace(/\/.*$/, '');
   const scheme = LOCAL ? 'http' : 'https';
   const siteUrl = `${scheme}://${host}`;
-  if (!host) problems.push('could not derive a hostname (DEPLOYED_URL is not set); pass --host <host>');
+  if (!host) {
+    problems.push(
+      srcHost
+        ? `could not derive a hostname: DEPLOYED_URL (${process.env.DEPLOYED_URL}) has no domain to reuse; pass --host <branch>.<your domain>, or use yarn site:new:local for a localhost-only site`
+        : 'could not derive a hostname (DEPLOYED_URL is not set); pass --host <host>',
+    );
+  }
   else if (!LOCAL && !/^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+(:\d+)?$/.test(host)) problems.push(`"${host}" is not a valid hostname`);
 
   const hostOwner = apps.find((a) => a.key !== appKey && (a.hosts ?? []).some((h) => h.authority.toLowerCase() === host));
@@ -373,6 +385,7 @@ async function main() {
   say(`branch        ${branch}  (from ${from})${localBranch ? c.dim('  exists, resuming') : ''}`);
   say('worktree      ' + dir + (oppFolder ? c.dim(existsSync(dirname(dir)) ? '  (opportunity folder exists)' : '  (opportunity folder will be created)') : ''));
   say(`site name     ${name}`);
+  say(`site config   ${SITE_CONFIG_PATH} in the worktree: name only, the rest neutral defaults (replaces the base sample)`);
   say(`prefix        ${prefix}  (types like ${prefix}HeroBlock, display names like [${prefix.toUpperCase()}] Hero Banner)`);
   say('port          ' + port + '  (http://localhost:' + port + c.dim('; also checked ' + other.scanned + ' other .env files under ' + oppsRoot) + ')');
   say(`DEPLOYED_URL  ${siteUrl}`);
@@ -498,6 +511,19 @@ async function main() {
     const r = spawnSync('git', ['worktree', 'add', '--no-track', '-b', branch, dir, from], { cwd: ROOT, stdio: 'inherit' });
     if (r.status !== 0) throw new Error('git worktree add failed (the CMS objects exist; fix the problem and re-run with --resume)');
   } else console.log(`  ${ok(`exists at ${dir}`)}`);
+
+  // The base branch's site config is its sample brand. Replace it with the new site's name only, but
+  // only while the file is still as committed: on --resume, or after you edited it, it is left alone.
+  const configFile = join(dir, SITE_CONFIG_PATH);
+  const configAsCommitted = spawnSync('git', ['diff', '--quiet', 'HEAD', '--', SITE_CONFIG_PATH], { cwd: dir }).status === 0;
+  if (!existsSync(configFile)) {
+    console.log(`  ${warn(`${SITE_CONFIG_PATH} does not exist on ${from}: set the site name by hand`)}`);
+  } else if (!configAsCommitted) {
+    console.log(`  ${ok(`${SITE_CONFIG_PATH} already changed in this worktree, left alone`)}`);
+  } else {
+    writeFileSync(configFile, siteConfigSource(name));
+    console.log(`  ${ok(`${SITE_CONFIG_PATH}: name "${name}", everything else neutral defaults (not committed)`)}`);
+  }
 
   // ── 6. .env ──
   step('6/7 .env');
