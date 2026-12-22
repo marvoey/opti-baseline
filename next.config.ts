@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { previewContentSecurityPolicy } from "./lib/previewHeaders";
 
 const nextConfig: NextConfig = {
   // @optimizely/cms-cli is an oclif CLI tool — its deps (like @oclif/core) are
@@ -8,6 +9,18 @@ const nextConfig: NextConfig = {
   // (_metadata.url.default), so CMS links, the nav and canonical tags need no rewriting.
   // Requests without one (/about) get a 308 redirect to it. Files with an extension are left alone.
   trailingSlash: true,
+  // The CMS (Visual Builder, on-page editing) shows /preview in an iframe, which the browser
+  // only allows when the page says the CMS may frame it. See lib/previewHeaders.ts.
+  async headers() {
+    return [
+      {
+        source: '/preview/:path*',
+        headers: [
+          { key: 'Content-Security-Policy', value: previewContentSecurityPolicy(process.env.OPTIMIZELY_CMS_URL) },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

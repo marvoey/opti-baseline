@@ -3,8 +3,26 @@
  * can be unit-tested.
  */
 
+import type { PreviewParams } from '@optimizely/cms-sdk';
+
 /** Search params as Next passes them to a page. */
 export type SearchParams = Record<string, string | string[] | undefined>;
+
+/** The first value of a search param ('' when it is absent). */
+export function firstParam(value: string | string[] | undefined): string {
+  return (Array.isArray(value) ? value[0] : value) ?? '';
+}
+
+/** The preview params as the SDK takes them: a string each, empty when the CMS did not send one. */
+export function toPreviewParams(params: SearchParams): PreviewParams {
+  return {
+    key: firstParam(params.key).trim(),
+    ver: firstParam(params.ver).trim(),
+    loc: firstParam(params.loc).trim(),
+    ctx: firstParam(params.ctx).trim(),
+    preview_token: firstParam(params.preview_token).trim(),
+  };
+}
 
 /**
  * The preview params the CMS always sends, which the preview cannot work without. The CMS preview
@@ -15,11 +33,7 @@ const REQUIRED_PARAMS = ['key', 'ver'] as const;
 
 /** The required preview params that are missing or empty (none when the CMS opened the page). */
 export function missingPreviewParams(params: SearchParams): string[] {
-  return REQUIRED_PARAMS.filter((name) => {
-    const value = params[name];
-    const first = Array.isArray(value) ? value[0] : value;
-    return !first?.trim();
-  });
+  return REQUIRED_PARAMS.filter((name) => !firstParam(params[name]).trim());
 }
 
 const MAX_ERROR_LENGTH = 300;
@@ -38,4 +52,29 @@ export function describePreviewError(err: unknown): string {
     .replace(/\s+/g, ' ')
     .trim();
   return redacted.length > MAX_ERROR_LENGTH ? `${redacted.slice(0, MAX_ERROR_LENGTH)}...` : redacted;
+}
+
+/**
+ * Whether an error means "Graph has not indexed this version (yet)", as opposed to a real failure.
+ * Graph indexes a save a moment after the CMS reports it, so the preview asks again shortly after.
+ * The SDK words it two ways, depending on the query that ran:
+ *   Content with key '...' could not be found. Verify it exists in the CMS.
+ *   No content found for key ...
+ */
+export function isPreviewNotFound(err: unknown): boolean {
+  return err instanceof Error && /could not be found|No content found for key/i.test(err.message);
+}
+
+/**
+ * Content the editor can select on the page: an experience is selected through the nodes of its
+ * composition, but a block opened on its own has no composition node, so `pa(content.__composition)`
+ * (used by every block component for `data-epi-block-id`) would be empty and the block could not
+ * be selected in on-page editing. This gives such content a composition key of its own: the key
+ * the CMS put in the preview URL. Experiences, and content that already has a composition, are
+ * returned unchanged.
+ */
+export function withStandaloneComposition<T extends object>(content: T, key: string): T {
+  const c = content as { composition?: { nodes?: unknown }; __composition?: unknown };
+  if (!key || c.__composition || Array.isArray(c.composition?.nodes)) return content;
+  return { ...content, __composition: { key } };
 }

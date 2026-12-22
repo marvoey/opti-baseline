@@ -5,10 +5,12 @@ import {
   BlankSectionContentType,
 } from '@optimizely/cms-sdk';
 import { initReactComponentRegistry } from '@optimizely/cms-sdk/react/server';
+import { mediaContentTypes } from '@/lib/cms/mediaTypes';
 import { requireEnv } from '@/lib/env';
 
 import BlankExperience, { BlankExperienceContentType } from './BlankExperience';
 import BlankSection from './BlankSection';
+import MediaPreview from './MediaPreview';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
 
@@ -51,7 +53,8 @@ export const registeredContentTypes = [
   RichTextContentType,
 ];
 
-initContentTypeRegistry(registeredContentTypes);
+// The CMS's built-in media types are registered with the SDK only, never pushed (lib/cms/mediaTypes.ts).
+initContentTypeRegistry([...registeredContentTypes, ...mediaContentTypes]);
 
 initDisplayTemplateRegistry([]);
 
@@ -62,5 +65,9 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    // Built-in media (previewed when an editor opens an uploaded file)
+    ImageMedia: MediaPreview,
+    VideoMedia: MediaPreview,
+    GenericMedia: MediaPreview,
   },
 });

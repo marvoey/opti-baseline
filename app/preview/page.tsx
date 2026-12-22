@@ -1,9 +1,8 @@
-import type { PreviewParams } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
 import Script from 'next/script';
-import { getPreview } from '@/lib/cms/content';
-import { describePreviewError, missingPreviewParams } from '@/lib/preview';
+import { getPreview, type CmsContent } from '@/lib/cms/content';
+import { describePreviewError, missingPreviewParams, toPreviewParams, withStandaloneComposition } from '@/lib/preview';
 import PreviewMessage from './PreviewMessage';
 
 // Preview is always per-request (preview tokens, draft versions): never cached.
@@ -25,15 +24,20 @@ const CMS_URL = process.env.OPTIMIZELY_CMS_URL?.trim() || undefined;
  * Uses NextPreviewComponent from /react/nextjs (SDK v3+): soft-refreshes via router.refresh() on
  * save instead of a full reload, and retries CMS media with the preview token (cmsUrl).
  *
- * When there is nothing to render (opened without the CMS params, or Graph returns an error) the
- * page shows a short message instead of failing with a 500. The CMS bridge (communication injector
- * + NextPreviewComponent) is rendered either way, so a save in the editor still refreshes the page.
+ * What it renders:
+ *   - a page or experience: as on the live site
+ *   - a block opened on its own: the block, given a composition key so on-page editing can select it
+ *   - an uploaded image, video or file: cms/MediaPreview (see lib/cms/mediaTypes.ts)
+ *   - nothing (opened without the CMS params, or Graph returns an error): a short message instead of
+ *     a 500. getPreview waits for Graph to index a version saved a moment ago (lib/cms/content.ts).
+ * The CMS bridge (communication injector + NextPreviewComponent) is rendered in every case, so a save
+ * in the editor still refreshes the page.
  */
 async function Page({ searchParams }: Props) {
   const params = await searchParams;
   const missing = missingPreviewParams(params);
 
-  let content: Awaited<ReturnType<typeof getPreview>> | null = null;
+  let content: CmsContent | null = null;
   let problem: { title: string; detail: string; hint?: string } | null = null;
 
   if (missing.length) {
@@ -44,7 +48,8 @@ async function Page({ searchParams }: Props) {
     };
   } else {
     try {
-      content = await getPreview(params as unknown as PreviewParams);
+      const previewParams = toPreviewParams(params);
+      content = withStandaloneComposition(await getPreview(previewParams), previewParams.key);
     } catch (err) {
       const detail = describePreviewError(err);
       console.error(`[preview] ${detail}`);
@@ -56,8 +61,11 @@ async function Page({ searchParams }: Props) {
     }
   }
 
+  // Local-dev shortcut to the same page on this machine. Pages have a relative URL; media has an
+  // absolute one on the CMS host, so it gets no link.
   const port = process.env.PORT?.trim() || '3009';
-  const relativePath = content?._metadata?.url?.default as string | undefined;
+  const url = content?._metadata?.url?.default;
+  const relativePath = process.env.NODE_ENV === 'development' && url?.startsWith('/') ? url : undefined;
 
   return (
     <>
@@ -68,8 +76,8 @@ async function Page({ searchParams }: Props) {
         />
       )}
       <NextPreviewComponent cmsUrl={CMS_URL} />
-      {problem ? (
-        <PreviewMessage {...problem} />
+      {problem || !content ? (
+        <PreviewMessage {...(problem ?? { title: 'Nothing to preview', detail: 'The CMS returned no content.' })} />
       ) : (
         <>
           {relativePath && (

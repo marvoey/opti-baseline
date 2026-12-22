@@ -1,6 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { describePreviewError, missingPreviewParams } from '@/lib/preview';
+import {
+  describePreviewError,
+  firstParam,
+  isPreviewNotFound,
+  missingPreviewParams,
+  toPreviewParams,
+  withStandaloneComposition,
+} from '@/lib/preview';
 
 test('the params the CMS sends: nothing missing', () => {
   assert.deepEqual(
@@ -43,4 +50,39 @@ test('errors: long messages are cut to 300 characters, newlines collapsed', () =
 
 test('errors: non-Error values are described too', () => {
   assert.equal(describePreviewError('plain string'), 'plain string');
+});
+
+test('params: the first value wins and every one is a trimmed string', () => {
+  assert.equal(firstParam(['a', 'b']), 'a');
+  assert.equal(firstParam(undefined), '');
+  assert.deepEqual(toPreviewParams({ key: ' abc ', ver: ['7', '8'], loc: undefined, ctx: 'edit', preview_token: 't' }), {
+    key: 'abc',
+    ver: '7',
+    loc: '',
+    ctx: 'edit',
+    preview_token: 't',
+  });
+});
+
+test('not indexed yet: both of the SDK\'s wordings, and nothing else', () => {
+  assert.ok(isPreviewNotFound(new Error("Content with key 'abc' could not be found. Verify it exists in the CMS.")));
+  assert.ok(isPreviewNotFound(new Error('No content found for key abc')));
+  assert.ok(!isPreviewNotFound(new Error('Content type "ImageMedia" is not available in the component registry.')));
+  assert.ok(!isPreviewNotFound(new Error('Graph returned 401')));
+  assert.ok(!isPreviewNotFound('could not be found'));
+});
+
+test('standalone block: gets a composition key so on-page editing can select it', () => {
+  const block = { __typename: 'RichTextBlock', Body: 'x' };
+  assert.deepEqual(withStandaloneComposition(block, 'k1'), { ...block, __composition: { key: 'k1' } });
+  assert.equal('__composition' in block, false, 'the input is not changed');
+});
+
+test('standalone block: experiences, existing compositions and a missing key are left alone', () => {
+  const experience = { __typename: 'BlankExperience', composition: { nodes: [] } };
+  assert.equal(withStandaloneComposition(experience, 'k1'), experience);
+  const node = { __typename: 'RichTextBlock', __composition: { key: 'node-key' } };
+  assert.equal(withStandaloneComposition(node, 'k1'), node);
+  const block = { __typename: 'RichTextBlock' };
+  assert.equal(withStandaloneComposition(block, ''), block);
 });

@@ -1,6 +1,7 @@
 import { cache } from 'react';
 import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
 import type { Locale } from '@/lib/locales';
+import { isPreviewNotFound } from '@/lib/preview';
 import type { Site } from '@/lib/site';
 
 /**
@@ -21,7 +22,13 @@ import type { Site } from '@/lib/site';
  */
 export type CmsContent = {
   __typename: string;
-  _metadata?: { key?: string | null; locale?: string | null; displayName?: string | null; types?: string[] };
+  _metadata?: {
+    key?: string | null;
+    locale?: string | null;
+    displayName?: string | null;
+    types?: string[];
+    url?: { default?: string | null } | null;
+  };
   [property: string]: unknown;
 };
 
@@ -173,7 +180,67 @@ export function getNavPages(site: Site, locale: Pick<Locale, 'key'>): Promise<Na
 
 // ── Preview ──────────────────────────────────────────────────────────────────
 
-/** The draft the CMS preview URL points at (key, version, locale and preview token in `params`). */
-export function getPreview(params: PreviewParams) {
-  return getClient().getPreviewContent(params);
+/** The part of the SDK's Graph client the preview reads. Tests pass a fake. */
+export type PreviewReader = Pick<ReturnType<typeof getClient>, 'getPreviewContent'>;
+
+/**
+ * How long to wait before each new attempt when Graph has not indexed the version the CMS points
+ * at (300 ms, then 600 ms, 1 s and 1.5 s: up to 3.4 s in all, five attempts).
+ */
+export const PREVIEW_RETRY_DELAYS_MS: readonly number[] = [300, 600, 1000, 1500];
+
+/**
+ * The draft the CMS preview URL points at (key, version, locale and preview token in `params`).
+ *
+ * Two things the SDK does not do on its own, both found against a live CMS:
+ *
+ * - Graph indexes a save a moment after the CMS reports it, so a read right after a save can fail
+ *   with "could not be found". That failure is retried with a short back-off (see
+ *   PREVIEW_RETRY_DELAYS_MS); any other error is thrown at once.
+ * - Media (images, video, files) is locale-neutral: Graph indexes it with locale "" and the CMS
+ *   sends `loc=` empty, or, on some versions, the editor's own locale. The SDK's stored query
+ *   treats an empty locale as "not set" and finds nothing, so media is read with `stored: false`
+ *   and `loc: ''`. A page is read as the CMS asked; if that finds nothing, the locale-neutral
+ *   read gets its turn, which covers media sent with a locale.
+ *
+ * Graph stores keys without hyphens, so a hyphenated key is normalised.
+ */
+export async function fetchPreview(
+  client: PreviewReader,
+  params: PreviewParams,
+  { delays = PREVIEW_RETRY_DELAYS_MS, sleep = defaultSleep }: { delays?: readonly number[]; sleep?: (ms: number) => Promise<void> } = {},
+): Promise<CmsContent> {
+  const key = String(params.key ?? '').replace(/-/g, '');
+  const asSent = { ...params, key } as PreviewParams;
+  const neutral = { ...params, key, loc: '' } as PreviewParams;
+
+  const readOnce = async (): Promise<CmsContent> => {
+    if (!params.loc) return (await client.getPreviewContent(neutral, { stored: false })) as CmsContent;
+    try {
+      return (await client.getPreviewContent(asSent)) as CmsContent;
+    } catch (err) {
+      if (!isPreviewNotFound(err)) throw err;
+      try {
+        return (await client.getPreviewContent(neutral, { stored: false })) as CmsContent;
+      } catch {
+        throw err; // not media either: report the first failure
+      }
+    }
+  };
+
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await readOnce();
+    } catch (err) {
+      if (!isPreviewNotFound(err) || attempt >= delays.length) throw err;
+      await sleep(delays[attempt]);
+    }
+  }
+}
+
+const defaultSleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+
+/** The draft the CMS preview URL points at. See fetchPreview. */
+export function getPreview(params: PreviewParams): Promise<CmsContent> {
+  return fetchPreview(getClient(), params);
 }
