@@ -41,8 +41,8 @@ export function previewContextOf(content: unknown): ExpandContext {
  * Otherwise fetches the latest PUBLISHED version. Unresolvable refs are dropped;
  * order is preserved.
  *
- * Named `.ts` (not `.tsx`) so the optimizely.config.mjs `./cms/**\/*.tsx` push
- * glob never scans it — it defines no content type.
+ * Moved from cms/expandRefs.ts in the v2 cleanup (demos on baseline-v1 still import it from
+ * the old path).
  */
 export async function expandReferences<T = unknown>(
   refs: ContentRef[] | null | undefined,

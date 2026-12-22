@@ -76,9 +76,16 @@ browser never sees `/en/...`.
 ## Matcher
 
 ```js
-matcher: ['/((?!api|_next/static|_next/image|preview|favicon.ico|.*\\..*).*)']
+matcher: [
+  '/admin/:path*',
+  '/((?!api|_next/static|_next/image|preview|admin|favicon.ico|.*\\..*).*)',
+]
 ```
 
-Runs on everything **except** API routes, Next.js internals (`_next/static`,
-`_next/image`), the `preview` route, `favicon.ico`, and any path containing a dot
-(static assets like `/logo.svg`).
+The second entry runs the locale logic on everything **except** API routes, Next.js
+internals (`_next/static`, `_next/image`), `/preview`, `/admin`, `favicon.ico`, and any
+path containing a dot (static assets like `/logo.svg`). The first entry sends `/admin` and
+`/admin/*` to the HTTP Basic password gate (`ADMIN_PASSWORD`) and nothing else.
+
+The exclusions are **prefix** matches: a CMS page whose path starts with `api`, `preview`
+or `admin` (for example `/preview-2` or `/administration`) is skipped by the proxy too.

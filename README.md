@@ -58,9 +58,13 @@ Attach that folder in Mark Desktop. `site:new` prints the Windows path to use.
 
 ## Folder layout
 
+The names below are the ones the colleague setup guide uses; any names work. What matters is the
+position: `<Opps root>/<hub folder>/<main checkout>`, with each site in
+`<Opps root>/<opportunity>/opti-baseline-<branch>`.
+
 ```
-Opps/
-  000-0-opti-baseline/           permanent hub (sorts first)
+Opps/                            the Opps root
+  000-0-opti-baseline/           hub folder (permanent; sorts first)
     opti-baseline-main/          the main checkout: branch main, port 3034, shared credentials
   Acme/                          one folder per opportunity
     opti-baseline-acme/          a git worktree of the hub, branch acme, its own .env and port
@@ -71,7 +75,7 @@ Opps/
 A site is a git worktree: a second working folder that shares the hub's git history instead of
 cloning it again. Each branch can be checked out in only one folder at a time.
 
-- **The hub is permanent.** Every worktree's `.git` points back to `opti-baseline-main/.git`.
+- **The hub is permanent.** Every worktree's `.git` points back to the main checkout's `.git` folder.
   Deleting or moving the hub breaks them (`git worktree repair` fixes a move, not a delete).
 - **Remove a site cleanly** with `git worktree remove <folder>` from the hub, not by deleting the folder
   (`git worktree prune` cleans up if you already did). Then delete its CMS application, start page and

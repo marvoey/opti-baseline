@@ -65,6 +65,7 @@ import { basename, dirname, isAbsolute, join, parse, resolve } from 'node:path';
 
 import {
   BASE_BRANCH,
+  isBaselineBranch,
   ROOT,
   c,
   createCms,
@@ -195,7 +196,7 @@ function validateInputs() {
   if (!branch) problems.push('missing <branch> (first argument), e.g. yarn site:new acme --prefix Acme --name "Acme Corp"');
   else if (git(['check-ref-format', '--branch', branch]) === null || /[A-Z\s]/.test(branch)) {
     problems.push(`"${branch}" is not a valid branch name (use lowercase letters, digits and hyphens)`);
-  } else if (branch === BASE_BRANCH) problems.push(`the branch cannot be the baseline "${BASE_BRANCH}"`);
+  } else if (isBaselineBranch(branch)) problems.push(`"${branch}" is a baseline branch (main or cleanup/*), not a site branch`);
 
   const prefix = typeof args.prefix === 'string' ? args.prefix : null;
   if (!prefix) problems.push('missing --prefix (content type prefix, e.g. --prefix Acme)');

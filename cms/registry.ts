@@ -27,7 +27,7 @@ import RichText, { RichTextContentType } from './RichText';
  *        - initContentTypeRegistry      → the contentType() definition
  *        - initDisplayTemplateRegistry  → any display template(s)
  *        - initReactComponentRegistry   → map the content type key → component
- *   3. Run `npm run config:push` to push the type(s) to the CMS.
+ *   3. Run `yarn cms:push` (from a site worktree) to push the type(s) to the CMS.
  */
 const env = requireEnv();
 

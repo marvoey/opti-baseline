@@ -8,8 +8,8 @@ import { handleMarkToolsRequest } from "@/lib/mark-tools/http";
  *   POST /api/mark-tools/tools/<tool_name>  run a tool (Authorization: Bearer <MARK_TOOLS_TOKEN>)
  *
  * The endpoints return 404 unless MARK_TOOLS_ENABLED=true. They are dev-only by
- * default and never run on Vercel. All logic lives in lib/mark-tools; see
- * docs/Mark Source File Tools.md.
+ * default and never run on Vercel. All logic lives in lib/mark-tools (settings in
+ * lib/mark-tools/config.ts).
  */
 
 // Needs the Node.js filesystem, and must never be cached or prerendered.

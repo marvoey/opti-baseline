@@ -1,6 +1,5 @@
-// Small shared helpers for the CMS block components. Kept as `.ts` (not `.tsx`)
-// so the `./cms/**/*.tsx` push glob does not scan it — only files that define
-// content types should be picked up by `opti-cli config push`.
+// Link helpers for CMS block components. Moved from cms/shared.ts in the v2 cleanup
+// (demos on baseline-v1 still import it from the old path).
 
 /** The shape Graph returns for a `link` property. */
 export type OptiLink = {

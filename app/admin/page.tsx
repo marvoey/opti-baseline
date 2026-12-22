@@ -121,7 +121,7 @@ export default async function AdminPage({ searchParams }: Props) {
               {k}
             </code>
           ))}
-          <span className="ml-1 text-amber-700">— run `npm run config:push` to publish them.</span>
+          <span className="ml-1 text-amber-700">— run `yarn cms:push` to publish them.</span>
         </div>
       )}
 

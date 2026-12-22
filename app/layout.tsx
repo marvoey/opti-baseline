@@ -83,8 +83,8 @@ export default function RootLayout({
           The project id comes from NEXT_PUBLIC_OPTIMIZELY_WEB_SNIPPET_ID; without
           it, neither the snippet nor the route-change re-activation is rendered.
         */}
-        {/* <QuickLinks /> */}
-        <DevQuickLinks />
+        {/* Dev-only route menu. It reads the app/ folder from disk, so it never renders in production. */}
+        {process.env.NODE_ENV === "development" && <DevQuickLinks />}
         {WEB_SNIPPET_ID && (
           <>
             <Script

@@ -342,6 +342,14 @@ export function git(args, { cwd = ROOT } = {}) {
 export const BASE_BRANCH = process.env.SITE_BASE_BRANCH?.trim() || 'main';
 
 /**
+ * Branches that hold no site content: the baseline itself and work on the baseline (cleanup/*, for
+ * example cleanup/v2). Their .env points at the shared CMS like main's, so CMS writes are refused there.
+ */
+export function isBaselineBranch(branch) {
+  return branch === BASE_BRANCH || /^cleanup\//.test(branch ?? '');
+}
+
+/**
  * Who this checkout belongs to. Each site replica is a git worktree on its own branch with its own
  * .env, and site:new writes SITE_BRANCH / SITE_PREFIX into that .env.
  */
@@ -358,7 +366,7 @@ export function siteContext() {
  * Refuse to run when the .env and the checkout disagree, so one site's scripts can never read or
  * write another site's CMS tree (all sites share ONE CMS instance).
  *  - SITE_BRANCH set and different from the checked-out branch -> error (read and write).
- *  - write on the baseline branch -> error unless allowMain (main holds no site content).
+ *  - write on a baseline branch (main or cleanup/*) -> error unless allowMain (no site content there).
  *  - SITE_BRANCH unset on a site branch -> warning only (branches created before site:new).
  * Returns the context so callers can print it.
  */
@@ -370,13 +378,13 @@ export function assertSiteContext({ write = false, allowMain = false, quiet = fa
         'Run the command from that site\'s own worktree, or fix SITE_BRANCH in .env.',
     );
   }
-  if (write && ctx.branch === BASE_BRANCH && !allowMain) {
+  if (write && isBaselineBranch(ctx.branch) && !allowMain) {
     throw new Error(
-      `Refusing to write to the CMS from the baseline branch "${BASE_BRANCH}": it holds no site content. ` +
+      `Refusing to write to the CMS from the baseline branch "${ctx.branch}": it holds no site content. ` +
         'Create a site worktree first (yarn site:new <branch>), or pass --allow-main if you really mean it.',
     );
   }
-  if (!quiet && !ctx.siteBranch && ctx.branch && ctx.branch !== BASE_BRANCH) {
+  if (!quiet && !ctx.siteBranch && ctx.branch && !isBaselineBranch(ctx.branch)) {
     console.error(c.yellow(`! SITE_BRANCH is not set in .env (branch "${ctx.branch}"). Add SITE_BRANCH=${ctx.branch} to enable the site guard.`));
   }
   return ctx;
