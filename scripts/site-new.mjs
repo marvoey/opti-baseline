@@ -86,7 +86,8 @@ const LOCALE = process.env.OPTIMIZELY_DEFAULT_LOCALE || 'en';
 const MIN_PORT = 3035;
 // Set by scripts/site-new-local.mjs (yarn site:new:local): localhost:<port> is the primary host, over plain http.
 const LOCAL = process.env.SITE_NEW_LOCAL === '1';
-const DEFAULT_PREVIEW_FORMATS = { any: '{host}/preview?key={key}&ver={version}&loc={locale}&ctx={context}' };
+// Trailing slash after /preview: the app uses trailingSlash (next.config.ts), so /preview?... is redirected to it.
+const DEFAULT_PREVIEW_FORMATS = { any: '{host}/preview/?key={key}&ver={version}&loc={locale}&ctx={context}' };
 
 // Keys that belong to ONE site and are never copied from this checkout's .env.
 const SITE_SPECIFIC_KEYS = new Set([

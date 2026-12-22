@@ -73,6 +73,13 @@ browser never sees `/en/...`.
 > (`"enterprise" !== "en"`), and even the strip regex's `(?=/|$)` lookahead would refuse to
 > chop `en` out of the middle of the word.
 
+## Trailing slashes
+
+`next.config.ts` sets `trailingSlash: true`, so every page URL ends with a slash, as in Graph
+(`/vb-demo/`). Next.js redirects a URL without one (`/vb-demo` -> `/vb-demo/`) **before** the
+proxy runs, so the proxy only ever sees the slash form. The examples above leave the slash out
+for readability; an old-style `/en/vb-demo` takes two redirects (`/en/vb-demo/`, then `/vb-demo/`).
+
 ## Matcher
 
 ```js
