@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { indexingAllowed, indexingHeaders } from "./lib/indexing";
+import { aiCrawlersAllowed, indexingAllowed, indexingHeaders } from "./lib/indexing";
 import { previewContentSecurityPolicy } from "./lib/previewHeaders";
 
 const nextConfig: NextConfig = {
@@ -13,8 +13,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       // Search engines: demo sites are noindex unless ALLOW_INDEXING=true; /preview always is.
-      // See lib/indexing.ts.
-      ...indexingHeaders(indexingAllowed()),
+      // With ALLOW_AI_CRAWLERS=true, AI crawlers are exempt and every response carries a
+      // Content-Signal. See lib/indexing.ts.
+      ...indexingHeaders(indexingAllowed(), aiCrawlersAllowed()),
       // The CMS (Visual Builder, on-page editing) shows /preview in an iframe, which the browser
       // only allows when the page says the CMS may frame it. See lib/previewHeaders.ts.
       {

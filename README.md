@@ -128,6 +128,13 @@ off for a real site: the sitemap then lists the site's own pages in every enable
 `hreflang` links between translations, and pages follow their own Robots Directives. `/preview` is
 never indexed. See `lib/indexing.ts`.
 
+**AI crawlers.** Off by default. Set `ALLOW_AI_CRAWLERS=true` **before building** to let AI assistants and
+AI search (ChatGPT, Claude, Perplexity and others, matched by user agent) read a `noindex` demo: they skip the
+`noindex` header, `/robots.txt` names each of them, and `/robots.txt` and every response carry
+`Content-Signal: search=no, ai-input=yes, ai-train=no` (`search=yes` when `ALLOW_INDEXING` is on). Search engines
+still get the `noindex`, and `/preview` and `/docs` stay closed to everyone. It is a courtesy signal, not access
+control: any client can send a crawler's name.
+
 **Languages.** A page that exists in more than one language carries `<link rel="alternate" hreflang>`
 tags in its own `<head>` (each language, and `x-default` for the default one), the same links the
 sitemap lists. They are there whether or not indexing is allowed. A page with no translation yet

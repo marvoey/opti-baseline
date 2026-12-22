@@ -51,7 +51,7 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
 
 Graph is read only through `lib/cms/content.ts`. `proxy.ts` rewrites clean URLs to `/[locale]/...`;
 URLs end with a slash (`trailingSlash`). `/preview` is the CMS editor route and is always `noindex`.
-Demo sites are `noindex` unless `ALLOW_INDEXING=true` is set before building (`lib/indexing.ts`).
+Demo sites are `noindex` unless `ALLOW_INDEXING=true` is set before building (`lib/indexing.ts`). `ALLOW_AI_CRAWLERS=true` (also build time) lets AI crawlers read the site anyway and adds a `Content-Signal`.
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
