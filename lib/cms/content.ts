@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
+import type { PageVersion } from '@/lib/languageUrls';
 import type { Locale } from '@/lib/locales';
 import { isPreviewNotFound } from '@/lib/preview';
 import type { Site } from '@/lib/site';
@@ -104,6 +105,52 @@ const loadPage = cache(
 /** The page for a locale and slug on a site, or null. See findPage. */
 export function getPage(site: Site, locale: Locale, slug: readonly string[]): Promise<CmsContent | null> {
   return loadPage(site.origin, site.defaultLocale, locale.key, locale.routeSegment, slug.join('/'));
+}
+
+// ── Language versions of a page (hreflang)
+
+const VERSIONS_QUERY = /* GraphQL */ `
+  query PageVersions($key: String!) {
+    _Page(where: { _metadata: { key: { eq: $key }, status: { eq: "Published" } } }, limit: 100) {
+      items {
+        _metadata {
+          locale
+          url {
+            hierarchical
+          }
+        }
+        ... on BlankExperience {
+          RobotsDirectives
+        }
+        ... on Page {
+          RobotsDirectives
+        }
+      }
+    }
+  }
+`;
+
+/**
+ * Every published language version of one page, by its key, in one request. Unlike a path lookup
+ * this needs no site origin (a key is unique across sites) and no locale list: Graph answers with
+ * the languages the page actually exists in, so the `Locales` enum is never involved.
+ */
+export async function findPageVersions(client: GraphReader, key: string): Promise<PageVersion[]> {
+  const data = (await client.request(VERSIONS_QUERY, { key })) as { _Page?: { items?: PageVersion[] } } | undefined;
+  return data?._Page?.items ?? [];
+}
+
+const loadPageVersions = cache((key: string) =>
+  findPageVersions(getClient(), key).catch((err: unknown) => {
+    // The hreflang links are a bonus: a Graph hiccup here must not take the page down with it.
+    console.warn(`[content] language versions lookup failed for ${key}`, err);
+    return [] as PageVersion[];
+  }),
+);
+
+/** Every published language version of a page, for its hreflang links. Empty when the lookup fails. */
+export function getPageVersions(key: string): Promise<PageVersion[]> {
+  return loadPageVersions(key);
 }
 
 // ── Navigation ───────────────────────────────────────────────────────────────

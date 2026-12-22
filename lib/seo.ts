@@ -15,15 +15,28 @@ export function urlOf(value: UrlValue): string {
   return (value.default ?? value.internal ?? '').trim();
 }
 
+/** Stands in for the site when checking that a path stays on it. Never requested; ".invalid" cannot resolve. */
+const SITE_STAND_IN = 'https://site.invalid';
+
 /**
  * Editor-supplied URL (canonical, OG image) -> a value that is safe to put in a meta tag:
  * an absolute http(s) URL or a site-relative path. Anything else (javascript:, data:, protocol-
  * relative "//host", garbage) becomes '' so the caller falls back to its default.
+ *
+ * "Site-relative" is decided by the URL parser, not by looking for "//": a browser (and Next, when it
+ * resolves the path against metadataBase) also reads "/\host" and "/<tab>/host" as "//host", so
+ * a path only counts when it still lands on the same origin once resolved.
  */
 export function safeUrl(value: UrlValue): string {
   const url = urlOf(value);
   if (!url) return '';
-  if (url.startsWith('/') && !url.startsWith('//')) return url;
+  if (url.startsWith('/')) {
+    try {
+      return new URL(url, SITE_STAND_IN).origin === SITE_STAND_IN ? url : '';
+    } catch {
+      return '';
+    }
+  }
   try {
     const parsed = new URL(url);
     return parsed.protocol === 'https:' || parsed.protocol === 'http:' ? parsed.toString() : '';

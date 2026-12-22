@@ -1,22 +1,11 @@
 import type { MetadataRoute } from 'next';
 import type { SitemapPage } from '@/lib/cms/content';
 import type { Locale } from '@/lib/locales';
-import { segmentsOf } from '@/lib/navTree';
+import { languageAlternates, publicPath } from '@/lib/languageUrls';
 import { isNoindex } from '@/lib/seo';
 
 /** One locale's published pages, as lib/cms/content.ts returns them. */
 export type LocalePages = { locale: Locale; pages: SitemapPage[] };
-
-/**
- * The public URL path of a page, the one the site serves it at (and puts in its canonical tag):
- * Graph's "/en/elsewhere/" is served at "/elsewhere/", "/es/contact/" stays, and the start page is
- * "/" or "/es/". Always ends with a slash (trailingSlash in next.config.ts).
- */
-export function publicPath(graphPath: string, locale: Pick<Locale, 'routeSegment'>, defaultLocaleKey: string): string {
-  const segments = segmentsOf(graphPath, locale, defaultLocaleKey);
-  const clean = segments.length ? `/${segments.join('/')}/` : '/';
-  return locale.routeSegment ? `/${locale.routeSegment}${clean}` : clean;
-}
 
 type Entry = MetadataRoute.Sitemap[number];
 
@@ -61,11 +50,8 @@ export function buildSitemap(groups: LocalePages[], origin: string, defaultLocal
 
   for (const entry of entries) {
     const byLocale = versions.get(keyOfEntry.get(entry) ?? '');
-    if (!byLocale || byLocale.size < 2) continue;
-    const languages: Record<string, string> = Object.fromEntries(byLocale);
-    const fallback = byLocale.get(defaultLocaleKey);
-    if (fallback) languages['x-default'] = fallback;
-    entry.alternates = { languages };
+    const languages = byLocale && languageAlternates(Object.fromEntries(byLocale), defaultLocaleKey);
+    if (languages) entry.alternates = { languages };
   }
   return entries;
 }

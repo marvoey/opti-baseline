@@ -2,9 +2,10 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { notFound } from 'next/navigation';
-import { localeFromSegment } from '@/lib/locales';
+import { LOCALES, localeFromSegment } from '@/lib/locales';
 import { resolveSite } from '@/lib/site';
-import { getPage } from '@/lib/cms/content';
+import { getPage, getPageVersions } from '@/lib/cms/content';
+import { pageAlternates } from '@/lib/languageUrls';
 import { siteConfig } from '@/lib/siteConfig';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
@@ -33,13 +34,16 @@ type PageSeo = {
   CanonicalUrl?: UrlValue;
   RobotsDirectives?: string;
   OgImageUrl?: UrlValue;
-  _metadata?: { displayName?: string };
+  _metadata?: { key?: string | null; displayName?: string };
 };
 
 /**
  * Per-page SEO and social-preview tags from the CMS (MetaTitle, MetaDescription, Keywords,
  * CanonicalUrl, RobotsDirectives, OgImageUrl), falling back to the brand defaults in siteConfig.
  * The root layout supplies metadataBase, so relative paths below become absolute URLs.
+ *
+ * A page that exists in more than one language also gets <link rel="alternate" hreflang> tags to
+ * each version (and x-default), the same links the sitemap lists. See pageAlternates.
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug, content } = await loadRoute(params);
@@ -58,12 +62,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const path = `${prefix}/${slug.join('/')}${slug.length ? '/' : ''}`;
   const canonical = safeUrl(item?.CanonicalUrl) || path;
 
+  const key = item?._metadata?.key;
+  const site = await resolveSite();
+  const languages = key ? pageAlternates(await getPageVersions(key), LOCALES, locale.key, site.defaultLocale) : undefined;
+
   return {
     title,
     description,
     keywords: item?.Keywords?.trim() || undefined,
     robots: parseRobots(item?.RobotsDirectives),
-    alternates: { canonical },
+    alternates: { canonical, ...(languages ? { languages } : {}) },
     openGraph: {
       type: 'website',
       siteName: siteConfig.name,

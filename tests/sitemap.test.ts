@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { findSitemapPages, type GraphReader, type SitemapPage } from '@/lib/cms/content';
-import { buildSitemap, publicPath, type LocalePages } from '@/lib/sitemap';
+import { buildSitemap, type LocalePages } from '@/lib/sitemap';
 
 const EN = { key: 'en', displayName: 'English', routeSegment: '' };
 const ES = { key: 'es', displayName: 'Español', routeSegment: 'es' };
@@ -11,20 +11,6 @@ const ORIGIN = 'https://demo.example.com';
 const page = (key: string | null, path: string | null, extra: Partial<SitemapPage> = {}, lastModified: string | null = null): SitemapPage => ({
   _metadata: { key, url: path === null ? null : { hierarchical: path }, lastModified },
   ...extra,
-});
-
-// -- publicPath ----------------------------------------------------------------------------------
-
-test('public path: the default locale is served without a prefix, whichever form Graph filed it under', () => {
-  assert.equal(publicPath('/', EN, 'en'), '/');
-  assert.equal(publicPath('/contact/', EN, 'en'), '/contact/');
-  assert.equal(publicPath('/en/elsewhere/', EN, 'en'), '/elsewhere/', 'pages outside the start page carry /en/ in Graph');
-});
-
-test('public path: other locales carry their route segment', () => {
-  assert.equal(publicPath('/es/', ES, 'en'), '/es/');
-  assert.equal(publicPath('/es/contact/', ES, 'en'), '/es/contact/');
-  assert.equal(publicPath('/contact/', ES, 'en'), '/es/contact/', 'a path Graph filed without the prefix still gets it');
 });
 
 // -- buildSitemap --------------------------------------------------------------------------------

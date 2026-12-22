@@ -128,6 +128,25 @@ off for a real site: the sitemap then lists the site's own pages in every enable
 `hreflang` links between translations, and pages follow their own Robots Directives. `/preview` is
 never indexed. See `lib/indexing.ts`.
 
+**Languages.** A page that exists in more than one language carries `<link rel="alternate" hreflang>`
+tags in its own `<head>` (each language, and `x-default` for the default one), the same links the
+sitemap lists. They are there whether or not indexing is allowed. A page with no translation yet
+(`/sv/about/` showing the English page) carries none, and neither does a noindex translation. The
+logic is in `lib/languageUrls.ts`; `generateMetadata` in the catch-all page uses it.
+
+## Checks
+
+```
+yarn typecheck   # TypeScript
+yarn lint        # ESLint
+yarn test        # unit tests (tsx --test); none of them need the CMS or a .env
+yarn build       # production build
+```
+
+`.github/workflows/ci.yml` runs all four on every pull request and on `main`. It needs no secrets: the
+build only gets a placeholder `OPTIMIZELY_GRAPH_SINGLE_KEY`. `yarn cms:align` is not part of it,
+because it compares the code with the CMS and needs real credentials.
+
 ## Learn more
 
 - [Optimizely CMS (SaaS) documentation](https://docs.optimizely.com/content-management-system/)
