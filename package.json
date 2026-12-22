@@ -14,6 +14,7 @@
     "prebuild": "npm run gen:locales",
     "start": "node scripts/run-next.mjs start",
     "lint": "eslint",
+    "test": "tsx --test \"tests/**/*.test.ts\"",
     "gen:locales": "node scripts/generate-locales.mjs",
     "cms:push": "node --env-file=.env scripts/cms-push.mjs",
     "cms:push:all": "node --env-file=.env scripts/cms-push.mjs --all",
@@ -42,6 +43,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
+    "tsx": "4.23.16",
     "typescript": "^5"
   }
 }

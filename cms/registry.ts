@@ -14,7 +14,7 @@ import RichText, { RichTextContentType } from './RichText';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
- * Imported for side effects by app/layout.tsx.
+ * Imported for side effects by app/_components/RootDocument.tsx (used by every root layout).
  *
  * Named registry.ts (not .tsx) so the optimizely.config.mjs `./cms/**\/*.tsx`
  * glob does not pick it up during `opti-cli config push` — only the files that

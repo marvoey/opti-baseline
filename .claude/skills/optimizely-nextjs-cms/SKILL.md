@@ -122,7 +122,7 @@ export default withAppContext(Page);
 ```
 
 `getClient()` needs `config({...})` to have run once — do it in `@/cms/registry`
-(imported for side effects by `app/layout.tsx`) alongside `initContentTypeRegistry`,
+(imported for side effects by `app/_components/RootDocument.tsx`, which every root layout uses) alongside `initContentTypeRegistry`,
 `initDisplayTemplateRegistry`, and `initReactComponentRegistry`.
 
 ## 3. Preview / Draft route

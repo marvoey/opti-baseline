@@ -1,10 +1,9 @@
-import { cache } from 'react';
 import type { Metadata } from 'next';
-import { getClient } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { notFound } from 'next/navigation';
-import { DEFAULT_LOCALE, LOCALES } from '@/lib/locales';
-import { siteOrigin } from '@/lib/siteHost';
+import { localeFromSegment } from '@/lib/locales';
+import { resolveSite } from '@/lib/site';
+import { getPage } from '@/lib/cms/content';
 import { siteConfig } from '@/lib/siteConfig';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
@@ -14,37 +13,16 @@ type Props = {
 };
 
 /**
- * Resolve a CMS page for the given locale + slug, scoped to this site's host.
- * Wrapped in React.cache so generateMetadata and the page body share ONE Graph
- * round-trip per request instead of fetching twice.
- *
- * The default-locale URL is indexed clean (no locale prefix) once a hostname is
- * configured, e.g. "/vb-demo/". Non-default locales keep their route segment in
- * `url.default` (e.g. "/fr/vb-demo/"), so we fold it back into the Graph path
- * and fall back across the prefixed/clean forms.
+ * The route's locale, slug and CMS page. getPage is cached per request, so generateMetadata and the
+ * page body share one Graph lookup. An unknown locale segment (a path proxy.ts skips, such as
+ * /preview-2) has no locale and no page.
  */
-const loadContent = cache(async (locale: string, slug: string[]) => {
-  const cleanPath = slug.length ? `/${slug.join('/')}/` : '/';
-  const isDefault = locale === DEFAULT_LOCALE;
-  const prefixedPath = `/${locale}${cleanPath}`;
-  const path = isDefault ? cleanPath : prefixedPath;
-
-  const client = getClient();
-  // Scope to this site's hostname so a shared root path ("/") resolves to THIS
-  // site's page rather than another site indexed at the same path.
-  const host = await siteOrigin();
-  let content = await client.getContentByPath(path, { host });
-
-  if (!content?.[0]) {
-    // Default locale: content under the site start page is indexed clean
-    // ("/vb-demo/"), but content elsewhere keeps the locale prefix
-    // ("/en/vb-demo/") — try the prefixed form before giving up.
-    // Non-default locale: fall back to the default-locale version when this page
-    // hasn't been translated/published yet (so it renders instead of 404ing).
-    content = await client.getContentByPath(isDefault ? prefixedPath : cleanPath, { host });
-  }
-  return content?.[0];
-});
+async function loadRoute(params: Props['params']) {
+  const { locale: segment, slug = [] } = await params;
+  const locale = localeFromSegment(segment);
+  const content = locale ? await getPage(await resolveSite(), locale, slug) : null;
+  return { locale, slug, content };
+}
 
 type PageSeo = {
   MetaTitle?: string;
@@ -62,8 +40,9 @@ type PageSeo = {
  * The root layout supplies metadataBase, so relative paths below become absolute URLs.
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { locale, slug = [] } = await params;
-  const item = (await loadContent(locale, slug)) as PageSeo | undefined;
+  const { locale, slug, content } = await loadRoute(params);
+  if (!locale) return {};
+  const item = content as PageSeo | null;
 
   const pageTitle = item?.MetaTitle || item?._metadata?.displayName;
   const title = pageTitle && pageTitle !== siteConfig.name ? `${pageTitle} | ${siteConfig.name}` : siteConfig.title;
@@ -73,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const customImage = safeUrl(item?.OgImageUrl);
   const image = customImage ? { url: customImage, alt: pageTitle || siteConfig.name } : siteConfig.ogImage;
 
-  const prefix = locale === DEFAULT_LOCALE ? '' : `/${locale}`;
+  const prefix = locale.routeSegment ? `/${locale.routeSegment}` : '';
   const path = `${prefix}/${slug.join('/')}${slug.length ? '/' : ''}`;
   const canonical = safeUrl(item?.CanonicalUrl) || path;
 
@@ -86,8 +65,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       type: 'website',
       siteName: siteConfig.name,
-      // The route's `locale` is the URL segment (empty-prefix default = DEFAULT_LOCALE); map it back to its BCP-47 key.
-      locale: ogLocale(LOCALES.find((l) => l.routeSegment === locale || l.key === locale)?.key ?? locale),
+      locale: ogLocale(locale.key),
       title,
       description,
       url: canonical,
@@ -109,8 +87,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
  * and the Graph path matches what the CMS indexed.
  */
 async function Page({ params }: Props) {
-  const { locale, slug = [] } = await params;
-  const content = await loadContent(locale, slug);
+  const { locale, slug, content } = await loadRoute(params);
+  if (!locale) notFound();
 
   if (!content) {
     if (slug.length === 0) return <HomePageFallback />;

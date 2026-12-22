@@ -1,7 +1,8 @@
-import { getClient, type PreviewParams } from '@optimizely/cms-sdk';
+import type { PreviewParams } from '@optimizely/cms-sdk';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { NextPreviewComponent } from '@optimizely/cms-sdk/react/nextjs';
 import Script from 'next/script';
+import { getPreview } from '@/lib/cms/content';
 
 // Preview is always per-request (preview tokens, draft versions) — never cached.
 export const dynamic = 'force-dynamic';
@@ -23,7 +24,7 @@ type Props = {
  */
 async function Page({ searchParams }: Props) {
   const params = (await searchParams) as unknown as PreviewParams;
-  const content = await getClient().getPreviewContent(params);
+  const content = await getPreview(params);
 
   const injectorSrc = new URL(
     '/util/javascript/communicationinjector.js',

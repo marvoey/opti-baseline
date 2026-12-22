@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { User, Menu, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { siteConfig } from '@/lib/siteConfig';
 import { getNavTree, type NavNode } from '@/lib/navTree';
+import type { Locale } from '@/lib/locales';
+import type { Site } from '@/lib/site';
 
 /**
  * Sticky header: logo, primary nav, account button and call to action.
@@ -68,8 +70,8 @@ function MobileItem({ node, depth = 0 }: { node: NavNode; depth?: number }) {
   );
 }
 
-const MainNav = async ({ locale }: { locale?: string }) => {
-  const tree = await getNavTree(locale);
+const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
+  const tree = await getNavTree(site, locale);
   const topLevel: NavNode[] = [
     ...(tree.home ? [{ label: siteConfig.homeNavLabel, href: tree.home.href, children: [] }] : []),
     ...tree.items,

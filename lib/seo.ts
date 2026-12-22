@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { siteConfig } from '@/lib/siteConfig';
 
 /** A `url` property as Graph delivers it (an object), or a plain string when set by hand. */
 export type UrlValue =
@@ -40,6 +41,35 @@ export function parseRobots(value: string | undefined): Metadata['robots'] {
   if (tokens.includes('nofollow')) robots.follow = false;
   else if (tokens.includes('follow')) robots.follow = true;
   return Object.keys(robots).length ? robots : undefined;
+}
+
+/**
+ * Site-wide default metadata, set by the root layouts (CMS pages override it in the catch-all's
+ * generateMetadata). `metadataBase` turns relative image/canonical paths into the absolute URLs
+ * that social crawlers require. openGraph/twitter are replaced, not merged, by a child route,
+ * so pages that set their own must repeat the image.
+ */
+export function defaultMetadata(origin: string | undefined): Metadata {
+  const { ogImage, twitterSite } = siteConfig;
+  return {
+    metadataBase: parseOrigin(origin),
+    title: siteConfig.title,
+    description: siteConfig.description,
+    openGraph: {
+      type: 'website',
+      siteName: siteConfig.name,
+      title: siteConfig.title,
+      description: siteConfig.description,
+      images: [ogImage],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: twitterSite || undefined,
+      title: siteConfig.title,
+      description: siteConfig.description,
+      images: [ogImage.url],
+    },
+  };
 }
 
 /** `new URL(origin)` that returns undefined instead of throwing on a malformed Host header. */

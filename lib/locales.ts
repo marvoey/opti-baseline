@@ -1,6 +1,6 @@
 // Locale helpers — the single place that turns the CMS-generated locale data
 // (lib/locales.generated.ts) into routing logic. Consumed by proxy.ts, the
-// catch-all page, and the LanguageSwitcher.
+// [locale] layout and catch-all page, the nav and the LanguageSwitcher.
 
 import { LOCALES, DEFAULT_LOCALE, type Locale } from './locales.generated';
 
@@ -13,6 +13,22 @@ export const LOCALE_SEGMENTS: string[] = LOCALES.map((l) => l.routeSegment).filt
 /** Find a locale by its key. */
 export function findLocale(key: string): Locale | undefined {
   return LOCALES.find((l) => l.key === key);
+}
+
+/** The default locale's entry (always present: generate-locales writes it even without CMS access). */
+export const DEFAULT_LOCALE_ENTRY: Locale =
+  findLocale(DEFAULT_LOCALE) ?? { key: DEFAULT_LOCALE, displayName: DEFAULT_LOCALE, routeSegment: '' };
+
+/**
+ * The locale for the `[locale]` route segment. proxy.ts rewrites clean URLs to the default locale's
+ * key (/vb-demo -> /en/vb-demo) and passes non-default locales through by their route segment
+ * (/fr/vb-demo). Anything else (a path the proxy matcher skips, such as /preview-2) is unknown:
+ * undefined, so the page can 404.
+ *   localeFromSegment('en') -> en, localeFromSegment('fr') -> fr, localeFromSegment('preview-2') -> undefined
+ */
+export function localeFromSegment(segment: string): Locale | undefined {
+  if (segment === DEFAULT_LOCALE) return DEFAULT_LOCALE_ENTRY;
+  return LOCALES.find((l) => l.routeSegment && l.routeSegment === segment);
 }
 
 /**

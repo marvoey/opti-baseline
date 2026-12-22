@@ -14,7 +14,7 @@ declare global {
 /**
  * Re-activates Optimizely Web Experimentation on client-side (soft) navigations.
  *
- * The snippet (loaded in app/layout.tsx) only auto-activates on a FULL page load.
+ * The snippet (loaded in app/_components/RootDocument.tsx) only auto-activates on a FULL page load.
  * Next `<Link>` navigations are soft — no reload — so without this the new route
  * keeps the previous page's (un)personalized state. On every pathname change we
  * push `{ type: 'activate' }` to re-run page targeting + experiments for the new
