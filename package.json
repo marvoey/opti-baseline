@@ -8,10 +8,8 @@
     "yarn": ">=4.19.0 <5"
   },
   "scripts": {
-    "dev": "node scripts/run-next.mjs dev --webpack",
-    "predev": "npm run gen:locales",
-    "build": "next build",
-    "prebuild": "npm run gen:locales",
+    "dev": "node scripts/generate-locales.mjs && node scripts/run-next.mjs dev --webpack",
+    "build": "node scripts/generate-locales.mjs && next build",
     "start": "node scripts/run-next.mjs start",
     "lint": "eslint",
     "test": "tsx --test \"tests/**/*.test.ts\"",

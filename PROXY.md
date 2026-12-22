@@ -19,7 +19,7 @@ needs no change here.
 - `DEFAULT_LOCALE` — `process.env.OPTIMIZELY_DEFAULT_LOCALE`, defaulting to `en`. The
   default locale serves **clean URLs** (no visible prefix).
 - `KNOWN_LOCALE_SEGMENTS` — the route segments of the **non-default** locales enabled
-  in the CMS, sourced from `lib/locales.generated.ts` (refresh with `npm run gen:locales`).
+  in the CMS, sourced from `lib/locales.generated.ts` (refreshed by `yarn dev` / `yarn build`, or `yarn gen:locales`).
   The default locale has no segment here because it has no visible prefix.
 
 ## Decision flow

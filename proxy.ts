@@ -20,7 +20,7 @@ import { isAdminAuthorized, isAdminConfigured } from '@/lib/adminAuth';
 
 const DEFAULT_LOCALE = process.env.OPTIMIZELY_DEFAULT_LOCALE || 'en';
 // Route segments of the non-default locales enabled in the CMS, sourced from
-// lib/locales.generated.ts (refreshed by `npm run gen:locales`). The default
+// lib/locales.generated.ts (refreshed by `yarn dev` / `yarn build`, or `yarn gen:locales`). The default
 // locale serves clean URLs, so it has no segment here.
 const KNOWN_LOCALE_SEGMENTS = LOCALE_SEGMENTS;
 

@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { notFound } from 'next/navigation';
@@ -7,6 +8,7 @@ import { getPage } from '@/lib/cms/content';
 import { siteConfig } from '@/lib/siteConfig';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
+import NotFoundContent from '@/app/_components/NotFoundContent';
 
 type Props = {
   params: Promise<{ locale: string; slug?: string[] }>;
@@ -41,7 +43,7 @@ type PageSeo = {
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug, content } = await loadRoute(params);
-  if (!locale) return {};
+  if (!locale || (!content && slug.length > 0)) return { title: `Page not found | ${siteConfig.name}`, robots: { index: false } };
   const item = content as PageSeo | null;
 
   const pageTitle = item?.MetaTitle || item?._metadata?.displayName;
@@ -81,6 +83,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+function ThrowNotFound(): never {
+  notFound();
+}
+
+/**
+ * The 404 for a missing page. Calling notFound() directly would return status 404 but an empty
+ * server HTML document (<html id="__next_error__">, drawn by the browser only after JS runs): a
+ * Next.js bug, vercel/next.js#100596 / #103049, still open in 16.5. Workaround from #103049: throw
+ * notFound() inside a Suspense boundary whose fallback is the 404 content. The server HTML then
+ * holds the site chrome and the 404 message, and the status is still 404 (in production; `next dev`
+ * streams it with 200). After hydration the same error renders app/[locale]/not-found.tsx, which
+ * shows the same NotFoundContent. Replace with a plain notFound() once Next.js fixes the bug.
+ */
+function NotFoundPage() {
+  return (
+    <Suspense fallback={<NotFoundContent />}>
+      <ThrowNotFound />
+    </Suspense>
+  );
+}
+
 /**
  * Catch-all for CMS-managed content. `proxy.ts` rewrites clean URLs (/vb-demo)
  * into the locale-prefixed internal route (/en/vb-demo) so `locale` is populated
@@ -88,11 +111,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
  */
 async function Page({ params }: Props) {
   const { locale, slug, content } = await loadRoute(params);
-  if (!locale) notFound();
+  if (!locale) return <NotFoundPage />;
 
   if (!content) {
     if (slug.length === 0) return <HomePageFallback />;
-    notFound();
+    return <NotFoundPage />;
   }
 
   return <OptimizelyComponent content={content} />;
