@@ -1,6 +1,7 @@
 import DefaultTopNav from './TopNav';
 import DefaultMainNav from './MainNav';
 import DefaultFooter from './Footer';
+import { LocaleProvider } from '@/lib/i18n/LocaleProvider';
 import type { Locale } from '@/lib/locales';
 import type { Site } from '@/lib/site';
 import { overrides } from '@/site/overrides';
@@ -15,6 +16,8 @@ import { overrides } from '@/site/overrides';
  *
  * A demo can replace any of the three parts from site/overrides.ts; without an override the base
  * component is used, with its text and links from site/site.config.ts.
+ *
+ * Also gives every client component inside (the page included) the page's language, for useT().
  */
 export default function SiteChrome({
   children,
@@ -31,11 +34,11 @@ export default function SiteChrome({
   const MainNav = overrides.MainNav ?? DefaultMainNav;
   const Footer = overrides.Footer ?? DefaultFooter;
   return (
-    <>
+    <LocaleProvider locale={locale.key}>
       <TopNav />
       <MainNav site={site} locale={locale} />
       <div className="flex-1">{children}</div>
       <Footer />
-    </>
+    </LocaleProvider>
   );
 }

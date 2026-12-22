@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { Globe, ChevronDown } from 'lucide-react';
+import { useT } from '@/lib/i18n/LocaleProvider';
 import { LOCALES, localizePath, stripLocale, findLocale } from '@/lib/locales';
 
 /**
@@ -20,6 +21,7 @@ export default function LanguageSwitcher() {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const pathname = usePathname() || '/';
+  const t = useT();
 
   // While open, close on a click/tap outside the switcher or on Escape.
   useEffect(() => {
@@ -49,6 +51,7 @@ export default function LanguageSwitcher() {
         type="button"
         aria-haspopup="listbox"
         aria-expanded={open}
+        aria-label={t('language.current', { language: current.displayName })}
         onClick={() => setOpen((v) => !v)}
         className="flex items-center gap-1 text-white/80 hover:text-white"
       >
@@ -60,6 +63,7 @@ export default function LanguageSwitcher() {
       {open ? (
         <ul
           role="listbox"
+          aria-label={t('language.choose')}
           className="absolute right-0 z-[60] mt-1 min-w-[10rem] overflow-hidden rounded-lg border border-slate-200 bg-white py-1 shadow-lg"
         >
           {LOCALES.map((locale) => {

@@ -7,7 +7,8 @@ Each demo is a branch cut from it. The rules below keep a baseline update mergea
 
 | To change | Edit |
 |---|---|
-| Name, logo, links, footer, 404 and error copy | `site/site.config.ts` |
+| Name, logo, links, footer | `site/site.config.ts` |
+| UI text per language (menu labels, 404, error and "coming soon" pages, the demo's own strings) | `site/messages/` (see its `index.ts`) |
 | Colours, button shape, your own CSS | `site/theme.css` |
 | Fonts | `site/fonts.ts` |
 | The structure of the header, top bar, footer or 404 | `site/overrides.ts` + `site/components/` |
@@ -16,7 +17,7 @@ Each demo is a branch cut from it. The rules below keep a baseline update mergea
 Images go in `public/`, secrets and ids in `.env`. Everything else (`app/`, `lib/`, `cms/`, `scripts/`,
 `proxy.ts`, `next.config.ts`) is the shared base: do not edit it for a demo. If a demo needs something
 the base cannot do, change the base in its own commit on the baseline branch. The app reads `site/`
-in five places only; `tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
+in six places only; `tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
 
 ## CMS safety (one CMS instance is shared by every demo)
 

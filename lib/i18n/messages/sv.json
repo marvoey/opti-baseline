@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Hem",
+    "goHome": "Gå till startsidan",
+    "openMenu": "Öppna menyn"
+  },
+  "language": {
+    "choose": "Välj språk",
+    "current": "Språk: {language}"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Sidan hittades inte",
+    "message": "Sidan du letar efter finns inte eller har flyttats.",
+    "button": "Tillbaka till startsidan"
+  },
+  "error": {
+    "title": "Något gick fel",
+    "message": "Ett oväntat fel uppstod när sidan skulle laddas. Försök igen.",
+    "button": "Försök igen"
+  },
+  "criticalError": {
+    "title": "Något gick fel",
+    "message": "Ett allvarligt fel uppstod. Försök igen.",
+    "button": "Försök igen"
+  },
+  "comingSoon": {
+    "title": "Kommer snart",
+    "message": "Den här sidan förbereds. Titta in igen snart."
+  }
+}

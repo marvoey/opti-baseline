@@ -1,8 +1,10 @@
 import siteConfigInput from '@/site/site.config';
 
 /**
- * Site config: the text, links and logo of the chrome (header, footer, 404 / error pages) and the
- * SEO defaults. A demo sets these in site/site.config.ts and never edits this file.
+ * Site config: the brand's name, logo, links and footer text, and the SEO defaults. A demo sets these
+ * in site/site.config.ts and never edits this file. UI text that has to follow the page's language
+ * (menu labels, the 404, error and "coming soon" pages) is not here: it is in lib/i18n/messages and
+ * site/messages (see lib/i18n/t.ts).
  *
  * This file holds the shape and NEUTRAL defaults. site/site.config.ts holds only what differs, and is
  * merged over the defaults (resolveSiteConfig). Two reasons:
@@ -45,7 +47,11 @@ export type SiteConfig = {
 
   /** Links in the thin bar above the header (next to the language switcher). */
   topNavLinks: NavLink[];
-  /** Label for the start page, the first item of the main nav (the CMS names it after the site). */
+  /**
+   * Label for the start page, the first item of the main nav (the CMS names it after the site).
+   * Empty = the "nav.home" message in the page's language ("Home", "Inicio", ...). Set it only for a
+   * label that stays the same in every language.
+   */
   homeNavLabel: string;
   /** Links that are not CMS pages (external sites and so on), added after the CMS page tree. */
   mainNavExtraLinks: NavLink[];
@@ -59,16 +65,6 @@ export type SiteConfig = {
   /** Copyright line. Defaults to "(c) <current year> <name>". */
   footerLegal: string;
   footerLegalLinks: NavLink[];
-
-  /** Copy for the pages the base provides. Use site/overrides.ts to replace a page's markup. */
-  pages: {
-    notFound: { code: string; title: string; message: string; button: string };
-    error: { title: string; message: string; button: string };
-    /** Last resort: shown when the root layout itself fails (app/global-error.tsx). */
-    criticalError: { title: string; message: string; button: string };
-    /** Shown on the start page while the CMS has no page for it. */
-    comingSoon: { title: string; message: string };
-  };
 };
 
 /** What site/site.config.ts may contain: any part of the config, nested objects included. Arrays replace. */
@@ -92,7 +88,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   logoAlt: '',
 
   topNavLinks: [],
-  homeNavLabel: 'Home',
+  homeNavLabel: '',
   mainNavExtraLinks: [],
   primaryCta: null,
   accountLabel: '',
@@ -101,29 +97,6 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   footerColumns: [],
   footerLegal: '',
   footerLegalLinks: [],
-
-  pages: {
-    notFound: {
-      code: '404',
-      title: 'Page not found',
-      message: 'The page you\u2019re looking for doesn\u2019t exist or may have moved.',
-      button: 'Back to home',
-    },
-    error: {
-      title: 'Something went wrong',
-      message: 'We hit an unexpected error loading this page. Please try again.',
-      button: 'Try again',
-    },
-    criticalError: {
-      title: 'Something went wrong',
-      message: 'A critical error occurred. Please try again.',
-      button: 'Try again',
-    },
-    comingSoon: {
-      title: 'Coming soon',
-      message: 'This page is being prepared. Check back soon.',
-    },
-  },
 };
 
 const isPlainObject = (value: unknown): value is Record<string, unknown> =>
@@ -131,7 +104,7 @@ const isPlainObject = (value: unknown): value is Record<string, unknown> =>
 
 /**
  * `override` laid over `base`. Nested objects merge key by key (so a demo can change just
- * pages.notFound.title); arrays and every other value replace. `undefined` in the override is
+ * ogImage.alt); arrays and every other value replace. `undefined` in the override is
  * ignored; an empty string is a real value (it blanks a setting).
  */
 export function mergeConfig<T extends object>(base: T, override: DeepPartial<T> | undefined): T {

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { DEFAULT_SITE_CONFIG, mergeConfig, resolveSiteConfig, siteConfig } from '@/lib/siteConfig';
+import { mergeConfig, resolveSiteConfig, siteConfig } from '@/lib/siteConfig';
 
 // -- mergeConfig ---------------------------------------------------------------------------------
 
@@ -70,11 +70,13 @@ test('resolve: values the site sets win over the derived ones', () => {
   assert.equal(config.ogImage.width, 1200, 'the rest of ogImage keeps its default');
 });
 
-test('resolve: one 404 string can change without restating the page copy', () => {
-  const config = resolveSiteConfig({ pages: { notFound: { title: 'Lost?' } } });
-  assert.equal(config.pages.notFound.title, 'Lost?');
-  assert.equal(config.pages.notFound.button, DEFAULT_SITE_CONFIG.pages.notFound.button);
-  assert.equal(config.pages.error.title, DEFAULT_SITE_CONFIG.pages.error.title);
+test('resolve: the home label is empty unless set, so the nav uses the translated "nav.home"', () => {
+  assert.equal(resolveSiteConfig({}).homeNavLabel, '');
+  assert.equal(resolveSiteConfig({ homeNavLabel: 'Start' }).homeNavLabel, 'Start');
+});
+
+test('resolve: the page copy is not part of the config any more (it follows the language: lib/i18n)', () => {
+  assert.equal('pages' in resolveSiteConfig({}), false);
 });
 
 test('defaults carry no brand: nothing of the Optimizely sample leaks into a demo that omits a setting', () => {
@@ -89,7 +91,5 @@ test('the shipped site config is the Optimizely sample and resolves to a complet
   assert.ok(siteConfig.footerColumns.length > 0);
   assert.ok(siteConfig.primaryCta);
   assert.match(siteConfig.footerLegal, /Optimizely/);
-  for (const page of Object.values(siteConfig.pages)) {
-    for (const text of Object.values(page)) assert.equal(typeof text, 'string');
-  }
+  assert.equal(siteConfig.homeNavLabel, '', 'the sample leaves the home label to the translations');
 });

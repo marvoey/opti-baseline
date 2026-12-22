@@ -2,7 +2,8 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { OptimizelyComponent, withAppContext } from '@optimizely/cms-sdk/react/server';
 import { notFound } from 'next/navigation';
-import { LOCALES, localeFromSegment } from '@/lib/locales';
+import { DEFAULT_LOCALE, LOCALES, localeFromSegment } from '@/lib/locales';
+import { t } from '@/lib/i18n/t';
 import { resolveSite } from '@/lib/site';
 import { getPage, getPageVersions } from '@/lib/cms/content';
 import { canonicalPath, pageAlternates } from '@/lib/languageUrls';
@@ -50,7 +51,9 @@ type PageSeo = {
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug, content } = await loadRoute(params);
-  if (!locale || (!content && slug.length > 0)) return { title: `Page not found | ${siteConfig.name}`, robots: { index: false } };
+  if (!locale || (!content && slug.length > 0)) {
+    return { title: `${t(locale?.key ?? DEFAULT_LOCALE, 'notFound.title')} | ${siteConfig.name}`, robots: { index: false } };
+  }
   const item = content as PageSeo | null;
 
   const pageTitle = item?.MetaTitle || item?._metadata?.displayName;
@@ -127,7 +130,7 @@ async function Page({ params }: Props) {
   if (!locale) return <NotFoundPage />;
 
   if (!content) {
-    if (slug.length === 0) return <HomePageFallback />;
+    if (slug.length === 0) return <HomePageFallback locale={locale.key} />;
     return <NotFoundPage />;
   }
 

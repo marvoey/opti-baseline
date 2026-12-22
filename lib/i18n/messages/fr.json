@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "goHome": "Aller à la page d’accueil",
+    "openMenu": "Ouvrir le menu"
+  },
+  "language": {
+    "choose": "Choisir la langue",
+    "current": "Langue : {language}"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page introuvable",
+    "message": "La page que vous recherchez n’existe pas ou a été déplacée.",
+    "button": "Retour à l’accueil"
+  },
+  "error": {
+    "title": "Une erreur s’est produite",
+    "message": "Une erreur inattendue est survenue lors du chargement de cette page. Veuillez réessayer.",
+    "button": "Réessayer"
+  },
+  "criticalError": {
+    "title": "Une erreur s’est produite",
+    "message": "Une erreur critique est survenue. Veuillez réessayer.",
+    "button": "Réessayer"
+  },
+  "comingSoon": {
+    "title": "Bientôt disponible",
+    "message": "Cette page est en préparation. Revenez bientôt."
+  }
+}

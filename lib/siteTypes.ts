@@ -23,7 +23,7 @@ export type SiteOverrides = {
   /** The header: logo, main navigation and call to action. Receives the site and locale for the CMS-driven nav. */
   MainNav?: ServerComponent<{ site: Site; locale: Locale }>;
   Footer?: ServerComponent;
-  /** The "page not found" message, shown inside the site chrome. */
+  /** The "page not found" message, shown inside the site chrome. For text in the page's language, render a client component that calls useT(). */
   NotFound?: ServerComponent;
 };
 

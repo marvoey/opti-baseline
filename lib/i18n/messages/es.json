@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "goHome": "Ir a la página de inicio",
+    "openMenu": "Abrir menú"
+  },
+  "language": {
+    "choose": "Elegir idioma",
+    "current": "Idioma: {language}"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Página no encontrada",
+    "message": "La página que buscas no existe o se ha movido.",
+    "button": "Volver al inicio"
+  },
+  "error": {
+    "title": "Algo salió mal",
+    "message": "Se produjo un error inesperado al cargar esta página. Inténtalo de nuevo.",
+    "button": "Reintentar"
+  },
+  "criticalError": {
+    "title": "Algo salió mal",
+    "message": "Se produjo un error grave. Inténtalo de nuevo.",
+    "button": "Reintentar"
+  },
+  "comingSoon": {
+    "title": "Próximamente",
+    "message": "Estamos preparando esta página. Vuelve pronto."
+  }
+}

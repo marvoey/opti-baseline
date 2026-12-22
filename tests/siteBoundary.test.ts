@@ -16,6 +16,7 @@ const SEAMS: Record<string, string[]> = {
   'app/_components/NotFoundContent.tsx': ['overrides'], // replaces the 404 message
   'app/_components/RootDocument.tsx': ['fonts'], // the typefaces
   'cms/registry.ts': ['blocks'], // the demo's own content types
+  'lib/i18n/messages.ts': ['messages'], // the demo's UI text, laid over the base text
 };
 
 const ROOT = process.cwd();

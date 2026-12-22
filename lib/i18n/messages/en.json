@@ -1,0 +1,31 @@
+{
+  "nav": {
+    "home": "Home",
+    "goHome": "Go to home page",
+    "openMenu": "Open menu"
+  },
+  "language": {
+    "choose": "Choose language",
+    "current": "Language: {language}"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "message": "The page you’re looking for doesn’t exist or may have moved.",
+    "button": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "message": "We hit an unexpected error loading this page. Please try again.",
+    "button": "Try again"
+  },
+  "criticalError": {
+    "title": "Something went wrong",
+    "message": "A critical error occurred. Please try again.",
+    "button": "Try again"
+  },
+  "comingSoon": {
+    "title": "Coming soon",
+    "message": "This page is being prepared. Check back soon."
+  }
+}

@@ -6,8 +6,9 @@ import type { SiteConfigInput } from '@/lib/siteConfig';
  * every setting and what it does), so you only list what differs.
  *
  * Plain data only (no components, no imports except types): client components read this too.
- * Next to this file: theme.css (colours), fonts.ts (typefaces), overrides.ts (replace the header,
- * footer or 404 page), blocks/ (this demo's own content types). Images go in /public.
+ * Next to this file: theme.css (colours), fonts.ts (typefaces), messages/ (UI text per language),
+ * overrides.ts (replace the header, footer or 404 page), blocks/ (this demo's own content types).
+ * Images go in /public.
  */
 const config = {
   name: 'Optimizely',
@@ -26,7 +27,6 @@ const config = {
     { label: 'Partners', href: '#' },
     { label: 'Support', href: '#' },
   ],
-  homeNavLabel: 'Home',
   mainNavExtraLinks: [],
   primaryCta: { label: 'Get started free', href: '#' },
   accountLabel: 'Log in',
@@ -68,8 +68,8 @@ const config = {
     { label: 'Cookie Settings', href: '#' },
   ],
 
-  // Copy for the 404 / error pages is optional: the defaults in lib/siteConfig.ts apply. Example:
-  // pages: { notFound: { title: 'Not a winning page', button: 'Back to the Falls' } },
+  // The words on the 404, error and "coming soon" pages, and the menu labels, follow the page's
+  // language, so they are not set here: change them in messages/ (see messages/index.ts).
 } satisfies SiteConfigInput;
 
 export default config;

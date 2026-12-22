@@ -1,6 +1,9 @@
 'use client';
 
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
+import { t } from '@/lib/i18n/t';
+import { stripLocale } from '@/lib/locales';
 import { siteConfig } from '@/lib/siteConfig';
 
 /**
@@ -8,6 +11,9 @@ import { siteConfig } from '@/lib/siteConfig';
  * the whole document, so it must render its own <html>/<body> and cannot rely
  * on SiteChrome or globals.css being applied. Keep it self-contained: styles are
  * inline, and the one brand colour comes from site.config.ts (brandColor).
+ *
+ * It sits outside SiteChrome's LocaleProvider, so it reads the language from the URL (/es/... -> es):
+ * the criticalError.* messages.
  */
 export default function GlobalError({
   error,
@@ -20,9 +26,9 @@ export default function GlobalError({
     console.error(error);
   }, [error]);
 
-  const { title, message, button } = siteConfig.pages.criticalError;
+  const { localeKey } = stripLocale(usePathname() ?? '/');
   return (
-    <html lang="en">
+    <html lang={localeKey}>
       <body
         style={{
           fontFamily: 'Arial, Helvetica, sans-serif',
@@ -35,8 +41,8 @@ export default function GlobalError({
         }}
       >
         <div>
-          <h1 style={{ fontSize: '1.5rem', fontWeight: 700 }}>{title}</h1>
-          <p style={{ marginTop: '0.75rem', color: '#475569' }}>{message}</p>
+          <h1 style={{ fontSize: '1.5rem', fontWeight: 700 }}>{t(localeKey, 'criticalError.title')}</h1>
+          <p style={{ marginTop: '0.75rem', color: '#475569' }}>{t(localeKey, 'criticalError.message')}</p>
           <button
             onClick={reset}
             style={{
@@ -50,7 +56,7 @@ export default function GlobalError({
               cursor: 'pointer',
             }}
           >
-            {button}
+            {t(localeKey, 'criticalError.button')}
           </button>
         </div>
       </body>

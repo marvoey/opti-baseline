@@ -2,7 +2,8 @@ import Link from 'next/link';
 import { User, Menu, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { siteConfig } from '@/lib/siteConfig';
 import { getNavTree, type NavNode } from '@/lib/navTree';
-import type { Locale } from '@/lib/locales';
+import { t } from '@/lib/i18n/t';
+import { localizePath, type Locale } from '@/lib/locales';
 import type { Site } from '@/lib/site';
 
 /**
@@ -73,7 +74,7 @@ function MobileItem({ node, depth = 0 }: { node: NavNode; depth?: number }) {
 const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
   const tree = await getNavTree(site, locale);
   const topLevel: NavNode[] = [
-    ...(tree.home ? [{ label: siteConfig.homeNavLabel, href: tree.home.href, children: [] }] : []),
+    ...(tree.home ? [{ label: siteConfig.homeNavLabel || t(locale.key, 'nav.home'), href: tree.home.href, children: [] }] : []),
     ...tree.items,
   ];
   const extras = siteConfig.mainNavExtraLinks;
@@ -82,7 +83,7 @@ const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
     <header className="sticky top-0 z-50 bg-blue-900 shadow-sm">
       <div className="container mx-auto px-4 flex justify-between items-center h-16">
         <div className="navbar-brand flex items-center" data-cms-field="brand_logo">
-          <Link href="/" title="Go to home page" className="flex items-center">
+          <Link href={localizePath('/', locale.key)} title={t(locale.key, 'nav.goHome')} className="flex items-center">
             {siteConfig.logoSrc ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={siteConfig.logoSrc} alt={siteConfig.logoAlt} className="h-14 w-auto" />
@@ -122,7 +123,7 @@ const MainNav = async ({ site, locale }: { site: Site; locale: Locale }) => {
           <details className="relative lg:hidden">
             <summary className="list-none cursor-pointer p-2 text-white [&::-webkit-details-marker]:hidden">
               <Menu size={22} />
-              <span className="sr-only">Open menu</span>
+              <span className="sr-only">{t(locale.key, 'nav.openMenu')}</span>
             </summary>
             <div className="absolute right-0 mt-3 w-64 rounded-xl bg-blue-950 p-2 shadow-xl ring-1 ring-white/10">
               {topLevel.map((node) => (
