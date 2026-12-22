@@ -30,7 +30,7 @@ export type NavTree = {
 };
 
 /** "/en/a/b/" or "/fr/a/b/" or "/a/b/" -> ["a", "b"] (drops the locale prefix if present). */
-function segmentsOf(path: string, locale: Pick<Locale, 'routeSegment'>, defaultLocaleKey: string): string[] {
+export function segmentsOf(path: string, locale: Pick<Locale, 'routeSegment'>, defaultLocaleKey: string): string[] {
   const parts = path.split('/').filter(Boolean);
   if (parts[0] && (parts[0] === defaultLocaleKey || (locale.routeSegment && parts[0] === locale.routeSegment))) {
     parts.shift();

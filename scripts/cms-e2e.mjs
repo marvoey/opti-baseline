@@ -41,7 +41,7 @@ import {
   getClient,
   initContentTypeRegistry,
 } from '@optimizely/cms-sdk';
-import { findMetaData, readFromPath } from '@optimizely/cms-cli/dist/service/utils.js';
+import { findMetaData, readFromPath } from './lib/cli-internals.mjs';
 
 import {
   ROOT,

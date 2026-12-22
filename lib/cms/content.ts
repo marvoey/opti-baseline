@@ -178,6 +178,86 @@ export function getNavPages(site: Site, locale: Pick<Locale, 'key'>): Promise<Na
   return loadNavPages(site.origin, locale.key);
 }
 
+// ── Sitemap ──────────────────────────────────────────────────────────────────
+
+/** A published page as the sitemap needs it (lib/sitemap.ts builds the entries). */
+export type SitemapPage = {
+  _metadata: {
+    key: string | null;
+    url: { hierarchical: string | null } | null;
+    lastModified: string | null;
+  };
+  /** The editor's Robots Directives. Only the page types that have the field return it. */
+  RobotsDirectives?: string | null;
+};
+
+/** Graph rejects a limit above 100. A sitemap file may hold 50,000 URLs; 5,000 per locale is plenty for a demo. */
+const SITEMAP_PAGE_SIZE = 100;
+const SITEMAP_MAX_PAGES = 50;
+
+const SITEMAP_QUERY = /* GraphQL */ `
+  query SitemapPages($host: String, $locale: [String], $limit: Int, $skip: Int) {
+    _Page(
+      where: {
+        _metadata: {
+          status: { eq: "Published" }
+          locale: { in: $locale }
+          url: { base: { eq: $host } }
+        }
+      }
+      orderBy: { _metadata: { sortOrder: ASC } }
+      limit: $limit
+      skip: $skip
+    ) {
+      total
+      items {
+        _metadata {
+          key
+          url {
+            hierarchical
+          }
+          lastModified
+        }
+        ... on BlankExperience {
+          RobotsDirectives
+        }
+        ... on Page {
+          RobotsDirectives
+        }
+      }
+    }
+  }
+`;
+
+/** Every published page of a site in one locale (own translations only, not language fallbacks). */
+export async function findSitemapPages(
+  client: GraphReader,
+  origin: string | undefined,
+  localeKey: string,
+): Promise<SitemapPage[]> {
+  const pages: SitemapPage[] = [];
+  for (let page = 0; page < SITEMAP_MAX_PAGES; page++) {
+    const data = (await client.request(SITEMAP_QUERY, {
+      host: origin,
+      locale: [localeKey],
+      limit: SITEMAP_PAGE_SIZE,
+      skip: page * SITEMAP_PAGE_SIZE,
+    })) as { _Page?: { total?: number; items?: SitemapPage[] } } | undefined;
+    const items = data?._Page?.items ?? [];
+    pages.push(...items);
+    if (!items.length || pages.length >= (data?._Page?.total ?? 0)) break;
+  }
+  return pages;
+}
+
+const loadSitemapPages = cache((origin: string | undefined, localeKey: string) =>
+  findSitemapPages(getClient(), origin, localeKey),
+);
+
+/** Every published page of a site in one locale, for the sitemap. */
+export function getSitemapPages(site: Site, locale: Pick<Locale, 'key'>): Promise<SitemapPage[]> {
+  return loadSitemapPages(site.origin, locale.key);
+}
 // ── Preview ──────────────────────────────────────────────────────────────────
 
 /** The part of the SDK's Graph client the preview reads. Tests pass a fake. */

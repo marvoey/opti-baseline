@@ -19,11 +19,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 // ── CLI internals (same utilities the `cms:push` command uses internally) ─────
-import {
-  findMetaData,
-  readFromPath,
-} from '@optimizely/cms-cli/dist/service/utils.js';
-import { mapContentToManifest } from '@optimizely/cms-cli/dist/mapper/contentToPackage.js';
+import { findMetaData, mapContentToManifest, readFromPath } from './lib/cli-internals.mjs';
 import { assertSiteContext, siteBanner } from './lib/cms-api.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');

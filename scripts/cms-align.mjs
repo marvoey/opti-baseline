@@ -39,8 +39,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-import { findMetaData, readFromPath } from '@optimizely/cms-cli/dist/service/utils.js';
-import { mapContentToManifest } from '@optimizely/cms-cli/dist/mapper/contentToPackage.js';
+import { findMetaData, mapContentToManifest, readFromPath } from './lib/cli-internals.mjs';
 
 import {
   BASE_BRANCH,

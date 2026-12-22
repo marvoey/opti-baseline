@@ -32,6 +32,11 @@ export function safeUrl(value: UrlValue): string {
   }
 }
 
+/** True when an editor's Robots Directives text says "noindex" (so the page is left out of the sitemap). */
+export function isNoindex(value: string | null | undefined): boolean {
+  return (value ?? '').toLowerCase().split(',').some((t) => t.trim() === 'noindex');
+}
+
 /** "noindex, nofollow" (the editor's free text) -> Next's robots object. Unknown tokens are ignored. */
 export function parseRobots(value: string | undefined): Metadata['robots'] {
   const tokens = (value ?? '').toLowerCase().split(',').map((t) => t.trim());

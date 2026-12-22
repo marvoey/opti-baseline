@@ -90,7 +90,8 @@ function ThrowNotFound(): never {
 /**
  * The 404 for a missing page. Calling notFound() directly would return status 404 but an empty
  * server HTML document (<html id="__next_error__">, drawn by the browser only after JS runs): a
- * Next.js bug, vercel/next.js#100596 / #103049, still open in 16.5. Workaround from #103049: throw
+ * Next.js bug, tracked in vercel/next.js#62228 (#100596 was closed as a duplicate of it), which still
+ * reproduces on 16.5.3 and canary 16.6.0-canary.28. Workaround from #103049: throw
  * notFound() inside a Suspense boundary whose fallback is the 404 content. The server HTML then
  * holds the site chrome and the 404 message, and the status is still 404 (in production; `next dev`
  * streams it with 200). After hydration the same error renders app/[locale]/not-found.tsx, which

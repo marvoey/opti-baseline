@@ -121,6 +121,13 @@ Copy `.env.example` to `.env` for a manual setup (`site:new` writes it for you).
 `OPTIMIZELY_CMS_CLIENT_SECRET`, `DEPLOYED_URL`, `HOME_PAGE_CONTENT_ID` and `ASSET_BASE_FOLDER_ID`.
 `PORT` sets the dev server port (`scripts/run-next.mjs`).
 
+**Search engines.** Demo sites are `noindex` by default: every response carries an `X-Robots-Tag`
+header, `/robots.txt` stays open to crawlers (a crawler that cannot fetch a page never sees its
+`noindex`) and `/sitemap.xml` is empty. Set `ALLOW_INDEXING=true` **before building** to switch that
+off for a real site: the sitemap then lists the site's own pages in every enabled language, with
+`hreflang` links between translations, and pages follow their own Robots Directives. `/preview` is
+never indexed. See `lib/indexing.ts`.
+
 ## Learn more
 
 - [Optimizely CMS (SaaS) documentation](https://docs.optimizely.com/content-management-system/)
