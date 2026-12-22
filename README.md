@@ -131,8 +131,9 @@ never indexed. See `lib/indexing.ts`.
 **Languages.** A page that exists in more than one language carries `<link rel="alternate" hreflang>`
 tags in its own `<head>` (each language, and `x-default` for the default one), the same links the
 sitemap lists. They are there whether or not indexing is allowed. A page with no translation yet
-(`/sv/about/` showing the English page) carries none, and neither does a noindex translation. The
-logic is in `lib/languageUrls.ts`; `generateMetadata` in the catch-all page uses it.
+(`/sv/about/` showing the English page) carries none, and its canonical tag names the English page
+(`/about/`), so search engines treat the two URLs as one page. A noindex translation carries none
+either. The logic is in `lib/languageUrls.ts`; `generateMetadata` in the catch-all page uses it.
 
 ## Checks
 

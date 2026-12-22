@@ -50,7 +50,10 @@ export function proxy(request: NextRequest) {
   if (seg === DEFAULT_LOCALE) {
     const stripped =
       pathname.replace(new RegExp(`^/${DEFAULT_LOCALE}(?=/|$)`), '') || '/';
-    return NextResponse.redirect(new URL(stripped + search, request.url));
+    // 308 (permanent): the prefixed URL never comes back, so search engines move its ranking to the
+    // clean URL and browsers may cache the redirect. NextResponse.redirect defaults to 307 (temporary).
+    // Same status Next uses for its own trailing-slash redirect.
+    return NextResponse.redirect(new URL(stripped + search, request.url), 308);
   }
 
   // A non-default known locale is already present → leave it; [locale] is populated.

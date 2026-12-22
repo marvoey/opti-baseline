@@ -52,6 +52,12 @@ test('the default locale prefix is not a public URL: it redirects to the clean p
   assert.deepEqual(decision(run('/en/vb-demo/?a=1')), { kind: 'redirect', to: '/vb-demo/?a=1' });
 });
 
+test('that redirect is permanent (308), so search engines move the old URL to the clean one', () => {
+  for (const path of ['/en', '/en/', '/en/vb-demo/', '/en/vb-demo/?a=1']) {
+    assert.equal(run(path).status, 308, path);
+  }
+});
+
 test('only a whole "en" segment is the locale: "/english" and "/en-gb" are ordinary pages', () => {
   assert.deepEqual(decision(run('/english')), { kind: 'rewrite', to: '/en/english' });
   assert.deepEqual(decision(run('/en-gb/x')), { kind: 'rewrite', to: '/en/en-gb/x' });

@@ -64,14 +64,23 @@ export function findLine(source: string, text: string, after = 1): number {
   throw new Error(`Text not found in source: ${text}`);
 }
 
-/** Read a whole allow-listed file, relative to the project root. */
+/**
+ * Read a whole allow-listed file, relative to the project root.
+ *
+ * The path is built from a variable, so Turbopack cannot tell which files this reads and, left to
+ * itself, copies the whole project (every source file and public/) into the server build; `next build`
+ * warns about it. `turbopackIgnore` switches that tracing off for this call. That is safe only while the
+ * /docs pages are static: they are rendered once during `next build`, when the files are on disk, and
+ * never read at runtime. If a /docs page ever becomes dynamic (reads cookies or headers, or uses
+ * `export const dynamic = 'force-dynamic'`), the listed files would be missing from the deployed server
+ * and that page would fail: then list them with `outputFileTracingIncludes` in next.config.ts instead.
+ */
 export function readSourceFile(file: string, root = process.cwd()): string {
   if (!isDocsSourceFile(file)) throw new Error(`Not a documented source file: ${file}`);
-  return fs.readFileSync(path.join(root, file), 'utf8');
+  return fs.readFileSync(path.join(/*turbopackIgnore: true*/ root, file), 'utf8');
 }
 
 /** Read lines `from`..`to` of an allow-listed file, relative to the project root. */
 export function readSourceLines(file: string, from: number, to: number, root = process.cwd()): string {
-  if (!isDocsSourceFile(file)) throw new Error(`Not a documented source file: ${file}`);
-  return sliceLines(fs.readFileSync(path.join(root, file), 'utf8'), from, to);
+  return sliceLines(readSourceFile(file, root), from, to);
 }

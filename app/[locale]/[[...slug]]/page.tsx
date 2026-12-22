@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import { LOCALES, localeFromSegment } from '@/lib/locales';
 import { resolveSite } from '@/lib/site';
 import { getPage, getPageVersions } from '@/lib/cms/content';
-import { pageAlternates } from '@/lib/languageUrls';
+import { canonicalPath, pageAlternates } from '@/lib/languageUrls';
 import { siteConfig } from '@/lib/siteConfig';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
 import HomePageFallback from '@/app/_components/HomePageFallback';
@@ -34,7 +34,7 @@ type PageSeo = {
   CanonicalUrl?: UrlValue;
   RobotsDirectives?: string;
   OgImageUrl?: UrlValue;
-  _metadata?: { key?: string | null; displayName?: string };
+  _metadata?: { key?: string | null; locale?: string | null; displayName?: string };
 };
 
 /**
@@ -44,6 +44,9 @@ type PageSeo = {
  *
  * A page that exists in more than one language also gets <link rel="alternate" hreflang> tags to
  * each version (and x-default), the same links the sitemap lists. See pageAlternates.
+ *
+ * A language with no translation yet serves the default-language page at its own URL (/sv/about/);
+ * that page names the default-language URL (/about/) as its canonical and carries no hreflang.
  */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug, content } = await loadRoute(params);
@@ -58,8 +61,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const customImage = safeUrl(item?.OgImageUrl);
   const image = customImage ? { url: customImage, alt: pageTitle || siteConfig.name } : siteConfig.ogImage;
 
-  const prefix = locale.routeSegment ? `/${locale.routeSegment}` : '';
-  const path = `${prefix}/${slug.join('/')}${slug.length ? '/' : ''}`;
+  // A language with no translation yet shows the default-language page. Its canonical is that
+  // page's own URL, so /sv/about/ and /about/ count as one page (see canonicalPath).
+  const path = canonicalPath(locale, item?._metadata?.locale, slug);
   const canonical = safeUrl(item?.CanonicalUrl) || path;
 
   const key = item?._metadata?.key;

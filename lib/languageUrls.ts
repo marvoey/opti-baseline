@@ -36,6 +36,37 @@ export function languageAlternates(
   return languages;
 }
 
+/**
+ * True when the page being shown is in another language than the URL asks for: the language has no
+ * translation of it yet, so the default-language page is served instead (lib/cms/content.ts, findPage).
+ * An unknown content language (no `_metadata.locale`) counts as "not a fallback".
+ */
+export function isLanguageFallback(contentLocale: string | null | undefined, routeLocaleKey: string): boolean {
+  return Boolean(contentLocale) && contentLocale!.toLowerCase() !== routeLocaleKey.toLowerCase();
+}
+
+/**
+ * The canonical path of the page served for a route (the editor's own CanonicalUrl, when set, wins
+ * over this): the URL asked for, with one exception. A language with no translation yet shows the
+ * default-language page at /sv/about/, and that is the same page as /about/, so it names /about/ as
+ * the original. Otherwise a search engine sees two URLs with identical text, each claiming to be the
+ * original, and has to guess which to keep.
+ *
+ * The fallback page is always the default-language page at the same slug (see findPage), and the
+ * default language is served without a prefix, so its path is the slug alone.
+ *   canonicalPath(sv, 'sv', ['about']) -> '/sv/about/'  (a Swedish page: its own URL)
+ *   canonicalPath(sv, 'en', ['about']) -> '/about/'     (no Swedish page yet: the English one)
+ */
+export function canonicalPath(
+  routeLocale: Pick<Locale, 'key' | 'routeSegment'>,
+  contentLocale: string | null | undefined,
+  slug: readonly string[],
+): string {
+  const clean = slug.length ? `/${slug.join('/')}/` : '/';
+  if (isLanguageFallback(contentLocale, routeLocale.key) || !routeLocale.routeSegment) return clean;
+  return `/${routeLocale.routeSegment}${clean}`;
+}
+
 /** One published language version of a page, as lib/cms/content.ts returns it. */
 export type PageVersion = {
   _metadata: { locale: string | null; url: { hierarchical: string | null } | null };

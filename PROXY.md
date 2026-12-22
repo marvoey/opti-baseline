@@ -30,13 +30,15 @@ and takes exactly one of three branches:
 ### 1. First segment **is** the default locale → **redirect** to the clean path
 
 ```
-/en/some-slug  →  redirect (307)  →  /some-slug
+/en/some-slug  →  redirect (308)  →  /some-slug
 ```
 
 The visible default-locale prefix is non-canonical, so it's redirected away for
 SEO/canonical reasons. The strip uses the regex `^/en(?=/|$)`; the `(?=/|$)` lookahead
 ensures only a real segment boundary is stripped (so `/enterprise` is **not** affected).
-Query strings are preserved via `search`. A bare `/en` becomes `/`.
+Query strings are preserved via `search`. A bare `/en` becomes `/`. The redirect is permanent
+(308, like Next's own trailing-slash redirect), so search engines transfer the old URL to the clean
+one instead of keeping both.
 
 The resulting clean request then re-enters the proxy and is handled by branch 3.
 

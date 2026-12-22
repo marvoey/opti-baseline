@@ -1,7 +1,14 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { findPageVersions, type GraphReader } from '@/lib/cms/content';
-import { languageAlternates, pageAlternates, publicPath, type PageVersion } from '@/lib/languageUrls';
+import {
+  canonicalPath,
+  isLanguageFallback,
+  languageAlternates,
+  pageAlternates,
+  publicPath,
+  type PageVersion,
+} from '@/lib/languageUrls';
 
 const EN = { key: 'en', displayName: 'English', routeSegment: '' };
 const ES = { key: 'es', displayName: 'Espanol', routeSegment: 'es' };
@@ -111,6 +118,55 @@ test('page: the default locale key is whatever the site says, not always "en"', 
   const en = { key: 'en', displayName: 'English', routeSegment: 'en' };
   const alternates = pageAlternates([version('sv', '/om-oss/'), version('en', '/en/about-us/')], [sv, en], 'sv', 'sv');
   assert.deepEqual(alternates, { sv: '/om-oss/', en: '/en/about-us/', 'x-default': '/om-oss/' });
+});
+
+// -- isLanguageFallback --------------------------------------------------------------------------
+
+test('fallback: the page is in another language than the URL asks for', () => {
+  assert.equal(isLanguageFallback('en', 'sv'), true);
+  assert.equal(isLanguageFallback('sv', 'en'), true);
+});
+
+test('fallback: the same language, in any letter case, is not one', () => {
+  assert.equal(isLanguageFallback('sv', 'sv'), false);
+  assert.equal(isLanguageFallback('SV-se', 'sv-SE'), false);
+});
+
+test('fallback: an unknown content language is never treated as one', () => {
+  assert.equal(isLanguageFallback(undefined, 'sv'), false);
+  assert.equal(isLanguageFallback(null, 'sv'), false);
+  assert.equal(isLanguageFallback('', 'sv'), false);
+});
+
+// -- canonicalPath -------------------------------------------------------------------------------
+
+test('canonical: a page in the language of its URL is its own canonical', () => {
+  assert.equal(canonicalPath(EN, 'en', []), '/');
+  assert.equal(canonicalPath(EN, 'en', ['about']), '/about/');
+  assert.equal(canonicalPath(ES, 'es', []), '/es/');
+  assert.equal(canonicalPath(ES, 'es', ['about', 'team']), '/es/about/team/');
+});
+
+test('canonical: a language with no translation yet names the default-language page', () => {
+  // /sv/about/ shows the English page, which is the same page as /about/.
+  assert.equal(canonicalPath(SV, 'en', ['about']), '/about/');
+  assert.equal(canonicalPath(SV, 'en', []), '/', 'the start page too');
+  assert.equal(canonicalPath(SV, 'en', ['about', 'team']), '/about/team/');
+});
+
+test('canonical: when the content language is not known, the URL asked for stays', () => {
+  assert.equal(canonicalPath(SV, undefined, ['about']), '/sv/about/');
+  assert.equal(canonicalPath(SV, null, []), '/sv/');
+});
+
+test('canonical: the default language never gets a prefix', () => {
+  assert.equal(canonicalPath(EN, 'en', ['a']), '/a/');
+});
+
+test('canonical and hreflang agree: a page that says "the original is /about/" lists no alternates', () => {
+  const versions = [version('en', '/about/'), version('es', '/es/about/')];
+  assert.equal(canonicalPath(SV, 'en', ['about']), '/about/');
+  assert.equal(pageAlternates(versions, LOCALES, 'sv', 'en'), undefined);
 });
 
 // -- findPageVersions ----------------------------------------------------------------------------
