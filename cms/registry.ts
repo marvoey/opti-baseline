@@ -14,6 +14,7 @@ import BlankSection from './BlankSection';
 import MediaPreview from './MediaPreview';
 import Page, { PageContentType } from './Page';
 import RichText, { RichTextContentType } from './RichText';
+import { stdContentTypes, stdDisplayTemplates, stdResolver } from './stdRegistry';
 
 /**
  * Single configuration + registration point for the Optimizely SDK.
@@ -26,14 +27,14 @@ import RichText, { RichTextContentType } from './RichText';
  * The base types are registered here. A demo's own types are NOT added here: they go in
  * site/blocks/index.ts (see its header) and are merged in below, so a demo never edits this file.
  *
- * The Std* core library (cms/stdRegistry.ts: hero, CTA band, card grid, feature list, FAQ) is built and tested
- * but NOT registered here yet. Do not add it until its types exist in the shared CMS: a type registered here
- * that the CMS does not have makes Graph reject every page query ("Unknown type", so a 500 on every page of
- * every app that runs this code). The order:
- *   1. yarn cms:push (it adds the missing types; it reads the cms/*.tsx files, not this registry).
- *   2. Then, here: spread stdContentTypes into coreContentTypes, stdDisplayTemplates into the display
- *      template registry call and stdResolver into the resolver, before the site's own.
- * tests/stdRegistry.test.ts checks the wiring by itself once those spreads are in.
+ * The Std* core library (cms/stdRegistry.ts: hero, CTA band, card grid, feature list, FAQ) is registered
+ * below with three spreads. Its types are in the shared CMS (pushed 22 Dec 2026). Keep that order for every
+ * new Std type: a type registered here that the CMS does not have makes Graph reject every page query
+ * ("Unknown type": a 500 on every page of every app that runs this code). So:
+ *   1. Define it in cms/Std<Name>.tsx and run `yarn cms:push` (it reads those files, not this registry).
+ *   2. Check `yarn cms:align`: the type shows as in sync (lint L4 flags it until step 3: expected).
+ *   3. Only then add it to cms/stdRegistry.ts, which is spread in here.
+ * tests/stdRegistry.test.ts checks the wiring.
  *
  * To add a new BASE content type (one every demo gets):
  *   1. Define it in a cms/<Name>.tsx file (export the contentType() + a default
@@ -60,6 +61,8 @@ const coreContentTypes = [
   PageContentType,
   // Blocks
   RichTextContentType,
+  // The Std* core library
+  ...stdContentTypes,
 ];
 
 /** The base types plus this demo's own (site/blocks). */
@@ -68,7 +71,7 @@ export const registeredContentTypes = [...coreContentTypes, ...siteBlocks.conten
 // The CMS's built-in media types are registered with the SDK only, never pushed (lib/cms/mediaTypes.ts).
 initContentTypeRegistry([...registeredContentTypes, ...mediaContentTypes]);
 
-initDisplayTemplateRegistry([...siteBlocks.displayTemplates]);
+initDisplayTemplateRegistry([...stdDisplayTemplates, ...siteBlocks.displayTemplates]);
 
 initReactComponentRegistry({
   resolver: {
@@ -78,6 +81,8 @@ initReactComponentRegistry({
     Page,
     // Blocks (resolver key === content-type key)
     RichTextBlock: RichText,
+    // The Std* core library. The site's own (below) wins on a key they share.
+    ...stdResolver,
     // Built-in media (previewed when an editor opens an uploaded file)
     ImageMedia: MediaPreview,
     VideoMedia: MediaPreview,
