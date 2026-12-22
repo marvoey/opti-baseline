@@ -4,10 +4,14 @@ Next.js 16 front end for **Optimizely CMS (SaaS)** demos. `main` is the clean ba
 site is its own branch, checked out in its own git worktree with its own `.env`, all talking to one
 shared CMS instance.
 
-- Content comes from Optimizely Graph through `@optimizely/cms-sdk` (`app/[locale]/[[...slug]]`).
-- Content types are code: `cms/*.tsx` (definition + React component), registered in `cms/registry.ts`.
-- The main nav is built from the CMS content tree (`lib/navTree.ts`); the rest of the chrome comes
-  from `lib/siteConfig.ts`, colours from `app/globals.css`.
+- Content comes from Optimizely Graph through `@optimizely/cms-sdk`. It is read only in
+  `lib/cms/content.ts` and rendered by the catch-all route `app/[locale]/[[...slug]]`.
+- Content types are code (definition + React component). The base types and the shared `Std*` core
+  blocks (hero, CTA band, card grid, feature list, FAQ) are in `cms/`, registered in `cms/registry.ts`.
+  A demo's own types go in `site/blocks/`.
+- **A demo edits only `site/`**: name, logo, links and footer (`site/site.config.ts`), colours
+  (`site/theme.css`), fonts, UI text and its own blocks. See [`site/README.md`](site/README.md).
+  The main nav is built from the CMS content tree (`lib/navTree.ts`).
 - `/admin` is a content type inspector behind HTTP Basic auth (`ADMIN_PASSWORD`).
 
 ## Spin up a new demo
@@ -109,7 +113,8 @@ published, so re-publish a page if it was published before its application exist
 - **One site per worktree.** The scripts refuse to run when `SITE_BRANCH` in `.env` is not the
   checked-out branch, and refuse CMS writes from `main` (`cleanup/*` may only run `cms:push`, to add missing types).
 - **Prefix everything.** Every type a site adds starts with its `SITE_PREFIX` (`cms:align` rule L6).
-  Only the baseline types on `main` (`Page`, `RichTextBlock`) are unprefixed.
+  Only the base types in `cms/` (`Page`, `BlankExperience`, `RichTextBlock` and the `Std*` core
+  blocks) are unprefixed.
 - **Never narrow shared lists.** `Page > Content` allows blocks from every site. A CMS list that is
   a superset of the code is expected (`CMS+` in `cms:align`), not drift.
 - **Verify locally.** Deploying is not part of verification: use `yarn dev` and `yarn cms:e2e`.

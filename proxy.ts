@@ -7,10 +7,14 @@ import { isAdminAuthorized, isAdminConfigured } from '@/lib/adminAuth';
  * Next.js 16 Proxy (the replacement for Middleware) — locale clean-URLs for the
  * Optimizely CMS routes.
  *
- * Optimizely Graph resolves content by a locale-prefixed path (e.g. /en/vb-demo/).
- * We want clean public URLs (/vb-demo) but still route internally to
- * app/[locale]/[[...slug]] so the [locale] param is populated and Graph queries
- * stay consistent.
+ * Public URLs have no prefix for the default language (/vb-demo/) and a route segment for the
+ * others (/fr/vb-demo/). Every CMS page is served by app/[locale]/[[...slug]], which needs the
+ * [locale] param, so the proxy fills it in: a clean URL is rewritten into the default locale
+ * (/vb-demo/ -> /en/vb-demo/, invisible to the browser) and a visible default prefix is
+ * redirected away (/en/vb-demo/ -> /vb-demo/).
+ *
+ * The proxy does not decide how a page is looked up in Optimizely Graph: that is findPage in
+ * lib/cms/content.ts (clean path first, the prefixed one as a fallback, scoped to the site's host).
  *
  * Routing only — NO data fetching here (Next docs explicitly discourage it).
  *

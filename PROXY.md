@@ -6,10 +6,17 @@ fetching (the Next.js docs explicitly discourage fetching here).
 
 ## Why it exists
 
-Optimizely Graph resolves content by a **locale-prefixed path** (e.g. `/en/vb-demo/`).
-We want **clean public URLs** (`/vb-demo`) but still need to route internally to
-`app/[locale]/[[...slug]]` so the `[locale]` param is populated and Graph queries stay
-consistent.
+Public URLs are **clean** for the default language (`/vb-demo/`) and carry a route segment for
+the other languages (`/fr/vb-demo/`). Every CMS page is served by one route,
+`app/[locale]/[[...slug]]`, which needs the `[locale]` param. The proxy fills it in: it rewrites
+a clean URL into the default locale and redirects a visible default prefix away.
+
+The proxy does **not** decide how a page is looked up in Optimizely Graph. That is `findPage` in
+`lib/cms/content.ts`. For the default language it tries the clean path first (`/vb-demo/`: Graph
+files pages under a site's start page without a prefix) and the prefixed path (`/en/vb-demo/`,
+for pages elsewhere in the content tree) only as a fallback, always scoped to the site's host.
+Other languages are looked up by their prefixed path, then as a translation of the
+default-language page, then as that page itself (not translated yet).
 
 CMS-first routing: every path flows to the CMS catch-all, so adding a new CMS page
 needs no change here.
@@ -87,7 +94,7 @@ for readability; an old-style `/en/vb-demo` takes two redirects (`/en/vb-demo/`,
 ```js
 matcher: [
   '/admin/:path*',
-  '/((?!api|_next/static|_next/image|preview|admin|favicon.ico|.*\\..*).*)',
+  '/((?!api|_next/static|_next/image|preview|admin|docs(?:/|$)|favicon.ico|.*\\..*).*)',
 ]
 ```
 

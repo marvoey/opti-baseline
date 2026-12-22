@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { findLine, isDocsSourceFile, isFocused, readSourceLines, sliceLines } from '@/lib/docs/codeSnippet';
+import { findLine, isDocsSourceFile, isFocused, readSourceFile, readSourceLines, sliceLines } from '@/lib/docs/codeSnippet';
 
 test('sliceLines returns an inclusive 1-based range and clamps to the file', () => {
   assert.equal(sliceLines('a\nb\nc\nd', 2, 3), 'b\nc');
@@ -26,7 +26,9 @@ test('only allow-listed files can be read', () => {
 });
 
 test('readSourceLines reads the real file', () => {
-  assert.match(readSourceLines('proxy.ts', 43, 43), /export function proxy/);
+  // Found by its text, not a fixed line number, so editing a comment in proxy.ts does not break this test.
+  const line = findLine(readSourceFile('proxy.ts'), 'export function proxy');
+  assert.match(readSourceLines('proxy.ts', line, line), /^export function proxy\(/);
 });
 
 test('findLine finds the first matching line at or after a start line', () => {
