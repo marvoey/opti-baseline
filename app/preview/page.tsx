@@ -11,7 +11,6 @@ import {
   previewBridge,
   previewLocale,
   toPreviewParams,
-  withStandaloneComposition,
 } from '@/lib/preview';
 import { resolveSite } from '@/lib/site';
 import SiteChrome from '../_components/SiteChrome';
@@ -43,7 +42,9 @@ const BRIDGE = previewBridge(process.env.OPTIMIZELY_CMS_URL);
  *
  * What it renders:
  *   - a page or experience: as on the live site
- *   - a block opened on its own: the block, given a composition key so on-page editing can select it
+ *   - a block opened on its own (a shared block): the block, with its property overlays. It gets no
+ *     `data-epi-block-id`: that names a node of an experience's composition, and on a block's own preview
+ *     Visual Builder then draws no property overlays (seen 23 Dec 2026 with cms:share's shared blocks)
  *   - an uploaded image, video or file: cms/MediaPreview (see lib/cms/mediaTypes.ts)
  *   - nothing (opened without the CMS params, or Graph returns an error): a short message instead of
  *     a 500. getPreview waits for Graph to index a version saved a moment ago (lib/cms/content.ts).
@@ -68,7 +69,7 @@ async function Page({ searchParams }: Props) {
   } else {
     try {
       const previewParams = toPreviewParams(params);
-      content = withStandaloneComposition(await getPreview(previewParams), previewParams.key);
+      content = await getPreview(previewParams);
     } catch (err) {
       // getPreview has already logged the failure with the content key, version and locale.
       const detail = describePreviewError(err);

@@ -138,17 +138,3 @@ export function describePreviewError(err: unknown): string {
 export function isPreviewNotFound(err: unknown): boolean {
   return err instanceof Error && /could not be found|No content found for key/i.test(err.message);
 }
-
-/**
- * Content the editor can select on the page: an experience is selected through the nodes of its
- * composition, but a block opened on its own has no composition node, so `pa(content.__composition)`
- * (used by every block component for `data-epi-block-id`) would be empty and the block could not
- * be selected in on-page editing. This gives such content a composition key of its own: the key
- * the CMS put in the preview URL. Experiences, and content that already has a composition, are
- * returned unchanged.
- */
-export function withStandaloneComposition<T extends object>(content: T, key: string): T {
-  const c = content as { composition?: { nodes?: unknown }; __composition?: unknown };
-  if (!key || c.__composition || Array.isArray(c.composition?.nodes)) return content;
-  return { ...content, __composition: { key } };
-}

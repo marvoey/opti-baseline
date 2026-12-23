@@ -1,5 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import StdCtaBand from '@/cms/StdCtaBand';
 import {
   describePreviewError,
   firstParam,
@@ -8,7 +11,6 @@ import {
   previewBridge,
   previewLocale,
   toPreviewParams,
-  withStandaloneComposition,
 } from '@/lib/preview';
 
 test('the params the CMS sends: nothing missing', () => {
@@ -74,19 +76,20 @@ test('not indexed yet: both of the SDK\'s wordings, and nothing else', () => {
   assert.ok(!isPreviewNotFound('could not be found'));
 });
 
-test('standalone block: gets a composition key so on-page editing can select it', () => {
-  const block = { __typename: 'RichTextBlock', Body: 'x' };
-  assert.deepEqual(withStandaloneComposition(block, 'k1'), { ...block, __composition: { key: 'k1' } });
-  assert.equal('__composition' in block, false, 'the input is not changed');
-});
-
-test('standalone block: experiences, existing compositions and a missing key are left alone', () => {
-  const experience = { __typename: 'BlankExperience', composition: { nodes: [] } };
-  assert.equal(withStandaloneComposition(experience, 'k1'), experience);
-  const node = { __typename: 'RichTextBlock', __composition: { key: 'node-key' } };
-  assert.equal(withStandaloneComposition(node, 'k1'), node);
-  const block = { __typename: 'RichTextBlock' };
-  assert.equal(withStandaloneComposition(block, ''), block);
+test('a block opened on its own in the editor: property overlays, and no block id', () => {
+  // What getPreview hands the page for a shared block in edit mode: the block itself, __context on it.
+  const block = {
+    __typename: 'StdCtaBand',
+    __context: { edit: true },
+    _metadata: { key: 'f5c5091fcc52ffe27e756bd0d1c5dc1b' },
+    Heading: 'Ready?',
+    Body: 'Start now.',
+    PrimaryCta: { text: 'Go', url: { default: 'https://example.com' } },
+  };
+  const html = renderToStaticMarkup(createElement(StdCtaBand as never, { content: block, displaySettings: {} }));
+  for (const prop of ['Heading', 'Body', 'PrimaryCta']) assert.match(html, new RegExp(`data-epi-edit="${prop}"`), prop);
+  // data-epi-block-id names a node of an experience: on a block's own preview, Visual Builder then draws no overlays.
+  assert.doesNotMatch(html, /data-epi-block-id/);
 });
 // -- previewLocale -------------------------------------------------------------------------------
 
