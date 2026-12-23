@@ -264,7 +264,18 @@ test('config check: a config with only plain strings has nothing to report', () 
 
 // -- the config this repo ships ------------------------------------------------------------------
 
-test('the shipped site config is the Optimizely sample and resolves to a complete config', () => {
+// The base ships the Optimizely sample in site/site.config.ts, and the three tests below check that sample. A demo
+// replaces the file with its own brand, so in a demo they are skipped: they would only say "this is not the sample".
+const SHIPS_SAMPLE = siteConfig.name === 'Optimizely';
+const sampleOnly = SHIPS_SAMPLE ? false : `site/site.config.ts is this demo's own config ("${siteConfig.name}"), not the base's sample`;
+
+test('the shipped site config resolves: a name, and a title and copyright line in the default language', () => {
+  assert.ok(siteConfig.name.trim());
+  assert.ok(siteConfigFor('en').title.trim(), 'the title falls back to the name');
+  assert.ok(siteConfigFor('en').footerLegal.trim(), 'the copyright line falls back to (c) year name');
+});
+
+test('the shipped site config is the Optimizely sample and resolves to a complete config', { skip: sampleOnly }, () => {
   assert.equal(siteConfig.name, 'Optimizely');
   assert.ok(siteConfig.footerColumns.length > 0);
   assert.ok(siteConfig.primaryCta);
@@ -272,13 +283,13 @@ test('the shipped site config is the Optimizely sample and resolves to a complet
   assert.match(siteConfigFor('en').footerLegal, /Optimizely/);
 });
 
-test('the shipped sample is fully written in every language the base ships', () => {
+test('the shipped sample is fully written in every language the base ships', { skip: sampleOnly }, () => {
   const report = checkConfigText(siteConfig, ['en', 'es', 'sv']);
   assert.deepEqual(report.missing, { en: [], es: [], sv: [] });
   assert.deepEqual(report.unused, []);
 });
 
-test('the shipped sample shows different text per language, and never a blank where English has text', () => {
+test('the shipped sample shows different text per language, and never a blank where English has text', { skip: sampleOnly }, () => {
   const en = siteConfigFor('en');
   for (const language of ['es', 'sv']) {
     const other = siteConfigFor(language);

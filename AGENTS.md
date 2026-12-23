@@ -47,7 +47,7 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
   choice keys of `Std*`, `Page`, `BlankExperience` and `RichTextBlock` (`contentType()` and
   `displayTemplate()` in `cms/`). Render code may change; definitions may not. The definitions are pinned in
   `tests/fixtures/sharedTypes.json`: `yarn site:check` compares a demo with the copy its base had when it was cut
-  and fails on any difference. A deliberate, additive change in the base: `yarn site:check --update-snapshot`.
+  and fails on any difference. A deliberate, additive change in the base: `yarn site:check --update-snapshot` (on `main` or `cleanup/*` only).
 - Prefix a demo's content type keys with `SITE_PREFIX` (from `.env`). Never narrow a shared type's
   allowed-types list: other demos depend on it.
 - Run `yarn cms:align` (read-only) before `cms:push`. Push a new block **before** running the site,

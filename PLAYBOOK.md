@@ -111,16 +111,32 @@ Tell Marvin the mapping, including the sections that do not fit, before building
 - **Quickest, for the common brand touches:** style the `std-*` class hooks in `site/theme.css`. Every core block
   carries them (`std-eyebrow`, `std-heading`, `std-btn-primary`, `std-card`, ... the list is in `cms/stdShared.ts`)
   and the base gives them no styling, so a few CSS rules restyle every block at once, without copying components.
-  Add `std-on-dark` / `std-on-light` to a selector for the surface. Tailwind classes on the element win over a
-  plain class rule of the same weight only by order: raise the weight with `:root .std-...` when needed.
+  Add `std-on-dark` / `std-on-light` to a selector for the surface. The rules in `site/theme.css` sit outside
+  Tailwind's layers, so a plain `.std-...` rule already wins over the Tailwind classes on the same element, its
+  `hover:` classes included: style `:hover` yourself where the brand has one. Only element selectors need more
+  weight: `app/globals.css` sets `h1, h2, h3` after the theme is imported, so write `:root h1`.
 - One `h1` per page (the hero headline); every other block heading is an `h2`.
 
 ### 2.3 When no core block fits
 
 Keep new one-off types to a minimum, and agree each one with Marvin first.
 
-- **A missing field on a core block:** add it once in the base, on `cleanup/v2` (later `main`), never only in
-  a demo. Fields are only ever added. This is a base change: ask first.
+- **A missing field on a core block, or a new core block:** add it once in the base, never only in a demo.
+  Fields are only ever added. This is a base change: ask first. Build it in the `cleanup/v2` worktree (later
+  `main`), not in the demo's: `yarn site:check --update-snapshot` refuses on a demo branch. In this order:
+  1. Code: the `contentType()` / `displayTemplate()` and render code in `cms/`, `tests/fixtures/stdFields.json`,
+     the tests, and a new block in `cms/stdRegistry.ts`. Then `yarn site:check --update-snapshot` (it must list
+     additions only), `yarn typecheck`, `yarn lint`, `yarn test`. Do not run the site on this code yet.
+  2. `yarn cms:align` names what the CMS lacks: MISSING for a new type, DRIFT for a new field on an existing one.
+  3. A new type: `yarn cms:push --dry`, ask, `yarn cms:push`. It also re-sends every display template in the
+     code, the unchanged ones included.
+  4. A new field on an existing type: `cms:push` cannot add it. Ask, then send one merge-patch
+     `PATCH /v1/contenttypes/<key>` with only the new property (`createCms().patch` in
+     `scripts/lib/cms-api.mjs`). Read the type before and after, and check nothing else changed.
+  5. `yarn cms:align` again: every type in sync. Check that Graph knows the new type or field.
+  6. Commit on `cleanup/v2` when Marvin says so, then `git merge --ff-only cleanup/v2` in the demo's worktree.
+  Never commit, or run the site on, code that lists a type or field the CMS lacks: Graph would reject every page
+  query of every app on that code.
 - **A section only this brand has:** a new type in `site/blocks/` (see the header of `site/blocks/index.ts`).
   Its key starts with `SITE_PREFIX`. Rules: no `next/*` or `lucide-react` imports in the file (the CMS command
   line bundles it); a type with any array property is `sectionEnabled` only; set `mayContainTypes: []`;
@@ -219,7 +235,7 @@ deployed site".
 | `yarn cms:assets [--dry]` | Uploads the images of `site/assets.json` |
 | `yarn cms:pages [--dry] [--pull <route>]` | Builds pages from `site/pages/*.json`; `--pull` writes a CMS page into a spec |
 | `yarn cms:align` | Compares the code's types with the CMS and lints them. Read only |
-| `yarn cms:push [--dry]` | Adds types the CMS lacks. Never changes an existing one |
+| `yarn cms:push [--dry]` | Adds types the CMS lacks. Never changes an existing type, but re-sends every display template |
 | `yarn cms:bulk --spec <file> [--dry]` | Shared blocks in a folder from a spec (`scripts/specs/README.md`) |
 | `yarn cms:e2e [--wait 120 --no-refs]` | Checks every published page of this site, rendered on the local dev server |
 | `yarn messages:check` | UI text missing or misspelled for the languages enabled in the CMS |

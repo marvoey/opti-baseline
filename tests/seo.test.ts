@@ -117,7 +117,10 @@ test('defaultMetadata: the title and description are in the page language', () =
   const es = defaultMetadata('https://demo.example.com', 'es');
   assert.equal(es.title, siteConfigFor('es').title);
   assert.equal(es.description, siteConfigFor('es').description);
-  assert.notEqual(es.title, defaultMetadata('https://demo.example.com', 'en').title);
+  // A different Spanish title only when the config has one (the base sample does; a demo with a plain string does not).
+  if (siteConfigFor('es').title !== siteConfigFor('en').title) {
+    assert.notEqual(es.title, defaultMetadata('https://demo.example.com', 'en').title);
+  }
   assert.equal((es.openGraph as { title?: string }).title, siteConfigFor('es').title);
   assert.equal((es.twitter as { description?: string }).description, siteConfigFor('es').description);
 });
