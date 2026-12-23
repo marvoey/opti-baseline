@@ -179,6 +179,10 @@
           "type": "string",
           "localized": true
         },
+        "HeaderLink": {
+          "type": "link",
+          "localized": true
+        },
         "Heading": {
           "type": "string",
           "localized": true
@@ -425,6 +429,64 @@
           "type": "url"
         }
       }
+    },
+    "StdLogoItem": {
+      "baseType": "_component",
+      "mayContain": [],
+      "properties": {
+        "Image": {
+          "type": "contentReference",
+          "allowed": [
+            "_image"
+          ]
+        },
+        "ImageAlt": {
+          "type": "string",
+          "localized": true
+        },
+        "Link": {
+          "type": "link",
+          "localized": true
+        }
+      }
+    },
+    "StdLogoStrip": {
+      "baseType": "_component",
+      "behaviors": [
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "BlockWidth": {
+          "type": "string",
+          "localized": true,
+          "enum": [
+            "full",
+            "medium",
+            "narrow"
+          ]
+        },
+        "Eyebrow": {
+          "type": "string",
+          "localized": true
+        },
+        "HeaderLink": {
+          "type": "link",
+          "localized": true
+        },
+        "Heading": {
+          "type": "string",
+          "localized": true
+        },
+        "Intro": {
+          "type": "string",
+          "localized": true
+        },
+        "Logos": {
+          "type": "array",
+          "items": "component:StdLogoItem"
+        }
+      }
     }
   },
   "templates": {
@@ -561,6 +623,28 @@
             "imageLeft",
             "imageRight",
             "textOnly"
+          ]
+        }
+      }
+    },
+    "StdLogoStripStyles": {
+      "contentType": "StdLogoStrip",
+      "isDefault": true,
+      "settings": {
+        "align": {
+          "editor": "select",
+          "choices": [
+            "center",
+            "left"
+          ]
+        },
+        "background": {
+          "editor": "select",
+          "choices": [
+            "brand",
+            "dark",
+            "light",
+            "muted"
           ]
         }
       }

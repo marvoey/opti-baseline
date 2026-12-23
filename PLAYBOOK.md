@@ -87,14 +87,17 @@ Then map each section to a core block. The core blocks cover the sections most d
 |---|---|---|---|
 | `StdHero` | Page header: headline, text, CTAs, image or video | Eyebrow, Headline, HeadlineHighlight, Subtext, PrimaryCta, SecondaryCta, Image, ImageAlt, VideoUrl | background; layout (imageRight, imageLeft, textOnly, centered, fullBleed); height (standard, compact, tall) |
 | `StdCtaBand` | A call-to-action strip | Eyebrow, Heading, Body, PrimaryCta, SecondaryCta | background; align |
-| `StdCardGrid` | Cards with image, tag, title, text, link | Eyebrow, Heading, Intro, Cards[] (Image, ImageAlt, Tag, Title, Text, Link) | background; columns; align |
+| `StdCardGrid` | Cards with image, tag, title, text, link | Eyebrow, Heading, Intro, HeaderLink, Cards[] (Image, ImageAlt, Tag, Title, Text, Link) | background; columns; align |
 | `StdFeatureList` | Features or benefits, optional icon image | Eyebrow, Heading, Intro, Items[] (Image, ImageAlt, Title, Text, Link) | background; columns; align |
 | `StdFaq` | Questions and answers | Eyebrow, Heading, Intro, Items[] (Question, Answer as rich text) | background; align |
+| `StdLogoStrip` | A row of customer, partner or press logos | Eyebrow, Heading, Intro, HeaderLink, Logos[] (Image, ImageAlt, Link) | background; align (default center) |
 
 Shared choice keys: background `light`, `muted`, `brand`, `dark`; columns `col2`, `col3`, `col4`; align
 `left`, `center`. Every block also has `BlockWidth`. Exact definitions: `cms/Std<Name>.tsx`; the pinned field
 list: `tests/fixtures/stdFields.json`. `StdHero` and `StdCtaBand` can also sit inside a section; the others
-go straight into the page outline.
+go straight into the page outline. `HeaderLink` is a link at the right of the section heading ("View all"); it shows
+only with both link text and an address. A logo strip does not recolour logos: dark logos on a light background,
+white ones on `dark`.
 
 Tell Marvin the mapping, including the sections that do not fit, before building.
 
@@ -105,6 +108,11 @@ Tell Marvin the mapping, including the sections that do not fit, before building
   does not change.
 - **Allowed:** editing the render code in `cms/Std*.tsx` directly, or other base code, when the brand needs it.
   Leave the `contentType()` and `displayTemplate()` definitions exactly as they are.
+- **Quickest, for the common brand touches:** style the `std-*` class hooks in `site/theme.css`. Every core block
+  carries them (`std-eyebrow`, `std-heading`, `std-btn-primary`, `std-card`, ... the list is in `cms/stdShared.ts`)
+  and the base gives them no styling, so a few CSS rules restyle every block at once, without copying components.
+  Add `std-on-dark` / `std-on-light` to a selector for the surface. Tailwind classes on the element win over a
+  plain class rule of the same weight only by order: raise the weight with `:root .std-...` when needed.
 - One `h1` per page (the hero headline); every other block heading is an `h2`.
 
 ### 2.3 When no core block fits

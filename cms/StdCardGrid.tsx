@@ -110,6 +110,13 @@ export const StdCardGridContentType = contentType({
       isLocalized: true,
       sortOrder: 30,
     },
+    HeaderLink: {
+      type: 'link',
+      displayName: 'Header link',
+      description: 'A link next to the heading, such as "View all". Needs link text and an address.',
+      isLocalized: true,
+      sortOrder: 35,
+    },
     Cards: {
       type: 'array',
       displayName: 'Cards',
@@ -153,19 +160,19 @@ function CardView({ card, background }: { card: Card; background: StdBackground 
   const stretched = 'after:absolute after:inset-0';
 
   return (
-    <article className={`relative flex flex-col overflow-hidden rounded-lg ${surfaceClass(background)}`}>
+    <article className={`relative flex flex-col overflow-hidden rounded-lg ${surfaceClass(background)} std-card`}>
       {image ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img {...pa('Image')} src={image} alt={card.ImageAlt ?? ''} className="aspect-[16/10] w-full object-cover" />
       ) : null}
       <div className="flex flex-1 flex-col p-6">
         {card.Tag ? (
-          <p {...pa('Tag')} className={`text-xs font-semibold uppercase tracking-wider ${accentText(onDark)}`}>
+          <p {...pa('Tag')} className={`std-card-tag text-xs font-semibold uppercase tracking-wider ${accentText(onDark)}`}>
             {card.Tag}
           </p>
         ) : null}
         {card.Title ? (
-          <h3 {...pa('Title')} className="mt-2 text-xl font-semibold leading-snug">
+          <h3 {...pa('Title')} className="std-card-title mt-2 text-xl font-semibold leading-snug">
             {titleIsLink ? (
               <a href={href!} target={target} rel={rel} className={`${stretched} hover:underline`}>
                 {card.Title}
@@ -176,7 +183,7 @@ function CardView({ card, background }: { card: Card; background: StdBackground 
           </h3>
         ) : null}
         {card.Text ? (
-          <p {...pa('Text')} className={`mt-3 text-sm leading-relaxed ${mutedText(onDark)}`}>
+          <p {...pa('Text')} className={`std-card-text mt-3 text-sm leading-relaxed ${mutedText(onDark)}`}>
             {card.Text}
           </p>
         ) : null}
@@ -186,7 +193,7 @@ function CardView({ card, background }: { card: Card; background: StdBackground 
             href={href!}
             target={target}
             rel={rel}
-            className={`mt-5 inline-flex text-sm font-semibold ${accentText(onDark)} ${stretched} hover:underline`}
+            className={`std-card-link mt-5 inline-flex text-sm font-semibold ${accentText(onDark)} ${stretched} hover:underline`}
           >
             {linkText}
           </a>
@@ -213,6 +220,7 @@ export default function StdCardGrid({ content, displaySettings }: Props) {
         eyebrow={content.Eyebrow}
         heading={content.Heading}
         intro={content.Intro}
+        link={content.HeaderLink}
         onDark={onDark}
         centered={centered}
       />

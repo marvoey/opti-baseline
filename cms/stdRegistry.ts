@@ -7,6 +7,7 @@ import StdFeatureList, {
   StdFeatureListStyles,
 } from './StdFeatureList';
 import StdHero, { StdHeroContentType, StdHeroStyles } from './StdHero';
+import StdLogoStrip, { StdLogoItemContentType, StdLogoStripContentType, StdLogoStripStyles } from './StdLogoStrip';
 
 /**
  * The shared Std* core library: the blocks every demo gets (cms/registry.ts spreads these three lists in).
@@ -32,6 +33,8 @@ export const stdContentTypes = [
   StdFeatureItemContentType,
   StdFaqContentType,
   StdFaqItemContentType,
+  StdLogoStripContentType,
+  StdLogoItemContentType,
 ];
 
 /** Style choices. The SDK passes the editor's choices to the component either way; registering keeps tags working. */
@@ -41,6 +44,7 @@ export const stdDisplayTemplates = [
   StdCardGridStyles,
   StdFeatureListStyles,
   StdFaqStyles,
+  StdLogoStripStyles,
 ];
 
 /** Default renderers, keyed by content type key. */
@@ -50,4 +54,5 @@ export const stdResolver = {
   StdCardGrid,
   StdFeatureList,
   StdFaq,
+  StdLogoStrip,
 };

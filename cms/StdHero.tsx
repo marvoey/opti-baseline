@@ -172,12 +172,12 @@ export default function StdHero({ content, displaySettings }: Props) {
   const text = (
     <div className={centredText ? 'mx-auto max-w-3xl text-center' : 'max-w-xl'}>
       {content.Eyebrow ? (
-        <p {...pa('Eyebrow')} className={`text-sm font-semibold uppercase tracking-wider ${accent}`}>
+        <p {...pa('Eyebrow')} className={`std-eyebrow text-sm font-semibold uppercase tracking-wider ${accent}`}>
           {content.Eyebrow}
         </p>
       ) : null}
       {content.Headline ? (
-        <h1 {...pa('Headline')} className="mt-3 font-display text-4xl leading-tight md:text-6xl">
+        <h1 {...pa('Headline')} className="std-hero-headline mt-3 font-display text-4xl leading-tight md:text-6xl">
           {content.Headline}
           {content.HeadlineHighlight ? (
             <>
@@ -190,7 +190,7 @@ export default function StdHero({ content, displaySettings }: Props) {
         </h1>
       ) : null}
       {content.Subtext ? (
-        <p {...pa('Subtext')} className={`mt-4 text-lg md:text-xl ${onDark ? 'text-white/90' : 'text-blue-950/80'}`}>
+        <p {...pa('Subtext')} className={`std-intro mt-4 text-lg md:text-xl ${onDark ? 'text-white/90' : 'text-blue-950/80'}`}>
           {content.Subtext}
         </p>
       ) : null}
@@ -225,7 +225,7 @@ export default function StdHero({ content, displaySettings }: Props) {
   return (
     <section
       {...pa(block)}
-      className={`relative w-full overflow-hidden ${backgroundClass(background)} ${PADDING[height]} ${
+      className={`relative w-full overflow-hidden ${backgroundClass(background)} ${PADDING[height]} std-hero ${onDark ? 'std-on-dark' : 'std-on-light'} ${
         fullBleed ? `flex items-center ${FULL_BLEED_MIN_HEIGHT[height]}` : ''
       }`}
     >

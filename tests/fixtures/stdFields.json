@@ -24,6 +24,7 @@
     "Eyebrow": "string",
     "Heading": "string",
     "Intro": "string",
+    "HeaderLink": "link",
     "Cards": "array"
   },
   "StdCardItem": {
@@ -58,5 +59,18 @@
   "StdFaqItem": {
     "Question": "string",
     "Answer": "richText"
+  },
+  "StdLogoStrip": {
+    "BlockWidth": "string",
+    "Eyebrow": "string",
+    "Heading": "string",
+    "Intro": "string",
+    "HeaderLink": "link",
+    "Logos": "array"
+  },
+  "StdLogoItem": {
+    "Image": "contentReference",
+    "ImageAlt": "string",
+    "Link": "link"
   }
 }

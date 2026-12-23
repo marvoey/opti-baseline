@@ -12,6 +12,14 @@
 //   - CTAs are `link` properties. Images are `contentReference` to `_image` with a separate alt text field.
 //   - No UI text in the blocks (no "Read more", no "Close"): everything shown comes from the editor's content.
 //   - Style choices (background, columns, alignment) use the setting names and choice keys below.
+//   - Class hooks: stable `std-*` class names with NO styling in the base, so a demo restyles every block from its
+//     own CSS (site/theme.css) instead of copying components. Never rename or remove one; adding is fine.
+//       std-section, std-hero          the block's outer element; with std-on-dark or std-on-light
+//       std-header                     the eyebrow / heading / intro group of a section block
+//       std-eyebrow, std-heading, std-intro, std-hero-headline (the hero's h1), std-header-link
+//       std-btn + std-btn-primary | std-btn-secondary, with std-on-dark | std-on-light (the surface it sits on)
+//       std-card, std-card-tag, std-card-title, std-card-text, std-card-link   (StdCardGrid)
+//       std-logos, std-logo                                                      (StdLogoStrip)
 
 /** The shape Graph returns for a `link` property. */
 export type StdLink = {

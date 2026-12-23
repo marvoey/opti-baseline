@@ -9,6 +9,7 @@ import StdCtaBand from '@/cms/StdCtaBand';
 import StdFaq from '@/cms/StdFaq';
 import StdFeatureList from '@/cms/StdFeatureList';
 import StdHero from '@/cms/StdHero';
+import StdLogoStrip from '@/cms/StdLogoStrip';
 import { stdContentTypes, stdDisplayTemplates, stdResolver } from '@/cms/stdRegistry';
 import {
   STD_BACKGROUNDS,
@@ -78,7 +79,7 @@ test('library: mayContainTypes is stated and empty (CLI v3 would otherwise defau
 
 test('library: item types have no composition behaviour, blocks have one', () => {
   const items = defs.filter((d) => /Item$/.test(d.key));
-  assert.deepEqual(items.map((d) => d.key).sort(), ['StdCardItem', 'StdFaqItem', 'StdFeatureItem']);
+  assert.deepEqual(items.map((d) => d.key).sort(), ['StdCardItem', 'StdFaqItem', 'StdFeatureItem', 'StdLogoItem']);
   for (const d of items) assert.equal(d.compositionBehaviors, undefined, `${d.key} is only ever inside its parent`);
   for (const d of defs.filter((d) => !/Item$/.test(d.key))) assert.ok(d.compositionBehaviors?.length, d.key);
 });
@@ -197,6 +198,7 @@ const ALL: [string, unknown][] = [
   ['StdCardGrid', StdCardGrid],
   ['StdFeatureList', StdFeatureList],
   ['StdFaq', StdFaq],
+  ['StdLogoStrip', StdLogoStrip],
 ];
 
 test('empty content: no block throws, shows text, or invents UI text of its own', () => {
@@ -418,4 +420,103 @@ test('faq: the chevron is hidden from screen readers and no UI text is added', (
   const html = faq([{ Question: 'Q', Answer: rich('A') }]);
   assert.match(html, /<svg aria-hidden="true"/);
   assert.equal(text(html), 'FAQ Q A');
+});
+
+// ---- Section header link (HeaderLink on StdCardGrid and StdLogoStrip) ---------------------------------------------
+
+test('header link: at the right of the heading with link text and an address; either one missing hides it', () => {
+  const html = render(StdCardGrid, { Heading: 'Stories', HeaderLink: link('View all', '/all/'), Cards: [{ Title: 'A' }] });
+  assert.match(html, /<header class="std-header [^"]*justify-between[^"]*"><div class="max-w-3xl">.*<\/div><a href="\/all\/"[^>]*std-header-link[^>]*>View all<\/a><\/header>/);
+  for (const bad of [link('', '/all/'), link('View all', null), null]) {
+    assert.doesNotMatch(render(StdCardGrid, { Heading: 'Stories', HeaderLink: bad }), /std-header-link/);
+  }
+});
+
+test('header link: under the intro when the header is centred, opens safely, and shows on its own', () => {
+  const centred = render(StdCardGrid, { Heading: 'H', Intro: 'I', HeaderLink: link('All', 'https://example.com', '_blank') }, { align: 'center' });
+  assert.match(centred, /<header class="std-header mx-auto mb-10 max-w-3xl text-center">.*<p class="mt-4"><a href="https:\/\/example\.com" target="_blank" rel="noopener noreferrer"/);
+  assert.match(render(StdCardGrid, { HeaderLink: link('All', '/a/') }), /<header [^>]*>.*>All<\/a>/, 'a header with only a link');
+  assert.equal(text(render(StdCardGrid, { HeaderLink: link('All', '/a/') })), 'All', 'no UI text of its own');
+});
+
+test('header link: can be edited on the page', () => {
+  const html = render(StdCardGrid, { ...edit, Heading: 'H', HeaderLink: link('All', '/a/') });
+  assert.match(html, /data-epi-edit="HeaderLink"/);
+});
+
+// ---- StdLogoStrip -------------------------------------------------------------------------------------------------
+
+const logoStrip = (logos: object[], settings?: Record<string, string>) =>
+  render(StdLogoStrip, { Heading: 'Trusted by', Logos: logos }, settings);
+
+test('logo strip: one list item per logo that has an image, with its alt text, centred by default', () => {
+  const html = logoStrip([
+    { Image: image(), ImageAlt: 'Acme' },
+    { Image: image('https://cms.example.com/media/b.svg'), ImageAlt: 'Globex' },
+    { ImageAlt: 'No image' },
+  ]);
+  assert.equal(count(html, /<li /g), 2);
+  assert.match(html, /<img[^>]*alt="Acme"/);
+  assert.doesNotMatch(html, /No image/, 'a logo without an image is left out');
+  assert.match(html, /<ul class="std-logos flex flex-wrap items-center gap-x-12 gap-y-8 justify-center"/);
+  assert.match(html, /<header class="std-header mx-auto mb-10 max-w-3xl text-center">/);
+  assert.equal(count(html, /<h2[ >]/g), 1);
+});
+
+test('logo strip: a logo link wraps the image, opens safely, and never shows its link text', () => {
+  const html = logoStrip([
+    { Image: image(), ImageAlt: 'Acme', Link: link('Read the story', 'https://example.com/acme', '_blank') },
+    { Image: image(), ImageAlt: 'Plain' },
+  ]);
+  assert.equal(count(html, /<a /g), 1);
+  assert.match(html, /<a href="https:\/\/example\.com\/acme" target="_blank" rel="noopener noreferrer"[^>]*><img[^>]*alt="Acme"/);
+  assert.doesNotMatch(html, /Read the story/);
+});
+
+test('logo strip: left alignment, a bare row without a heading, and no logos means no list', () => {
+  const left = logoStrip([{ Image: image(), ImageAlt: 'A' }], { align: 'left' });
+  assert.doesNotMatch(left, /justify-center|text-center/);
+  const bare = render(StdLogoStrip, { Logos: [{ Image: image(), ImageAlt: 'A' }] });
+  assert.doesNotMatch(bare, /<header|<h2/);
+  assert.match(bare, /<ul /);
+  assert.doesNotMatch(logoStrip([]), /<ul/);
+});
+
+test('logo strip: the header link, the logos list and each logo can be edited on the page', () => {
+  const html = render(StdLogoStrip, {
+    ...edit,
+    Heading: 'H',
+    HeaderLink: link('All customers', '/c/'),
+    Logos: [{ ...edit, Image: image(), ImageAlt: 'A', Link: link(null, '/x/') }],
+  });
+  for (const prop of ['Heading', 'HeaderLink', 'Logos', 'Image', 'Link']) assert.match(html, new RegExp(`data-epi-edit="${prop}"`), prop);
+});
+
+// ---- Class hooks: stable std-* names a demo's CSS (site/theme.css) styles --------------------------------------
+
+const classes = (html: string) => new Set([...html.matchAll(/class="([^"]*)"/g)].flatMap((m) => m[1].split(/\s+/)));
+
+test('class hooks: every block carries the std-* names a demo\'s CSS relies on', () => {
+  const expect = (name: string, html: string, hooks: string[]) => {
+    const found = classes(html);
+    for (const hook of hooks) assert.ok(found.has(hook), `${name}: ${hook}`);
+  };
+  expect('hero', render(StdHero, { Eyebrow: 'E', Headline: 'H', Subtext: 'S', PrimaryCta: link('Go', '/go/'), SecondaryCta: link('More', '/m/') }), [
+    'std-hero', 'std-on-light', 'std-eyebrow', 'std-hero-headline', 'std-intro', 'std-btn', 'std-btn-primary', 'std-btn-secondary',
+  ]);
+  expect('cta band', render(StdCtaBand, { Eyebrow: 'E', Heading: 'H', Body: 'B', PrimaryCta: link('Go', '/go/') }), [
+    'std-section', 'std-on-dark', 'std-eyebrow', 'std-heading', 'std-intro', 'std-btn', 'std-btn-primary',
+  ]);
+  expect('card grid', render(StdCardGrid, { Eyebrow: 'E', Heading: 'H', Intro: 'I', HeaderLink: link('All', '/a/'), Cards: [{ Tag: 'T', Title: 'A', Text: 'X', Link: link('Read', '/r/') }] }), [
+    'std-section', 'std-on-light', 'std-header', 'std-eyebrow', 'std-heading', 'std-intro', 'std-header-link',
+    'std-card', 'std-card-tag', 'std-card-title', 'std-card-text', 'std-card-link',
+  ]);
+  expect('logo strip', logoStrip([{ Image: image(), ImageAlt: 'A' }]), ['std-section', 'std-header', 'std-heading', 'std-logos', 'std-logo']);
+  expect('feature list', features([{ Title: 'A' }]), ['std-section', 'std-header', 'std-heading']);
+  expect('faq', faq([{ Question: 'Q', Answer: rich('A') }]), ['std-section', 'std-header', 'std-heading']);
+});
+
+test('class hooks: the base itself gives them no styling (they are for a demo\'s own CSS)', () => {
+  const globals = readFileSync(join(process.cwd(), 'app', 'globals.css'), 'utf8');
+  assert.doesNotMatch(globals, /\.std-/);
 });

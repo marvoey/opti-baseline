@@ -9,6 +9,7 @@ import StdCtaBand from '@/cms/StdCtaBand';
 import StdFaq from '@/cms/StdFaq';
 import StdFeatureList from '@/cms/StdFeatureList';
 import StdHero from '@/cms/StdHero';
+import StdLogoStrip from '@/cms/StdLogoStrip';
 import { stdContentTypes } from '@/cms/stdRegistry';
 
 /**
@@ -49,7 +50,7 @@ test('registry: the base types are registered (and stay so once the Std blocks a
 });
 
 test('registry: every Std type, items included, is registered with the SDK', { skip }, () => {
-  assert.equal(STD_KEYS.length, 8);
+  assert.equal(STD_KEYS.length, 10);
   for (const key of STD_KEYS) assert.equal(isContentTypeRegistered(key), true, key);
 });
 
@@ -60,6 +61,7 @@ test('registry: each block resolves to its own default renderer, and the editor\
     ['StdCardGrid', StdCardGrid],
     ['StdFeatureList', StdFeatureList],
     ['StdFaq', StdFaq],
+    ['StdLogoStrip', StdLogoStrip],
   ];
   for (const [key, component] of blocks) {
     const element = (await OptimizelyComponent({

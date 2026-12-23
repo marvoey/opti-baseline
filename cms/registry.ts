@@ -27,7 +27,7 @@ import { stdContentTypes, stdDisplayTemplates, stdResolver } from './stdRegistry
  * The base types are registered here. A demo's own types are NOT added here: they go in
  * site/blocks/index.ts (see its header) and are merged in below, so a demo never edits this file.
  *
- * The Std* core library (cms/stdRegistry.ts: hero, CTA band, card grid, feature list, FAQ) is registered
+ * The Std* core library (cms/stdRegistry.ts: hero, CTA band, card grid, feature list, FAQ, logo strip) is registered
  * below with three spreads. Its types are in the shared CMS (pushed 22 Dec 2026). Keep that order for every
  * new Std type: a type registered here that the CMS does not have makes Graph reject every page query
  * ("Unknown type": a 500 on every page of every app that runs this code). So:

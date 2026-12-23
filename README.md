@@ -7,7 +7,7 @@ shared CMS instance.
 - Content comes from Optimizely Graph through `@optimizely/cms-sdk`. It is read only in
   `lib/cms/content.ts` and rendered by the catch-all route `app/[locale]/[[...slug]]`.
 - Content types are code (definition + React component). The base types and the shared `Std*` core
-  blocks (hero, CTA band, card grid, feature list, FAQ) are in `cms/`, registered in `cms/registry.ts`.
+  blocks (hero, CTA band, card grid, feature list, FAQ, logo strip) are in `cms/`, registered in `cms/registry.ts`.
   A demo's own types go in `site/blocks/`.
 - **A demo edits only `site/`**: name, logo, links and footer (`site/site.config.ts`), colours
   (`site/theme.css`), fonts, UI text and its own blocks. See [`site/README.md`](site/README.md).

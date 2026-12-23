@@ -25,12 +25,13 @@ in seven places only (six code imports and the theme import in `app/globals.css`
 
 ## Core blocks (`cms/Std*.tsx`)
 
-Hero, CTA band, card grid, feature list and FAQ are shared by every demo. Their rules, checked by
+Hero, CTA band, card grid, feature list, FAQ and logo strip are shared by every demo. Their rules, checked by
 `tests/stdBlocks.test.ts`: keys start with `Std` and are permanent; fields are only ever added, never renamed
 or removed (`tests/fixtures/stdFields.json` pins them); a block with an array property is section-only; no
 UI text inside a block (everything shown is the editor's content); `cms/*.tsx` imports no `next/*` and no `@/`
 alias. To change how one looks in a demo, list the same key in `site/blocks/index.ts` `resolver`: that
-component replaces the core one. Pages are `BlankExperience`s: these blocks go in the outline as sections, so
+component replaces the core one, or style their stable `std-*` class hooks (list in `cms/stdShared.ts`) in
+`site/theme.css`. Pages are `BlankExperience`s: these blocks go in the outline as sections, so
 the shared `Page` type is not involved.
 
 They are registered in `cms/registry.ts` only once their types exist in the shared CMS (its header has the

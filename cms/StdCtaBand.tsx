@@ -100,17 +100,17 @@ export default function StdCtaBand({ content, displaySettings }: Props) {
   const text = (
     <div className={centered ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl'}>
       {content.Eyebrow ? (
-        <p {...pa('Eyebrow')} className={`text-sm font-semibold uppercase tracking-wider ${accentText(onDark)}`}>
+        <p {...pa('Eyebrow')} className={`std-eyebrow text-sm font-semibold uppercase tracking-wider ${accentText(onDark)}`}>
           {content.Eyebrow}
         </p>
       ) : null}
       {content.Heading ? (
-        <h2 {...pa('Heading')} className="mt-2 font-display text-3xl leading-tight md:text-4xl">
+        <h2 {...pa('Heading')} className="std-heading mt-2 font-display text-3xl leading-tight md:text-4xl">
           {content.Heading}
         </h2>
       ) : null}
       {content.Body ? (
-        <p {...pa('Body')} className={`mt-4 text-lg ${mutedText(onDark)}`}>
+        <p {...pa('Body')} className={`std-intro mt-4 text-lg ${mutedText(onDark)}`}>
           {content.Body}
         </p>
       ) : null}
