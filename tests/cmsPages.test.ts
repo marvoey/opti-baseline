@@ -337,8 +337,9 @@ test('state: written with sorted keys, read back, and a missing or broken file i
   assert.deepEqual(Object.keys(JSON.parse(text).pages), ['/|en', 'b|en']);
   assert.ok(text.endsWith('\n'));
   assert.deepEqual(parseState(text).pages['b|en'], { key: 'b' });
-  assert.deepEqual(parseState('not json'), { version: 1, pages: {} });
-  assert.deepEqual(parseState(''), { version: 1, pages: {} });
+  assert.deepEqual(parseState('not json'), { version: 1, pages: {}, blocks: {} });
+  assert.deepEqual(parseState(''), { version: 1, pages: {}, blocks: {} });
+  assert.ok(!('blocks' in JSON.parse(text)), 'no shared blocks: the file looks as it always did');
   assert.equal(stateKey('', 'en'), '/|en');
   assert.equal(stateKey('pricing', 'sv'), 'pricing|sv');
 });

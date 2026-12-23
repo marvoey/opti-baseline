@@ -179,6 +179,8 @@ batch is never half done.
   must exist or be in the same run). `name` is the page's name in the CMS. `properties` are the page's own fields
   (`MetaTitle`, `MetaDescription`, `HideFromMenu`, ...). A section is a block (`type`) with `settings` (the style
   choices of its display template, such as `background`) and `properties` (its fields, named as in the catalog above).
+  A section with `"shared": { "key": "<32 hex>", "name": "..." }` points at a shared block: the page holds only the
+  reference, and `cms:pages` writes the section's `properties` to the shared block (see "Shared blocks" below).
 - Values are plain: text is text, a link is `{ "url", "text", "target"? }`, a list of items is a list of objects, rich
   text is **one** HTML string with no line breaks. References: `asset:<id>`, `page:<route>` (`page:/` is the start page)
   or `cms://content/<key>`. Link to the site's own pages with `page:`: a plain `/path` resolves on the CMS's default site.
@@ -193,6 +195,22 @@ batch is never half done.
   after publishing and checks that Graph serves each new version.
 - The start page is `{ "route": "/", "sections": [...] }`: its name and address do not change. A page whose blocks sit
   in rows and columns cannot be pulled into a spec (the command says so and leaves it alone): leave those to the editors.
+
+**Shared blocks: `yarn cms:share <page id>`.**
+
+- Turns the core blocks placed on an experience page into shared blocks and points the page at them. Only the `Std*`
+  blocks of the base (`cms/stdRegistry.ts`): a demo's own types (`site/blocks`), sections with rows and columns, and
+  blocks that are already shared stay as they are, and the command lists each with the reason. `<page id>` is the
+  page's content key (32 hex characters; dashes are fine).
+- `yarn cms:share <page id> --dry`, then without `--dry` (Marvin runs the real one). Each block goes into
+  `Shared blocks/<page name>` below `ASSET_BASE_FOLDER_ID`, named `<page> - <section>`; the section's style choices
+  stay on the page. The blocks are written and published before the page points at them, and their keys are derived,
+  so running it again reuses them.
+- Only from a published page with no newer draft (the new version is published). When the page has a spec, the spec
+  must be in sync first (`yarn cms:pages --dry` says "unchanged"); afterwards its shared sections carry `"shared"`,
+  `.cms-state.json` records the blocks, and `yarn cms:pages` writes their fields to the shared blocks (refusing, like
+  a page, a block an editor changed). Without a spec, `yarn cms:pages --pull <page id>` writes one afterwards.
+- One language per run: the default locale, or `--locale <code>`. The page's other languages keep their inline blocks.
 
 ### 2.5 Verify
 
@@ -234,6 +252,7 @@ deployed site".
 | `yarn site:check` | What the branch changed outside `site/`; fails if a shared CMS definition changed. Read only |
 | `yarn cms:assets [--dry]` | Uploads the images of `site/assets.json` |
 | `yarn cms:pages [--dry] [--pull <route>]` | Builds pages from `site/pages/*.json`; `--pull` writes a CMS page into a spec |
+| `yarn cms:share <page id> [--dry]` | Turns the core blocks on an experience page into shared blocks and points the page at them |
 | `yarn cms:align` | Compares the code's types with the CMS and lints them. Read only |
 | `yarn cms:push [--dry]` | Adds types the CMS lacks. Never changes an existing type, but re-sends every display template |
 | `yarn cms:bulk --spec <file> [--dry]` | Shared blocks in a folder from a spec (`scripts/specs/README.md`) |

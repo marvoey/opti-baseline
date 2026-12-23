@@ -41,7 +41,7 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
 
 - Never run `yarn cms:push`, `cms:bulk` or `cms:align --fix-allowed` from `main`. From `cleanup/*` only
   `yarn cms:push` is allowed (it adds missing types and never changes an existing one), and not with `--all`.
-  `cms:bulk`, `cms:pages`, `cms:assets` and `cms:align --fix-allowed` are refused on both (`--dry`, and
+  `cms:bulk`, `cms:pages`, `cms:assets`, `cms:share` and `cms:align --fix-allowed` are refused on both (`--dry`, and
   `cms:pages --pull`, only read, so they run anywhere). The scripts refuse; do not work around that.
 - Never change the CMS definition of a shared type from a demo: the keys, field names, field types or style
   choice keys of `Std*`, `Page`, `BlankExperience` and `RichTextBlock` (`contentType()` and
@@ -58,7 +58,8 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
 `yarn dev` (Turbopack), `yarn build`, `yarn test`, `npx tsc --noEmit`, `npx eslint .`,
 `yarn cms:align`, `yarn cms:push --dry`. Run the checks before you commit. For a demo: `yarn site:check` (files
 changed outside `site/`, shared definitions intact), `yarn brand:scan <url>` (a public page's colours, fonts, logo),
-`yarn cms:assets` and `yarn cms:pages` (images from `site/assets.json`, pages from `site/pages/*.json`; `--dry` first).
+`yarn cms:assets` and `yarn cms:pages` (images from `site/assets.json`, pages from `site/pages/*.json`; `--dry` first),
+`yarn cms:share <page id>` (a page's core blocks into shared blocks).
 PLAYBOOK.md has the formats.
 
 ## Content and routing, in one paragraph

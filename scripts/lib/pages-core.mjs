@@ -17,9 +17,18 @@
  *         "settings": { "background": "dark", "layout": "centered" },              // the display template's choices
  *         "template": "StdHeroStyles",                                             // default: <type>Styles
  *         "properties": { "Headline": "...", "PrimaryCta": { "url": "page:contact", "text": "Talk to us" },
- *                         "Image": "asset:hero" } }
+ *                         "Image": "asset:hero" } },
+ *       { "type": "StdCtaBand", "name": "Start today",
+ *         "shared": { "key": "<32 hex>", "name": "Home - Start today" },        // a shared block (yarn cms:share makes it)
+ *         "properties": { "Heading": "..." } }
  *     ]
  *   }
+ *
+ * A section with "shared" points at a shared block instead of holding its block: the page stores only the reference,
+ * and cms:pages writes the section's properties to the shared block itself (its own versions, published before the
+ * page). The block must already exist below ASSET_BASE_FOLDER_ID; yarn cms:share <page id> makes them and writes the
+ * "shared" keys into the spec. .cms-state.json records each shared block like a page, so an editor's change to it is
+ * refused the same way.
  *
  * Values are plain: text is text, a link is { url, text, target?, title? }, rich text is ONE html string, a list of
  * components is a list of objects. References: "asset:<id>" (an image of site/assets.json), "page:<route>" (a page of
@@ -57,7 +66,7 @@ export const segmentOf = (route) => route.slice(route.lastIndexOf('/') + 1);
 // ── The spec ────────────────────────────────────────────────────────────────────────────────────────────
 
 const PAGE_KEYS = new Set(['route', 'name', 'locale', 'parent', 'key', 'properties', 'sections']);
-const SECTION_KEYS = new Set(['type', 'name', 'template', 'settings', 'properties']);
+const SECTION_KEYS = new Set(['type', 'name', 'template', 'settings', 'properties', 'shared']);
 
 /**
  * The structure of one page spec (not its values: those are checked against the CMS definitions).
@@ -96,12 +105,23 @@ export function parsePageSpec(raw, defaultLocale = 'en') {
     }
     if (s.properties !== undefined && !isObj(s.properties)) problems.push(`${where} (${s.type}): "properties" must be an object`);
     if (s.template !== undefined && typeof s.template !== 'string') problems.push(`${where} (${s.type}): "template" must be a display template key`);
+    let shared = null;
+    if (s.shared !== undefined) {
+      const ok =
+        isObj(s.shared) &&
+        Object.keys(s.shared).every((k) => k === 'key' || k === 'name') &&
+        /^[0-9a-f]{32}$/i.test(normKey(s.shared.key)) &&
+        (s.shared.name === undefined || (typeof s.shared.name === 'string' && s.shared.name.trim() !== ''));
+      if (ok) shared = { key: normKey(s.shared.key), name: typeof s.shared.name === 'string' ? s.shared.name.trim() : null };
+      else problems.push(`${where} (${s.type}): "shared" must be { "key": "<32 hex>", "name": "..." } (the name is optional): the shared block this section shows`);
+    }
     sections.push({
       type: s.type,
       name: typeof s.name === 'string' && s.name.trim() ? s.name.trim() : String(s.type).replace(/^Std/, ''),
       template: s.template,
       settings: isObj(s.settings) ? s.settings : {},
       properties: isObj(s.properties) ? s.properties : {},
+      shared,
     });
   });
 
@@ -313,6 +333,7 @@ export function buildPage(spec, baseCtx) {
   const ctx = { ...baseCtx, problems: [], warnings: [], assetRefs: new Set(), pageRefs: new Set() };
   const where = `${spec.route === '' ? '/' : spec.route} [${spec.locale}]`;
   const nodes = [];
+  const blocks = [];
 
   spec.sections.forEach((s, i) => {
     const path = `sections[${i}] ${s.type}`;
@@ -332,11 +353,19 @@ export function buildPage(spec, baseCtx) {
     } else if (Object.keys(s.settings).length) {
       ctx.problems.push(`${path}: "settings" given, but ${s.type} has no display template ${tplKey}`);
     }
+    const properties = wrapProps(s.type, s.properties, path, ctx);
+    let component = { contentType: s.type, properties };
+    if (s.shared) {
+      // A shared block: the page only points at it, and the fields are written to the block (page.blocks).
+      if (blocks.some((b) => b.key === s.shared.key)) ctx.problems.push(`${path}: shared block ${s.shared.key} is used by another section of this page too`);
+      blocks.push({ key: s.shared.key, contentType: s.type, displayName: s.shared.name, properties, locale: spec.locale, route: spec.route, section: s.name });
+      component = { reference: `cms://content/${s.shared.key}` };
+    }
     nodes.push({
       nodeType: 'component',
       displayName: s.name,
       ...(displaySettings ? { displaySettings } : {}),
-      component: { contentType: s.type, properties: wrapProps(s.type, s.properties, path, ctx) },
+      component,
     });
   });
 
@@ -356,6 +385,7 @@ export function buildPage(spec, baseCtx) {
     composition: { nodeType: 'experience', layoutType: 'outline', nodes },
     assetRefs: ctx.assetRefs,
     pageRefs: ctx.pageRefs,
+    blocks,
   };
   return { problems: ctx.problems.map((p) => `${where}: ${p}`), warnings: ctx.warnings, page };
 }
@@ -408,21 +438,32 @@ export function hashPage(page) {
     .slice(0, 16);
 }
 
+/** The same for a shared block: its type, name and fields. The page's hash only holds the reference to it. */
+export function hashBlock(block) {
+  return createHash('sha256')
+    .update(stableStringify({ contentType: block.contentType, displayName: block.displayName ?? null, properties: block.properties }))
+    .digest('hex')
+    .slice(0, 16);
+}
+
 export const stateKey = (route, locale) => `${route === '' ? '/' : route}|${locale}`;
+export const blockStateKey = (key, locale) => `${normKey(key)}|${locale}`;
 
 export function parseState(text) {
   try {
     const s = JSON.parse(text);
-    if (isObj(s) && isObj(s.pages)) return { version: 1, pages: s.pages };
+    if (isObj(s) && isObj(s.pages)) return { version: 1, pages: s.pages, blocks: isObj(s.blocks) ? s.blocks : {} };
   } catch {
     /* no state yet, or not readable: start empty */
   }
-  return { version: 1, pages: {} };
+  return { version: 1, pages: {}, blocks: {} };
 }
 
+/** Sorted keys; "blocks" only when there are shared blocks, so a state file without them looks as it always did. */
 export function serialiseState(state) {
-  const pages = Object.fromEntries(Object.keys(state.pages).sort().map((k) => [k, state.pages[k]]));
-  return JSON.stringify({ version: 1, pages }, null, 2) + '\n';
+  const sorted = (obj) => Object.fromEntries(Object.keys(obj ?? {}).sort().map((k) => [k, obj[k]]));
+  const blocks = sorted(state.blocks);
+  return JSON.stringify({ version: 1, pages: sorted(state.pages), ...(Object.keys(blocks).length ? { blocks } : {}) }, null, 2) + '\n';
 }
 
 // ── What to do with a page ──────────────────────────────────────────────────────────────────────────────
@@ -472,6 +513,22 @@ export function decidePage({ existing, recorded, hash, force = false, shouldPubl
   return update('overwriting existing content (--force)');
 }
 
+/**
+ * Decides what cms:pages does with one shared block, like decidePage. Differences: a block that does not exist is
+ * `missing` (cms:pages does not make shared blocks; yarn cms:share does), and a block cms:pages has no record of is
+ * refused unless `force`, whatever it holds.
+ * Returns { action, reason }: missing | add-locale | update | update-draft | publish | unchanged | refuse.
+ */
+export function decideBlock({ existing, recorded, hash, force = false, shouldPublish = true }) {
+  if (!existing) return { action: 'missing', reason: 'not in the CMS: yarn cms:share <page id> makes shared blocks' };
+  if (!existing.latest) return { action: 'add-locale', reason: 'the shared block exists, but not in this language' };
+  if (!recorded && !force) {
+    return { action: 'refuse', reason: 'cms:pages has no record of this shared block. yarn cms:pages --pull <page> records it; --force overwrites it' };
+  }
+  if (!recorded) return { action: existing.latest.status === 'draft' || existing.latest.status === 'ready' ? 'update-draft' : 'update', reason: 'overwriting the shared block (--force)' };
+  return decidePage({ existing, recorded, hash, force, shouldPublish });
+}
+
 // ── The reverse: a CMS page as a spec ───────────────────────────────────────────────────────────────────
 
 /**
@@ -514,8 +571,9 @@ export function unwrapProps(props, maps) {
 
 /**
  * The top-level nodes of a stored composition as spec sections. A node either holds its component inline or points at
- * a separate content item (what the editor leaves behind when it saves a page); `resolved` maps such keys to
- * { contentType, properties }. Anything other than a component (sections with rows and columns) cannot be written
+ * a separate content item (a shared block, or what the editor leaves behind when it saves a page); `resolved` maps
+ * such keys to { contentType, properties, shared?, displayName? }. With `shared` (a block in this site's asset folder)
+ * the section keeps pointing at it: "shared": { key, name }. Anything other than a component (sections with rows and columns) cannot be written
  * as a spec: it is returned in `unsupported`, and the pull is refused rather than lose it.
  */
 export function nodesToSections(nodes, resolved, maps) {
@@ -527,6 +585,7 @@ export function nodesToSections(nodes, resolved, maps) {
       continue;
     }
     let component = node.component;
+    let sharedKey = null;
     if (component?.reference) {
       const key = String(component.reference).replace(/^cms:\/\/content\//, '').toLowerCase();
       component = resolved.get(key);
@@ -534,6 +593,8 @@ export function nodesToSections(nodes, resolved, maps) {
         unsupported.push(`node ${i + 1} "${node.displayName ?? ''}" points at ${key}, which could not be read`);
         continue;
       }
+      // A shared block of this site stays a shared section; anything else the page points at is written inline.
+      if (component.shared) sharedKey = key;
     }
     if (!component?.contentType) {
       unsupported.push(`node ${i + 1} "${node.displayName ?? ''}" has no component`);
@@ -544,6 +605,7 @@ export function nodesToSections(nodes, resolved, maps) {
       type: component.contentType,
       ...(node.displayName ? { name: node.displayName } : {}),
       ...(tpl && tpl !== `${component.contentType}Styles` ? { template: tpl } : {}),
+      ...(sharedKey ? { shared: { key: sharedKey, ...(component.displayName ? { name: component.displayName } : {}) } } : {}),
       ...(node.displaySettings?.settings && Object.keys(node.displaySettings.settings).length ? { settings: node.displaySettings.settings } : {}),
       properties: unwrapProps(component.properties, maps),
     });
