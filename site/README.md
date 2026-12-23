@@ -12,6 +12,8 @@ merges without conflicts.
 | `fonts.ts` | Typefaces |
 | `overrides.ts` | Replace the header, the top bar, the footer or the 404 message with your own component (keep them in `components/`) |
 | `blocks/` | This demo's own content types and their React components |
+| `assets.json` | The demo's images, each a file in the repo or a URL, used in pages as `asset:<id>`. `yarn cms:assets` uploads them |
+| `pages/` | The demo's pages as JSON specs (`yarn cms:pages`), and `.cms-state.json`, what the last run stored (commit it). Formats: `PLAYBOOK.md`, step 2.4 |
 
 Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico`.
 
@@ -34,6 +36,9 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
    missing for the languages enabled in the CMS, and errors such as a misspelled key.
 6. **`overrides.ts`**: only when a part needs a different structure, not just different words or colours.
 7. **`blocks/`**: your own content types. See the header of `blocks/index.ts`.
+8. **`assets.json` and `pages/`**: the content. Map each section of a page to a core block, write the page as a
+   spec, `yarn cms:assets --dry`, `yarn cms:pages --dry`, then without `--dry`. `yarn site:check` says what the
+   branch changed outside this folder.
 
 ## Rules
 

@@ -90,11 +90,15 @@ cloning it again. Each branch can be checked out in only one folder at a time.
 
 ## Building the replica
 
-The full pipeline (Site Recon agent, CMS Block Architect agent, CMS Page Builder and Verifier agent)
-is in the `/site-replica` Mark skill. The scripts it relies on:
+How a demo is rebranded and built with Mark (rebrand first, then pages from the core blocks) is in
+`PLAYBOOK.md`. The scripts it relies on:
 
 | Command | What it does |
 |---|---|
+| `yarn brand:scan <url>` | Reads a public page's HTML and CSS and reports its colours, fonts, logo, icons, links and headlines (`--download <dir>` saves the logo, favicon and social image). Read only. |
+| `yarn site:check` | Lists what this branch changed outside `site/`, and fails if the CMS definition of a shared type changed. Read only. |
+| `yarn cms:assets` | Uploads the images listed in `site/assets.json` into the site's asset folder (`--dry` first). |
+| `yarn cms:pages` | Builds and publishes pages from `site/pages/*.json`, checked against the live types first (`--dry` first). Refuses to overwrite a page an editor changed; `--pull <route>` turns a CMS page into a spec. |
 | `yarn cms:align` | Compares `cms/*.tsx` with the live content types and lints them. Read only. `--fix-allowed` adds your types to lists such as `Page > Content` (union only, never removes). |
 | `yarn cms:push` | Pushes content types that are missing from the CMS (`--dry` first). Never updates existing ones. |
 | `yarn cms:bulk --spec scripts/specs/<file>.json` | Creates, updates and publishes shared blocks from a spec (`--dry` first). See `scripts/specs/README.md`. |

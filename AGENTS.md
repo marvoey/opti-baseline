@@ -40,10 +40,13 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
 
 - Never run `yarn cms:push`, `cms:bulk` or `cms:align --fix-allowed` from `main`. From `cleanup/*` only
   `yarn cms:push` is allowed (it adds missing types and never changes an existing one), and not with `--all`.
-  `cms:bulk` and `cms:align --fix-allowed` are refused on both. The scripts refuse; do not work around that.
+  `cms:bulk`, `cms:pages`, `cms:assets` and `cms:align --fix-allowed` are refused on both (`--dry`, and
+  `cms:pages --pull`, only read, so they run anywhere). The scripts refuse; do not work around that.
 - Never change the CMS definition of a shared type from a demo: the keys, field names, field types or style
   choice keys of `Std*`, `Page`, `BlankExperience` and `RichTextBlock` (`contentType()` and
-  `displayTemplate()` in `cms/`). Render code may change; definitions may not.
+  `displayTemplate()` in `cms/`). Render code may change; definitions may not. The definitions are pinned in
+  `tests/fixtures/sharedTypes.json`: `yarn site:check` compares a demo with the copy its base had when it was cut
+  and fails on any difference. A deliberate, additive change in the base: `yarn site:check --update-snapshot`.
 - Prefix a demo's content type keys with `SITE_PREFIX` (from `.env`). Never narrow a shared type's
   allowed-types list: other demos depend on it.
 - Run `yarn cms:align` (read-only) before `cms:push`. Push a new block **before** running the site,
@@ -52,7 +55,10 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
 ## Commands
 
 `yarn dev` (Turbopack), `yarn build`, `yarn test`, `npx tsc --noEmit`, `npx eslint .`,
-`yarn cms:align`, `yarn cms:push --dry`. Run the checks before you commit.
+`yarn cms:align`, `yarn cms:push --dry`. Run the checks before you commit. For a demo: `yarn site:check` (files
+changed outside `site/`, shared definitions intact), `yarn brand:scan <url>` (a public page's colours, fonts, logo),
+`yarn cms:assets` and `yarn cms:pages` (images from `site/assets.json`, pages from `site/pages/*.json`; `--dry` first).
+PLAYBOOK.md has the formats.
 
 ## Content and routing, in one paragraph
 

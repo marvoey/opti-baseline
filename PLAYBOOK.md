@@ -8,7 +8,7 @@ its own. Read `AGENTS.md` too: it has the repo rules this playbook relies on.
 
 - Mark Desktop with the demo's git worktree attached. Commands run in PowerShell on Windows, natively
   (no WSL). The shell has internet access; the Mark sandbox does not.
-- It always starts with a rebrand: *"rebrand the code to match &lt;url&gt;"*. That step writes nothing to the
+- It always starts with a rebrand: *"rebrand the code to match [url]"*. That step writes nothing to the
   CMS. Marvin checks the look on localhost before any content is built.
 - Then a back-and-forth conversation builds out the demo: page by page, mapping each section to a core
   block, changing render code where the brand needs it, and adding a new type only when nothing fits.
@@ -37,17 +37,27 @@ its own. Read `AGENTS.md` too: it has the repo rules this playbook relies on.
 2. `.env` exists and has `SITE_BRANCH` (equal to the checked-out branch), `SITE_PREFIX`, `PORT`,
    `DEPLOYED_URL`, `HOME_PAGE_CONTENT_ID` (the site's start page) and `ASSET_BASE_FOLDER_ID` (its asset
    folder). If not, stop and ask: this is not a site worktree.
-3. A new site is created by `yarn site:new` from the main checkout (the hub), never from a site worktree.
-   Until `cleanup/v2` is merged into `main`, add `--from cleanup/v2`. Run `--dry` first and ask Marvin before
-   the real run. See README.md, "Spin up a new demo".
+3. A new site is created by `yarn site:new` (`yarn site:new:local` for a site that only runs on this machine), never
+   from a site worktree. Run it from a checkout of the base that has the v2 scripts: the hub once `cleanup/v2` is
+   merged into `main`, until then the `cleanup/v2` worktree (the hub's copy of the script is still the old one).
+   Until the merge add `--from cleanup/v2`. Run `--dry` first and ask Marvin before the real run. See README.md,
+   "Spin up a new demo".
 
-## 1. Rebrand: "rebrand the code to match &lt;url&gt;"
+## 1. Rebrand: "rebrand the code to match [url]"
 
-1. **Measure, don't estimate.** Fetch the page and its stylesheets with Node from the worktree (`fetch`, a
-   browser user agent). Collect: colours by frequency and the CSS custom properties, `@font-face` names,
-   `<title>`, meta description, `theme-color`, `og:image`, favicons, and the header logo (inline SVG or
-   `<img>`). Screenshots and web-reading tools drift on colours and drop `<link>` attributes; the raw HTML
-   and CSS win. *(Planned: `yarn brand:scan <url>` does this in one command.)*
+1. **Measure, don't estimate.** Run `yarn brand:scan <url> --download $env:TEMP\brand` from the worktree. It reads the
+   page's HTML and all its stylesheets with Node and prints about 70 lines: the title and description; the colours (a
+   suggested darkest, primary, accent and surface, the named CSS variables, the most used brand colours and neutrals);
+   the body, heading and mono fonts and where each is loaded from; the logo candidates, the favicon and the og:image;
+   the header and footer links; the headlines. `--download` saves the best logo, favicon and og image as
+   `scan-logo.*`, `scan-favicon.*` and `scan-og.*` (outside the repo: copy what you use into `public/`). `--json`
+   prints everything, with the inline svg.
+   - The suggested colours are a starting point, not an answer: check them against the table. The primary has to be
+     readable on white; a site that is mostly grey has no primary (the report says so: tell Marvin).
+   - "The page is built in the browser" means the colours and fonts are still right but the links and headlines may be
+     missing: ask Marvin for the menu and the footer. "Blocked (HTTP 403)": ask for the brand colours, the fonts and
+     the logo file instead; do not try to get round it.
+   - Screenshots and web-reading tools drift on colours and drop `<link>` attributes: the raw HTML and CSS win.
 2. **Edit the brand files:**
    - `site/site.config.ts`: name, title, description, logo (`logoSrc`), top bar and footer links, header
      button, `brandColor`, `ogImage`. Text can be a per-language map.
@@ -59,9 +69,10 @@ its own. Read `AGENTS.md` too: it has the repo rules this playbook relies on.
    - Social image: `yarn og:image --logo public/<logo> --bg "#ffffff" --bar "#<darkest>" --accent "#<accent>"`.
    - `site/messages/` only if the base wording does not suit the brand.
    - Header, top bar, footer or 404 *structure*: `site/overrides.ts` with components in `site/components/`.
-3. **Check:** `yarn typecheck`, `yarn lint`, `yarn test`. Start `yarn dev` if it is not running (port from
-   `.env`) and confirm `/` answers 200 with the new title and logo. *(Planned: `yarn site:check` lists what
-   the branch changed outside `site/`.)*
+3. **Check:** `yarn typecheck`, `yarn lint`, `yarn test` and `yarn site:check`. The last one lists every file the
+   branch changed outside `site/`, `public/` and the favicon (information: be able to say why each is needed) and
+   fails if the CMS definition of a shared type changed or a type of the demo's own lacks the `SITE_PREFIX`. Start
+   `yarn dev` if it is not running (port from `.env`) and confirm `/` answers 200 with the new title and logo.
 4. **Report and wait.** Tell Marvin what changed and what to look at. Flag logos, fonts and images as
    placeholders (licensing) before external use. Do not start step 2 until he is happy with the look.
 
@@ -112,18 +123,52 @@ Keep new one-off types to a minimum, and agree each one with Marvin first.
 
 ### 2.4 Images and pages
 
-*(Planned: `yarn cms:assets` uploads the images listed in `site/assets.json`; `yarn cms:pages` builds pages from
-`site/pages/<page>.json`, checks every value against the live types in a dry run, publishes a batch, waits once,
-refuses to overwrite a page that was changed in the CMS unless `--force`, and `--pull` turns a CMS page back into
-its file. Until then, use a small idempotent script outside the repo, following the shapes below.)*
+Both are files in `site/`, applied with a command, dry run first. One mistake anywhere means nothing is written, so a
+batch is never half done.
 
-- **Images:** upload every image as `ImageMedia` (never hotlink) into a subfolder of `ASSET_BASE_FOLDER_ID`,
-  with deterministic keys, and publish each. Alt text lives on the block (`ImageAlt`).
-- **Pages:** the homepage is an update of the start page (`HOME_PAGE_CONTENT_ID`); other pages are
-  `BlankExperience` children with a `routeSegment` and a descriptive display name. Set `MetaTitle` and
-  `MetaDescription`.
-- **Dry run first**, against the live content type and display template definitions, so an unknown field or a
-  wrong choice key fails before anything is written. Then create a draft, read it back, publish.
+**Images: `site/assets.json`, then `yarn cms:assets`.**
+
+```json
+{ "folder": "Home",
+  "images": [
+    { "id": "hero", "file": "public/hero.jpg", "name": "Hero photo" },
+    { "id": "card-1", "url": "https://example.com/a.jpg", "folder": "Cards" } ] }
+```
+
+- An image is a `file` (a path in the repo) or a `url`, with a lowercase `id` such as `hero-1`. A page uses it as `"asset:hero"`.
+- `yarn cms:assets --dry`, then `yarn cms:assets`. It uploads each image as `ImageMedia` into a subfolder of
+  `ASSET_BASE_FOLDER_ID` and publishes it. It refuses a file that is not an image by its content (a login page saved
+  as `.jpg`). An image that exists is left alone; `--replace --only <id>` uploads a new version of it. Never hotlink.
+- Alt text is not on the image: it is the block's `ImageAlt`.
+
+**Pages: `site/pages/<name>.json`, then `yarn cms:pages`.**
+
+```json
+{ "route": "pricing", "name": "Pricing", "properties": { "MetaTitle": "Pricing | Acme", "MetaDescription": "..." },
+  "sections": [
+    { "type": "StdHero", "settings": { "background": "dark", "layout": "centered" },
+      "properties": { "Headline": "Simple pricing", "PrimaryCta": { "url": "page:contact", "text": "Talk to us" }, "Image": "asset:hero" } },
+    { "type": "StdFaq", "properties": { "Heading": "Questions", "Items": [ { "Question": "Why?", "Answer": "<p>Because.</p>" } ] } } ] }
+```
+
+- `route` is the path below the start page: `"/"` is the start page itself, `"solutions/retail"` is nested (its parent
+  must exist or be in the same run). `name` is the page's name in the CMS. `properties` are the page's own fields
+  (`MetaTitle`, `MetaDescription`, `HideFromMenu`, ...). A section is a block (`type`) with `settings` (the style
+  choices of its display template, such as `background`) and `properties` (its fields, named as in the catalog above).
+- Values are plain: text is text, a link is `{ "url", "text", "target"? }`, a list of items is a list of objects, rich
+  text is **one** HTML string with no line breaks. References: `asset:<id>`, `page:<route>` (`page:/` is the start page)
+  or `cms://content/<key>`. Link to the site's own pages with `page:`: a plain `/path` resolves on the CMS's default site.
+- `yarn cms:pages --dry` checks every value against the live content types and styles (an unknown field, a wrong
+  shape, a style choice that does not exist, a missing image) and prints the plan for each page: create, update,
+  unchanged or refused. `yarn cms:pages` then writes parents first, publishes, reads each page back and remembers the
+  version in `site/pages/.cms-state.json` (commit it with the specs).
+- **An editor's changes are safe.** A page changed in the CMS since the last run is refused, with the version and who
+  made it. `yarn cms:pages --pull <route>` writes the CMS page into its spec file, so you continue from the editor's
+  version; `--force` overwrites it on purpose. The start page, which `site:new` leaves empty, is taken over on the first run.
+- Pages are only read or written below this site's start page. `--no-publish` leaves drafts. `--wait` waits once (90 s)
+  after publishing and checks that Graph serves each new version.
+- The start page is `{ "route": "/", "sections": [...] }`: its name and address do not change. A page whose blocks sit
+  in rows and columns cannot be pulled into a spec (the command says so and leaves it alone): leave those to the editors.
 
 ### 2.5 Verify
 
@@ -137,7 +182,7 @@ its file. Until then, use a small idempotent script outside the repo, following 
 Page URLs, versions, counts (blocks, images), warnings, the licensing note, and anything "not verified on the
 deployed site".
 
-## CMS REST shapes (until `cms:pages` exists)
+## CMS REST shapes (reference: `cms:assets` and `cms:pages` send these for you)
 
 - Property values are wrapped: `{ "Prop": { "value": ... } }`. Link: `{ "value": { "url", "text", "target", "title" } }`.
   Rich text: `{ "value": { "html": "<p>...</p>" } }`, one continuous HTML string. An image: the string
@@ -161,6 +206,10 @@ deployed site".
 | `yarn dev` | Dev server on the `.env` port |
 | `yarn typecheck`, `yarn lint`, `yarn test` | Checks to run before reporting or committing |
 | `yarn og:image` | Social image from the logo and brand colours |
+| `yarn brand:scan <url> [--download <dir>]` | Colours, fonts, logo, links and headlines of a public page. Read only |
+| `yarn site:check` | What the branch changed outside `site/`; fails if a shared CMS definition changed. Read only |
+| `yarn cms:assets [--dry]` | Uploads the images of `site/assets.json` |
+| `yarn cms:pages [--dry] [--pull <route>]` | Builds pages from `site/pages/*.json`; `--pull` writes a CMS page into a spec |
 | `yarn cms:align` | Compares the code's types with the CMS and lints them. Read only |
 | `yarn cms:push [--dry]` | Adds types the CMS lacks. Never changes an existing one |
 | `yarn cms:bulk --spec <file> [--dry]` | Shared blocks in a folder from a spec (`scripts/specs/README.md`) |
