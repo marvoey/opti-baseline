@@ -1,0 +1,168 @@
+# Playbook: rebrand and build a demo with Mark (v2)
+
+How a demo is made from this base. Mark reads this file at the start of every session: the personal
+`/site-replica` skill points here, because Mark Desktop does not load a repo's `AGENTS.md` or skills on
+its own. Read `AGENTS.md` too: it has the repo rules this playbook relies on.
+
+## How a session runs
+
+- Mark Desktop with the demo's git worktree attached. Commands run in PowerShell on Windows, natively
+  (no WSL). The shell has internet access; the Mark sandbox does not.
+- It always starts with a rebrand: *"rebrand the code to match &lt;url&gt;"*. That step writes nothing to the
+  CMS. Marvin checks the look on localhost before any content is built.
+- Then a back-and-forth conversation builds out the demo: page by page, mapping each section to a core
+  block, changing render code where the brand needs it, and adding a new type only when nothing fits.
+
+## Standing rules
+
+- **Never deploy** to verify anything, and never ask for a deploy. Verify with the local dev server, the
+  CMS and Graph. A deployed site that has not caught up is "not verified on the deployed site", nothing more.
+- **Commit only when Marvin says "commit"**, only the files of that change. Never push, merge, tag,
+  stash or reset unless he asks. He may commit between steps: re-read `git status`, `git log -3` and the
+  file itself before a step that depends on earlier work.
+- **One CMS instance is shared by every demo.** Never change the CMS definition of a shared type from a
+  demo: the keys, field names, field types or style choice keys of `Std*`, `Page`, `BlankExperience` or
+  `RichTextBlock`. Never touch another demo's types, pages, folders or CMS application, and never change
+  which application is the default.
+- **Every page is a `BlankExperience`.** The shared `Page` type stays as it is.
+- **If a script refuses to run** (the branch guard in `scripts/lib/cms-api.mjs`), you are in the wrong
+  folder or branch. Do not work around it.
+- **Ask before** anything that creates or deletes CMS objects outside the normal page build: `yarn site:new`,
+  `yarn cms:push`, deleting content.
+- Keep throwaway helper scripts outside the repo (for example in `%TEMP%`) and delete them when done.
+
+## 0. Check the worktree
+
+1. `git status`, `git log -3`. Note anything uncommitted that is not yours and leave it alone.
+2. `.env` exists and has `SITE_BRANCH` (equal to the checked-out branch), `SITE_PREFIX`, `PORT`,
+   `DEPLOYED_URL`, `HOME_PAGE_CONTENT_ID` (the site's start page) and `ASSET_BASE_FOLDER_ID` (its asset
+   folder). If not, stop and ask: this is not a site worktree.
+3. A new site is created by `yarn site:new` from the main checkout (the hub), never from a site worktree.
+   Until `cleanup/v2` is merged into `main`, add `--from cleanup/v2`. Run `--dry` first and ask Marvin before
+   the real run. See README.md, "Spin up a new demo".
+
+## 1. Rebrand: "rebrand the code to match &lt;url&gt;"
+
+1. **Measure, don't estimate.** Fetch the page and its stylesheets with Node from the worktree (`fetch`, a
+   browser user agent). Collect: colours by frequency and the CSS custom properties, `@font-face` names,
+   `<title>`, meta description, `theme-color`, `og:image`, favicons, and the header logo (inline SVG or
+   `<img>`). Screenshots and web-reading tools drift on colours and drop `<link>` attributes; the raw HTML
+   and CSS win. *(Planned: `yarn brand:scan <url>` does this in one command.)*
+2. **Edit the brand files:**
+   - `site/site.config.ts`: name, title, description, logo (`logoSrc`), top bar and footer links, header
+     button, `brandColor`, `ogImage`. Text can be a per-language map.
+   - `site/theme.css`: the `--color-blue-50` to `--color-blue-950` ramp (`blue-950` darkest, used by the
+     header and footer; `blue-800` primary, used by links and buttons), named brand tokens, `--radius-button`.
+     Set `brandColor` in `site.config.ts` to the primary hex.
+   - `site/fonts.ts`: the closest Google font for each licensed face. Say which you substituted.
+   - `public/`: the logo (and an on-dark version if the header is dark). `app/favicon.ico`: the site's favicon.
+   - Social image: `yarn og:image --logo public/<logo> --bg "#ffffff" --bar "#<darkest>" --accent "#<accent>"`.
+   - `site/messages/` only if the base wording does not suit the brand.
+   - Header, top bar, footer or 404 *structure*: `site/overrides.ts` with components in `site/components/`.
+3. **Check:** `yarn typecheck`, `yarn lint`, `yarn test`. Start `yarn dev` if it is not running (port from
+   `.env`) and confirm `/` answers 200 with the new title and logo. *(Planned: `yarn site:check` lists what
+   the branch changed outside `site/`.)*
+4. **Report and wait.** Tell Marvin what changed and what to look at. Flag logos, fonts and images as
+   placeholders (licensing) before external use. Do not start step 2 until he is happy with the look.
+
+## 2. Build the demo (a conversation)
+
+### 2.1 Map sections to core blocks first
+
+For each page Marvin names: list its sections in order with their copy, CTAs, images and repeating lists.
+Then map each section to a core block. The core blocks cover the sections most demos need:
+
+| Block | Use for | Fields | Style settings |
+|---|---|---|---|
+| `StdHero` | Page header: headline, text, CTAs, image or video | Eyebrow, Headline, HeadlineHighlight, Subtext, PrimaryCta, SecondaryCta, Image, ImageAlt, VideoUrl | background; layout (imageRight, imageLeft, textOnly, centered, fullBleed); height (standard, compact, tall) |
+| `StdCtaBand` | A call-to-action strip | Eyebrow, Heading, Body, PrimaryCta, SecondaryCta | background; align |
+| `StdCardGrid` | Cards with image, tag, title, text, link | Eyebrow, Heading, Intro, Cards[] (Image, ImageAlt, Tag, Title, Text, Link) | background; columns; align |
+| `StdFeatureList` | Features or benefits, optional icon image | Eyebrow, Heading, Intro, Items[] (Image, ImageAlt, Title, Text, Link) | background; columns; align |
+| `StdFaq` | Questions and answers | Eyebrow, Heading, Intro, Items[] (Question, Answer as rich text) | background; align |
+
+Shared choice keys: background `light`, `muted`, `brand`, `dark`; columns `col2`, `col3`, `col4`; align
+`left`, `center`. Every block also has `BlockWidth`. Exact definitions: `cms/Std<Name>.tsx`; the pinned field
+list: `tests/fixtures/stdFields.json`. `StdHero` and `StdCtaBand` can also sit inside a section; the others
+go straight into the page outline.
+
+Tell Marvin the mapping, including the sections that do not fit, before building.
+
+### 2.2 Make the blocks look like the brand
+
+- **Preferred:** override the look in this demo. Copy the core component into `site/blocks/`, change it, and
+  list it under the same key in the `resolver` in `site/blocks/index.ts`. Same field names, so the content
+  does not change.
+- **Allowed:** editing the render code in `cms/Std*.tsx` directly, or other base code, when the brand needs it.
+  Leave the `contentType()` and `displayTemplate()` definitions exactly as they are.
+- One `h1` per page (the hero headline); every other block heading is an `h2`.
+
+### 2.3 When no core block fits
+
+Keep new one-off types to a minimum, and agree each one with Marvin first.
+
+- **A missing field on a core block:** add it once in the base, on `cleanup/v2` (later `main`), never only in
+  a demo. Fields are only ever added. This is a base change: ask first.
+- **A section only this brand has:** a new type in `site/blocks/` (see the header of `site/blocks/index.ts`).
+  Its key starts with `SITE_PREFIX`. Rules: no `next/*` or `lucide-react` imports in the file (the CMS command
+  line bundles it); a type with any array property is `sectionEnabled` only; set `mayContainTypes: []`;
+  `isLocalized: true` on text, rich text and links.
+- **Before the site uses a new type:** `yarn cms:align` (0 lint errors), `yarn cms:push --dry`, ask, then
+  `yarn cms:push`, then `yarn cms:align` again (in sync). A type the CMS lacks makes Graph reject every page
+  query. `cms:push` only adds types; changing an existing one needs a targeted update: ask first.
+
+### 2.4 Images and pages
+
+*(Planned: `yarn cms:assets` uploads the images listed in `site/assets.json`; `yarn cms:pages` builds pages from
+`site/pages/<page>.json`, checks every value against the live types in a dry run, publishes a batch, waits once,
+refuses to overwrite a page that was changed in the CMS unless `--force`, and `--pull` turns a CMS page back into
+its file. Until then, use a small idempotent script outside the repo, following the shapes below.)*
+
+- **Images:** upload every image as `ImageMedia` (never hotlink) into a subfolder of `ASSET_BASE_FOLDER_ID`,
+  with deterministic keys, and publish each. Alt text lives on the block (`ImageAlt`).
+- **Pages:** the homepage is an update of the start page (`HOME_PAGE_CONTENT_ID`); other pages are
+  `BlankExperience` children with a `routeSegment` and a descriptive display name. Set `MetaTitle` and
+  `MetaDescription`.
+- **Dry run first**, against the live content type and display template definitions, so an unknown field or a
+  wrong choice key fails before anything is written. Then create a draft, read it back, publish.
+
+### 2.5 Verify
+
+- Wait about 90 seconds after a publish before the first check, and never poll in a loop: a lookup during
+  Graph's indexing delay can pin the old version until the page is published again.
+- `yarn cms:e2e --wait 120 --no-refs` against the local dev server. Check images with a Graph query.
+- If a page is still stale while a fresh Graph query shows the new version, republish it once and wait.
+
+### 2.6 Report
+
+Page URLs, versions, counts (blocks, images), warnings, the licensing note, and anything "not verified on the
+deployed site".
+
+## CMS REST shapes (until `cms:pages` exists)
+
+- Property values are wrapped: `{ "Prop": { "value": ... } }`. Link: `{ "value": { "url", "text", "target", "title" } }`.
+  Rich text: `{ "value": { "html": "<p>...</p>" } }`, one continuous HTML string. An image: the string
+  `cms://content/<key>`. Array of components: `{ "value": [ { "properties": { "Prop": { "value": ... } } } ] }`.
+- A page: `POST /v1/content` with `{ key, contentType: "BlankExperience", container, initialVersion: { displayName,
+  locale, routeSegment, properties, composition: { nodeType: "experience", layoutType: "outline", nodes } } }`.
+  Each section node: `{ nodeType: "component", displaySettings: { displayTemplate: "<Type>Styles", settings: { ... } },
+  component: { contentType, properties } }`.
+- Content is created as a draft; publish with `POST /v1/content/{key}/versions/{version}:publish` (retry if the
+  new version briefly 404s). Published versions are immutable: create a new version or PATCH the open draft.
+  Every PATCH needs `Content-Type: application/merge-patch+json`.
+- `ImageMedia` upload: multipart `POST /v1/content` with a `content` part (`key`, `contentType: "ImageMedia"`,
+  `container`, `initialVersion: { displayName }`) and a `file` part with a filename that has the extension.
+- Folders (`SysContentFolder`) are not localized: create them without a locale. Internal links must be
+  `cms://content/<key>` (a link to `/` resolves to another site's page). The schema: `yarn schema:pull`.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `yarn dev` | Dev server on the `.env` port |
+| `yarn typecheck`, `yarn lint`, `yarn test` | Checks to run before reporting or committing |
+| `yarn og:image` | Social image from the logo and brand colours |
+| `yarn cms:align` | Compares the code's types with the CMS and lints them. Read only |
+| `yarn cms:push [--dry]` | Adds types the CMS lacks. Never changes an existing one |
+| `yarn cms:bulk --spec <file> [--dry]` | Shared blocks in a folder from a spec (`scripts/specs/README.md`) |
+| `yarn cms:e2e [--wait 120 --no-refs]` | Checks every published page of this site, rendered on the local dev server |
+| `yarn messages:check` | UI text missing or misspelled for the languages enabled in the CMS |

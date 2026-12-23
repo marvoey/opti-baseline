@@ -37,8 +37,9 @@ Images go in `public/` (logo, `og-default.jpg`); the favicon is `app/favicon.ico
 
 ## Rules
 
-- Edit only `site/**`, `public/**` and `.env`. If something cannot be changed from here, change the base
-  once, in a separate commit on the baseline branch, so every demo gets it.
+- Change `site/**`, `public/**` and `.env` first. A demo may change base code when the brand needs it, but
+  never a shared type's CMS definition (keys, field names and types, style choice keys in `cms/`). Something
+  every demo should get goes into the base once, in a separate commit on the baseline branch.
 - `site.config.ts` and `messages/` are plain data (client components read them): no components, no
   imports except types.
 - Text in `site.config.ts` is the same in every language when it is a string, and follows the page's

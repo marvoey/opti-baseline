@@ -2,8 +2,9 @@
 
 This repo is the base for Optimizely CMS (SaaS) demo sites: Next.js 16, Optimizely Graph, Tailwind 4.
 Each demo is a branch cut from it. The rules below keep a baseline update mergeable into every demo.
+How a demo is rebranded and built with Mark, step by step: `PLAYBOOK.md`.
 
-## A demo edits only `site/**`
+## A demo changes `site/**` first
 
 | To change | Edit |
 |---|---|
@@ -15,8 +16,10 @@ Each demo is a branch cut from it. The rules below keep a baseline update mergea
 | The demo's own content types | `site/blocks/` (see its `index.ts`) |
 
 Images go in `public/`, secrets and ids in `.env`. Everything else (`app/`, `lib/`, `cms/`, `scripts/`,
-`proxy.ts`, `next.config.ts`) is the shared base: do not edit it for a demo. If a demo needs something
-the base cannot do, change the base in its own commit on the baseline branch. The app reads `site/`
+`proxy.ts`, `next.config.ts`) is the shared base. Prefer `site/`: restyle a core block by overriding it in
+`site/blocks/index.ts` rather than editing `cms/`. A demo may still change base code when the brand needs it
+(a block's render code, the chrome), but never a shared type's CMS definition (see CMS safety). Something
+every demo should get goes into the base once, in its own commit on the baseline branch. The app reads `site/`
 in seven places only (six code imports and the theme import in `app/globals.css`);
 `tests/siteBoundary.test.ts` enforces that. More in `site/README.md`.
 
@@ -38,6 +41,9 @@ steps). A type registered there that the CMS lacks makes Graph reject every page
 - Never run `yarn cms:push`, `cms:bulk` or `cms:align --fix-allowed` from `main`. From `cleanup/*` only
   `yarn cms:push` is allowed (it adds missing types and never changes an existing one), and not with `--all`.
   `cms:bulk` and `cms:align --fix-allowed` are refused on both. The scripts refuse; do not work around that.
+- Never change the CMS definition of a shared type from a demo: the keys, field names, field types or style
+  choice keys of `Std*`, `Page`, `BlankExperience` and `RichTextBlock` (`contentType()` and
+  `displayTemplate()` in `cms/`). Render code may change; definitions may not.
 - Prefix a demo's content type keys with `SITE_PREFIX` (from `.env`). Never narrow a shared type's
   allowed-types list: other demos depend on it.
 - Run `yarn cms:align` (read-only) before `cms:push`. Push a new block **before** running the site,
