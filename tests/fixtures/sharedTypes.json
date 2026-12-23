@@ -1,0 +1,569 @@
+{
+  "types": {
+    "BlankExperience": {
+      "baseType": "_experience",
+      "mayContain": [
+        "*"
+      ],
+      "properties": {
+        "Author": {
+          "type": "string"
+        },
+        "CanonicalUrl": {
+          "type": "url"
+        },
+        "DateModified": {
+          "type": "dateTime"
+        },
+        "DatePublished": {
+          "type": "dateTime"
+        },
+        "FaqItems": {
+          "type": "json",
+          "localized": true
+        },
+        "HideFromMenu": {
+          "type": "boolean"
+        },
+        "HowToDescription": {
+          "type": "string",
+          "localized": true
+        },
+        "HowToName": {
+          "type": "string",
+          "localized": true
+        },
+        "HowToSteps": {
+          "type": "json",
+          "localized": true
+        },
+        "Keywords": {
+          "type": "string",
+          "localized": true
+        },
+        "MetaDescription": {
+          "type": "string",
+          "localized": true
+        },
+        "MetaTitle": {
+          "type": "string",
+          "localized": true
+        },
+        "OgImageUrl": {
+          "type": "url"
+        },
+        "RobotsDirectives": {
+          "type": "string"
+        },
+        "SpeakableSelectors": {
+          "type": "string"
+        },
+        "ogimage": {
+          "type": "contentReference"
+        }
+      }
+    },
+    "BlankSection": {
+      "baseType": "_section",
+      "properties": {}
+    },
+    "Page": {
+      "baseType": "_page",
+      "mayContain": [
+        "*"
+      ],
+      "properties": {
+        "Author": {
+          "type": "string"
+        },
+        "CanonicalUrl": {
+          "type": "url"
+        },
+        "Content": {
+          "type": "array",
+          "localized": true,
+          "items": "content"
+        },
+        "DateModified": {
+          "type": "dateTime"
+        },
+        "DatePublished": {
+          "type": "dateTime"
+        },
+        "FaqItems": {
+          "type": "json",
+          "localized": true
+        },
+        "HowToDescription": {
+          "type": "string",
+          "localized": true
+        },
+        "HowToName": {
+          "type": "string",
+          "localized": true
+        },
+        "HowToSteps": {
+          "type": "json",
+          "localized": true
+        },
+        "Keywords": {
+          "type": "string",
+          "localized": true
+        },
+        "MetaDescription": {
+          "type": "string",
+          "localized": true
+        },
+        "MetaTitle": {
+          "type": "string",
+          "localized": true
+        },
+        "OgImageUrl": {
+          "type": "url"
+        },
+        "RobotsDirectives": {
+          "type": "string"
+        },
+        "SpeakableSelectors": {
+          "type": "string"
+        }
+      }
+    },
+    "RichTextBlock": {
+      "baseType": "_component",
+      "behaviors": [
+        "elementEnabled",
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "Audience": {
+          "type": "string"
+        },
+        "Body": {
+          "type": "richText",
+          "localized": true
+        },
+        "Domain": {
+          "type": "string"
+        },
+        "Geo": {
+          "type": "string"
+        },
+        "Intent": {
+          "type": "string"
+        }
+      }
+    },
+    "StdCardGrid": {
+      "baseType": "_component",
+      "behaviors": [
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "BlockWidth": {
+          "type": "string",
+          "localized": true,
+          "enum": [
+            "full",
+            "medium",
+            "narrow"
+          ]
+        },
+        "Cards": {
+          "type": "array",
+          "items": "component:StdCardItem"
+        },
+        "Eyebrow": {
+          "type": "string",
+          "localized": true
+        },
+        "Heading": {
+          "type": "string",
+          "localized": true
+        },
+        "Intro": {
+          "type": "string",
+          "localized": true
+        }
+      }
+    },
+    "StdCardItem": {
+      "baseType": "_component",
+      "mayContain": [],
+      "properties": {
+        "Image": {
+          "type": "contentReference",
+          "allowed": [
+            "_image"
+          ]
+        },
+        "ImageAlt": {
+          "type": "string",
+          "localized": true
+        },
+        "Link": {
+          "type": "link",
+          "localized": true
+        },
+        "Tag": {
+          "type": "string",
+          "localized": true
+        },
+        "Text": {
+          "type": "string",
+          "localized": true
+        },
+        "Title": {
+          "type": "string",
+          "localized": true
+        }
+      }
+    },
+    "StdCtaBand": {
+      "baseType": "_component",
+      "behaviors": [
+        "elementEnabled",
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "BlockWidth": {
+          "type": "string",
+          "localized": true,
+          "enum": [
+            "full",
+            "medium",
+            "narrow"
+          ]
+        },
+        "Body": {
+          "type": "string",
+          "localized": true
+        },
+        "Eyebrow": {
+          "type": "string",
+          "localized": true
+        },
+        "Heading": {
+          "type": "string",
+          "localized": true
+        },
+        "PrimaryCta": {
+          "type": "link",
+          "localized": true
+        },
+        "SecondaryCta": {
+          "type": "link",
+          "localized": true
+        }
+      }
+    },
+    "StdFaq": {
+      "baseType": "_component",
+      "behaviors": [
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "BlockWidth": {
+          "type": "string",
+          "localized": true,
+          "enum": [
+            "full",
+            "medium",
+            "narrow"
+          ]
+        },
+        "Eyebrow": {
+          "type": "string",
+          "localized": true
+        },
+        "Heading": {
+          "type": "string",
+          "localized": true
+        },
+        "Intro": {
+          "type": "string",
+          "localized": true
+        },
+        "Items": {
+          "type": "array",
+          "items": "component:StdFaqItem"
+        }
+      }
+    },
+    "StdFaqItem": {
+      "baseType": "_component",
+      "mayContain": [],
+      "properties": {
+        "Answer": {
+          "type": "richText",
+          "localized": true
+        },
+        "Question": {
+          "type": "string",
+          "localized": true
+        }
+      }
+    },
+    "StdFeatureItem": {
+      "baseType": "_component",
+      "mayContain": [],
+      "properties": {
+        "Image": {
+          "type": "contentReference",
+          "allowed": [
+            "_image"
+          ]
+        },
+        "ImageAlt": {
+          "type": "string",
+          "localized": true
+        },
+        "Link": {
+          "type": "link",
+          "localized": true
+        },
+        "Text": {
+          "type": "string",
+          "localized": true
+        },
+        "Title": {
+          "type": "string",
+          "localized": true
+        }
+      }
+    },
+    "StdFeatureList": {
+      "baseType": "_component",
+      "behaviors": [
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "BlockWidth": {
+          "type": "string",
+          "localized": true,
+          "enum": [
+            "full",
+            "medium",
+            "narrow"
+          ]
+        },
+        "Eyebrow": {
+          "type": "string",
+          "localized": true
+        },
+        "Heading": {
+          "type": "string",
+          "localized": true
+        },
+        "Intro": {
+          "type": "string",
+          "localized": true
+        },
+        "Items": {
+          "type": "array",
+          "items": "component:StdFeatureItem"
+        }
+      }
+    },
+    "StdHero": {
+      "baseType": "_component",
+      "behaviors": [
+        "elementEnabled",
+        "sectionEnabled"
+      ],
+      "mayContain": [],
+      "properties": {
+        "BlockWidth": {
+          "type": "string",
+          "localized": true,
+          "enum": [
+            "full",
+            "medium",
+            "narrow"
+          ]
+        },
+        "Eyebrow": {
+          "type": "string",
+          "localized": true
+        },
+        "Headline": {
+          "type": "string",
+          "localized": true
+        },
+        "HeadlineHighlight": {
+          "type": "string",
+          "localized": true
+        },
+        "Image": {
+          "type": "contentReference",
+          "allowed": [
+            "_image"
+          ]
+        },
+        "ImageAlt": {
+          "type": "string",
+          "localized": true
+        },
+        "PrimaryCta": {
+          "type": "link",
+          "localized": true
+        },
+        "SecondaryCta": {
+          "type": "link",
+          "localized": true
+        },
+        "Subtext": {
+          "type": "string",
+          "localized": true
+        },
+        "VideoUrl": {
+          "type": "url"
+        }
+      }
+    }
+  },
+  "templates": {
+    "StdCardGridStyles": {
+      "contentType": "StdCardGrid",
+      "isDefault": true,
+      "settings": {
+        "align": {
+          "editor": "select",
+          "choices": [
+            "center",
+            "left"
+          ]
+        },
+        "background": {
+          "editor": "select",
+          "choices": [
+            "brand",
+            "dark",
+            "light",
+            "muted"
+          ]
+        },
+        "columns": {
+          "editor": "select",
+          "choices": [
+            "col2",
+            "col3",
+            "col4"
+          ]
+        }
+      }
+    },
+    "StdCtaBandStyles": {
+      "contentType": "StdCtaBand",
+      "isDefault": true,
+      "settings": {
+        "align": {
+          "editor": "select",
+          "choices": [
+            "center",
+            "left"
+          ]
+        },
+        "background": {
+          "editor": "select",
+          "choices": [
+            "brand",
+            "dark",
+            "light",
+            "muted"
+          ]
+        }
+      }
+    },
+    "StdFaqStyles": {
+      "contentType": "StdFaq",
+      "isDefault": true,
+      "settings": {
+        "align": {
+          "editor": "select",
+          "choices": [
+            "center",
+            "left"
+          ]
+        },
+        "background": {
+          "editor": "select",
+          "choices": [
+            "brand",
+            "dark",
+            "light",
+            "muted"
+          ]
+        }
+      }
+    },
+    "StdFeatureListStyles": {
+      "contentType": "StdFeatureList",
+      "isDefault": true,
+      "settings": {
+        "align": {
+          "editor": "select",
+          "choices": [
+            "center",
+            "left"
+          ]
+        },
+        "background": {
+          "editor": "select",
+          "choices": [
+            "brand",
+            "dark",
+            "light",
+            "muted"
+          ]
+        },
+        "columns": {
+          "editor": "select",
+          "choices": [
+            "col2",
+            "col3",
+            "col4"
+          ]
+        }
+      }
+    },
+    "StdHeroStyles": {
+      "contentType": "StdHero",
+      "isDefault": true,
+      "settings": {
+        "background": {
+          "editor": "select",
+          "choices": [
+            "brand",
+            "dark",
+            "light",
+            "muted"
+          ]
+        },
+        "height": {
+          "editor": "select",
+          "choices": [
+            "compact",
+            "standard",
+            "tall"
+          ]
+        },
+        "layout": {
+          "editor": "select",
+          "choices": [
+            "centered",
+            "fullBleed",
+            "imageLeft",
+            "imageRight",
+            "textOnly"
+          ]
+        }
+      }
+    }
+  }
+}

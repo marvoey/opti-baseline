@@ -77,7 +77,22 @@ const script = (name: string) => readFileSync(join(process.cwd(), 'scripts', nam
 
 test('only cms:push opts into cleanup/* writes, and never with --all (which would overwrite shared types)', () => {
   assert.match(script('cms-push.mjs'), /allowCleanup:\s*!ALL_MODE/);
-  for (const other of ['cms-bulk.mjs', 'cms-align.mjs', 'cms-e2e.mjs', 'site-new.mjs']) {
+  for (const other of ['cms-bulk.mjs', 'cms-align.mjs', 'cms-e2e.mjs', 'site-new.mjs', 'cms-pages.mjs', 'cms-assets.mjs']) {
     assert.doesNotMatch(script(other), /allowCleanup/, `${other} must stay refused on cleanup/*`);
+  }
+});
+
+test('cms:pages and cms:assets write only from a site worktree: the guard runs before anything, and there is no way around it', () => {
+  // A dry run and --pull only read, so they may run anywhere; every real write goes through the guard.
+  assert.match(script('cms-pages.mjs'), /assertSiteContext\(\{\s*write:\s*!DRY && !PULL/);
+  assert.match(script('cms-assets.mjs'), /assertSiteContext\(\{\s*write:\s*!DRY/);
+  for (const name of ['cms-pages.mjs', 'cms-assets.mjs']) {
+    assert.doesNotMatch(script(name), /allowMain|allow-main/, `${name} has no switch to write from the baseline branch`);
+  }
+});
+
+test('brand:scan and site:check never reach the CMS: they read a public site and git', () => {
+  for (const name of ['brand-scan.mjs', 'site-check.ts']) {
+    assert.doesNotMatch(script(name), /createCms|OPTIMIZELY_CMS_CLIENT|\.post\(|\.patch\(|\.del\(/, `${name} must stay read only`);
   }
 });

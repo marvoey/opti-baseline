@@ -1,0 +1,335 @@
+{
+  "key": "36967aa6a971eea6bba9113facedbb52",
+  "locale": "en",
+  "version": "2932",
+  "contentType": "BlankExperience",
+  "displayName": "Std blocks test",
+  "published": "2026-12-22T19:43:52.3520775+00:00",
+  "status": "previous",
+  "routeSegment": "std-blocks",
+  "lastModified": "2026-12-22T19:43:52.3520775+00:00",
+  "composition": {
+    "id": "36967aa6-a971-eea6-bba9-113facedbb52",
+    "displayName": "Std blocks test",
+    "nodeType": "experience",
+    "layoutType": "outline",
+    "nodes": [
+      {
+        "id": "96fd0311-617e-4b4a-abd9-181d0ccb43ba",
+        "displayName": "Hero",
+        "nodeType": "component",
+        "displaySettings": {
+          "displayTemplate": "StdHeroStyles",
+          "settings": {
+            "background": "dark",
+            "layout": "centered",
+            "height": "standard"
+          }
+        },
+        "component": {
+          "contentType": "StdHero",
+          "properties": {
+            "Eyebrow": {
+              "value": "Std library"
+            },
+            "Headline": {
+              "value": "Five shared blocks,"
+            },
+            "HeadlineHighlight": {
+              "value": "one page"
+            },
+            "Subtext": {
+              "value": "This page uses every block of the Std core library: hero, feature list, card grid, FAQ and call-to-action band."
+            },
+            "PrimaryCta": {
+              "value": {
+                "url": "https://example.com/primary",
+                "text": "Primary button"
+              }
+            },
+            "SecondaryCta": {
+              "value": {
+                "url": "https://example.com/secondary",
+                "target": "_blank",
+                "text": "Secondary button"
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "f40676e8-f809-4223-b727-baa02c8b2bda",
+        "displayName": "Feature list",
+        "nodeType": "component",
+        "displaySettings": {
+          "displayTemplate": "StdFeatureListStyles",
+          "settings": {
+            "background": "light",
+            "columns": "col3",
+            "align": "left"
+          }
+        },
+        "component": {
+          "contentType": "StdFeatureList",
+          "properties": {
+            "Eyebrow": {
+              "value": "Why a shared library"
+            },
+            "Heading": {
+              "value": "Highlights in a grid"
+            },
+            "Intro": {
+              "value": "Short highlights with a title, a text and an optional link."
+            },
+            "Items": {
+              "value": [
+                {
+                  "properties": {
+                    "Image": {},
+                    "ImageAlt": {},
+                    "Title": {
+                      "value": "One set of fields"
+                    },
+                    "Text": {
+                      "value": "Every demo uses the same field names, so content moves between demos."
+                    },
+                    "Link": {
+                      "value": {
+                        "url": "https://example.com/fields",
+                        "text": "See the fields"
+                      }
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "Image": {},
+                    "ImageAlt": {},
+                    "Title": {
+                      "value": "Looks follow the theme"
+                    },
+                    "Text": {
+                      "value": "Colours come from the site theme, so a demo re-skins every block without touching code."
+                    },
+                    "Link": {}
+                  }
+                },
+                {
+                  "properties": {
+                    "Image": {},
+                    "ImageAlt": {},
+                    "Title": {
+                      "value": "Additive only"
+                    },
+                    "Text": {
+                      "value": "Fields are added, never renamed or removed, so published pages keep working."
+                    },
+                    "Link": {
+                      "value": {
+                        "url": "https://example.com/rules",
+                        "target": "_blank",
+                        "text": "Read the rules"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "a52bbdf1-1820-43aa-848b-e463fed654b3",
+        "displayName": "Card grid",
+        "nodeType": "component",
+        "displaySettings": {
+          "displayTemplate": "StdCardGridStyles",
+          "settings": {
+            "background": "muted",
+            "columns": "col3",
+            "align": "left"
+          }
+        },
+        "component": {
+          "contentType": "StdCardGrid",
+          "properties": {
+            "Eyebrow": {
+              "value": "Cards"
+            },
+            "Heading": {
+              "value": "Cards that link"
+            },
+            "Intro": {
+              "value": "The whole card is one click target."
+            },
+            "Cards": {
+              "value": [
+                {
+                  "properties": {
+                    "Image": {},
+                    "ImageAlt": {},
+                    "Tag": {
+                      "value": "Guide"
+                    },
+                    "Title": {
+                      "value": "Card with link text"
+                    },
+                    "Text": {
+                      "value": "The link text is shown, and the whole card is clickable."
+                    },
+                    "Link": {
+                      "value": {
+                        "url": "https://example.com/one",
+                        "text": "Read the guide"
+                      }
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "Image": {},
+                    "ImageAlt": {},
+                    "Tag": {
+                      "value": "News"
+                    },
+                    "Title": {
+                      "value": "The title is the link"
+                    },
+                    "Text": {
+                      "value": "No link text, so the title becomes the link."
+                    },
+                    "Link": {
+                      "value": {
+                        "url": "https://example.com/two"
+                      }
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "Image": {},
+                    "ImageAlt": {},
+                    "Tag": {
+                      "value": "Plain"
+                    },
+                    "Title": {
+                      "value": "Card without a link"
+                    },
+                    "Text": {
+                      "value": "No link at all: plain text."
+                    },
+                    "Link": {}
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "bc65ba29-0a95-4cd7-aaee-290f32c0f682",
+        "displayName": "FAQ",
+        "nodeType": "component",
+        "displaySettings": {
+          "displayTemplate": "StdFaqStyles",
+          "settings": {
+            "background": "light",
+            "align": "left"
+          }
+        },
+        "component": {
+          "contentType": "StdFaq",
+          "properties": {
+            "Eyebrow": {
+              "value": "FAQ"
+            },
+            "Heading": {
+              "value": "Questions and answers"
+            },
+            "Intro": {
+              "value": "Each answer opens in place and needs no script."
+            },
+            "Items": {
+              "value": [
+                {
+                  "properties": {
+                    "Question": {
+                      "value": "Does this need JavaScript?"
+                    },
+                    "Answer": {
+                      "value": {
+                        "html": "<p>No. It uses the browser's own <strong>details</strong> element.</p>"
+                      }
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "Question": {
+                      "value": "Can an answer have formatting?"
+                    },
+                    "Answer": {
+                      "value": {
+                        "html": "<p>Yes: <em>emphasis</em>, links and lists.</p><ul><li>One</li><li>Two</li></ul>"
+                      }
+                    }
+                  }
+                },
+                {
+                  "properties": {
+                    "Question": {
+                      "value": "Are all answers in the page?"
+                    },
+                    "Answer": {
+                      "value": {
+                        "html": "<p>Yes, so search engines can read them.</p>"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "50e65a15-030d-47de-b842-b1eabb92258b",
+        "displayName": "CTA band",
+        "nodeType": "component",
+        "displaySettings": {
+          "displayTemplate": "StdCtaBandStyles",
+          "settings": {
+            "background": "brand",
+            "align": "center"
+          }
+        },
+        "component": {
+          "contentType": "StdCtaBand",
+          "properties": {
+            "Eyebrow": {
+              "value": "Next step"
+            },
+            "Heading": {
+              "value": "Build a page with these blocks"
+            },
+            "Body": {
+              "value": "Pick a block in Visual Builder, fill in the fields and choose its style."
+            },
+            "PrimaryCta": {
+              "value": {
+                "url": "https://example.com/start",
+                "text": "Get started"
+              }
+            },
+            "SecondaryCta": {
+              "value": {
+                "url": "https://example.com/docs",
+                "text": "Read the docs"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}
