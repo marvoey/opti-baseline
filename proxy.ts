@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { LOCALE_SEGMENTS } from '@/lib/locales';
 import { isAdminAuthorized, isAdminConfigured } from '@/lib/adminAuth';
+import { readFxConfig } from '@/lib/fx/config';
+import { FX_PATH_HEADER, FX_VISITOR_COOKIE, FX_VISITOR_HEADER, FX_VISITOR_MAX_AGE, visitorFromCookie } from '@/lib/fx/visitor';
 
 /**
  * Next.js 16 Proxy (the replacement for Middleware) — locale clean-URLs for the
@@ -20,6 +22,10 @@ import { isAdminAuthorized, isAdminConfigured } from '@/lib/adminAuth';
  *
  * CMS-first routing: every path flows to the CMS catch-all. Adding a new CMS
  * page therefore needs no change here.
+ *
+ * Feature Experimentation (only when OPTIMIZELY_FX_SDK_KEY is set): every CMS page request gets the
+ * visitor's FX user ID (a first-party cookie, created on the first visit) and the public path as request
+ * headers, for lib/fx/decide.ts. Setting a cookie is not data fetching, so this stays routing only.
  */
 
 const DEFAULT_LOCALE = process.env.OPTIMIZELY_DEFAULT_LOCALE || 'en';
@@ -27,6 +33,32 @@ const DEFAULT_LOCALE = process.env.OPTIMIZELY_DEFAULT_LOCALE || 'en';
 // lib/locales.generated.ts (refreshed by `yarn dev` / `yarn build`, or `yarn gen:locales`). The default
 // locale serves clean URLs, so it has no segment here.
 const KNOWN_LOCALE_SEGMENTS = LOCALE_SEGMENTS;
+// Read once, like DEFAULT_LOCALE: FX on or off for the life of the server.
+const FX_ENABLED = readFxConfig() !== null;
+
+/**
+ * Pass a CMS page request on (rewritten or not), with the FX visitor headers when FX is on. A browser's
+ * own values for those headers are overwritten, and a new visitor gets the cookie on the response.
+ */
+function toPage(request: NextRequest, rewriteTo?: URL): NextResponse {
+  if (!FX_ENABLED) return rewriteTo ? NextResponse.rewrite(rewriteTo) : NextResponse.next();
+  const visitor = visitorFromCookie(request.cookies.get(FX_VISITOR_COOKIE)?.value);
+  const headers = new Headers(request.headers);
+  headers.set(FX_VISITOR_HEADER, visitor.id);
+  headers.set(FX_PATH_HEADER, request.nextUrl.pathname);
+  const init = { request: { headers } };
+  const response = rewriteTo ? NextResponse.rewrite(rewriteTo, init) : NextResponse.next(init);
+  if (visitor.isNew) {
+    response.cookies.set(FX_VISITOR_COOKIE, visitor.id, {
+      httpOnly: true,
+      sameSite: 'lax',
+      secure: request.nextUrl.protocol === 'https:',
+      path: '/',
+      maxAge: FX_VISITOR_MAX_AGE,
+    });
+  }
+  return response;
+}
 
 function firstSegment(pathname: string): string {
   return pathname.split('/')[1] ?? '';
@@ -62,13 +94,13 @@ export function proxy(request: NextRequest) {
 
   // A non-default known locale is already present → leave it; [locale] is populated.
   if (KNOWN_LOCALE_SEGMENTS.includes(seg)) {
-    return NextResponse.next();
+    return toPage(request);
   }
 
   // Clean CMS path with no locale → rewrite into the default locale so [locale] is set.
   //   /vb-demo → /en/vb-demo
   const rewritten = `/${DEFAULT_LOCALE}${pathname}`;
-  return NextResponse.rewrite(new URL(rewritten + search, request.url));
+  return toPage(request, new URL(rewritten + search, request.url));
 }
 
 export const config = {
