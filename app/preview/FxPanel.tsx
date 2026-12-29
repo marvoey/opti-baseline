@@ -4,8 +4,15 @@ import { isPageTypename } from '@/lib/fx/previewFlag';
 import FxPanelClient from './FxPanelClient';
 import { FxPanelHint } from './FxPanelView';
 
+/** What FxPanel shows for this content: the panel, the setup hint, or nothing. See FxPanel. */
+export function fxPanelMode(typename: string): 'panel' | 'hint' | null {
+  if (!isPageTypename(typename)) return null;
+  if (readFxManageConfig()) return 'panel';
+  return process.env.NODE_ENV === 'development' && readFxConfig() ? 'hint' : null;
+}
+
 /**
- * The "Create FX test" panel at the bottom left of the CMS preview. Server component: it only decides
+ * The "Create FX test" panel, in the preview's top bar (PreviewToolbar). Server component: it only decides
  * whether to show anything.
  *
  *   - Pages only (not blocks or media).
@@ -15,12 +22,10 @@ import { FxPanelHint } from './FxPanelView';
  * /preview is only opened by the CMS, so editors see this and visitors never do.
  */
 export default function FxPanel({ params, typename }: { params: PreviewParams; typename: string }) {
-  if (!isPageTypename(typename)) return null;
-  const manage = readFxManageConfig();
-  if (!manage) {
-    if (process.env.NODE_ENV !== 'development' || !readFxConfig()) return null;
-    return <FxPanelHint problems={fxManageProblems()} />;
-  }
+  const mode = fxPanelMode(typename);
+  if (mode === 'hint') return <FxPanelHint problems={fxManageProblems()} />;
+  const manage = mode === 'panel' ? readFxManageConfig() : null;
+  if (!manage) return null;
   return (
     <FxPanelClient
       environment={manage.environment}

@@ -14,9 +14,10 @@ import {
 } from '@/lib/preview';
 import { resolveSite } from '@/lib/site';
 import SiteChrome from '../_components/SiteChrome';
-import FxPanel from './FxPanel';
+import FxPanel, { fxPanelMode } from './FxPanel';
 import PreviewMessage from './PreviewMessage';
 import PreviewNotice from './PreviewNotice';
+import PreviewToolbar from './PreviewToolbar';
 
 // Preview is always per-request (preview tokens, draft versions): never cached.
 export const dynamic = 'force-dynamic';
@@ -94,30 +95,35 @@ async function Page({ searchParams }: Props) {
   const locale = previewLocale([content?._metadata?.locale, firstParam(params.loc)], LOCALES, DEFAULT_LOCALE_ENTRY);
   const site = await resolveSite();
 
+  // The preview-only tools, all in one bar above the site header (see PreviewToolbar for why it is not floating).
+  const shown = problem ? null : content;
+  const fxPanel = shown && fxPanelMode(shown.__typename) ? <FxPanel params={previewParams} typename={shown.__typename} /> : null;
+  const localLink = relativePath ? (
+    <a
+      href={`http://localhost:${port}${relativePath}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-block rounded-md border border-gray-300 bg-white px-2.5 py-1 font-medium text-gray-700 hover:bg-gray-50 transition-colors"
+    >
+      Open on localhost:{port}
+    </a>
+  ) : null;
+
   return (
     <div lang={locale.key} className="contents">
+      <PreviewToolbar
+        start={fxPanel}
+        end={localLink}
+        notice={BRIDGE.notice ? <PreviewNotice {...BRIDGE.notice} /> : null}
+      />
       <SiteChrome site={site} locale={locale}>
         {BRIDGE.injectorSrc && <Script src={BRIDGE.injectorSrc} strategy="afterInteractive" />}
         <NextPreviewComponent cmsUrl={BRIDGE.cmsUrl} />
         {problem || !content ? (
           <PreviewMessage {...(problem ?? { title: 'Nothing to preview', detail: 'The CMS returned no content.' })} />
         ) : (
-          <>
-            {relativePath && (
-              <a
-                href={`http://localhost:${port}${relativePath}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="fixed top-3 right-3 z-[9999] rounded-md border border-gray-200 bg-white px-2.5 py-1 text-xs font-medium text-gray-700 shadow-md hover:bg-gray-100 transition-colors"
-              >
-                Open on localhost:{port}
-              </a>
-            )}
-            <OptimizelyComponent content={content} />
-            <FxPanel params={previewParams} typename={content.__typename} />
-          </>
+          <OptimizelyComponent content={content} />
         )}
-        {BRIDGE.notice && <PreviewNotice {...BRIDGE.notice} />}
       </SiteChrome>
     </div>
   );
