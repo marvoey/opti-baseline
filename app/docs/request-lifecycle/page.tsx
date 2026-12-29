@@ -50,14 +50,16 @@ const steps: WalkthroughStep[] = [
       It looks at the first part of the path. <strong>/en/…</strong> is redirected to the clean URL.
       <strong> /fr/…</strong> (another known language) is let through. Anything else, like
       <code> /vb-demo</code>, is <strong>rewritten</strong> to <code>/en/vb-demo</code>: the page is chosen
-      as if that was the URL, but the browser still shows <code>/vb-demo</code>.
+      as if that was the URL, but the browser still shows <code>/vb-demo</code>. The last two outcomes both end in
+      <code> toPage</code>, defined just above: it passes the request on and, only when Feature Experimentation is
+      switched on, first gives the visitor an ID (a cookie) that the page uses to pick what to show them.
     </>,
     'proxy.ts',
-    { start: 'export function proxy', end: 'NextResponse.rewrite' },
+    { start: 'export function proxy', end: 'return toPage(request, new URL' },
     [
       { start: 'if (seg === DEFAULT_LOCALE)', end: 'NextResponse.redirect' },
-      { start: 'KNOWN_LOCALE_SEGMENTS.includes(seg)', end: 'NextResponse.next()' },
-      { start: 'const rewritten', end: 'NextResponse.rewrite' },
+      { start: 'KNOWN_LOCALE_SEGMENTS.includes(seg)', end: 'return toPage(request);' },
+      { start: 'const rewritten', end: 'return toPage(request, new URL' },
     ],
   ),
   step(
