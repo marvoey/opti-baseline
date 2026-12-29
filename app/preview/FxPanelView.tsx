@@ -4,6 +4,9 @@ import type { PanelResult } from '@/lib/fx/previewFlag';
  * What the FX panel in the CMS preview shows. Plain markup with no hooks, so it can be tested: the client
  * component (FxPanelClient.tsx) holds the state and the buttons' actions. No CMS editing attributes: on-page
  * editing never sees it. English only, like PreviewNotice: this is an editor tool, not site content.
+ *
+ * Pinned to the TOP left, like the "Open on localhost" link: the CMS editor can stretch the preview iframe to the
+ * full height of the page and scroll around it, so a panel pinned to the bottom ended up at the very end of the page.
  */
 
 export type FxPanelViewProps = {
@@ -53,7 +56,7 @@ export default function FxPanelView({ result, pending, open, environment, onTogg
   return (
     <aside
       data-fx-panel=""
-      className="fixed bottom-3 left-3 z-[9999] max-w-sm rounded-md border border-gray-300 bg-white text-xs text-gray-800 shadow-lg"
+      className="fixed top-3 left-3 z-[9999] max-w-sm rounded-md border border-gray-300 bg-white text-xs text-gray-800 shadow-lg"
     >
       <button
         type="button"
@@ -158,7 +161,7 @@ export function FxPanelHint({ problems }: { problems: readonly string[] }) {
   return (
     <aside
       data-fx-panel=""
-      className="fixed bottom-3 left-3 z-[9999] max-w-sm rounded-md border border-gray-300 bg-white px-3 py-2 text-xs text-gray-700 shadow-lg"
+      className="fixed top-3 left-3 z-[9999] max-w-sm rounded-md border border-gray-300 bg-white px-3 py-2 text-xs text-gray-700 shadow-lg"
     >
       <p className="font-semibold">FX test button is off</p>
       <p className="mt-1">{problems.join('; ')}. Add them to .env (see .env.example) and restart the dev server.</p>
