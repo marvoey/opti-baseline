@@ -5,6 +5,7 @@ import type { Locale } from '@/lib/locales';
 import { reportWarning, traced, withReporting } from '@/lib/monitoring';
 import { isPreviewNotFound } from '@/lib/preview';
 import type { Site } from '@/lib/site';
+import { readFxConfig } from '@/lib/fx/config';
 
 /**
  * The one place the app reads content from Optimizely Graph.
@@ -30,6 +31,8 @@ export type CmsContent = {
     displayName?: string | null;
     types?: string[];
     url?: { default?: string | null } | null;
+    /** The CMS content variation this item is, or empty for the original. */
+    variation?: string | null;
   };
   [property: string]: unknown;
 };
@@ -61,13 +64,16 @@ export async function findPage(
   site: Pick<Site, 'origin' | 'defaultLocale'>,
   locale: Pick<Locale, 'key' | 'routeSegment'>,
   slug: readonly string[],
+  options: { variations?: boolean } = {},
 ): Promise<CmsContent | null> {
   const host = site.origin;
   const cleanPath = slug.length ? `/${slug.join('/')}/` : '/';
   const isDefault = locale.key === site.defaultLocale;
   const prefixedPath = `/${isDefault ? locale.key : locale.routeSegment}${cleanPath}`;
-  const atPath = async (path: string): Promise<CmsContent | null> =>
-    ((await client.getContentByPath(path, { host })) ?? [])[0] ?? null;
+  const atPath = async (path: string): Promise<CmsContent | null> => {
+    if (!options.variations) return ((await client.getContentByPath(path, { host })) ?? [])[0] ?? null;
+    return withVariations((await client.getContentByPath(path, { host, variation: { include: 'ALL' } })) ?? []);
+  };
 
   if (isDefault) return (await atPath(cleanPath)) ?? (await atPath(prefixedPath));
 
@@ -87,6 +93,31 @@ export async function findPage(
   return (translation as CmsContent | null) ?? defaultPage;
 }
 
+// The CMS variations fetched along with a page (see withVariations). A WeakMap keeps them off the content
+// object, which goes to <OptimizelyComponent> as it is.
+const variationsByPage = new WeakMap<CmsContent, CmsContent[]>();
+
+/**
+ * From the items Graph returns for a path with `variation: { include: ALL }`: the original (the item with
+ * no variation), with the variations remembered for pageVariations(). A path with only variations and no
+ * published original is null, as it is without variations: a variation is never shown by accident.
+ */
+function withVariations(items: CmsContent[]): CmsContent | null {
+  const original = items.find((item) => !item._metadata?.variation) ?? null;
+  const variations = items.filter((item) => item._metadata?.variation);
+  if (original && variations.length) variationsByPage.set(original, variations);
+  return original;
+}
+
+/**
+ * The CMS variations of a page that getPage fetched with it. Empty when variations were not asked for
+ * (Feature Experimentation is off), the page has none, or it was found by key (an untranslated page's
+ * translation: the SDK's key lookup has no variation option).
+ */
+export function pageVariations(page: CmsContent): CmsContent[] {
+  return variationsByPage.get(page) ?? [];
+}
+
 /** Graph's answer when a query names a locale it has no content in: `Value "fr" does not exist in "Locales" enum.` */
 function isUnknownGraphLocale(err: unknown): boolean {
   return err instanceof Error && /does not exist in "Locales" enum/.test(err.message);
@@ -94,7 +125,14 @@ function isUnknownGraphLocale(err: unknown): boolean {
 
 // React cache compares arguments by identity, so the cached function takes plain strings.
 const loadPage = cache(
-  (origin: string | undefined, defaultLocale: string, localeKey: string, routeSegment: string, slugPath: string) =>
+  (
+    origin: string | undefined,
+    defaultLocale: string,
+    localeKey: string,
+    routeSegment: string,
+    slugPath: string,
+    variations: boolean,
+  ) =>
     // A failed read is logged with the page it was for, then thrown on to the error page.
     withReporting('content.page', { path: slugPath ? `/${slugPath}/` : '/', locale: localeKey, host: origin }, () =>
       findPage(
@@ -102,13 +140,19 @@ const loadPage = cache(
         { origin, defaultLocale },
         { key: localeKey, routeSegment },
         slugPath ? slugPath.split('/') : [],
+        { variations },
       ),
     ),
 );
 
-/** The page for a locale and slug on a site, or null. See findPage. */
+/**
+ * The page for a locale and slug on a site, or null. See findPage. With Feature Experimentation on
+ * (OPTIMIZELY_FX_SDK_KEY set), the page's CMS variations come along in the same query (pageVariations);
+ * which one a visitor sees is decided in lib/fx/pageVariation.ts.
+ */
 export function getPage(site: Site, locale: Locale, slug: readonly string[]): Promise<CmsContent | null> {
-  return loadPage(site.origin, site.defaultLocale, locale.key, locale.routeSegment, slug.join('/'));
+  const variations = readFxConfig() !== null;
+  return loadPage(site.origin, site.defaultLocale, locale.key, locale.routeSegment, slug.join('/'), variations);
 }
 
 // ── Language versions of a page (hreflang)
@@ -155,6 +199,41 @@ const loadPageVersions = cache((key: string) =>
 /** Every published language version of a page, for its hreflang links. Empty when the lookup fails. */
 export function getPageVersions(key: string): Promise<PageVersion[]> {
   return loadPageVersions(key);
+}
+
+// ── CMS variations of a page (the FX panel in /preview) ──
+
+const VARIATION_NAMES_QUERY = /* GraphQL */ `
+  query PageVariationNames($key: String!) {
+    _Content(
+      where: { _metadata: { key: { eq: $key }, status: { eq: "Published" } } }
+      variation: { include: ALL }
+      limit: 100
+    ) {
+      items {
+        _metadata {
+          variation
+        }
+      }
+    }
+  }
+`;
+
+/**
+ * The names of a page's published CMS variations (any language), each once, sorted. The original page has
+ * no variation name and is left out.
+ */
+export async function findVariationNames(client: GraphReader, key: string): Promise<string[]> {
+  const data = (await client.request(VARIATION_NAMES_QUERY, { key })) as
+    | { _Content?: { items?: { _metadata?: { variation?: string | null } | null }[] } }
+    | undefined;
+  const names = (data?._Content?.items ?? []).map((item) => item._metadata?.variation?.trim() ?? '').filter(Boolean);
+  return [...new Set(names)].sort();
+}
+
+/** See findVariationNames. Not cached: the preview panel wants what was published a moment ago. */
+export function getVariationNames(key: string): Promise<string[]> {
+  return withReporting('content.variations', { key }, () => findVariationNames(getClient(), key));
 }
 
 // ── Navigation ───────────────────────────────────────────────────────────────

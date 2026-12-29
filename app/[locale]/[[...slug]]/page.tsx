@@ -6,6 +6,7 @@ import { DEFAULT_LOCALE, LOCALES, localeFromSegment } from '@/lib/locales';
 import { t } from '@/lib/i18n/t';
 import { resolveSite } from '@/lib/site';
 import { getPage, getPageVersions } from '@/lib/cms/content';
+import { personalizePage } from '@/lib/fx/pageVariation';
 import { canonicalPath, pageAlternates } from '@/lib/languageUrls';
 import { siteConfigFor } from '@/lib/siteConfig';
 import { ogLocale, parseRobots, safeUrl, type UrlValue } from '@/lib/seo';
@@ -20,11 +21,15 @@ type Props = {
  * The route's locale, slug and CMS page. getPage is cached per request, so generateMetadata and the
  * page body share one Graph lookup. An unknown locale segment (a path proxy.ts skips, such as
  * /preview-2) has no locale and no page.
+ *
+ * personalizePage swaps in the CMS variation Feature Experimentation picks for this visitor, when FX is
+ * on and the page has variations (lib/fx/pageVariation.ts). Its decision is cached per request too, so
+ * the metadata and the body always show the same variation.
  */
 async function loadRoute(params: Props['params']) {
   const { locale: segment, slug = [] } = await params;
   const locale = localeFromSegment(segment);
-  const content = locale ? await getPage(await resolveSite(), locale, slug) : null;
+  const content = locale ? await personalizePage(await getPage(await resolveSite(), locale, slug)) : null;
   return { locale, slug, content };
 }
 
