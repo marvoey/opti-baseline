@@ -14,6 +14,7 @@ import {
 } from '@/lib/preview';
 import { resolveSite } from '@/lib/site';
 import SiteChrome from '../_components/SiteChrome';
+import FxPanel from './FxPanel';
 import PreviewMessage from './PreviewMessage';
 import PreviewNotice from './PreviewNotice';
 
@@ -56,6 +57,7 @@ async function Page({ searchParams }: Props) {
   if (BRIDGE.notice) warnOnce('preview', `${BRIDGE.notice.title}. ${BRIDGE.notice.detail}`);
   const params = await searchParams;
   const missing = missingPreviewParams(params);
+  const previewParams = toPreviewParams(params);
 
   let content: CmsContent | null = null;
   let problem: { title: string; detail: string; hint?: string } | null = null;
@@ -68,7 +70,6 @@ async function Page({ searchParams }: Props) {
     };
   } else {
     try {
-      const previewParams = toPreviewParams(params);
       content = await getPreview(previewParams);
     } catch (err) {
       // getPreview has already logged the failure with the content key, version and locale.
@@ -113,6 +114,7 @@ async function Page({ searchParams }: Props) {
               </a>
             )}
             <OptimizelyComponent content={content} />
+            <FxPanel params={previewParams} typename={content.__typename} />
           </>
         )}
         {BRIDGE.notice && <PreviewNotice {...BRIDGE.notice} />}
